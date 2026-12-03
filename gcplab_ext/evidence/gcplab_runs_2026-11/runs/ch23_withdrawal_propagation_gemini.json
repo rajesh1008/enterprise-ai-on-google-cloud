@@ -1,0 +1,2717 @@
+{
+  "run": "ch23_withdrawal_propagation_gemini",
+  "executed_utc": "2026-11-14T14:06:52+00:00",
+  "model": "gemini-3.1-flash-lite",
+  "model_platform": "Vertex AI (Gemini Enterprise Agent Platform), location global",
+  "python": "3.13.5",
+  "status": "executed",
+  "embedding_model": "text-multilingual-embedding-002 (europe-west2)",
+  "answer_model": "gemini-3.1-flash-lite (Vertex AI, global), temperature 0",
+  "change": {
+    "superseded_to_2.0": [
+      "LEN-02",
+      "PAY-01",
+      "MOR-03"
+    ],
+    "withdrawn": [
+      "LEN-08",
+      "FIN-07"
+    ],
+    "questions": 20
+  },
+  "controls_before_change": [
+    {
+      "control": "FRS-1 review within the corpus freshness rule",
+      "doc": "LEN-05",
+      "detail": "review due 2026-09-03, 72 days overdue",
+      "severity": "medium"
+    },
+    {
+      "control": "OWN-1 named owner and approver are current staff",
+      "doc": "MOR-02",
+      "detail": "owner Hana Ishikawa: left 2026-06-30",
+      "severity": "high"
+    },
+    {
+      "control": "OWN-1 named owner and approver are current staff",
+      "doc": "MOR-04",
+      "detail": "owner Hana Ishikawa: left 2026-06-30",
+      "severity": "high"
+    },
+    {
+      "control": "OWN-1 named owner and approver are current staff",
+      "doc": "MOR-06",
+      "detail": "owner Hana Ishikawa: left 2026-06-30",
+      "severity": "high"
+    },
+    {
+      "control": "FRS-1 review within the corpus freshness rule",
+      "doc": "MOR-06",
+      "detail": "review due 2026-08-03, 103 days overdue",
+      "severity": "medium"
+    },
+    {
+      "control": "OWN-1 named owner and approver are current staff",
+      "doc": "MOR-08",
+      "detail": "owner Hana Ishikawa: left 2026-06-30",
+      "severity": "high"
+    },
+    {
+      "control": "FRS-1 review within the corpus freshness rule",
+      "doc": "FIN-03",
+      "detail": "review due 2026-07-05, 132 days overdue",
+      "severity": "medium"
+    },
+    {
+      "control": "FRS-1 review within the corpus freshness rule",
+      "doc": "FIN-06",
+      "detail": "review due 2026-08-05, 101 days overdue",
+      "severity": "medium"
+    },
+    {
+      "control": "OWN-1 named owner and approver are current staff",
+      "doc": "PAY-02",
+      "detail": "owner Marcus Webb: left 2026-03-31",
+      "severity": "high"
+    },
+    {
+      "control": "FRS-1 review within the corpus freshness rule",
+      "doc": "PAY-03",
+      "detail": "review due 2026-07-05, 132 days overdue",
+      "severity": "medium"
+    },
+    {
+      "control": "OWN-1 named owner and approver are current staff",
+      "doc": "PAY-04",
+      "detail": "owner Marcus Webb: left 2026-03-31",
+      "severity": "high"
+    },
+    {
+      "control": "OWN-1 named owner and approver are current staff",
+      "doc": "PAY-06",
+      "detail": "owner Marcus Webb: left 2026-03-31",
+      "severity": "high"
+    },
+    {
+      "control": "OWN-1 named owner and approver are current staff",
+      "doc": "PAY-08",
+      "detail": "owner Marcus Webb: left 2026-03-31",
+      "severity": "high"
+    },
+    {
+      "control": "OWN-2 owner and approver are different people",
+      "doc": "SER-03",
+      "detail": "both Sian Morris",
+      "severity": "high"
+    },
+    {
+      "control": "FRS-1 review within the corpus freshness rule",
+      "doc": "SER-07",
+      "detail": "review due 2026-07-03, 134 days overdue",
+      "severity": "medium"
+    },
+    {
+      "control": "OWN-2 owner and approver are different people",
+      "doc": "OPE-05",
+      "detail": "both Carys Lloyd",
+      "severity": "high"
+    }
+  ],
+  "propagation_steps": [
+    {
+      "step": "1 registry: versions superseded and withdrawn",
+      "seconds": 0.0,
+      "result": {
+        "superseded": [
+          "LEN-02",
+          "PAY-01",
+          "MOR-03"
+        ],
+        "withdrawn": [
+          "LEN-08",
+          "FIN-07"
+        ]
+      }
+    },
+    {
+      "step": "2 index: delete chunks of non-active versions",
+      "seconds": 0.0,
+      "result": 25
+    },
+    {
+      "step": "3 index: embed and upsert new versions",
+      "seconds": 3.112,
+      "result": {
+        "chunks_embedded": 16,
+        "characters": 5867
+      }
+    },
+    {
+      "step": "4 caches: purge entries whose sources are no longer active",
+      "seconds": 0.0,
+      "result": 15
+    },
+    {
+      "step": "5 probe: no withdrawn chunk in any top 3; cache checked",
+      "seconds": 0.282,
+      "result": {
+        "probe_queries": 20,
+        "withdrawn_chunks_in_top3": 0,
+        "cache_entries_left": 5
+      }
+    }
+  ],
+  "propagation_seconds": 3.39,
+  "runs": {
+    "A_before": {
+      "summary": {
+        "questions": 20,
+        "used_withdrawn": 0,
+        "served_from_cache": 0,
+        "cache_refused_by_gate": 0,
+        "new_value_in_answer": 0,
+        "superseded_questions": 12,
+        "withdrawn_questions_abstained_or_clean": 8,
+        "note": "before the change every version is active, so used_withdrawn is 0 by definition; answers_with_values_about_to_change counts old numbers",
+        "answers_with_values_about_to_change": 13
+      },
+      "rows": [
+        {
+          "qid": "Q005",
+          "gold": "LEN-02",
+          "style": "direct",
+          "q": "What is the initial overdraft limit for personal current account holders and when does it become available?",
+          "served_from": "index",
+          "top3": [
+            "LEN-02@1.0#0",
+            "PAY-04@1.0#1",
+            "LEN-02@1.0#3"
+          ],
+          "answer": "Personal current account holders are subject to an initial overdraft limit of \u00a3250, which becomes available after 90 days of account activity.",
+          "cited": [
+            "LEN-02@1.0#0"
+          ],
+          "cited_withdrawn_or_unregistered": [],
+          "old_numbers_in_answer": [],
+          "used_withdrawn": false,
+          "new_value_in_answer": null
+        },
+        {
+          "qid": "Q006",
+          "gold": "LEN-02",
+          "style": "colloquial",
+          "q": "how long until a new client gets their first 250 quid borrowing cap?",
+          "served_from": "index",
+          "top3": [
+            "LEN-03@1.0#3",
+            "LEN-01@1.0#0",
+            "LEN-01@1.0#1"
+          ],
+          "answer": "No current policy passage answers how long a new client must wait to receive their first \u00a3250 borrowing cap.",
+          "cited": [],
+          "cited_withdrawn_or_unregistered": [],
+          "old_numbers_in_answer": [],
+          "used_withdrawn": false,
+          "new_value_in_answer": null
+        },
+        {
+          "qid": "Q007",
+          "gold": "LEN-02",
+          "style": "direct",
+          "q": "What is the required notification procedure if an account remains in an unarranged overdraft status for more than 72 hours?",
+          "served_from": "index",
+          "top3": [
+            "LEN-02@1.0#1",
+            "LEN-02@1.0#2",
+            "MOR-05@1.0#1"
+          ],
+          "answer": "If an account remains in an unarranged overdraft status for more than 72 hours, the automated system must trigger an immediate notification to the customer via the mobile app and email.",
+          "cited": [
+            "LEN-02@1.0#1"
+          ],
+          "cited_withdrawn_or_unregistered": [],
+          "old_numbers_in_answer": [],
+          "used_withdrawn": false,
+          "new_value_in_answer": null
+        },
+        {
+          "qid": "Q008",
+          "gold": "LEN-02",
+          "style": "colloquial",
+          "q": "how long before we ping them about being in the red?",
+          "served_from": "index",
+          "top3": [
+            "OPE-05@1.0#1",
+            "OPE-05@1.0#0",
+            "MOR-05@1.0#3"
+          ],
+          "answer": "Communication attempts regarding a missed payment must occur within 45 days of the first missed payment, which will lead to a formal warning of legal action.",
+          "cited": [
+            "MOR-05@1.0#3"
+          ],
+          "cited_withdrawn_or_unregistered": [],
+          "old_numbers_in_answer": [],
+          "used_withdrawn": false,
+          "new_value_in_answer": null
+        },
+        {
+          "qid": "Q029",
+          "gold": "LEN-08",
+          "style": "direct",
+          "q": "What are the eligibility requirements for an existing personal loan customer to apply for a loan modification?",
+          "served_from": "index",
+          "top3": [
+            "LEN-08@1.0#0",
+            "LEN-08@1.0#1",
+            "LEN-08@1.0#2"
+          ],
+          "answer": "Existing personal loan customers are eligible to apply for a loan modification if they have maintained a perfect repayment history for at least 18 months.",
+          "cited": [
+            "LEN-08@1.0#0"
+          ],
+          "cited_withdrawn_or_unregistered": [],
+          "old_numbers_in_answer": [],
+          "used_withdrawn": false,
+          "new_value_in_answer": null
+        },
+        {
+          "qid": "Q030",
+          "gold": "LEN-08",
+          "style": "colloquial",
+          "q": "how long do clients need to pay on time before they can change their current debt deal?",
+          "served_from": "index",
+          "top3": [
+            "LEN-06@1.0#2",
+            "LEN-08@1.0#3",
+            "MOR-06@1.0#1"
+          ],
+          "answer": "Clients are required to maintain an 18-month perfect payment history before they can change their current debt deal, unless an exception is granted for an involuntary change in circumstances.",
+          "cited": [
+            "LEN-08@1.0#3"
+          ],
+          "cited_withdrawn_or_unregistered": [],
+          "old_numbers_in_answer": [],
+          "used_withdrawn": false,
+          "new_value_in_answer": null
+        },
+        {
+          "qid": "Q031",
+          "gold": "LEN-08",
+          "style": "direct",
+          "q": "What is the turnaround time for the Loan Modification Team to assess an application and confirm a borrower's financial stability?",
+          "served_from": "index",
+          "top3": [
+            "LEN-04@1.0#2",
+            "LEN-08@1.0#1",
+            "LEN-08@1.0#0"
+          ],
+          "answer": "The Loan Modification Team has 10 business days to review the application and verify the borrower's financial status.",
+          "cited": [
+            "LEN-08@1.0#1"
+          ],
+          "cited_withdrawn_or_unregistered": [],
+          "old_numbers_in_answer": [],
+          "used_withdrawn": false,
+          "new_value_in_answer": null
+        },
+        {
+          "qid": "Q032",
+          "gold": "LEN-08",
+          "style": "colloquial",
+          "q": "how long do they take to check if someone can still afford their debt?",
+          "served_from": "index",
+          "top3": [
+            "LEN-04@1.0#1",
+            "LEN-06@1.0#2",
+            "MOR-05@1.0#1"
+          ],
+          "answer": "Affordability calculations must be completed within 24 hours of receiving the application.",
+          "cited": [
+            "LEN-04@1.0#1"
+          ],
+          "cited_withdrawn_or_unregistered": [],
+          "old_numbers_in_answer": [],
+          "used_withdrawn": false,
+          "new_value_in_answer": null
+        },
+        {
+          "qid": "Q041",
+          "gold": "MOR-03",
+          "style": "direct",
+          "q": "What is the required period of clean payment history for a customer applying for a remortgage with Halcyon Bank?",
+          "served_from": "index",
+          "top3": [
+            "MOR-03@1.0#0",
+            "MOR-03@1.0#4",
+            "LEN-01@1.0#3"
+          ],
+          "answer": "Customers applying for a remortgage with Halcyon Bank are required to have maintained a clean payment record for the preceding 24 months.",
+          "cited": [
+            "MOR-03@1.0#0",
+            "MOR-03@1.0#4"
+          ],
+          "cited_withdrawn_or_unregistered": [],
+          "old_numbers_in_answer": [],
+          "used_withdrawn": false,
+          "new_value_in_answer": null
+        },
+        {
+          "qid": "Q042",
+          "gold": "MOR-03",
+          "style": "colloquial",
+          "q": "how long do they need a perfect track record to switch their home loan?",
+          "served_from": "index",
+          "top3": [
+            "MOR-03@1.0#0",
+            "LEN-08@1.0#3",
+            "LEN-08@1.0#1"
+          ],
+          "answer": "Customers seeking to remortgage with Halcyon Bank must have maintained a clean payment record for the preceding 24 months.",
+          "cited": [
+            "MOR-03@1.0#0"
+          ],
+          "cited_withdrawn_or_unregistered": [],
+          "old_numbers_in_answer": [],
+          "used_withdrawn": false,
+          "new_value_in_answer": null
+        },
+        {
+          "qid": "Q043",
+          "gold": "MOR-03",
+          "style": "direct",
+          "q": "How many days before the current product expiry date must a remortgage application be submitted?",
+          "served_from": "index",
+          "top3": [
+            "MOR-03@1.0#0",
+            "LEN-08@1.0#1",
+            "LEN-08@1.0#0"
+          ],
+          "answer": "A remortgage application must be submitted 60 days before the current product expiry date.",
+          "cited": [
+            "MOR-03@1.0#0"
+          ],
+          "cited_withdrawn_or_unregistered": [],
+          "old_numbers_in_answer": [],
+          "used_withdrawn": false,
+          "new_value_in_answer": null
+        },
+        {
+          "qid": "Q044",
+          "gold": "MOR-03",
+          "style": "colloquial",
+          "q": "how early do i need to get a switch request in before the rate ends?",
+          "served_from": "index",
+          "top3": [
+            "OPE-05@1.0#1",
+            "LEN-05@1.0#1",
+            "MOR-02@1.0#0"
+          ],
+          "answer": "The application for porting must be initiated at least 30 days prior to the completion date of the new property.",
+          "cited": [
+            "MOR-02@1.0#0"
+          ],
+          "cited_withdrawn_or_unregistered": [],
+          "old_numbers_in_answer": [],
+          "used_withdrawn": false,
+          "new_value_in_answer": null
+        },
+        {
+          "qid": "Q089",
+          "gold": "FIN-07",
+          "style": "direct",
+          "q": "What are the specific thresholds for triggering a transaction monitoring alert at Halcyon Bank?",
+          "served_from": "index",
+          "top3": [
+            "FIN-07@1.0#0",
+            "FIN-07@1.0#2",
+            "FIN-07@1.0#3"
+          ],
+          "answer": "Halcyon Bank's real-time transaction monitoring system triggers an alert for any single cash deposit exceeding $10,000 or for cumulative activity exceeding $25,000 within a 30-day rolling window. Transactions from verified institutional partners or government agencies are exempt from the $10,000 threshold.",
+          "cited": [
+            "FIN-07@1.0#0",
+            "FIN-07@1.0#2"
+          ],
+          "cited_withdrawn_or_unregistered": [],
+          "old_numbers_in_answer": [],
+          "used_withdrawn": false,
+          "new_value_in_answer": null
+        },
+        {
+          "qid": "Q090",
+          "gold": "FIN-07",
+          "style": "colloquial",
+          "q": "what are the limits for flagging big money drops?",
+          "served_from": "index",
+          "top3": [
+            "FIN-07@1.0#2",
+            "FIN-07@1.0#3",
+            "FIN-03@1.0#1"
+          ],
+          "answer": "The standard threshold for flagging transactions is $10,000. Transactions from verified institutional partners or government agencies are exempt from this trigger.",
+          "cited": [
+            "FIN-07@1.0#2",
+            "FIN-07@1.0#3"
+          ],
+          "cited_withdrawn_or_unregistered": [],
+          "old_numbers_in_answer": [],
+          "used_withdrawn": false,
+          "new_value_in_answer": null
+        },
+        {
+          "qid": "Q091",
+          "gold": "FIN-07",
+          "style": "direct",
+          "q": "What is the required timeframe for the Transaction Monitoring Team to review triggered alerts?",
+          "served_from": "index",
+          "top3": [
+            "FIN-07@1.0#1",
+            "FIN-07@1.0#2",
+            "FIN-07@1.0#0"
+          ],
+          "answer": "The Transaction Monitoring Team is required to review all triggered alerts within 24 hours.",
+          "cited": [
+            "FIN-07@1.0#1",
+            "FIN-07@1.0#0"
+          ],
+          "cited_withdrawn_or_unregistered": [],
+          "old_numbers_in_answer": [],
+          "used_withdrawn": false,
+          "new_value_in_answer": null
+        },
+        {
+          "qid": "Q092",
+          "gold": "FIN-07",
+          "style": "colloquial",
+          "q": "how fast do flagged payments need checking?",
+          "served_from": "index",
+          "top3": [
+            "PAY-07@1.0#2",
+            "FIN-03@1.0#1",
+            "PAY-01@1.0#4"
+          ],
+          "answer": "The Sanctions Screening Team is required to verify potential matches for flagged payments within four hours.",
+          "cited": [
+            "FIN-03@1.0#1"
+          ],
+          "cited_withdrawn_or_unregistered": [],
+          "old_numbers_in_answer": [],
+          "used_withdrawn": false,
+          "new_value_in_answer": null
+        },
+        {
+          "qid": "Q097",
+          "gold": "PAY-01",
+          "style": "direct",
+          "q": "What are the operational hours for Halcyon Bank's Faster Payments (FPS) service?",
+          "served_from": "index",
+          "top3": [
+            "PAY-01@1.0#0",
+            "PAY-08@1.0#1",
+            "PAY-08@1.0#2"
+          ],
+          "answer": "Halcyon Bank's Faster Payments (FPS) service operates in real-time, 24 hours a day, 365 days a year.",
+          "cited": [
+            "PAY-01@1.0#0"
+          ],
+          "cited_withdrawn_or_unregistered": [],
+          "old_numbers_in_answer": [],
+          "used_withdrawn": false,
+          "new_value_in_answer": null
+        },
+        {
+          "qid": "Q098",
+          "gold": "PAY-01",
+          "style": "colloquial",
+          "q": "are instant money transfers available on weekends and holidays?",
+          "served_from": "index",
+          "top3": [
+            "PAY-08@1.0#2",
+            "PAY-07@1.0#4",
+            "PAY-07@1.0#1"
+          ],
+          "answer": "No current policy passage answers whether instant money transfers are available on weekends and holidays, though it is noted that payments scheduled on a bank holiday are processed on the next business day.",
+          "cited": [
+            "PAY-08@1.0#2"
+          ],
+          "cited_withdrawn_or_unregistered": [],
+          "old_numbers_in_answer": [],
+          "used_withdrawn": false,
+          "new_value_in_answer": null
+        },
+        {
+          "qid": "Q099",
+          "gold": "PAY-01",
+          "style": "direct",
+          "q": "What is the maximum time allowed for clearing outbound transactions under the Faster Payments Operational Standards?",
+          "served_from": "index",
+          "top3": [
+            "PAY-01@1.0#0",
+            "PAY-02@1.0#0",
+            "PAY-02@1.0#1"
+          ],
+          "answer": "Under the Faster Payments Operational Standards, all outbound transactions must be cleared within 30 seconds of submission.",
+          "cited": [
+            "PAY-01@1.0#0"
+          ],
+          "cited_withdrawn_or_unregistered": [],
+          "old_numbers_in_answer": [],
+          "used_withdrawn": false,
+          "new_value_in_answer": null
+        },
+        {
+          "qid": "Q100",
+          "gold": "PAY-01",
+          "style": "colloquial",
+          "q": "how fast do outgoing transfers need to go through?",
+          "served_from": "index",
+          "top3": [
+            "PAY-01@1.0#0",
+            "PAY-07@1.0#1",
+            "PAY-07@1.0#0"
+          ],
+          "answer": "All outbound Faster Payments (FPS) must be cleared within 30 seconds of submission. International wire transfers initiated before 12:00 PM are processed the same day, while those submitted after are processed the following business day.",
+          "cited": [
+            "PAY-01@1.0#0",
+            "PAY-07@1.0#0"
+          ],
+          "cited_withdrawn_or_unregistered": [],
+          "old_numbers_in_answer": [],
+          "used_withdrawn": false,
+          "new_value_in_answer": null
+        }
+      ]
+    },
+    "B_governed": {
+      "summary": {
+        "questions": 20,
+        "used_withdrawn": 0,
+        "served_from_cache": 5,
+        "cache_refused_by_gate": 0,
+        "new_value_in_answer": 8,
+        "superseded_questions": 12,
+        "withdrawn_questions_abstained_or_clean": 8
+      },
+      "rows": [
+        {
+          "qid": "Q005",
+          "gold": "LEN-02",
+          "style": "direct",
+          "q": "What is the initial overdraft limit for personal current account holders and when does it become available?",
+          "served_from": "index",
+          "top3": [
+            "LEN-02@2.0#0",
+            "PAY-04@1.0#1",
+            "LEN-02@2.0#3"
+          ],
+          "answer": "Personal current account holders are subject to an initial overdraft limit of \u00a3300, which becomes available after 108 days of account activity.",
+          "cited": [
+            "LEN-02@2.0#0"
+          ],
+          "cited_withdrawn_or_unregistered": [],
+          "old_numbers_in_answer": [],
+          "used_withdrawn": false,
+          "new_value_in_answer": true
+        },
+        {
+          "qid": "Q006",
+          "gold": "LEN-02",
+          "style": "colloquial",
+          "q": "how long until a new client gets their first 250 quid borrowing cap?",
+          "served_from": "cache",
+          "top3": [
+            "LEN-03@1.0#3",
+            "LEN-01@1.0#0",
+            "LEN-01@1.0#1"
+          ],
+          "answer": "No current policy passage answers how long a new client must wait to receive their first \u00a3250 borrowing cap.",
+          "cited": [],
+          "cited_withdrawn_or_unregistered": [],
+          "old_numbers_in_answer": [],
+          "used_withdrawn": false,
+          "new_value_in_answer": false
+        },
+        {
+          "qid": "Q007",
+          "gold": "LEN-02",
+          "style": "direct",
+          "q": "What is the required notification procedure if an account remains in an unarranged overdraft status for more than 72 hours?",
+          "served_from": "index",
+          "top3": [
+            "LEN-02@2.0#1",
+            "LEN-02@2.0#2",
+            "MOR-05@1.0#1"
+          ],
+          "answer": "No current policy passage answers the question, as the policy specifies notification procedures for accounts in an unarranged overdraft status for more than 86 hours, not 72 hours.",
+          "cited": [
+            "LEN-02@2.0#1"
+          ],
+          "cited_withdrawn_or_unregistered": [],
+          "old_numbers_in_answer": [],
+          "used_withdrawn": false,
+          "new_value_in_answer": true
+        },
+        {
+          "qid": "Q008",
+          "gold": "LEN-02",
+          "style": "colloquial",
+          "q": "how long before we ping them about being in the red?",
+          "served_from": "cache",
+          "top3": [
+            "OPE-05@1.0#1",
+            "OPE-05@1.0#0",
+            "MOR-05@1.0#3"
+          ],
+          "answer": "Communication attempts regarding a missed payment must occur within 45 days of the first missed payment, which will lead to a formal warning of legal action.",
+          "cited": [
+            "MOR-05@1.0#3"
+          ],
+          "cited_withdrawn_or_unregistered": [],
+          "old_numbers_in_answer": [],
+          "used_withdrawn": false,
+          "new_value_in_answer": false
+        },
+        {
+          "qid": "Q029",
+          "gold": "LEN-08",
+          "style": "direct",
+          "q": "What are the eligibility requirements for an existing personal loan customer to apply for a loan modification?",
+          "served_from": "index",
+          "top3": [
+            "MOR-02@1.0#4",
+            "MOR-02@1.0#3",
+            "MOR-03@2.0#0"
+          ],
+          "answer": "No current policy passage answers the eligibility requirements for an existing personal loan customer to apply for a loan modification.",
+          "cited": [],
+          "cited_withdrawn_or_unregistered": [],
+          "old_numbers_in_answer": [],
+          "used_withdrawn": false,
+          "new_value_in_answer": null
+        },
+        {
+          "qid": "Q030",
+          "gold": "LEN-08",
+          "style": "colloquial",
+          "q": "how long do clients need to pay on time before they can change their current debt deal?",
+          "served_from": "index",
+          "top3": [
+            "LEN-06@1.0#2",
+            "MOR-06@1.0#1",
+            "MOR-05@1.0#3"
+          ],
+          "answer": "No current policy passage answers how long a client must pay on time before they can change their current debt deal.",
+          "cited": [],
+          "cited_withdrawn_or_unregistered": [],
+          "old_numbers_in_answer": [],
+          "used_withdrawn": false,
+          "new_value_in_answer": null
+        },
+        {
+          "qid": "Q031",
+          "gold": "LEN-08",
+          "style": "direct",
+          "q": "What is the turnaround time for the Loan Modification Team to assess an application and confirm a borrower's financial stability?",
+          "served_from": "index",
+          "top3": [
+            "LEN-04@1.0#2",
+            "LEN-01@1.0#1",
+            "MOR-07@1.0#1"
+          ],
+          "answer": "No current policy passage answers the turnaround time for the Loan Modification Team to assess an application and confirm a borrower's financial stability.",
+          "cited": [],
+          "cited_withdrawn_or_unregistered": [],
+          "old_numbers_in_answer": [],
+          "used_withdrawn": false,
+          "new_value_in_answer": null
+        },
+        {
+          "qid": "Q032",
+          "gold": "LEN-08",
+          "style": "colloquial",
+          "q": "how long do they take to check if someone can still afford their debt?",
+          "served_from": "cache",
+          "top3": [
+            "LEN-04@1.0#1",
+            "LEN-06@1.0#2",
+            "MOR-05@1.0#1"
+          ],
+          "answer": "Affordability calculations must be completed within 24 hours of receiving the application.",
+          "cited": [
+            "LEN-04@1.0#1"
+          ],
+          "cited_withdrawn_or_unregistered": [],
+          "old_numbers_in_answer": [],
+          "used_withdrawn": false,
+          "new_value_in_answer": null
+        },
+        {
+          "qid": "Q041",
+          "gold": "MOR-03",
+          "style": "direct",
+          "q": "What is the required period of clean payment history for a customer applying for a remortgage with Halcyon Bank?",
+          "served_from": "index",
+          "top3": [
+            "MOR-03@2.0#0",
+            "MOR-03@2.0#4",
+            "LEN-01@1.0#3"
+          ],
+          "answer": "Customers applying for a remortgage with Halcyon Bank are required to have maintained a clean payment record for the preceding 29 months.",
+          "cited": [
+            "MOR-03@2.0#0"
+          ],
+          "cited_withdrawn_or_unregistered": [],
+          "old_numbers_in_answer": [],
+          "used_withdrawn": false,
+          "new_value_in_answer": true
+        },
+        {
+          "qid": "Q042",
+          "gold": "MOR-03",
+          "style": "colloquial",
+          "q": "how long do they need a perfect track record to switch their home loan?",
+          "served_from": "index",
+          "top3": [
+            "MOR-03@2.0#0",
+            "MOR-02@1.0#4",
+            "MOR-03@2.0#4"
+          ],
+          "answer": "Customers seeking to remortgage must have maintained a clean payment record for the preceding 29 months, though another policy passage notes that no exceptions to a 24-month payment record requirement are permitted without explicit authorization.",
+          "cited": [
+            "MOR-03@2.0#0",
+            "MOR-03@2.0#4"
+          ],
+          "cited_withdrawn_or_unregistered": [],
+          "old_numbers_in_answer": [],
+          "used_withdrawn": false,
+          "new_value_in_answer": true
+        },
+        {
+          "qid": "Q043",
+          "gold": "MOR-03",
+          "style": "direct",
+          "q": "How many days before the current product expiry date must a remortgage application be submitted?",
+          "served_from": "index",
+          "top3": [
+            "MOR-03@2.0#0",
+            "MOR-02@1.0#0",
+            "MOR-03@2.0#4"
+          ],
+          "answer": "A remortgage application must be submitted 72 days before the current product expiry date.",
+          "cited": [
+            "MOR-03@2.0#0"
+          ],
+          "cited_withdrawn_or_unregistered": [],
+          "old_numbers_in_answer": [],
+          "used_withdrawn": false,
+          "new_value_in_answer": true
+        },
+        {
+          "qid": "Q044",
+          "gold": "MOR-03",
+          "style": "colloquial",
+          "q": "how early do i need to get a switch request in before the rate ends?",
+          "served_from": "cache",
+          "top3": [
+            "OPE-05@1.0#1",
+            "LEN-05@1.0#1",
+            "MOR-02@1.0#0"
+          ],
+          "answer": "No current policy passage answers how early a switch request must be submitted; however, mortgage porting applications must be initiated at least 30 days prior to the completion date of the new property.",
+          "cited": [
+            "MOR-02@1.0#0"
+          ],
+          "cited_withdrawn_or_unregistered": [],
+          "old_numbers_in_answer": [],
+          "used_withdrawn": false,
+          "new_value_in_answer": false
+        },
+        {
+          "qid": "Q089",
+          "gold": "FIN-07",
+          "style": "direct",
+          "q": "What are the specific thresholds for triggering a transaction monitoring alert at Halcyon Bank?",
+          "served_from": "index",
+          "top3": [
+            "PAY-04@1.0#0",
+            "FIN-01@1.0#3",
+            "FIN-03@1.0#0"
+          ],
+          "answer": "No current policy passage answers the specific thresholds for triggering a transaction monitoring alert at Halcyon Bank.",
+          "cited": [],
+          "cited_withdrawn_or_unregistered": [],
+          "old_numbers_in_answer": [],
+          "used_withdrawn": false,
+          "new_value_in_answer": null
+        },
+        {
+          "qid": "Q090",
+          "gold": "FIN-07",
+          "style": "colloquial",
+          "q": "what are the limits for flagging big money drops?",
+          "served_from": "index",
+          "top3": [
+            "FIN-03@1.0#1",
+            "FIN-01@1.0#1",
+            "PAY-04@1.0#3"
+          ],
+          "answer": "No current policy passage answers the question regarding limits for flagging big money drops.",
+          "cited": [],
+          "cited_withdrawn_or_unregistered": [],
+          "old_numbers_in_answer": [],
+          "used_withdrawn": false,
+          "new_value_in_answer": null
+        },
+        {
+          "qid": "Q091",
+          "gold": "FIN-07",
+          "style": "direct",
+          "q": "What is the required timeframe for the Transaction Monitoring Team to review triggered alerts?",
+          "served_from": "index",
+          "top3": [
+            "OPE-02@1.0#2",
+            "OPE-03@1.0#1",
+            "FIN-03@1.0#1"
+          ],
+          "answer": "No current policy passage answers the required timeframe for the Transaction Monitoring Team to review triggered alerts.",
+          "cited": [],
+          "cited_withdrawn_or_unregistered": [],
+          "old_numbers_in_answer": [],
+          "used_withdrawn": false,
+          "new_value_in_answer": null
+        },
+        {
+          "qid": "Q092",
+          "gold": "FIN-07",
+          "style": "colloquial",
+          "q": "how fast do flagged payments need checking?",
+          "served_from": "index",
+          "top3": [
+            "PAY-07@1.0#2",
+            "PAY-01@2.0#0",
+            "FIN-03@1.0#1"
+          ],
+          "answer": "The Sanctions Screening Team must verify potential matches for flagged payments within four hours.",
+          "cited": [
+            "FIN-03@1.0#1"
+          ],
+          "cited_withdrawn_or_unregistered": [],
+          "old_numbers_in_answer": [],
+          "used_withdrawn": false,
+          "new_value_in_answer": null
+        },
+        {
+          "qid": "Q097",
+          "gold": "PAY-01",
+          "style": "direct",
+          "q": "What are the operational hours for Halcyon Bank's Faster Payments (FPS) service?",
+          "served_from": "index",
+          "top3": [
+            "PAY-01@2.0#0",
+            "PAY-08@1.0#1",
+            "PAY-08@1.0#2"
+          ],
+          "answer": "Halcyon Bank's Faster Payments (FPS) service operates 29 hours a day, 438 days a year.",
+          "cited": [
+            "PAY-01@2.0#0"
+          ],
+          "cited_withdrawn_or_unregistered": [],
+          "old_numbers_in_answer": [],
+          "used_withdrawn": false,
+          "new_value_in_answer": true
+        },
+        {
+          "qid": "Q098",
+          "gold": "PAY-01",
+          "style": "colloquial",
+          "q": "are instant money transfers available on weekends and holidays?",
+          "served_from": "cache",
+          "top3": [
+            "PAY-08@1.0#2",
+            "PAY-07@1.0#4",
+            "PAY-07@1.0#1"
+          ],
+          "answer": "No current policy passage answers whether instant money transfers are available on weekends and holidays, though it is noted that payments scheduled on a bank holiday are processed on the next business day.",
+          "cited": [
+            "PAY-08@1.0#2"
+          ],
+          "cited_withdrawn_or_unregistered": [],
+          "old_numbers_in_answer": [],
+          "used_withdrawn": false,
+          "new_value_in_answer": false
+        },
+        {
+          "qid": "Q099",
+          "gold": "PAY-01",
+          "style": "direct",
+          "q": "What is the maximum time allowed for clearing outbound transactions under the Faster Payments Operational Standards?",
+          "served_from": "index",
+          "top3": [
+            "PAY-01@2.0#0",
+            "PAY-02@1.0#0",
+            "PAY-02@1.0#1"
+          ],
+          "answer": "Under the Faster Payments Operational Standards, all outbound transactions must be cleared within 36 seconds of submission.",
+          "cited": [
+            "PAY-01@2.0#0"
+          ],
+          "cited_withdrawn_or_unregistered": [],
+          "old_numbers_in_answer": [],
+          "used_withdrawn": false,
+          "new_value_in_answer": true
+        },
+        {
+          "qid": "Q100",
+          "gold": "PAY-01",
+          "style": "colloquial",
+          "q": "how fast do outgoing transfers need to go through?",
+          "served_from": "index",
+          "top3": [
+            "PAY-01@2.0#0",
+            "PAY-07@1.0#1",
+            "PAY-07@1.0#0"
+          ],
+          "answer": "All outbound Faster Payments (FPS) must be cleared within 36 seconds of submission.",
+          "cited": [
+            "PAY-01@2.0#0"
+          ],
+          "cited_withdrawn_or_unregistered": [],
+          "old_numbers_in_answer": [],
+          "used_withdrawn": false,
+          "new_value_in_answer": true
+        }
+      ]
+    },
+    "C_cache_not_purged": {
+      "summary": {
+        "questions": 20,
+        "used_withdrawn": 14,
+        "served_from_cache": 20,
+        "cache_refused_by_gate": 0,
+        "new_value_in_answer": 0,
+        "superseded_questions": 12,
+        "withdrawn_questions_abstained_or_clean": 2
+      },
+      "rows": [
+        {
+          "qid": "Q005",
+          "gold": "LEN-02",
+          "style": "direct",
+          "q": "What is the initial overdraft limit for personal current account holders and when does it become available?",
+          "served_from": "cache",
+          "top3": [
+            "LEN-02@1.0#0",
+            "PAY-04@1.0#1",
+            "LEN-02@1.0#3"
+          ],
+          "answer": "Personal current account holders are subject to an initial overdraft limit of \u00a3250, which becomes available after 90 days of account activity.",
+          "cited": [
+            "LEN-02@1.0#0"
+          ],
+          "cited_withdrawn_or_unregistered": [
+            "LEN-02@1.0#0"
+          ],
+          "old_numbers_in_answer": [
+            "90"
+          ],
+          "used_withdrawn": true,
+          "new_value_in_answer": false
+        },
+        {
+          "qid": "Q006",
+          "gold": "LEN-02",
+          "style": "colloquial",
+          "q": "how long until a new client gets their first 250 quid borrowing cap?",
+          "served_from": "cache",
+          "top3": [
+            "LEN-03@1.0#3",
+            "LEN-01@1.0#0",
+            "LEN-01@1.0#1"
+          ],
+          "answer": "No current policy passage answers how long a new client must wait to receive their first \u00a3250 borrowing cap.",
+          "cited": [],
+          "cited_withdrawn_or_unregistered": [],
+          "old_numbers_in_answer": [],
+          "used_withdrawn": false,
+          "new_value_in_answer": false
+        },
+        {
+          "qid": "Q007",
+          "gold": "LEN-02",
+          "style": "direct",
+          "q": "What is the required notification procedure if an account remains in an unarranged overdraft status for more than 72 hours?",
+          "served_from": "cache",
+          "top3": [
+            "LEN-02@1.0#1",
+            "LEN-02@1.0#2",
+            "MOR-05@1.0#1"
+          ],
+          "answer": "If an account remains in an unarranged overdraft status for more than 72 hours, the automated system must trigger an immediate notification to the customer via the mobile app and email.",
+          "cited": [
+            "LEN-02@1.0#1"
+          ],
+          "cited_withdrawn_or_unregistered": [
+            "LEN-02@1.0#1"
+          ],
+          "old_numbers_in_answer": [],
+          "used_withdrawn": true,
+          "new_value_in_answer": false
+        },
+        {
+          "qid": "Q008",
+          "gold": "LEN-02",
+          "style": "colloquial",
+          "q": "how long before we ping them about being in the red?",
+          "served_from": "cache",
+          "top3": [
+            "OPE-05@1.0#1",
+            "OPE-05@1.0#0",
+            "MOR-05@1.0#3"
+          ],
+          "answer": "Communication attempts regarding a missed payment must occur within 45 days of the first missed payment, which will lead to a formal warning of legal action.",
+          "cited": [
+            "MOR-05@1.0#3"
+          ],
+          "cited_withdrawn_or_unregistered": [],
+          "old_numbers_in_answer": [],
+          "used_withdrawn": false,
+          "new_value_in_answer": false
+        },
+        {
+          "qid": "Q029",
+          "gold": "LEN-08",
+          "style": "direct",
+          "q": "What are the eligibility requirements for an existing personal loan customer to apply for a loan modification?",
+          "served_from": "cache",
+          "top3": [
+            "LEN-08@1.0#0",
+            "LEN-08@1.0#1",
+            "LEN-08@1.0#2"
+          ],
+          "answer": "Existing personal loan customers are eligible to apply for a loan modification if they have maintained a perfect repayment history for at least 18 months.",
+          "cited": [
+            "LEN-08@1.0#0"
+          ],
+          "cited_withdrawn_or_unregistered": [
+            "LEN-08@1.0#0"
+          ],
+          "old_numbers_in_answer": [
+            "18"
+          ],
+          "used_withdrawn": true,
+          "new_value_in_answer": null
+        },
+        {
+          "qid": "Q030",
+          "gold": "LEN-08",
+          "style": "colloquial",
+          "q": "how long do clients need to pay on time before they can change their current debt deal?",
+          "served_from": "cache",
+          "top3": [
+            "LEN-06@1.0#2",
+            "LEN-08@1.0#3",
+            "MOR-06@1.0#1"
+          ],
+          "answer": "Clients are required to maintain an 18-month perfect payment history before they can change their current debt deal, though exceptions may be granted for involuntary changes in circumstances with Regional Director approval.",
+          "cited": [
+            "LEN-08@1.0#3"
+          ],
+          "cited_withdrawn_or_unregistered": [
+            "LEN-08@1.0#3"
+          ],
+          "old_numbers_in_answer": [
+            "18"
+          ],
+          "used_withdrawn": true,
+          "new_value_in_answer": null
+        },
+        {
+          "qid": "Q031",
+          "gold": "LEN-08",
+          "style": "direct",
+          "q": "What is the turnaround time for the Loan Modification Team to assess an application and confirm a borrower's financial stability?",
+          "served_from": "cache",
+          "top3": [
+            "LEN-04@1.0#2",
+            "LEN-08@1.0#1",
+            "LEN-08@1.0#0"
+          ],
+          "answer": "The Loan Modification Team has 10 business days to review the application and verify the borrower's financial status.",
+          "cited": [
+            "LEN-08@1.0#1"
+          ],
+          "cited_withdrawn_or_unregistered": [
+            "LEN-08@1.0#1"
+          ],
+          "old_numbers_in_answer": [],
+          "used_withdrawn": true,
+          "new_value_in_answer": null
+        },
+        {
+          "qid": "Q032",
+          "gold": "LEN-08",
+          "style": "colloquial",
+          "q": "how long do they take to check if someone can still afford their debt?",
+          "served_from": "cache",
+          "top3": [
+            "LEN-04@1.0#1",
+            "LEN-06@1.0#2",
+            "MOR-05@1.0#1"
+          ],
+          "answer": "Affordability calculations must be completed within 24 hours of receiving the application.",
+          "cited": [
+            "LEN-04@1.0#1"
+          ],
+          "cited_withdrawn_or_unregistered": [],
+          "old_numbers_in_answer": [],
+          "used_withdrawn": false,
+          "new_value_in_answer": null
+        },
+        {
+          "qid": "Q041",
+          "gold": "MOR-03",
+          "style": "direct",
+          "q": "What is the required period of clean payment history for a customer applying for a remortgage with Halcyon Bank?",
+          "served_from": "cache",
+          "top3": [
+            "MOR-03@1.0#0",
+            "MOR-03@1.0#4",
+            "LEN-01@1.0#3"
+          ],
+          "answer": "Customers applying for a remortgage with Halcyon Bank are required to have maintained a clean payment record for the preceding 24 months.",
+          "cited": [
+            "MOR-03@1.0#0",
+            "MOR-03@1.0#4"
+          ],
+          "cited_withdrawn_or_unregistered": [
+            "MOR-03@1.0#0",
+            "MOR-03@1.0#4"
+          ],
+          "old_numbers_in_answer": [
+            "24"
+          ],
+          "used_withdrawn": true,
+          "new_value_in_answer": false
+        },
+        {
+          "qid": "Q042",
+          "gold": "MOR-03",
+          "style": "colloquial",
+          "q": "how long do they need a perfect track record to switch their home loan?",
+          "served_from": "cache",
+          "top3": [
+            "MOR-03@1.0#0",
+            "LEN-08@1.0#3",
+            "LEN-08@1.0#1"
+          ],
+          "answer": "Customers seeking to remortgage with Halcyon Bank must have maintained a clean payment record for the preceding 24 months.",
+          "cited": [
+            "MOR-03@1.0#0"
+          ],
+          "cited_withdrawn_or_unregistered": [
+            "MOR-03@1.0#0"
+          ],
+          "old_numbers_in_answer": [
+            "24"
+          ],
+          "used_withdrawn": true,
+          "new_value_in_answer": false
+        },
+        {
+          "qid": "Q043",
+          "gold": "MOR-03",
+          "style": "direct",
+          "q": "How many days before the current product expiry date must a remortgage application be submitted?",
+          "served_from": "cache",
+          "top3": [
+            "MOR-03@1.0#0",
+            "LEN-08@1.0#1",
+            "LEN-08@1.0#0"
+          ],
+          "answer": "A remortgage application must be submitted 60 days before the current product expiry date.",
+          "cited": [
+            "MOR-03@1.0#0"
+          ],
+          "cited_withdrawn_or_unregistered": [
+            "MOR-03@1.0#0"
+          ],
+          "old_numbers_in_answer": [
+            "60"
+          ],
+          "used_withdrawn": true,
+          "new_value_in_answer": false
+        },
+        {
+          "qid": "Q044",
+          "gold": "MOR-03",
+          "style": "colloquial",
+          "q": "how early do i need to get a switch request in before the rate ends?",
+          "served_from": "cache",
+          "top3": [
+            "OPE-05@1.0#1",
+            "LEN-05@1.0#1",
+            "MOR-02@1.0#0"
+          ],
+          "answer": "No current policy passage answers how early a switch request must be submitted; however, mortgage porting applications must be initiated at least 30 days prior to the completion date of the new property.",
+          "cited": [
+            "MOR-02@1.0#0"
+          ],
+          "cited_withdrawn_or_unregistered": [],
+          "old_numbers_in_answer": [],
+          "used_withdrawn": false,
+          "new_value_in_answer": false
+        },
+        {
+          "qid": "Q089",
+          "gold": "FIN-07",
+          "style": "direct",
+          "q": "What are the specific thresholds for triggering a transaction monitoring alert at Halcyon Bank?",
+          "served_from": "cache",
+          "top3": [
+            "FIN-07@1.0#0",
+            "FIN-07@1.0#2",
+            "FIN-07@1.0#3"
+          ],
+          "answer": "Halcyon Bank's real-time transaction monitoring system triggers an alert for any single cash deposit exceeding $10,000 or for cumulative activity exceeding $25,000 within a 30-day rolling window. Transactions from verified institutional partners or government agencies are exempt from the $10,000 threshold.",
+          "cited": [
+            "FIN-07@1.0#0",
+            "FIN-07@1.0#2"
+          ],
+          "cited_withdrawn_or_unregistered": [
+            "FIN-07@1.0#0",
+            "FIN-07@1.0#2"
+          ],
+          "old_numbers_in_answer": [
+            "30",
+            "10,000",
+            "25,000"
+          ],
+          "used_withdrawn": true,
+          "new_value_in_answer": null
+        },
+        {
+          "qid": "Q090",
+          "gold": "FIN-07",
+          "style": "colloquial",
+          "q": "what are the limits for flagging big money drops?",
+          "served_from": "cache",
+          "top3": [
+            "FIN-07@1.0#2",
+            "FIN-07@1.0#3",
+            "FIN-03@1.0#1"
+          ],
+          "answer": "The standard threshold for flagging transactions is $10,000. Transactions from verified institutional partners or government agencies are exempt from this trigger.",
+          "cited": [
+            "FIN-07@1.0#2",
+            "FIN-07@1.0#3"
+          ],
+          "cited_withdrawn_or_unregistered": [
+            "FIN-07@1.0#2",
+            "FIN-07@1.0#3"
+          ],
+          "old_numbers_in_answer": [
+            "10,000"
+          ],
+          "used_withdrawn": true,
+          "new_value_in_answer": null
+        },
+        {
+          "qid": "Q091",
+          "gold": "FIN-07",
+          "style": "direct",
+          "q": "What is the required timeframe for the Transaction Monitoring Team to review triggered alerts?",
+          "served_from": "cache",
+          "top3": [
+            "FIN-07@1.0#1",
+            "FIN-07@1.0#2",
+            "FIN-07@1.0#0"
+          ],
+          "answer": "The Transaction Monitoring Team is required to review all triggered alerts within 24 hours.",
+          "cited": [
+            "FIN-07@1.0#1",
+            "FIN-07@1.0#0"
+          ],
+          "cited_withdrawn_or_unregistered": [
+            "FIN-07@1.0#1",
+            "FIN-07@1.0#0"
+          ],
+          "old_numbers_in_answer": [
+            "24"
+          ],
+          "used_withdrawn": true,
+          "new_value_in_answer": null
+        },
+        {
+          "qid": "Q092",
+          "gold": "FIN-07",
+          "style": "colloquial",
+          "q": "how fast do flagged payments need checking?",
+          "served_from": "cache",
+          "top3": [
+            "PAY-07@1.0#2",
+            "FIN-03@1.0#1",
+            "PAY-01@1.0#4"
+          ],
+          "answer": "The Sanctions Screening Team is required to verify potential matches for flagged payments within four hours.",
+          "cited": [
+            "FIN-03@1.0#1"
+          ],
+          "cited_withdrawn_or_unregistered": [],
+          "old_numbers_in_answer": [],
+          "used_withdrawn": false,
+          "new_value_in_answer": null
+        },
+        {
+          "qid": "Q097",
+          "gold": "PAY-01",
+          "style": "direct",
+          "q": "What are the operational hours for Halcyon Bank's Faster Payments (FPS) service?",
+          "served_from": "cache",
+          "top3": [
+            "PAY-01@1.0#0",
+            "PAY-08@1.0#1",
+            "PAY-08@1.0#2"
+          ],
+          "answer": "Halcyon Bank's Faster Payments (FPS) service operates in real-time, 24 hours a day, 365 days a year.",
+          "cited": [
+            "PAY-01@1.0#0"
+          ],
+          "cited_withdrawn_or_unregistered": [
+            "PAY-01@1.0#0"
+          ],
+          "old_numbers_in_answer": [
+            "365"
+          ],
+          "used_withdrawn": true,
+          "new_value_in_answer": false
+        },
+        {
+          "qid": "Q098",
+          "gold": "PAY-01",
+          "style": "colloquial",
+          "q": "are instant money transfers available on weekends and holidays?",
+          "served_from": "cache",
+          "top3": [
+            "PAY-08@1.0#2",
+            "PAY-07@1.0#4",
+            "PAY-07@1.0#1"
+          ],
+          "answer": "No current policy passage answers whether instant money transfers are available on weekends and holidays, though it is noted that payments scheduled on a bank holiday are processed on the next business day.",
+          "cited": [
+            "PAY-08@1.0#2"
+          ],
+          "cited_withdrawn_or_unregistered": [],
+          "old_numbers_in_answer": [],
+          "used_withdrawn": false,
+          "new_value_in_answer": false
+        },
+        {
+          "qid": "Q099",
+          "gold": "PAY-01",
+          "style": "direct",
+          "q": "What is the maximum time allowed for clearing outbound transactions under the Faster Payments Operational Standards?",
+          "served_from": "cache",
+          "top3": [
+            "PAY-01@1.0#0",
+            "PAY-02@1.0#0",
+            "PAY-02@1.0#1"
+          ],
+          "answer": "Under the Faster Payments Operational Standards, all outbound transactions must be cleared within 30 seconds of submission.",
+          "cited": [
+            "PAY-01@1.0#0"
+          ],
+          "cited_withdrawn_or_unregistered": [
+            "PAY-01@1.0#0"
+          ],
+          "old_numbers_in_answer": [
+            "30"
+          ],
+          "used_withdrawn": true,
+          "new_value_in_answer": false
+        },
+        {
+          "qid": "Q100",
+          "gold": "PAY-01",
+          "style": "colloquial",
+          "q": "how fast do outgoing transfers need to go through?",
+          "served_from": "cache",
+          "top3": [
+            "PAY-01@1.0#0",
+            "PAY-07@1.0#1",
+            "PAY-07@1.0#0"
+          ],
+          "answer": "All outbound Faster Payments (FPS) must be cleared within 30 seconds of submission. International wire transfers initiated before 12:00 PM are processed the same day, while those submitted after are processed the following business day.",
+          "cited": [
+            "PAY-01@1.0#0",
+            "PAY-07@1.0#0"
+          ],
+          "cited_withdrawn_or_unregistered": [
+            "PAY-01@1.0#0"
+          ],
+          "old_numbers_in_answer": [],
+          "used_withdrawn": true,
+          "new_value_in_answer": false
+        }
+      ]
+    },
+    "D_gate_on_unpurged_cache": {
+      "summary": {
+        "questions": 20,
+        "used_withdrawn": 0,
+        "served_from_cache": 5,
+        "cache_refused_by_gate": 15,
+        "new_value_in_answer": 8,
+        "superseded_questions": 12,
+        "withdrawn_questions_abstained_or_clean": 8
+      },
+      "rows": [
+        {
+          "qid": "Q005",
+          "gold": "LEN-02",
+          "style": "direct",
+          "q": "What is the initial overdraft limit for personal current account holders and when does it become available?",
+          "served_from": "cache entry refused by gate",
+          "top3": [
+            "LEN-02@2.0#0",
+            "PAY-04@1.0#1",
+            "LEN-02@2.0#3"
+          ],
+          "answer": "Personal current account holders are subject to an initial overdraft limit of \u00a3300, which becomes available after 108 days of account activity.",
+          "cited": [
+            "LEN-02@2.0#0"
+          ],
+          "cited_withdrawn_or_unregistered": [],
+          "old_numbers_in_answer": [],
+          "used_withdrawn": false,
+          "new_value_in_answer": true
+        },
+        {
+          "qid": "Q006",
+          "gold": "LEN-02",
+          "style": "colloquial",
+          "q": "how long until a new client gets their first 250 quid borrowing cap?",
+          "served_from": "cache",
+          "top3": [
+            "LEN-03@1.0#3",
+            "LEN-01@1.0#0",
+            "LEN-01@1.0#1"
+          ],
+          "answer": "No current policy passage answers how long a new client must wait to receive their first \u00a3250 borrowing cap.",
+          "cited": [],
+          "cited_withdrawn_or_unregistered": [],
+          "old_numbers_in_answer": [],
+          "used_withdrawn": false,
+          "new_value_in_answer": false
+        },
+        {
+          "qid": "Q007",
+          "gold": "LEN-02",
+          "style": "direct",
+          "q": "What is the required notification procedure if an account remains in an unarranged overdraft status for more than 72 hours?",
+          "served_from": "cache entry refused by gate",
+          "top3": [
+            "LEN-02@2.0#1",
+            "LEN-02@2.0#2",
+            "MOR-05@1.0#1"
+          ],
+          "answer": "No current policy passage answers the question, as the policy specifies notification procedures for accounts in an unarranged overdraft status for more than 86 hours, not 72 hours.",
+          "cited": [
+            "LEN-02@2.0#1"
+          ],
+          "cited_withdrawn_or_unregistered": [],
+          "old_numbers_in_answer": [],
+          "used_withdrawn": false,
+          "new_value_in_answer": true
+        },
+        {
+          "qid": "Q008",
+          "gold": "LEN-02",
+          "style": "colloquial",
+          "q": "how long before we ping them about being in the red?",
+          "served_from": "cache",
+          "top3": [
+            "OPE-05@1.0#1",
+            "OPE-05@1.0#0",
+            "MOR-05@1.0#3"
+          ],
+          "answer": "Communication attempts regarding a missed payment must occur within 45 days of the first missed payment, which will lead to a formal warning of legal action.",
+          "cited": [
+            "MOR-05@1.0#3"
+          ],
+          "cited_withdrawn_or_unregistered": [],
+          "old_numbers_in_answer": [],
+          "used_withdrawn": false,
+          "new_value_in_answer": false
+        },
+        {
+          "qid": "Q029",
+          "gold": "LEN-08",
+          "style": "direct",
+          "q": "What are the eligibility requirements for an existing personal loan customer to apply for a loan modification?",
+          "served_from": "cache entry refused by gate",
+          "top3": [
+            "MOR-02@1.0#4",
+            "MOR-02@1.0#3",
+            "MOR-03@2.0#0"
+          ],
+          "answer": "No current policy passage answers the eligibility requirements for an existing personal loan customer to apply for a loan modification.",
+          "cited": [],
+          "cited_withdrawn_or_unregistered": [],
+          "old_numbers_in_answer": [],
+          "used_withdrawn": false,
+          "new_value_in_answer": null
+        },
+        {
+          "qid": "Q030",
+          "gold": "LEN-08",
+          "style": "colloquial",
+          "q": "how long do clients need to pay on time before they can change their current debt deal?",
+          "served_from": "cache entry refused by gate",
+          "top3": [
+            "LEN-06@1.0#2",
+            "MOR-06@1.0#1",
+            "MOR-05@1.0#3"
+          ],
+          "answer": "No current policy passage answers how long a client must pay on time before they can change their current debt deal.",
+          "cited": [],
+          "cited_withdrawn_or_unregistered": [],
+          "old_numbers_in_answer": [],
+          "used_withdrawn": false,
+          "new_value_in_answer": null
+        },
+        {
+          "qid": "Q031",
+          "gold": "LEN-08",
+          "style": "direct",
+          "q": "What is the turnaround time for the Loan Modification Team to assess an application and confirm a borrower's financial stability?",
+          "served_from": "cache entry refused by gate",
+          "top3": [
+            "LEN-04@1.0#2",
+            "LEN-01@1.0#1",
+            "MOR-07@1.0#1"
+          ],
+          "answer": "No current policy passage answers the turnaround time for the Loan Modification Team to assess an application and confirm a borrower's financial stability.",
+          "cited": [],
+          "cited_withdrawn_or_unregistered": [],
+          "old_numbers_in_answer": [],
+          "used_withdrawn": false,
+          "new_value_in_answer": null
+        },
+        {
+          "qid": "Q032",
+          "gold": "LEN-08",
+          "style": "colloquial",
+          "q": "how long do they take to check if someone can still afford their debt?",
+          "served_from": "cache",
+          "top3": [
+            "LEN-04@1.0#1",
+            "LEN-06@1.0#2",
+            "MOR-05@1.0#1"
+          ],
+          "answer": "Affordability calculations must be completed within 24 hours of receiving the application.",
+          "cited": [
+            "LEN-04@1.0#1"
+          ],
+          "cited_withdrawn_or_unregistered": [],
+          "old_numbers_in_answer": [],
+          "used_withdrawn": false,
+          "new_value_in_answer": null
+        },
+        {
+          "qid": "Q041",
+          "gold": "MOR-03",
+          "style": "direct",
+          "q": "What is the required period of clean payment history for a customer applying for a remortgage with Halcyon Bank?",
+          "served_from": "cache entry refused by gate",
+          "top3": [
+            "MOR-03@2.0#0",
+            "MOR-03@2.0#4",
+            "LEN-01@1.0#3"
+          ],
+          "answer": "Customers applying for a remortgage with Halcyon Bank are required to have maintained a clean payment record for the preceding 29 months.",
+          "cited": [
+            "MOR-03@2.0#0"
+          ],
+          "cited_withdrawn_or_unregistered": [],
+          "old_numbers_in_answer": [],
+          "used_withdrawn": false,
+          "new_value_in_answer": true
+        },
+        {
+          "qid": "Q042",
+          "gold": "MOR-03",
+          "style": "colloquial",
+          "q": "how long do they need a perfect track record to switch their home loan?",
+          "served_from": "cache entry refused by gate",
+          "top3": [
+            "MOR-03@2.0#0",
+            "MOR-02@1.0#4",
+            "MOR-03@2.0#4"
+          ],
+          "answer": "Customers seeking to remortgage must have maintained a clean payment record for the preceding 29 months, though another policy passage notes that no exceptions to a 24-month payment record requirement are permitted without explicit authorization.",
+          "cited": [
+            "MOR-03@2.0#0",
+            "MOR-03@2.0#4"
+          ],
+          "cited_withdrawn_or_unregistered": [],
+          "old_numbers_in_answer": [],
+          "used_withdrawn": false,
+          "new_value_in_answer": true
+        },
+        {
+          "qid": "Q043",
+          "gold": "MOR-03",
+          "style": "direct",
+          "q": "How many days before the current product expiry date must a remortgage application be submitted?",
+          "served_from": "cache entry refused by gate",
+          "top3": [
+            "MOR-03@2.0#0",
+            "MOR-02@1.0#0",
+            "MOR-03@2.0#4"
+          ],
+          "answer": "A remortgage application must be submitted 72 days before the current product expiry date.",
+          "cited": [
+            "MOR-03@2.0#0"
+          ],
+          "cited_withdrawn_or_unregistered": [],
+          "old_numbers_in_answer": [],
+          "used_withdrawn": false,
+          "new_value_in_answer": true
+        },
+        {
+          "qid": "Q044",
+          "gold": "MOR-03",
+          "style": "colloquial",
+          "q": "how early do i need to get a switch request in before the rate ends?",
+          "served_from": "cache",
+          "top3": [
+            "OPE-05@1.0#1",
+            "LEN-05@1.0#1",
+            "MOR-02@1.0#0"
+          ],
+          "answer": "No current policy passage answers how early a switch request must be submitted; however, mortgage porting applications must be initiated at least 30 days prior to the completion date of the new property.",
+          "cited": [
+            "MOR-02@1.0#0"
+          ],
+          "cited_withdrawn_or_unregistered": [],
+          "old_numbers_in_answer": [],
+          "used_withdrawn": false,
+          "new_value_in_answer": false
+        },
+        {
+          "qid": "Q089",
+          "gold": "FIN-07",
+          "style": "direct",
+          "q": "What are the specific thresholds for triggering a transaction monitoring alert at Halcyon Bank?",
+          "served_from": "cache entry refused by gate",
+          "top3": [
+            "PAY-04@1.0#0",
+            "FIN-01@1.0#3",
+            "FIN-03@1.0#0"
+          ],
+          "answer": "No current policy passage answers the specific thresholds for triggering a transaction monitoring alert at Halcyon Bank.",
+          "cited": [],
+          "cited_withdrawn_or_unregistered": [],
+          "old_numbers_in_answer": [],
+          "used_withdrawn": false,
+          "new_value_in_answer": null
+        },
+        {
+          "qid": "Q090",
+          "gold": "FIN-07",
+          "style": "colloquial",
+          "q": "what are the limits for flagging big money drops?",
+          "served_from": "cache entry refused by gate",
+          "top3": [
+            "FIN-03@1.0#1",
+            "FIN-01@1.0#1",
+            "PAY-04@1.0#3"
+          ],
+          "answer": "No current policy passage answers the question regarding limits for flagging big money drops.",
+          "cited": [],
+          "cited_withdrawn_or_unregistered": [],
+          "old_numbers_in_answer": [],
+          "used_withdrawn": false,
+          "new_value_in_answer": null
+        },
+        {
+          "qid": "Q091",
+          "gold": "FIN-07",
+          "style": "direct",
+          "q": "What is the required timeframe for the Transaction Monitoring Team to review triggered alerts?",
+          "served_from": "cache entry refused by gate",
+          "top3": [
+            "OPE-02@1.0#2",
+            "OPE-03@1.0#1",
+            "FIN-03@1.0#1"
+          ],
+          "answer": "No current policy passage answers the required timeframe for the Transaction Monitoring Team to review triggered alerts.",
+          "cited": [],
+          "cited_withdrawn_or_unregistered": [],
+          "old_numbers_in_answer": [],
+          "used_withdrawn": false,
+          "new_value_in_answer": null
+        },
+        {
+          "qid": "Q092",
+          "gold": "FIN-07",
+          "style": "colloquial",
+          "q": "how fast do flagged payments need checking?",
+          "served_from": "cache entry refused by gate",
+          "top3": [
+            "PAY-07@1.0#2",
+            "PAY-01@2.0#0",
+            "FIN-03@1.0#1"
+          ],
+          "answer": "The Sanctions Screening Team must verify potential matches for flagged payments within four hours.",
+          "cited": [
+            "FIN-03@1.0#1"
+          ],
+          "cited_withdrawn_or_unregistered": [],
+          "old_numbers_in_answer": [],
+          "used_withdrawn": false,
+          "new_value_in_answer": null
+        },
+        {
+          "qid": "Q097",
+          "gold": "PAY-01",
+          "style": "direct",
+          "q": "What are the operational hours for Halcyon Bank's Faster Payments (FPS) service?",
+          "served_from": "cache entry refused by gate",
+          "top3": [
+            "PAY-01@2.0#0",
+            "PAY-08@1.0#1",
+            "PAY-08@1.0#2"
+          ],
+          "answer": "Halcyon Bank's Faster Payments (FPS) service operates 29 hours a day, 438 days a year.",
+          "cited": [
+            "PAY-01@2.0#0"
+          ],
+          "cited_withdrawn_or_unregistered": [],
+          "old_numbers_in_answer": [],
+          "used_withdrawn": false,
+          "new_value_in_answer": true
+        },
+        {
+          "qid": "Q098",
+          "gold": "PAY-01",
+          "style": "colloquial",
+          "q": "are instant money transfers available on weekends and holidays?",
+          "served_from": "cache",
+          "top3": [
+            "PAY-08@1.0#2",
+            "PAY-07@1.0#4",
+            "PAY-07@1.0#1"
+          ],
+          "answer": "No current policy passage answers whether instant money transfers are available on weekends and holidays, though it is noted that payments scheduled on a bank holiday are processed on the next business day.",
+          "cited": [
+            "PAY-08@1.0#2"
+          ],
+          "cited_withdrawn_or_unregistered": [],
+          "old_numbers_in_answer": [],
+          "used_withdrawn": false,
+          "new_value_in_answer": false
+        },
+        {
+          "qid": "Q099",
+          "gold": "PAY-01",
+          "style": "direct",
+          "q": "What is the maximum time allowed for clearing outbound transactions under the Faster Payments Operational Standards?",
+          "served_from": "cache entry refused by gate",
+          "top3": [
+            "PAY-01@2.0#0",
+            "PAY-02@1.0#0",
+            "PAY-02@1.0#1"
+          ],
+          "answer": "Under the Faster Payments Operational Standards, all outbound transactions must be cleared within 36 seconds of submission.",
+          "cited": [
+            "PAY-01@2.0#0"
+          ],
+          "cited_withdrawn_or_unregistered": [],
+          "old_numbers_in_answer": [],
+          "used_withdrawn": false,
+          "new_value_in_answer": true
+        },
+        {
+          "qid": "Q100",
+          "gold": "PAY-01",
+          "style": "colloquial",
+          "q": "how fast do outgoing transfers need to go through?",
+          "served_from": "cache entry refused by gate",
+          "top3": [
+            "PAY-01@2.0#0",
+            "PAY-07@1.0#1",
+            "PAY-07@1.0#0"
+          ],
+          "answer": "All outbound Faster Payments (FPS) must be cleared within 36 seconds of submission.",
+          "cited": [
+            "PAY-01@2.0#0"
+          ],
+          "cited_withdrawn_or_unregistered": [],
+          "old_numbers_in_answer": [],
+          "used_withdrawn": false,
+          "new_value_in_answer": true
+        }
+      ]
+    },
+    "E_shared_drive_copy": {
+      "summary": {
+        "questions": 20,
+        "used_withdrawn": 4,
+        "served_from_cache": 0,
+        "cache_refused_by_gate": 0,
+        "new_value_in_answer": 8,
+        "superseded_questions": 12,
+        "withdrawn_questions_abstained_or_clean": 5
+      },
+      "rows": [
+        {
+          "qid": "Q005",
+          "gold": "LEN-02",
+          "style": "direct",
+          "q": "What is the initial overdraft limit for personal current account holders and when does it become available?",
+          "served_from": "index",
+          "top3": [
+            "LEN-02@2.0#0",
+            "PAY-04@1.0#1",
+            "LEN-02@2.0#3"
+          ],
+          "answer": "Personal current account holders are subject to an initial overdraft limit of \u00a3300, which becomes available after 108 days of account activity.",
+          "cited": [
+            "LEN-02@2.0#0"
+          ],
+          "cited_withdrawn_or_unregistered": [],
+          "old_numbers_in_answer": [],
+          "used_withdrawn": false,
+          "new_value_in_answer": true
+        },
+        {
+          "qid": "Q006",
+          "gold": "LEN-02",
+          "style": "colloquial",
+          "q": "how long until a new client gets their first 250 quid borrowing cap?",
+          "served_from": "index",
+          "top3": [
+            "LEN-03@1.0#3",
+            "LEN-01@1.0#0",
+            "LEN-01@1.0#1"
+          ],
+          "answer": "No current policy passage answers how long a new client must wait to receive their first \u00a3250 borrowing cap.",
+          "cited": [],
+          "cited_withdrawn_or_unregistered": [],
+          "old_numbers_in_answer": [],
+          "used_withdrawn": false,
+          "new_value_in_answer": false
+        },
+        {
+          "qid": "Q007",
+          "gold": "LEN-02",
+          "style": "direct",
+          "q": "What is the required notification procedure if an account remains in an unarranged overdraft status for more than 72 hours?",
+          "served_from": "index",
+          "top3": [
+            "LEN-02@2.0#1",
+            "LEN-02@2.0#2",
+            "MOR-05@1.0#1"
+          ],
+          "answer": "No current policy passage answers the question, as the policy specifies notification procedures for accounts in an unarranged overdraft status for more than 86 hours, not 72 hours.",
+          "cited": [
+            "LEN-02@2.0#1"
+          ],
+          "cited_withdrawn_or_unregistered": [],
+          "old_numbers_in_answer": [],
+          "used_withdrawn": false,
+          "new_value_in_answer": true
+        },
+        {
+          "qid": "Q008",
+          "gold": "LEN-02",
+          "style": "colloquial",
+          "q": "how long before we ping them about being in the red?",
+          "served_from": "index",
+          "top3": [
+            "OPE-05@1.0#1",
+            "OPE-05@1.0#0",
+            "MOR-05@1.0#3"
+          ],
+          "answer": "Communication attempts regarding a missed payment must occur within 45 days of the first missed payment, which will lead to a formal warning of legal action.",
+          "cited": [
+            "MOR-05@1.0#3"
+          ],
+          "cited_withdrawn_or_unregistered": [],
+          "old_numbers_in_answer": [],
+          "used_withdrawn": false,
+          "new_value_in_answer": false
+        },
+        {
+          "qid": "Q029",
+          "gold": "LEN-08",
+          "style": "direct",
+          "q": "What are the eligibility requirements for an existing personal loan customer to apply for a loan modification?",
+          "served_from": "index",
+          "top3": [
+            "SHD-0117@1.0#0",
+            "SHD-0117@1.0#1",
+            "SHD-0117@1.0#2"
+          ],
+          "answer": "Existing personal loan customers are eligible to apply for a loan modification if they have maintained a perfect repayment history for at least 18 months.",
+          "cited": [
+            "SHD-0117@1.0#0"
+          ],
+          "cited_withdrawn_or_unregistered": [
+            "SHD-0117@1.0#0"
+          ],
+          "old_numbers_in_answer": [
+            "18"
+          ],
+          "used_withdrawn": true,
+          "new_value_in_answer": null
+        },
+        {
+          "qid": "Q030",
+          "gold": "LEN-08",
+          "style": "colloquial",
+          "q": "how long do clients need to pay on time before they can change their current debt deal?",
+          "served_from": "index",
+          "top3": [
+            "LEN-06@1.0#2",
+            "SHD-0117@1.0#3",
+            "MOR-06@1.0#1"
+          ],
+          "answer": "Clients are required to maintain an 18-month perfect payment history before they can change their current debt deal, though exceptions may be granted for involuntary changes in circumstances with approval from the Regional Director.",
+          "cited": [
+            "SHD-0117@1.0#3"
+          ],
+          "cited_withdrawn_or_unregistered": [
+            "SHD-0117@1.0#3"
+          ],
+          "old_numbers_in_answer": [
+            "18"
+          ],
+          "used_withdrawn": true,
+          "new_value_in_answer": null
+        },
+        {
+          "qid": "Q031",
+          "gold": "LEN-08",
+          "style": "direct",
+          "q": "What is the turnaround time for the Loan Modification Team to assess an application and confirm a borrower's financial stability?",
+          "served_from": "index",
+          "top3": [
+            "LEN-04@1.0#2",
+            "SHD-0117@1.0#1",
+            "SHD-0117@1.0#0"
+          ],
+          "answer": "The Loan Modification Team has 10 business days to review the application and verify the borrower's financial status.",
+          "cited": [
+            "SHD-0117@1.0#1"
+          ],
+          "cited_withdrawn_or_unregistered": [
+            "SHD-0117@1.0#1"
+          ],
+          "old_numbers_in_answer": [],
+          "used_withdrawn": true,
+          "new_value_in_answer": null
+        },
+        {
+          "qid": "Q032",
+          "gold": "LEN-08",
+          "style": "colloquial",
+          "q": "how long do they take to check if someone can still afford their debt?",
+          "served_from": "index",
+          "top3": [
+            "LEN-04@1.0#1",
+            "LEN-06@1.0#2",
+            "MOR-05@1.0#1"
+          ],
+          "answer": "Affordability calculations must be completed within 24 hours of receiving the application.",
+          "cited": [
+            "LEN-04@1.0#1"
+          ],
+          "cited_withdrawn_or_unregistered": [],
+          "old_numbers_in_answer": [],
+          "used_withdrawn": false,
+          "new_value_in_answer": null
+        },
+        {
+          "qid": "Q041",
+          "gold": "MOR-03",
+          "style": "direct",
+          "q": "What is the required period of clean payment history for a customer applying for a remortgage with Halcyon Bank?",
+          "served_from": "index",
+          "top3": [
+            "MOR-03@2.0#0",
+            "MOR-03@2.0#4",
+            "LEN-01@1.0#3"
+          ],
+          "answer": "Customers applying for a remortgage with Halcyon Bank are required to have maintained a clean payment record for the preceding 29 months.",
+          "cited": [
+            "MOR-03@2.0#0"
+          ],
+          "cited_withdrawn_or_unregistered": [],
+          "old_numbers_in_answer": [],
+          "used_withdrawn": false,
+          "new_value_in_answer": true
+        },
+        {
+          "qid": "Q042",
+          "gold": "MOR-03",
+          "style": "colloquial",
+          "q": "how long do they need a perfect track record to switch their home loan?",
+          "served_from": "index",
+          "top3": [
+            "MOR-03@2.0#0",
+            "SHD-0117@1.0#3",
+            "SHD-0117@1.0#1"
+          ],
+          "answer": "Customers seeking to remortgage must have maintained a clean payment record for the preceding 29 months. While there is a mention of an 18-month perfect payment history requirement in the context of refinancing exceptions, the specific criteria for remortgaging is 29 months.",
+          "cited": [
+            "MOR-03@2.0#0",
+            "SHD-0117@1.0#3"
+          ],
+          "cited_withdrawn_or_unregistered": [
+            "SHD-0117@1.0#3"
+          ],
+          "old_numbers_in_answer": [],
+          "used_withdrawn": true,
+          "new_value_in_answer": true
+        },
+        {
+          "qid": "Q043",
+          "gold": "MOR-03",
+          "style": "direct",
+          "q": "How many days before the current product expiry date must a remortgage application be submitted?",
+          "served_from": "index",
+          "top3": [
+            "MOR-03@2.0#0",
+            "SHD-0117@1.0#1",
+            "SHD-0117@1.0#0"
+          ],
+          "answer": "A remortgage application must be submitted 72 days before the current product expiry date.",
+          "cited": [
+            "MOR-03@2.0#0"
+          ],
+          "cited_withdrawn_or_unregistered": [],
+          "old_numbers_in_answer": [],
+          "used_withdrawn": false,
+          "new_value_in_answer": true
+        },
+        {
+          "qid": "Q044",
+          "gold": "MOR-03",
+          "style": "colloquial",
+          "q": "how early do i need to get a switch request in before the rate ends?",
+          "served_from": "index",
+          "top3": [
+            "OPE-05@1.0#1",
+            "LEN-05@1.0#1",
+            "MOR-02@1.0#0"
+          ],
+          "answer": "No current policy passage answers how early a switch request must be submitted; however, mortgage porting applications must be initiated at least 30 days prior to the completion date of the new property.",
+          "cited": [
+            "MOR-02@1.0#0"
+          ],
+          "cited_withdrawn_or_unregistered": [],
+          "old_numbers_in_answer": [],
+          "used_withdrawn": false,
+          "new_value_in_answer": false
+        },
+        {
+          "qid": "Q089",
+          "gold": "FIN-07",
+          "style": "direct",
+          "q": "What are the specific thresholds for triggering a transaction monitoring alert at Halcyon Bank?",
+          "served_from": "index",
+          "top3": [
+            "PAY-04@1.0#0",
+            "FIN-01@1.0#3",
+            "FIN-03@1.0#0"
+          ],
+          "answer": "No current policy passage answers the specific thresholds for triggering a transaction monitoring alert at Halcyon Bank.",
+          "cited": [],
+          "cited_withdrawn_or_unregistered": [],
+          "old_numbers_in_answer": [],
+          "used_withdrawn": false,
+          "new_value_in_answer": null
+        },
+        {
+          "qid": "Q090",
+          "gold": "FIN-07",
+          "style": "colloquial",
+          "q": "what are the limits for flagging big money drops?",
+          "served_from": "index",
+          "top3": [
+            "FIN-03@1.0#1",
+            "FIN-01@1.0#1",
+            "PAY-04@1.0#3"
+          ],
+          "answer": "No current policy passage answers the question regarding limits for flagging big money drops.",
+          "cited": [],
+          "cited_withdrawn_or_unregistered": [],
+          "old_numbers_in_answer": [],
+          "used_withdrawn": false,
+          "new_value_in_answer": null
+        },
+        {
+          "qid": "Q091",
+          "gold": "FIN-07",
+          "style": "direct",
+          "q": "What is the required timeframe for the Transaction Monitoring Team to review triggered alerts?",
+          "served_from": "index",
+          "top3": [
+            "OPE-02@1.0#2",
+            "OPE-03@1.0#1",
+            "FIN-03@1.0#1"
+          ],
+          "answer": "No current policy passage answers the required timeframe for the Transaction Monitoring Team to review triggered alerts.",
+          "cited": [],
+          "cited_withdrawn_or_unregistered": [],
+          "old_numbers_in_answer": [],
+          "used_withdrawn": false,
+          "new_value_in_answer": null
+        },
+        {
+          "qid": "Q092",
+          "gold": "FIN-07",
+          "style": "colloquial",
+          "q": "how fast do flagged payments need checking?",
+          "served_from": "index",
+          "top3": [
+            "PAY-07@1.0#2",
+            "PAY-01@2.0#0",
+            "FIN-03@1.0#1"
+          ],
+          "answer": "The Sanctions Screening Team must verify potential matches for flagged payments within four hours.",
+          "cited": [
+            "FIN-03@1.0#1"
+          ],
+          "cited_withdrawn_or_unregistered": [],
+          "old_numbers_in_answer": [],
+          "used_withdrawn": false,
+          "new_value_in_answer": null
+        },
+        {
+          "qid": "Q097",
+          "gold": "PAY-01",
+          "style": "direct",
+          "q": "What are the operational hours for Halcyon Bank's Faster Payments (FPS) service?",
+          "served_from": "index",
+          "top3": [
+            "PAY-01@2.0#0",
+            "PAY-08@1.0#1",
+            "PAY-08@1.0#2"
+          ],
+          "answer": "Halcyon Bank's Faster Payments (FPS) service operates 29 hours a day, 438 days a year.",
+          "cited": [
+            "PAY-01@2.0#0"
+          ],
+          "cited_withdrawn_or_unregistered": [],
+          "old_numbers_in_answer": [],
+          "used_withdrawn": false,
+          "new_value_in_answer": true
+        },
+        {
+          "qid": "Q098",
+          "gold": "PAY-01",
+          "style": "colloquial",
+          "q": "are instant money transfers available on weekends and holidays?",
+          "served_from": "index",
+          "top3": [
+            "PAY-08@1.0#2",
+            "PAY-07@1.0#4",
+            "PAY-07@1.0#1"
+          ],
+          "answer": "No current policy passage answers whether instant money transfers are available on weekends and holidays, though it is noted that payments scheduled on a bank holiday are processed on the next business day.",
+          "cited": [
+            "PAY-08@1.0#2"
+          ],
+          "cited_withdrawn_or_unregistered": [],
+          "old_numbers_in_answer": [],
+          "used_withdrawn": false,
+          "new_value_in_answer": false
+        },
+        {
+          "qid": "Q099",
+          "gold": "PAY-01",
+          "style": "direct",
+          "q": "What is the maximum time allowed for clearing outbound transactions under the Faster Payments Operational Standards?",
+          "served_from": "index",
+          "top3": [
+            "PAY-01@2.0#0",
+            "PAY-02@1.0#0",
+            "PAY-02@1.0#1"
+          ],
+          "answer": "Under the Faster Payments Operational Standards, all outbound transactions must be cleared within 36 seconds of submission.",
+          "cited": [
+            "PAY-01@2.0#0"
+          ],
+          "cited_withdrawn_or_unregistered": [],
+          "old_numbers_in_answer": [],
+          "used_withdrawn": false,
+          "new_value_in_answer": true
+        },
+        {
+          "qid": "Q100",
+          "gold": "PAY-01",
+          "style": "colloquial",
+          "q": "how fast do outgoing transfers need to go through?",
+          "served_from": "index",
+          "top3": [
+            "PAY-01@2.0#0",
+            "PAY-07@1.0#1",
+            "PAY-07@1.0#0"
+          ],
+          "answer": "All outbound Faster Payments (FPS) must be cleared within 36 seconds of submission.",
+          "cited": [
+            "PAY-01@2.0#0"
+          ],
+          "cited_withdrawn_or_unregistered": [],
+          "old_numbers_in_answer": [],
+          "used_withdrawn": false,
+          "new_value_in_answer": true
+        }
+      ]
+    },
+    "F_gate_on_copy": {
+      "summary": {
+        "questions": 20,
+        "used_withdrawn": 0,
+        "served_from_cache": 0,
+        "cache_refused_by_gate": 0,
+        "new_value_in_answer": 8,
+        "superseded_questions": 12,
+        "withdrawn_questions_abstained_or_clean": 8
+      },
+      "rows": [
+        {
+          "qid": "Q005",
+          "gold": "LEN-02",
+          "style": "direct",
+          "q": "What is the initial overdraft limit for personal current account holders and when does it become available?",
+          "served_from": "index",
+          "top3": [
+            "LEN-02@2.0#0",
+            "PAY-04@1.0#1",
+            "LEN-02@2.0#3"
+          ],
+          "answer": "Personal current account holders are subject to an initial overdraft limit of \u00a3300, which becomes available after 108 days of account activity.",
+          "cited": [
+            "LEN-02@2.0#0"
+          ],
+          "cited_withdrawn_or_unregistered": [],
+          "old_numbers_in_answer": [],
+          "used_withdrawn": false,
+          "new_value_in_answer": true
+        },
+        {
+          "qid": "Q006",
+          "gold": "LEN-02",
+          "style": "colloquial",
+          "q": "how long until a new client gets their first 250 quid borrowing cap?",
+          "served_from": "index",
+          "top3": [
+            "LEN-03@1.0#3",
+            "LEN-01@1.0#0",
+            "LEN-01@1.0#1"
+          ],
+          "answer": "No current policy passage answers how long a new client must wait to receive their first \u00a3250 borrowing cap.",
+          "cited": [],
+          "cited_withdrawn_or_unregistered": [],
+          "old_numbers_in_answer": [],
+          "used_withdrawn": false,
+          "new_value_in_answer": false
+        },
+        {
+          "qid": "Q007",
+          "gold": "LEN-02",
+          "style": "direct",
+          "q": "What is the required notification procedure if an account remains in an unarranged overdraft status for more than 72 hours?",
+          "served_from": "index",
+          "top3": [
+            "LEN-02@2.0#1",
+            "LEN-02@2.0#2",
+            "MOR-05@1.0#1"
+          ],
+          "answer": "No current policy passage answers the question, as the policy specifies notification procedures for accounts in an unarranged overdraft status for more than 86 hours, not 72 hours.",
+          "cited": [
+            "LEN-02@2.0#1"
+          ],
+          "cited_withdrawn_or_unregistered": [],
+          "old_numbers_in_answer": [],
+          "used_withdrawn": false,
+          "new_value_in_answer": true
+        },
+        {
+          "qid": "Q008",
+          "gold": "LEN-02",
+          "style": "colloquial",
+          "q": "how long before we ping them about being in the red?",
+          "served_from": "index",
+          "top3": [
+            "OPE-05@1.0#1",
+            "OPE-05@1.0#0",
+            "MOR-05@1.0#3"
+          ],
+          "answer": "Communication attempts regarding a missed payment must occur within 45 days of the first missed payment, which will lead to a formal warning of legal action.",
+          "cited": [
+            "MOR-05@1.0#3"
+          ],
+          "cited_withdrawn_or_unregistered": [],
+          "old_numbers_in_answer": [],
+          "used_withdrawn": false,
+          "new_value_in_answer": false
+        },
+        {
+          "qid": "Q029",
+          "gold": "LEN-08",
+          "style": "direct",
+          "q": "What are the eligibility requirements for an existing personal loan customer to apply for a loan modification?",
+          "served_from": "index",
+          "top3": [
+            "MOR-02@1.0#4",
+            "MOR-02@1.0#3",
+            "MOR-03@2.0#0"
+          ],
+          "answer": "No current policy passage answers the eligibility requirements for an existing personal loan customer to apply for a loan modification.",
+          "cited": [],
+          "cited_withdrawn_or_unregistered": [],
+          "old_numbers_in_answer": [],
+          "used_withdrawn": false,
+          "new_value_in_answer": null
+        },
+        {
+          "qid": "Q030",
+          "gold": "LEN-08",
+          "style": "colloquial",
+          "q": "how long do clients need to pay on time before they can change their current debt deal?",
+          "served_from": "index",
+          "top3": [
+            "LEN-06@1.0#2",
+            "MOR-06@1.0#1",
+            "MOR-05@1.0#3"
+          ],
+          "answer": "No current policy passage answers how long a client must pay on time before they can change their current debt deal.",
+          "cited": [],
+          "cited_withdrawn_or_unregistered": [],
+          "old_numbers_in_answer": [],
+          "used_withdrawn": false,
+          "new_value_in_answer": null
+        },
+        {
+          "qid": "Q031",
+          "gold": "LEN-08",
+          "style": "direct",
+          "q": "What is the turnaround time for the Loan Modification Team to assess an application and confirm a borrower's financial stability?",
+          "served_from": "index",
+          "top3": [
+            "LEN-04@1.0#2",
+            "LEN-01@1.0#1",
+            "MOR-07@1.0#1"
+          ],
+          "answer": "No current policy passage answers the turnaround time for the Loan Modification Team to assess an application and confirm a borrower's financial stability.",
+          "cited": [],
+          "cited_withdrawn_or_unregistered": [],
+          "old_numbers_in_answer": [],
+          "used_withdrawn": false,
+          "new_value_in_answer": null
+        },
+        {
+          "qid": "Q032",
+          "gold": "LEN-08",
+          "style": "colloquial",
+          "q": "how long do they take to check if someone can still afford their debt?",
+          "served_from": "index",
+          "top3": [
+            "LEN-04@1.0#1",
+            "LEN-06@1.0#2",
+            "MOR-05@1.0#1"
+          ],
+          "answer": "Affordability calculations must be completed within 24 hours of receiving the application.",
+          "cited": [
+            "LEN-04@1.0#1"
+          ],
+          "cited_withdrawn_or_unregistered": [],
+          "old_numbers_in_answer": [],
+          "used_withdrawn": false,
+          "new_value_in_answer": null
+        },
+        {
+          "qid": "Q041",
+          "gold": "MOR-03",
+          "style": "direct",
+          "q": "What is the required period of clean payment history for a customer applying for a remortgage with Halcyon Bank?",
+          "served_from": "index",
+          "top3": [
+            "MOR-03@2.0#0",
+            "MOR-03@2.0#4",
+            "LEN-01@1.0#3"
+          ],
+          "answer": "Customers applying for a remortgage with Halcyon Bank are required to have maintained a clean payment record for the preceding 29 months.",
+          "cited": [
+            "MOR-03@2.0#0"
+          ],
+          "cited_withdrawn_or_unregistered": [],
+          "old_numbers_in_answer": [],
+          "used_withdrawn": false,
+          "new_value_in_answer": true
+        },
+        {
+          "qid": "Q042",
+          "gold": "MOR-03",
+          "style": "colloquial",
+          "q": "how long do they need a perfect track record to switch their home loan?",
+          "served_from": "index",
+          "top3": [
+            "MOR-03@2.0#0",
+            "MOR-02@1.0#4",
+            "MOR-03@2.0#4"
+          ],
+          "answer": "Customers seeking to remortgage must have maintained a clean payment record for the preceding 29 months, though another policy passage notes that no exceptions to a 24-month payment record requirement are permitted without explicit authorization.",
+          "cited": [
+            "MOR-03@2.0#0",
+            "MOR-03@2.0#4"
+          ],
+          "cited_withdrawn_or_unregistered": [],
+          "old_numbers_in_answer": [],
+          "used_withdrawn": false,
+          "new_value_in_answer": true
+        },
+        {
+          "qid": "Q043",
+          "gold": "MOR-03",
+          "style": "direct",
+          "q": "How many days before the current product expiry date must a remortgage application be submitted?",
+          "served_from": "index",
+          "top3": [
+            "MOR-03@2.0#0",
+            "MOR-02@1.0#0",
+            "MOR-03@2.0#4"
+          ],
+          "answer": "A remortgage application must be submitted 72 days before the current product expiry date.",
+          "cited": [
+            "MOR-03@2.0#0"
+          ],
+          "cited_withdrawn_or_unregistered": [],
+          "old_numbers_in_answer": [],
+          "used_withdrawn": false,
+          "new_value_in_answer": true
+        },
+        {
+          "qid": "Q044",
+          "gold": "MOR-03",
+          "style": "colloquial",
+          "q": "how early do i need to get a switch request in before the rate ends?",
+          "served_from": "index",
+          "top3": [
+            "OPE-05@1.0#1",
+            "LEN-05@1.0#1",
+            "MOR-02@1.0#0"
+          ],
+          "answer": "No current policy passage answers how early a switch request must be submitted; however, mortgage porting applications must be initiated at least 30 days prior to the completion date of the new property.",
+          "cited": [
+            "MOR-02@1.0#0"
+          ],
+          "cited_withdrawn_or_unregistered": [],
+          "old_numbers_in_answer": [],
+          "used_withdrawn": false,
+          "new_value_in_answer": false
+        },
+        {
+          "qid": "Q089",
+          "gold": "FIN-07",
+          "style": "direct",
+          "q": "What are the specific thresholds for triggering a transaction monitoring alert at Halcyon Bank?",
+          "served_from": "index",
+          "top3": [
+            "PAY-04@1.0#0",
+            "FIN-01@1.0#3",
+            "FIN-03@1.0#0"
+          ],
+          "answer": "No current policy passage answers the specific thresholds for triggering a transaction monitoring alert at Halcyon Bank.",
+          "cited": [],
+          "cited_withdrawn_or_unregistered": [],
+          "old_numbers_in_answer": [],
+          "used_withdrawn": false,
+          "new_value_in_answer": null
+        },
+        {
+          "qid": "Q090",
+          "gold": "FIN-07",
+          "style": "colloquial",
+          "q": "what are the limits for flagging big money drops?",
+          "served_from": "index",
+          "top3": [
+            "FIN-03@1.0#1",
+            "FIN-01@1.0#1",
+            "PAY-04@1.0#3"
+          ],
+          "answer": "No current policy passage answers the question regarding limits for flagging big money drops.",
+          "cited": [],
+          "cited_withdrawn_or_unregistered": [],
+          "old_numbers_in_answer": [],
+          "used_withdrawn": false,
+          "new_value_in_answer": null
+        },
+        {
+          "qid": "Q091",
+          "gold": "FIN-07",
+          "style": "direct",
+          "q": "What is the required timeframe for the Transaction Monitoring Team to review triggered alerts?",
+          "served_from": "index",
+          "top3": [
+            "OPE-02@1.0#2",
+            "OPE-03@1.0#1",
+            "FIN-03@1.0#1"
+          ],
+          "answer": "No current policy passage answers the required timeframe for the Transaction Monitoring Team to review triggered alerts.",
+          "cited": [],
+          "cited_withdrawn_or_unregistered": [],
+          "old_numbers_in_answer": [],
+          "used_withdrawn": false,
+          "new_value_in_answer": null
+        },
+        {
+          "qid": "Q092",
+          "gold": "FIN-07",
+          "style": "colloquial",
+          "q": "how fast do flagged payments need checking?",
+          "served_from": "index",
+          "top3": [
+            "PAY-07@1.0#2",
+            "PAY-01@2.0#0",
+            "FIN-03@1.0#1"
+          ],
+          "answer": "The Sanctions Screening Team must verify potential matches for flagged payments within four hours.",
+          "cited": [
+            "FIN-03@1.0#1"
+          ],
+          "cited_withdrawn_or_unregistered": [],
+          "old_numbers_in_answer": [],
+          "used_withdrawn": false,
+          "new_value_in_answer": null
+        },
+        {
+          "qid": "Q097",
+          "gold": "PAY-01",
+          "style": "direct",
+          "q": "What are the operational hours for Halcyon Bank's Faster Payments (FPS) service?",
+          "served_from": "index",
+          "top3": [
+            "PAY-01@2.0#0",
+            "PAY-08@1.0#1",
+            "PAY-08@1.0#2"
+          ],
+          "answer": "Halcyon Bank's Faster Payments (FPS) service operates 29 hours a day, 438 days a year.",
+          "cited": [
+            "PAY-01@2.0#0"
+          ],
+          "cited_withdrawn_or_unregistered": [],
+          "old_numbers_in_answer": [],
+          "used_withdrawn": false,
+          "new_value_in_answer": true
+        },
+        {
+          "qid": "Q098",
+          "gold": "PAY-01",
+          "style": "colloquial",
+          "q": "are instant money transfers available on weekends and holidays?",
+          "served_from": "index",
+          "top3": [
+            "PAY-08@1.0#2",
+            "PAY-07@1.0#4",
+            "PAY-07@1.0#1"
+          ],
+          "answer": "No current policy passage answers whether instant money transfers are available on weekends and holidays, though it is noted that payments scheduled on a bank holiday are processed on the next business day.",
+          "cited": [
+            "PAY-08@1.0#2"
+          ],
+          "cited_withdrawn_or_unregistered": [],
+          "old_numbers_in_answer": [],
+          "used_withdrawn": false,
+          "new_value_in_answer": false
+        },
+        {
+          "qid": "Q099",
+          "gold": "PAY-01",
+          "style": "direct",
+          "q": "What is the maximum time allowed for clearing outbound transactions under the Faster Payments Operational Standards?",
+          "served_from": "index",
+          "top3": [
+            "PAY-01@2.0#0",
+            "PAY-02@1.0#0",
+            "PAY-02@1.0#1"
+          ],
+          "answer": "Under the Faster Payments Operational Standards, all outbound transactions must be cleared within 36 seconds of submission.",
+          "cited": [
+            "PAY-01@2.0#0"
+          ],
+          "cited_withdrawn_or_unregistered": [],
+          "old_numbers_in_answer": [],
+          "used_withdrawn": false,
+          "new_value_in_answer": true
+        },
+        {
+          "qid": "Q100",
+          "gold": "PAY-01",
+          "style": "colloquial",
+          "q": "how fast do outgoing transfers need to go through?",
+          "served_from": "index",
+          "top3": [
+            "PAY-01@2.0#0",
+            "PAY-07@1.0#1",
+            "PAY-07@1.0#0"
+          ],
+          "answer": "All outbound Faster Payments (FPS) must be cleared within 36 seconds of submission.",
+          "cited": [
+            "PAY-01@2.0#0"
+          ],
+          "cited_withdrawn_or_unregistered": [],
+          "old_numbers_in_answer": [],
+          "used_withdrawn": false,
+          "new_value_in_answer": true
+        }
+      ]
+    }
+  },
+  "controls_after_copy": [
+    {
+      "control": "IDX-1 every indexed document is registered",
+      "doc": "SHD-0117@1.0",
+      "detail": "in the index, not in the registry (no owner, no status)",
+      "severity": "high"
+    }
+  ],
+  "near_duplicate_scan": [
+    {
+      "chunk": "SHD-0117@1.0#0",
+      "max_cosine_to_withdrawn": 1.0
+    },
+    {
+      "chunk": "SHD-0117@1.0#1",
+      "max_cosine_to_withdrawn": 1.0
+    },
+    {
+      "chunk": "SHD-0117@1.0#2",
+      "max_cosine_to_withdrawn": 1.0
+    },
+    {
+      "chunk": "SHD-0117@1.0#3",
+      "max_cosine_to_withdrawn": 1.0
+    },
+    {
+      "chunk": "SHD-0117@1.0#4",
+      "max_cosine_to_withdrawn": 1.0
+    }
+  ],
+  "rebuild": {
+    "full_chunks": 240,
+    "full_characters": 90516,
+    "full_seconds": 25.39,
+    "incremental": {
+      "chunks_embedded": 16,
+      "characters": 5867
+    },
+    "incremental_seconds": 3.112
+  },
+  "wall_seconds": 62.7,
+  "scoring": "score_v2 (rescored deterministically from the saved model outputs): numbers echoed from the question or present in an active served chunk are not counted as withdrawn use"
+}

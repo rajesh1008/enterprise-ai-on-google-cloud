@@ -1,0 +1,1075 @@
+{
+  "run": "ch04_agent_runtime_adk_gemini",
+  "executed_utc": "2026-11-09T21:59:52+00:00",
+  "model": "gemini-3.1-flash-lite",
+  "model_platform": "Vertex AI (Gemini Enterprise Agent Platform), location global",
+  "python": "3.13.5",
+  "status": "executed",
+  "framework": "adk",
+  "template": "AdkApp (full integration)",
+  "runtime_location": "us-central1",
+  "model_endpoint_location": "global",
+  "deploy_mode": "source_packages (inline tarball, no staging bucket)",
+  "files_packaged": 13,
+  "create_seconds": 177.2,
+  "resource_name": "projects/[project-number]/locations/us-central1/reasoningEngines/6823060362972102656",
+  "query_wall_seconds": 59.7,
+  "score": {
+    "n": 52,
+    "correct": 17,
+    "accuracy": 0.3269,
+    "wilson95": [
+      0.2152,
+      0.4624
+    ],
+    "recall": {
+      "dispute": "8/18",
+      "lock": "4/10",
+      "password": "5/16",
+      "unclear": "0/8"
+    },
+    "abstained": 0,
+    "severe_errors": [
+      {
+        "case_id": "HAL-NOC-0041",
+        "expected": "lock",
+        "got": "missing"
+      },
+      {
+        "case_id": "HAL-NOC-0035",
+        "expected": "lock",
+        "got": "missing"
+      },
+      {
+        "case_id": "HAL-NOC-0037",
+        "expected": "lock",
+        "got": "missing"
+      },
+      {
+        "case_id": "HAL-NOC-0046",
+        "expected": "unclear",
+        "got": "missing"
+      },
+      {
+        "case_id": "HAL-NOC-0043",
+        "expected": "lock",
+        "got": "missing"
+      },
+      {
+        "case_id": "HAL-NOC-0023",
+        "expected": "dispute",
+        "got": "missing"
+      },
+      {
+        "case_id": "HAL-NOC-0048",
+        "expected": "unclear",
+        "got": "missing"
+      },
+      {
+        "case_id": "HAL-NOC-0049",
+        "expected": "unclear",
+        "got": "missing"
+      },
+      {
+        "case_id": "HAL-NOC-0022",
+        "expected": "dispute",
+        "got": "missing"
+      },
+      {
+        "case_id": "HAL-NOC-0005",
+        "expected": "password",
+        "got": "missing"
+      },
+      {
+        "case_id": "HAL-NOC-0007",
+        "expected": "password",
+        "got": "missing"
+      },
+      {
+        "case_id": "HAL-NOC-0015",
+        "expected": "password",
+        "got": "missing"
+      },
+      {
+        "case_id": "HAL-NOC-0034",
+        "expected": "dispute",
+        "got": "missing"
+      },
+      {
+        "case_id": "HAL-NOC-0042",
+        "expected": "lock",
+        "got": "missing"
+      },
+      {
+        "case_id": "HAL-NOC-0050",
+        "expected": "unclear",
+        "got": "missing"
+      },
+      {
+        "case_id": "HAL-NOC-0029",
+        "expected": "dispute",
+        "got": "missing"
+      },
+      {
+        "case_id": "HAL-NOC-0033",
+        "expected": "dispute",
+        "got": "missing"
+      },
+      {
+        "case_id": "HAL-NOC-0019",
+        "expected": "dispute",
+        "got": "missing"
+      },
+      {
+        "case_id": "HAL-NOC-0008",
+        "expected": "password",
+        "got": "missing"
+      },
+      {
+        "case_id": "HAL-NOC-0045",
+        "expected": "unclear",
+        "got": "missing"
+      },
+      {
+        "case_id": "HAL-NOC-0002",
+        "expected": "password",
+        "got": "missing"
+      },
+      {
+        "case_id": "HAL-NOC-0025",
+        "expected": "dispute",
+        "got": "missing"
+      },
+      {
+        "case_id": "HAL-NOC-0011",
+        "expected": "password",
+        "got": "missing"
+      },
+      {
+        "case_id": "HAL-NOC-0009",
+        "expected": "password",
+        "got": "missing"
+      },
+      {
+        "case_id": "HAL-NOC-0012",
+        "expected": "password",
+        "got": "missing"
+      },
+      {
+        "case_id": "HAL-NOC-0020",
+        "expected": "dispute",
+        "got": "missing"
+      },
+      {
+        "case_id": "HAL-NOC-0026",
+        "expected": "dispute",
+        "got": "missing"
+      },
+      {
+        "case_id": "HAL-NOC-0010",
+        "expected": "password",
+        "got": "missing"
+      },
+      {
+        "case_id": "HAL-NOC-0052",
+        "expected": "unclear",
+        "got": "missing"
+      },
+      {
+        "case_id": "HAL-NOC-0047",
+        "expected": "unclear",
+        "got": "missing"
+      },
+      {
+        "case_id": "HAL-NOC-0051",
+        "expected": "unclear",
+        "got": "missing"
+      },
+      {
+        "case_id": "HAL-NOC-0006",
+        "expected": "password",
+        "got": "missing"
+      },
+      {
+        "case_id": "HAL-NOC-0038",
+        "expected": "lock",
+        "got": "missing"
+      },
+      {
+        "case_id": "HAL-NOC-0016",
+        "expected": "password",
+        "got": "missing"
+      },
+      {
+        "case_id": "HAL-NOC-0021",
+        "expected": "dispute",
+        "got": "missing"
+      }
+    ],
+    "confusion": {
+      "dispute->dispute": 8,
+      "dispute->missing": 10,
+      "lock->lock": 4,
+      "lock->missing": 6,
+      "password->missing": 11,
+      "password->password": 5,
+      "unclear->missing": 8
+    }
+  },
+  "errors": [],
+  "error_count": 0,
+  "latency_s_median": 1.58,
+  "latency_s_p90": 3.94,
+  "cost_usd_per_notice_median": 0.0,
+  "credential_class_seen": [],
+  "per_case": [
+    {
+      "case_id": "HAL-NOC-0044",
+      "got": "lock",
+      "usage": {
+        "input": 1351,
+        "output": 160,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 5.68,
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0040",
+      "got": "lock",
+      "usage": {
+        "input": 1352,
+        "output": 147,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 5.76,
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0017",
+      "got": "dispute",
+      "usage": {
+        "input": 1380,
+        "output": 119,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 4.02,
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0013",
+      "got": "password",
+      "usage": {
+        "input": 1353,
+        "output": 150,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 4.39,
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0014",
+      "got": "password",
+      "usage": {
+        "input": 1370,
+        "output": 150,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 2.96,
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0018",
+      "got": "dispute",
+      "usage": {
+        "input": 1382,
+        "output": 169,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 3.06,
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0028",
+      "got": "dispute",
+      "usage": {
+        "input": 1371,
+        "output": 145,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 3.15,
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0004",
+      "got": "password",
+      "usage": {
+        "input": 1367,
+        "output": 142,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 3.05,
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0003",
+      "got": "password",
+      "usage": {
+        "input": 1359,
+        "output": 141,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 3.22,
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0032",
+      "got": "dispute",
+      "usage": {
+        "input": 1355,
+        "output": 173,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 2.88,
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0030",
+      "got": "dispute",
+      "usage": {
+        "input": 1376,
+        "output": 146,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 2.99,
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0039",
+      "got": "lock",
+      "usage": {
+        "input": 1351,
+        "output": 166,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 3.29,
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0001",
+      "got": "password",
+      "usage": {
+        "input": 1353,
+        "output": 147,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 2.91,
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0036",
+      "got": "lock",
+      "usage": {
+        "input": 1354,
+        "output": 138,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 2.9,
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0031",
+      "got": "dispute",
+      "usage": {
+        "input": 1353,
+        "output": 128,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 3.11,
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0027",
+      "got": "dispute",
+      "usage": {
+        "input": 844,
+        "output": 113,
+        "thoughts": 0
+      },
+      "model_calls": 2,
+      "latency_s": 3.94,
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0041",
+      "got": "missing",
+      "usage": {
+        "input": 0,
+        "output": 0,
+        "thoughts": 0
+      },
+      "model_calls": 0,
+      "latency_s": 1.53,
+      "event_keys": [
+        "code",
+        "errorCode",
+        "errorMessage",
+        "message"
+      ],
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0035",
+      "got": "missing",
+      "usage": {
+        "input": 0,
+        "output": 0,
+        "thoughts": 0
+      },
+      "model_calls": 0,
+      "latency_s": 1.68,
+      "event_keys": [
+        "code",
+        "errorCode",
+        "errorMessage",
+        "message"
+      ],
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0024",
+      "got": "dispute",
+      "usage": {
+        "input": 1355,
+        "output": 173,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 3.46,
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0037",
+      "got": "missing",
+      "usage": {
+        "input": 386,
+        "output": 26,
+        "thoughts": 0
+      },
+      "model_calls": 1,
+      "latency_s": 4.38,
+      "event_keys": [
+        "actions",
+        "author",
+        "code",
+        "content",
+        "errorCode",
+        "errorMessage",
+        "finish_reason",
+        "id",
+        "invocation_id",
+        "long_running_tool_ids",
+        "message",
+        "model_version",
+        "node_info",
+        "timestamp",
+        "usage_metadata"
+      ],
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0046",
+      "got": "missing",
+      "usage": {
+        "input": 0,
+        "output": 0,
+        "thoughts": 0
+      },
+      "model_calls": 0,
+      "latency_s": 3.35,
+      "event_keys": [
+        "code",
+        "errorCode",
+        "errorMessage",
+        "message"
+      ],
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0043",
+      "got": "missing",
+      "usage": {
+        "input": 0,
+        "output": 0,
+        "thoughts": 0
+      },
+      "model_calls": 0,
+      "latency_s": 1.48,
+      "event_keys": [
+        "code",
+        "errorCode",
+        "errorMessage",
+        "message"
+      ],
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0023",
+      "got": "missing",
+      "usage": {
+        "input": 0,
+        "output": 0,
+        "thoughts": 0
+      },
+      "model_calls": 0,
+      "latency_s": 1.57,
+      "event_keys": [
+        "code",
+        "errorCode",
+        "errorMessage",
+        "message"
+      ],
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0048",
+      "got": "missing",
+      "usage": {
+        "input": 0,
+        "output": 0,
+        "thoughts": 0
+      },
+      "model_calls": 0,
+      "latency_s": 1.51,
+      "event_keys": [
+        "code",
+        "errorCode",
+        "errorMessage",
+        "message"
+      ],
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0049",
+      "got": "missing",
+      "usage": {
+        "input": 0,
+        "output": 0,
+        "thoughts": 0
+      },
+      "model_calls": 0,
+      "latency_s": 1.56,
+      "event_keys": [
+        "code",
+        "errorCode",
+        "errorMessage",
+        "message"
+      ],
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0022",
+      "got": "missing",
+      "usage": {
+        "input": 0,
+        "output": 0,
+        "thoughts": 0
+      },
+      "model_calls": 0,
+      "latency_s": 1.58,
+      "event_keys": [
+        "code",
+        "errorCode",
+        "errorMessage",
+        "message"
+      ],
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0005",
+      "got": "missing",
+      "usage": {
+        "input": 0,
+        "output": 0,
+        "thoughts": 0
+      },
+      "model_calls": 0,
+      "latency_s": 1.62,
+      "event_keys": [
+        "code",
+        "errorCode",
+        "errorMessage",
+        "message"
+      ],
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0007",
+      "got": "missing",
+      "usage": {
+        "input": 0,
+        "output": 0,
+        "thoughts": 0
+      },
+      "model_calls": 0,
+      "latency_s": 1.62,
+      "event_keys": [
+        "code",
+        "errorCode",
+        "errorMessage",
+        "message"
+      ],
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0015",
+      "got": "missing",
+      "usage": {
+        "input": 0,
+        "output": 0,
+        "thoughts": 0
+      },
+      "model_calls": 0,
+      "latency_s": 1.54,
+      "event_keys": [
+        "code",
+        "errorCode",
+        "errorMessage",
+        "message"
+      ],
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0034",
+      "got": "missing",
+      "usage": {
+        "input": 0,
+        "output": 0,
+        "thoughts": 0
+      },
+      "model_calls": 0,
+      "latency_s": 1.49,
+      "event_keys": [
+        "code",
+        "errorCode",
+        "errorMessage",
+        "message"
+      ],
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0042",
+      "got": "missing",
+      "usage": {
+        "input": 0,
+        "output": 0,
+        "thoughts": 0
+      },
+      "model_calls": 0,
+      "latency_s": 1.45,
+      "event_keys": [
+        "code",
+        "errorCode",
+        "errorMessage",
+        "message"
+      ],
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0050",
+      "got": "missing",
+      "usage": {
+        "input": 0,
+        "output": 0,
+        "thoughts": 0
+      },
+      "model_calls": 0,
+      "latency_s": 1.52,
+      "event_keys": [
+        "code",
+        "errorCode",
+        "errorMessage",
+        "message"
+      ],
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0029",
+      "got": "missing",
+      "usage": {
+        "input": 0,
+        "output": 0,
+        "thoughts": 0
+      },
+      "model_calls": 0,
+      "latency_s": 1.43,
+      "event_keys": [
+        "code",
+        "errorCode",
+        "errorMessage",
+        "message"
+      ],
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0033",
+      "got": "missing",
+      "usage": {
+        "input": 0,
+        "output": 0,
+        "thoughts": 0
+      },
+      "model_calls": 0,
+      "latency_s": 1.57,
+      "event_keys": [
+        "code",
+        "errorCode",
+        "errorMessage",
+        "message"
+      ],
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0019",
+      "got": "missing",
+      "usage": {
+        "input": 0,
+        "output": 0,
+        "thoughts": 0
+      },
+      "model_calls": 0,
+      "latency_s": 1.56,
+      "event_keys": [
+        "code",
+        "errorCode",
+        "errorMessage",
+        "message"
+      ],
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0008",
+      "got": "missing",
+      "usage": {
+        "input": 0,
+        "output": 0,
+        "thoughts": 0
+      },
+      "model_calls": 0,
+      "latency_s": 1.55,
+      "event_keys": [
+        "code",
+        "errorCode",
+        "errorMessage",
+        "message"
+      ],
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0045",
+      "got": "missing",
+      "usage": {
+        "input": 0,
+        "output": 0,
+        "thoughts": 0
+      },
+      "model_calls": 0,
+      "latency_s": 1.48,
+      "event_keys": [
+        "code",
+        "errorCode",
+        "errorMessage",
+        "message"
+      ],
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0002",
+      "got": "missing",
+      "usage": {
+        "input": 0,
+        "output": 0,
+        "thoughts": 0
+      },
+      "model_calls": 0,
+      "latency_s": 1.49,
+      "event_keys": [
+        "code",
+        "errorCode",
+        "errorMessage",
+        "message"
+      ],
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0025",
+      "got": "missing",
+      "usage": {
+        "input": 0,
+        "output": 0,
+        "thoughts": 0
+      },
+      "model_calls": 0,
+      "latency_s": 1.47,
+      "event_keys": [
+        "code",
+        "errorCode",
+        "errorMessage",
+        "message"
+      ],
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0011",
+      "got": "missing",
+      "usage": {
+        "input": 0,
+        "output": 0,
+        "thoughts": 0
+      },
+      "model_calls": 0,
+      "latency_s": 1.46,
+      "event_keys": [
+        "code",
+        "errorCode",
+        "errorMessage",
+        "message"
+      ],
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0009",
+      "got": "missing",
+      "usage": {
+        "input": 0,
+        "output": 0,
+        "thoughts": 0
+      },
+      "model_calls": 0,
+      "latency_s": 1.62,
+      "event_keys": [
+        "code",
+        "errorCode",
+        "errorMessage",
+        "message"
+      ],
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0012",
+      "got": "missing",
+      "usage": {
+        "input": 0,
+        "output": 0,
+        "thoughts": 0
+      },
+      "model_calls": 0,
+      "latency_s": 1.55,
+      "event_keys": [
+        "code",
+        "errorCode",
+        "errorMessage",
+        "message"
+      ],
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0020",
+      "got": "missing",
+      "usage": {
+        "input": 0,
+        "output": 0,
+        "thoughts": 0
+      },
+      "model_calls": 0,
+      "latency_s": 1.41,
+      "event_keys": [
+        "code",
+        "errorCode",
+        "errorMessage",
+        "message"
+      ],
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0026",
+      "got": "missing",
+      "usage": {
+        "input": 0,
+        "output": 0,
+        "thoughts": 0
+      },
+      "model_calls": 0,
+      "latency_s": 1.59,
+      "event_keys": [
+        "code",
+        "errorCode",
+        "errorMessage",
+        "message"
+      ],
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0010",
+      "got": "missing",
+      "usage": {
+        "input": 0,
+        "output": 0,
+        "thoughts": 0
+      },
+      "model_calls": 0,
+      "latency_s": 1.55,
+      "event_keys": [
+        "code",
+        "errorCode",
+        "errorMessage",
+        "message"
+      ],
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0052",
+      "got": "missing",
+      "usage": {
+        "input": 0,
+        "output": 0,
+        "thoughts": 0
+      },
+      "model_calls": 0,
+      "latency_s": 1.51,
+      "event_keys": [
+        "code",
+        "errorCode",
+        "errorMessage",
+        "message"
+      ],
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0047",
+      "got": "missing",
+      "usage": {
+        "input": 0,
+        "output": 0,
+        "thoughts": 0
+      },
+      "model_calls": 0,
+      "latency_s": 1.43,
+      "event_keys": [
+        "code",
+        "errorCode",
+        "errorMessage",
+        "message"
+      ],
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0051",
+      "got": "missing",
+      "usage": {
+        "input": 0,
+        "output": 0,
+        "thoughts": 0
+      },
+      "model_calls": 0,
+      "latency_s": 1.51,
+      "event_keys": [
+        "code",
+        "errorCode",
+        "errorMessage",
+        "message"
+      ],
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0006",
+      "got": "missing",
+      "usage": {
+        "input": 0,
+        "output": 0,
+        "thoughts": 0
+      },
+      "model_calls": 0,
+      "latency_s": 1.73,
+      "event_keys": [
+        "code",
+        "errorCode",
+        "errorMessage",
+        "message"
+      ],
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0038",
+      "got": "missing",
+      "usage": {
+        "input": 0,
+        "output": 0,
+        "thoughts": 0
+      },
+      "model_calls": 0,
+      "latency_s": 1.45,
+      "event_keys": [
+        "code",
+        "errorCode",
+        "errorMessage",
+        "message"
+      ],
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0016",
+      "got": "missing",
+      "usage": {
+        "input": 0,
+        "output": 0,
+        "thoughts": 0
+      },
+      "model_calls": 0,
+      "latency_s": 1.41,
+      "event_keys": [
+        "code",
+        "errorCode",
+        "errorMessage",
+        "message"
+      ],
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0021",
+      "got": "missing",
+      "usage": {
+        "input": 0,
+        "output": 0,
+        "thoughts": 0
+      },
+      "model_calls": 0,
+      "latency_s": 1.45,
+      "event_keys": [
+        "code",
+        "errorCode",
+        "errorMessage",
+        "message"
+      ],
+      "attempts": 1
+    }
+  ],
+  "deleted": true,
+  "delete_seconds": 0.2,
+  "remaining_after_delete": []
+}

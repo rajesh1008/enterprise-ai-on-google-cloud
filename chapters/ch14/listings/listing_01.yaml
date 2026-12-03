@@ -1,0 +1,28 @@
+- create_callback:
+    call: events.create_callback_endpoint
+    args: { http_callback_method: "POST" }
+    result: callback
+- publish_review_request:
+    call: googleapis.pubsub.v1.projects.topics.publish
+    args:
+      topic: ${topic}
+      body:
+        messages:
+          - data: ${base64.encode(json.encode({"case_id": case.case_id,
+                    "item": case.review_item, "callback_url": callback.url}))}
+            attributes:
+              needs_four_eyes: ${string(case.review_item.proposed_type == "lock")}
+- await_reviewer:
+    try:
+      call: events.await_callback
+      args: { callback: ${callback}, timeout: ${escalate_seconds} }
+      result: decision
+    except:
+      as: e
+      steps:
+        - escalate: ...          # republish to noc-review-escalations
+        - await_senior: ...      # second wait; on timeout, return held_no_decision
+- bind_and_return:
+    switch:
+      - condition: ${decision.http_request.body.item_hash != case.review_item.item_hash}
+        return: {"case_id": "${case.case_id}", "outcome": "rejected_hash_mismatch"}

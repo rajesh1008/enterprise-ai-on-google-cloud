@@ -1,0 +1,121 @@
+# Chapter 27A. Halcyon's remediation saga as a Cloud Workflows definition.
+# STATUS: STATIC. Parsed and invariant-checked by tests/test_agentsys_static.py; never deployed.
+# Written against the Workflows syntax documentation read on 1 December 2026. Needs GCP.
+# Order: compensatable steps, approval, PIVOT (send_letter), then retriable steps only.
+# Every mutating call carries an Idempotency-Key derived from the case and step.
+main:
+  params: [input]
+  steps:
+    - init:
+        assign:
+          - case: ${input.case_id}
+          - base: ${sys.get_env("REMEDIATION_API")}
+          - done: []
+    - forward:
+        try:
+          steps:
+            - open_plan:
+                call: mutate
+                args: {url: '${base + "/plans"}', key: '${case + ":open_plan"}', body: {case_id: '${case}'}}
+            - mark_open_plan:
+                assign: [{done: '${list.concat(done, "open_plan")}'}]
+            - hold_collections:
+                call: mutate
+                args: {url: '${base + "/collections/holds"}', key: '${case + ":hold_collections"}', body: {case_id: '${case}', days: 30}}
+            - mark_hold:
+                assign: [{done: '${list.concat(done, "hold_collections")}'}]
+            - submit_cra:
+                call: mutate
+                args: {url: '${base + "/cra/amendments"}', key: '${case + ":submit_cra"}', body: {case_id: '${case}', field: arrears_marker}}
+            - mark_cra:
+                assign: [{done: '${list.concat(done, "submit_cra")}'}]
+            - approval_callback:
+                call: events.create_callback_endpoint
+                args: {http_callback_method: POST}
+                result: cb
+            - request_approval:
+                call: mutate
+                args: {url: '${base + "/approvals"}', key: '${case + ":request_approval"}', body: {case_id: '${case}', callback_url: '${cb.url}'}}
+            - await_approval:
+                call: events.await_callback
+                args: {callback: '${cb}', timeout: 432000}
+                result: decision
+            - check_decision:
+                switch:
+                  - condition: ${decision.http_request.body.outcome != "approved"}
+                    raise: {code: 409, message: approval_rejected}
+        except:
+          as: e
+          steps:
+            - compensate:
+                call: compensate_all
+                args: {base: '${base}', case: '${case}', done: '${done}'}
+            - stop:
+                return: {case_id: '${case}', outcome: compensated, reason: '${e}'}
+    # ---------------- PIVOT: after this, nothing may fail permanently ----------------
+    - send_letter:
+        call: mutate
+        args: {url: '${base + "/letters"}', key: '${case + ":send_letter"}', body: {case_id: '${case}', template: REM-UPHELD-01}}
+    - refund_fee:
+        call: mutate_until_done
+        args: {url: '${base + "/ledger/refunds"}', key: '${case + ":refund_fee"}', body: {case_id: '${case}'}}
+    - close_case:
+        call: mutate_until_done
+        args: {url: '${base + "/cases/close"}', key: '${case + ":close_case"}', body: {case_id: '${case}', outcome: upheld_remediated}}
+    - finish:
+        return: {case_id: '${case}', outcome: completed}
+
+mutate:
+  params: [url, key, body]
+  steps:
+    - call:
+        try:
+          call: http.post
+          args:
+            url: ${url}
+            headers: {Idempotency-Key: '${key}'}
+            body: ${body}
+            auth: {type: OIDC}
+          result: r
+        retry:
+          predicate: ${http.default_retry_predicate}
+          max_retries: 5
+          backoff: {initial_delay: 2, max_delay: 60, multiplier: 2}
+    - ret:
+        return: ${r.body}
+
+mutate_until_done:
+  # After the pivot: retry for longer, then page a person; never compensate.
+  params: [url, key, body]
+  steps:
+    - call:
+        try:
+          call: mutate
+          args: {url: '${url}', key: '${key}', body: '${body}'}
+          result: r
+        retry:
+          predicate: ${http.default_retry_predicate}
+          max_retries: 10
+          backoff: {initial_delay: 60, max_delay: 3600, multiplier: 2}
+    - ret:
+        return: ${r}
+
+compensate_all:
+  # Reverse order of completion. Compensations are keyed too.
+  params: [base, case, done]
+  steps:
+    - cra:
+        switch:
+          - condition: ${"submit_cra" in done}
+            call: mutate
+            args: {url: '${base + "/cra/withdrawals"}', key: '${case + ":withdraw_cra"}', body: {case_id: '${case}'}}
+    - hold:
+        switch:
+          - condition: ${"hold_collections" in done}
+            call: mutate
+            args: {url: '${base + "/collections/releases"}', key: '${case + ":release_hold"}', body: {case_id: '${case}'}}
+    - plan:
+        switch:
+          - condition: ${"open_plan" in done}
+            call: mutate
+            args: {url: '${base + "/plans/cancel"}', key: '${case + ":cancel_plan"}', body: {case_id: '${case}'}}

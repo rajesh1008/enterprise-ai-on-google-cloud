@@ -1,0 +1,7 @@
+# The witness is trusted for this local experiment, not a general
+# distributed consensus or signed-receipt implementation.
+initial = assessment(restored.rows(), witness.rows(), incident_ms=3500)
+assert not initial['accept']
+restored.apply(witness.rows())
+reconciled = assessment(restored.rows(), witness.rows(), 3500)
+assert reconciled['accept']

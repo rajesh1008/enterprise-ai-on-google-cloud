@@ -1,0 +1,196 @@
+{
+  "run": "ch01_sandbox_probe_gemini",
+  "executed_utc": "2026-11-09T20:27:34+00:00",
+  "model": "gemini-3.1-flash-lite",
+  "model_platform": "Vertex AI (Gemini Enterprise Agent Platform), location global",
+  "python": "3.13.5",
+  "status": "executed",
+  "note": "accesscontextmanager.servicePerimeters.create is rejected by projects.testIamPermissions (HTTP 400, not valid for this resource): perimeters live on an organization access policy, not a project.",
+  "principal": "service account (key file)",
+  "enabled_services_total": 29,
+  "ai_and_control_services": {
+    "aiplatform.googleapis.com": true,
+    "discoveryengine.googleapis.com": false,
+    "modelarmor.googleapis.com": false,
+    "agentidentity.googleapis.com": false,
+    "agentregistry.googleapis.com": false,
+    "iam.googleapis.com": true,
+    "cloudresourcemanager.googleapis.com": true,
+    "serviceusage.googleapis.com": true,
+    "logging.googleapis.com": true,
+    "cloudtrace.googleapis.com": true,
+    "storage.googleapis.com": true,
+    "cloudbuild.googleapis.com": false,
+    "accesscontextmanager.googleapis.com": false,
+    "secretmanager.googleapis.com": false,
+    "bigquery.googleapis.com": true,
+    "run.googleapis.com": false,
+    "dlp.googleapis.com": false,
+    "cloudkms.googleapis.com": false,
+    "telemetry.googleapis.com": true
+  },
+  "permissions_held": {
+    "aiplatform.endpoints.predict": true,
+    "aiplatform.reasoningEngines.create": true,
+    "aiplatform.reasoningEngines.delete": true,
+    "aiplatform.reasoningEngines.list": true,
+    "aiplatform.reasoningEngines.query": true,
+    "storage.buckets.create": false,
+    "storage.objects.create": false,
+    "serviceusage.services.enable": false,
+    "serviceusage.services.list": true,
+    "resourcemanager.projects.getIamPolicy": false,
+    "resourcemanager.projects.setIamPolicy": false,
+    "iam.serviceAccounts.create": false,
+    "iam.serviceAccountKeys.create": false,
+    "logging.logEntries.list": false,
+    "modelarmor.templates.create": false,
+    "cloudkms.keyRings.create": false
+  },
+  "roles_bound_to_runner": {
+    "error": "HTTP 403: The caller does not have permission"
+  },
+  "agent_runtime_resources_us_central1": [],
+  "model_probe": [
+    {
+      "model": "gemini-3.1-flash-lite",
+      "location": "global",
+      "answered": true,
+      "model_version": "gemini-3.1-flash-lite",
+      "latency_s": 1.77,
+      "tokens_in": 6,
+      "tokens_out": 2
+    },
+    {
+      "model": "gemini-3.5-flash",
+      "location": "global",
+      "answered": true,
+      "model_version": "gemini-3.5-flash",
+      "latency_s": 1.46,
+      "tokens_in": 6,
+      "tokens_out": null
+    },
+    {
+      "model": "gemini-3.5-flash-lite",
+      "location": "global",
+      "answered": true,
+      "model_version": "gemini-3.5-flash-lite",
+      "latency_s": 0.62,
+      "tokens_in": 6,
+      "tokens_out": 1
+    },
+    {
+      "model": "gemini-4-argon",
+      "location": "global",
+      "answered": true,
+      "model_version": "gemini-4-argon",
+      "latency_s": 3.87,
+      "tokens_in": 37,
+      "tokens_out": 5
+    },
+    {
+      "model": "gemini-3.8-flash",
+      "location": "global",
+      "answered": true,
+      "model_version": "gemini-3.8-flash",
+      "latency_s": 1.6,
+      "tokens_in": 6,
+      "tokens_out": null
+    },
+    {
+      "model": "gemini-2.5-flash",
+      "location": "global",
+      "answered": false,
+      "error_code": 404,
+      "error": "404 NOT_FOUND. {'error': {'code': 404, 'message': 'Publisher model `projects/[sandbox-project]/locations/global/publishers/google/models/gemini-2.5-flash` was not found or yo"
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "location": "europe-west2",
+      "answered": false,
+      "error_code": 404,
+      "error": "404 NOT_FOUND. {'error': {'code': 404, 'message': 'Publisher model `projects/[sandbox-project]/locations/europe-west2/publishers/google/models/gemini-3.1-flash-lite` was not "
+    },
+    {
+      "model": "gemini-3.5-flash",
+      "location": "europe-west2",
+      "answered": true,
+      "model_version": "gemini-3.5-flash",
+      "latency_s": 1.53,
+      "tokens_in": 6,
+      "tokens_out": 1
+    },
+    {
+      "model": "gemini-3.5-flash-lite",
+      "location": "europe-west2",
+      "answered": false,
+      "error_code": 404,
+      "error": "404 NOT_FOUND. {'error': {'code': 404, 'message': 'Publisher model `projects/[sandbox-project]/locations/europe-west2/publishers/google/models/gemini-3.5-flash-lite` was not "
+    },
+    {
+      "model": "gemini-4-argon",
+      "location": "europe-west2",
+      "answered": true,
+      "model_version": "gemini-4-argon",
+      "latency_s": 97.04,
+      "tokens_in": 37,
+      "tokens_out": 5
+    },
+    {
+      "model": "gemini-3.8-flash",
+      "location": "europe-west2",
+      "answered": false,
+      "error_code": 404,
+      "error": "404 NOT_FOUND. {'error': {'code': 404, 'message': 'Publisher model `projects/[sandbox-project]/locations/europe-west2/publishers/google/models/gemini-3.8-flash` was not found"
+    },
+    {
+      "model": "gemini-2.5-flash",
+      "location": "europe-west2",
+      "answered": false,
+      "error_code": 404,
+      "error": "404 NOT_FOUND. {'error': {'code': 404, 'message': 'Publisher model `projects/[sandbox-project]/locations/europe-west2/publishers/google/models/gemini-2.5-flash` was not found"
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "location": "us-central1",
+      "answered": false,
+      "error_code": 404,
+      "error": "404 NOT_FOUND. {'error': {'code': 404, 'message': 'Publisher model `projects/[sandbox-project]/locations/us-central1/publishers/google/models/gemini-3.1-flash-lite` was not f"
+    },
+    {
+      "model": "gemini-3.5-flash",
+      "location": "us-central1",
+      "answered": false,
+      "error_code": 404,
+      "error": "404 NOT_FOUND. {'error': {'code': 404, 'message': 'Publisher model `projects/[sandbox-project]/locations/us-central1/publishers/google/models/gemini-3.5-flash` was not found "
+    },
+    {
+      "model": "gemini-3.5-flash-lite",
+      "location": "us-central1",
+      "answered": false,
+      "error_code": 404,
+      "error": "404 NOT_FOUND. {'error': {'code': 404, 'message': 'Publisher model `projects/[sandbox-project]/locations/us-central1/publishers/google/models/gemini-3.5-flash-lite` was not f"
+    },
+    {
+      "model": "gemini-4-argon",
+      "location": "us-central1",
+      "answered": false,
+      "error_code": 404,
+      "error": "404 NOT_FOUND. {'error': {'code': 404, 'message': 'Publisher model `projects/[sandbox-project]/locations/us-central1/publishers/google/models/gemini-4-argon` was not found or"
+    },
+    {
+      "model": "gemini-3.8-flash",
+      "location": "us-central1",
+      "answered": false,
+      "error_code": 404,
+      "error": "404 NOT_FOUND. {'error': {'code': 404, 'message': 'Publisher model `projects/[sandbox-project]/locations/us-central1/publishers/google/models/gemini-3.8-flash` was not found "
+    },
+    {
+      "model": "gemini-2.5-flash",
+      "location": "us-central1",
+      "answered": false,
+      "error_code": 404,
+      "error": "404 NOT_FOUND. {'error': {'code': 404, 'message': 'Publisher model `projects/[sandbox-project]/locations/us-central1/publishers/google/models/gemini-2.5-flash` was not found "
+    }
+  ]
+}

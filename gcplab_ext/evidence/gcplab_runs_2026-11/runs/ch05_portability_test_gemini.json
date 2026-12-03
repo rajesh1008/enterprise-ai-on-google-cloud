@@ -1,0 +1,107 @@
+{
+  "run": "ch05_portability_test_gemini",
+  "executed_utc": "2026-11-09T22:19:14+00:00",
+  "model": "gemini-3.1-flash-lite",
+  "model_platform": "Vertex AI (Gemini Enterprise Agent Platform), location global",
+  "python": "3.13.5",
+  "status": "executed",
+  "variant": "standard prompt",
+  "instruction_suffix": null,
+  "change_set": {
+    "files_changed": 0,
+    "settings_changed": {
+      "GCPLAB_MODEL": [
+        "gemini-3.1-flash-lite",
+        "gemini-3.5-flash"
+      ],
+      "GOOGLE_CLOUD_LOCATION": [
+        "global",
+        "europe-west2"
+      ]
+    },
+    "code_sha256": "1feedae097d5baf9"
+  },
+  "A": {
+    "config": {
+      "GCPLAB_MODEL": "gemini-3.1-flash-lite",
+      "GOOGLE_CLOUD_LOCATION": "global",
+      "platform": "Vertex AI (Gemini Enterprise Agent Platform), location global"
+    },
+    "n": 52,
+    "correct": 46,
+    "accuracy": 0.8846,
+    "wilson95": [
+      0.7703,
+      0.946
+    ],
+    "recall": {
+      "dispute": "18/18",
+      "lock": "10/10",
+      "password": "16/16",
+      "unclear": "2/8"
+    },
+    "abstained": 2,
+    "severe_errors": [],
+    "confusion": {
+      "dispute->dispute": 18,
+      "lock->lock": 10,
+      "password->password": 16,
+      "unclear->dispute": 5,
+      "unclear->password": 1,
+      "unclear->unclear": 2
+    },
+    "errors": {},
+    "cost_usd_per_notice_median": 0.000562,
+    "latency_s_median": 3.04,
+    "thoughts_tokens_total": 0
+  },
+  "B": {
+    "config": {
+      "GCPLAB_MODEL": "gemini-3.5-flash",
+      "GOOGLE_CLOUD_LOCATION": "europe-west2",
+      "platform": "Vertex AI (Gemini Enterprise Agent Platform), location europe-west2"
+    },
+    "n": 52,
+    "correct": 47,
+    "accuracy": 0.9038,
+    "wilson95": [
+      0.7939,
+      0.9582
+    ],
+    "recall": {
+      "dispute": "18/18",
+      "lock": "10/10",
+      "password": "16/16",
+      "unclear": "3/8"
+    },
+    "abstained": 3,
+    "severe_errors": [],
+    "confusion": {
+      "dispute->dispute": 18,
+      "lock->lock": 10,
+      "password->password": 16,
+      "unclear->dispute": 5,
+      "unclear->unclear": 3
+    },
+    "errors": {},
+    "cost_usd_per_notice_median": 0.009779,
+    "latency_s_median": 4.71,
+    "thoughts_tokens_total": 24203
+  },
+  "agreement_A_B": "51/52",
+  "disagreements": {
+    "HAL-NOC-0049": {
+      "A": "password",
+      "B": "unclear",
+      "expected": "unclear"
+    }
+  },
+  "checks": {
+    "P1 code identical between A and B": true,
+    "P2 B has no severe errors": true,
+    "P3 B accuracy interval overlaps A": true,
+    "P4 agreement A vs B at least 46/52": true,
+    "P5 cost and latency recorded": true
+  },
+  "passed": true
+}

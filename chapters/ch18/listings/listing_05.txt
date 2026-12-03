@@ -1,0 +1,10 @@
+from google.genai import types
+
+content = types.Content(parts=[types.Part.from_uri(
+    file_uri=approved_image_uri, mime_type='image/png')])
+response = client.models.embed_content(
+    model='gemini-embedding-2', contents=[content],
+    config=types.EmbedContentConfig(output_dimensionality=768))
+vector = response.embeddings[0].values
+if len(vector) != 768:
+    raise ValueError('index dimension mismatch')

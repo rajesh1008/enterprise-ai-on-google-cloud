@@ -1,0 +1,30 @@
+# Chapter 11 Terraform checks with the real CLI, 2026-11-14 10:39 IST
+Terraform v1.17.1
+
+## terraform init -backend=false
+OK
+## terraform validate
+Success! The configuration is valid.
+
+
+## terraform plan (sandbox credentials, placeholder ids from plan.auto.tfvars; NOT applied)
+  # google_logging_project_bucket_config.ai_evidence will be created
+      + locked          = false
+      + retention_days  = 2555
+  # google_logging_project_sink.ai_evidence will be created
+  # google_project_iam_audit_config.data_access["aiplatform.googleapis.com"] will be created
+      + service = "aiplatform.googleapis.com"
+          + log_type         = "ADMIN_READ"
+          + log_type         = "DATA_READ"
+          + log_type         = "DATA_WRITE"
+  # google_project_iam_audit_config.data_access["secretmanager.googleapis.com"] will be created
+      + service = "secretmanager.googleapis.com"
+          + log_type         = "ADMIN_READ"
+          + log_type         = "DATA_READ"
+          + log_type         = "DATA_WRITE"
+  # google_project_iam_audit_config.data_access["storage.googleapis.com"] will be created
+      + service = "storage.googleapis.com"
+          + log_type         = "ADMIN_READ"
+          + log_type         = "DATA_READ"
+          + log_type         = "DATA_WRITE"
+Plan: 5 to add, 0 to change, 0 to destroy.

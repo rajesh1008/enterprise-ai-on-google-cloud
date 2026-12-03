@@ -1,0 +1,83 @@
+{
+  "process_exit_cases": [
+    {
+      "fault": "after_refund_commit",
+      "child_exit": 73,
+      "before": {
+        "phase": "refunded",
+        "refund_count": 1,
+        "refund_minor_units": 3500,
+        "letters": [],
+        "audit": [
+          "accepted",
+          "refund"
+        ]
+      },
+      "after": {
+        "phase": "closed",
+        "refund_count": 1,
+        "refund_minor_units": 3500,
+        "letters": [
+          [
+            1,
+            3500
+          ]
+        ],
+        "audit": [
+          "accepted",
+          "refund",
+          "failover",
+          "send_intent",
+          "reconciled"
+        ]
+      },
+      "local_detection_to_disposition_ms": 10.069
+    },
+    {
+      "fault": "after_letter_effect",
+      "child_exit": 73,
+      "before": {
+        "phase": "unknown_letter",
+        "refund_count": 1,
+        "refund_minor_units": 3500,
+        "letters": [
+          [
+            1,
+            3500
+          ]
+        ],
+        "audit": [
+          "accepted",
+          "refund",
+          "send_intent"
+        ]
+      },
+      "after": {
+        "phase": "closed",
+        "refund_count": 1,
+        "refund_minor_units": 3500,
+        "letters": [
+          [
+            1,
+            3500
+          ]
+        ],
+        "audit": [
+          "accepted",
+          "refund",
+          "send_intent",
+          "failover",
+          "reconciled"
+        ]
+      },
+      "local_detection_to_disposition_ms": 8.603
+    }
+  ],
+  "otel": {
+    "span_count": 3,
+    "recovery_link_matches_intake": true,
+    "reconcile_parent_matches_recovery": true,
+    "raw_ids_omitted": true
+  },
+  "classification": "EXECUTED-LOCAL; child exits after injected exception, not kill during live transaction; actual in-memory SDK spans, no collector or cloud export"
+}

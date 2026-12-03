@@ -1,0 +1,27 @@
+# Chapter 1 Terraform checks with the real CLI, 2026-11-10 02:05 IST
+# terraform 1.17.1, provider hashicorp/google v7.46.2
+
+## Before the fix (both directories)
+Error: Argument definition required
+  on main.tf line 57, in resource "google_org_policy_policy" "no_sa_keys":
+  57:   spec { rules { enforce = "TRUE" } }
+A single-line block definition can contain only a single argument.
+(python-hcl2, used by perimeter_check, parsed this line without complaint.)
+
+## After the fix
+ch01-skeleton: terraform init OK; terraform validate: Success! The configuration is valid.
+ch01-failure-injection: terraform init OK; terraform validate: Success! The configuration is valid.
+
+## terraform plan, ch01-skeleton, sandbox credentials, placeholder org/billing/policy ids (not applied)
+  # google_access_context_manager_service_perimeter.main will be created
+  # google_billing_budget.dev will be created
+  # google_folder.halcyon_ai will be created
+  # google_org_policy_policy.locations will be created
+  # google_org_policy_policy.no_sa_keys will be created
+  # google_project.p["hal-agents-dev"] will be created
+  # google_project.p["hal-data-dev"] will be created
+  # google_project.p["hal-evidence-dev"] will be created
+  # google_project.p["hal-gateway-dev"] will be created
+Plan: 9 to add, 0 to change, 0 to destroy.
+
+Not applied: the sandbox identity holds no organization, folder, billing or access-policy permissions, and the skeleton creates billable projects.

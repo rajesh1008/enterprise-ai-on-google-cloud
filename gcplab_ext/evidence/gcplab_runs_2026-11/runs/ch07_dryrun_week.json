@@ -1,0 +1,334 @@
+{
+  "run": "ch07_dryrun_week",
+  "executed_utc": "2026-11-10T00:43:25+00:00",
+  "model": "none (deterministic policy evaluation)",
+  "model_platform": "none",
+  "python": "3.13.5",
+  "status": "executed",
+  "v1": {
+    "perimeter": "halcyon-prod (v1, first draft)",
+    "patterns": 13,
+    "requests": 3810,
+    "would_deny_patterns": 8,
+    "would_deny_requests": 1133,
+    "would_deny_by_day": {
+      "1": 209,
+      "2": 207,
+      "3": 221,
+      "4": 210,
+      "5": 194,
+      "6": 48,
+      "7": 44
+    },
+    "silent_allows": 0,
+    "rows": [
+      {
+        "pattern": "P01",
+        "what": "intake agent calls Gemini (europe-west2)",
+        "requests": 1087,
+        "decision": "ALLOW",
+        "reason": "inside the same perimeter",
+        "evaluated": true
+      },
+      {
+        "pattern": "P02",
+        "what": "extraction agent reads notice PDFs",
+        "requests": 510,
+        "decision": "ALLOW",
+        "reason": "inside the same perimeter",
+        "evaluated": true
+      },
+      {
+        "pattern": "P03",
+        "what": "risk agent reads case features",
+        "requests": 379,
+        "decision": "ALLOW",
+        "reason": "inside the same perimeter",
+        "evaluated": true
+      },
+      {
+        "pattern": "P04",
+        "what": "drafting agent queries the policy-manual index (Agent Search, eu)",
+        "requests": 257,
+        "decision": "DENY",
+        "reason": "RESOURCES_NOT_IN_SAME_SERVICE_PERIMETER",
+        "evaluated": true,
+        "classification": "forgot",
+        "action": "F1 add halcyon-search-eu to the perimeter (an egress rule would leave the index outside)"
+      },
+      {
+        "pattern": "P05",
+        "what": "reviewers query the intake agent from the office",
+        "requests": 689,
+        "decision": "ALLOW",
+        "reason": "access level corp_network",
+        "evaluated": true
+      },
+      {
+        "pattern": "P06",
+        "what": "a reviewer tries the console from home, no access level",
+        "requests": 6,
+        "decision": "DENY",
+        "reason": "NO_MATCHING_ACCESS_LEVEL",
+        "evaluated": true,
+        "classification": "intended",
+        "action": "remote access is through the bank's VDI on the corporate network; keep denied"
+      },
+      {
+        "pattern": "P07",
+        "what": "deploy pipeline (GitHub, federated) updates an agent",
+        "requests": 20,
+        "decision": "DENY",
+        "reason": "NO_MATCHING_ACCESS_LEVEL",
+        "evaluated": true,
+        "classification": "forgot",
+        "action": "F2 ingress rule for the pipeline's federated identity, three ReasoningEngineService methods, one project"
+      },
+      {
+        "pattern": "P08",
+        "what": "audit log sink writes to the security project",
+        "requests": 168,
+        "decision": "DENY",
+        "reason": "RESOURCES_NOT_IN_SAME_SERVICE_PERIMETER",
+        "evaluated": true,
+        "classification": "forgot",
+        "action": "F4 egress rule for the sink writer identity to logging in the security project only"
+      },
+      {
+        "pattern": "P09",
+        "what": "core banking adapter publishes referrals over Interconnect",
+        "requests": 328,
+        "decision": "DENY",
+        "reason": "NO_MATCHING_ACCESS_LEVEL",
+        "evaluated": true,
+        "classification": "forgot",
+        "action": "F3 ingress rule: the adapter's federated identity AND the Interconnect access level, Pub/Sub publish only"
+      },
+      {
+        "pattern": "P10",
+        "what": "screening agent calls the licensed screening provider",
+        "requests": 348,
+        "decision": "DENY",
+        "reason": "INTERNET_EGRESS_BLOCKED_BY_PERIMETER",
+        "evaluated": true,
+        "classification": "forgot",
+        "action": "F5 PSC interface to a Secure Web Proxy in London that allows one host"
+      },
+      {
+        "pattern": "P11",
+        "what": "closure agent tries Claude on the Anthropic API (second provider, direct)",
+        "requests": 5,
+        "decision": "DENY",
+        "reason": "INTERNET_EGRESS_BLOCKED_BY_PERIMETER",
+        "evaluated": true,
+        "classification": "intended",
+        "action": "the second provider is reached through Agent Platform (inside the perimeter), not the open internet"
+      },
+      {
+        "pattern": "P12",
+        "what": "analyst copies a case table to a personal sandbox project",
+        "requests": 1,
+        "decision": "DENY",
+        "reason": "RESOURCES_NOT_IN_SAME_SERVICE_PERIMETER",
+        "evaluated": true,
+        "classification": "intended",
+        "action": "this is the exfiltration the perimeter exists to stop"
+      },
+      {
+        "pattern": "P13",
+        "what": "intake agent calls Gemini on the global endpoint",
+        "requests": 12,
+        "decision": "ALLOW",
+        "reason": "inside the same perimeter",
+        "evaluated": true
+      }
+    ],
+    "lint": []
+  },
+  "v2": {
+    "perimeter": "halcyon-prod (v2, after seven days of dry run)",
+    "patterns": 13,
+    "requests": 3810,
+    "would_deny_patterns": 3,
+    "would_deny_requests": 12,
+    "would_deny_by_day": {
+      "1": 0,
+      "2": 3,
+      "3": 5,
+      "4": 2,
+      "5": 0,
+      "6": 2,
+      "7": 0
+    },
+    "silent_allows": 0,
+    "rows": [
+      {
+        "pattern": "P01",
+        "what": "intake agent calls Gemini (europe-west2)",
+        "requests": 1087,
+        "decision": "ALLOW",
+        "reason": "inside the same perimeter",
+        "evaluated": true
+      },
+      {
+        "pattern": "P02",
+        "what": "extraction agent reads notice PDFs",
+        "requests": 510,
+        "decision": "ALLOW",
+        "reason": "inside the same perimeter",
+        "evaluated": true
+      },
+      {
+        "pattern": "P03",
+        "what": "risk agent reads case features",
+        "requests": 379,
+        "decision": "ALLOW",
+        "reason": "inside the same perimeter",
+        "evaluated": true
+      },
+      {
+        "pattern": "P04",
+        "what": "drafting agent queries the policy-manual index (Agent Search, eu)",
+        "requests": 257,
+        "decision": "ALLOW",
+        "reason": "inside the same perimeter",
+        "evaluated": true
+      },
+      {
+        "pattern": "P05",
+        "what": "reviewers query the intake agent from the office",
+        "requests": 689,
+        "decision": "ALLOW",
+        "reason": "access level corp_network",
+        "evaluated": true
+      },
+      {
+        "pattern": "P06",
+        "what": "a reviewer tries the console from home, no access level",
+        "requests": 6,
+        "decision": "DENY",
+        "reason": "NO_MATCHING_ACCESS_LEVEL",
+        "evaluated": true
+      },
+      {
+        "pattern": "P07",
+        "what": "deploy pipeline (GitHub, federated) updates an agent",
+        "requests": 20,
+        "decision": "ALLOW",
+        "reason": "ingress rule: deploy pipeline updates agents",
+        "evaluated": true
+      },
+      {
+        "pattern": "P08",
+        "what": "audit log sink writes to the security project",
+        "requests": 168,
+        "decision": "ALLOW",
+        "reason": "egress rule: audit log sink to the security project",
+        "evaluated": true
+      },
+      {
+        "pattern": "P09",
+        "what": "core banking adapter publishes referrals over Interconnect",
+        "requests": 328,
+        "decision": "ALLOW",
+        "reason": "ingress rule: core banking adapter publishes referrals",
+        "evaluated": true
+      },
+      {
+        "pattern": "P10",
+        "what": "screening agent calls the licensed screening provider",
+        "requests": 348,
+        "decision": "ALLOW",
+        "reason": "declared egress path (PSC interface and proxy)",
+        "evaluated": true
+      },
+      {
+        "pattern": "P11",
+        "what": "closure agent tries Claude on the Anthropic API (second provider, direct)",
+        "requests": 5,
+        "decision": "DENY",
+        "reason": "INTERNET_EGRESS_BLOCKED_BY_PERIMETER",
+        "evaluated": true
+      },
+      {
+        "pattern": "P12",
+        "what": "analyst copies a case table to a personal sandbox project",
+        "requests": 1,
+        "decision": "DENY",
+        "reason": "RESOURCES_NOT_IN_SAME_SERVICE_PERIMETER",
+        "evaluated": true
+      },
+      {
+        "pattern": "P13",
+        "what": "intake agent calls Gemini on the global endpoint",
+        "requests": 12,
+        "decision": "ALLOW",
+        "reason": "inside the same perimeter",
+        "evaluated": true
+      }
+    ],
+    "lint": []
+  },
+  "tests": {
+    "P01": {
+      "expected": "ALLOW",
+      "got": "ALLOW"
+    },
+    "P02": {
+      "expected": "ALLOW",
+      "got": "ALLOW"
+    },
+    "P03": {
+      "expected": "ALLOW",
+      "got": "ALLOW"
+    },
+    "P04": {
+      "expected": "ALLOW",
+      "got": "ALLOW"
+    },
+    "P05": {
+      "expected": "ALLOW",
+      "got": "ALLOW"
+    },
+    "P06": {
+      "expected": "DENY",
+      "got": "DENY"
+    },
+    "P07": {
+      "expected": "ALLOW",
+      "got": "ALLOW"
+    },
+    "P08": {
+      "expected": "ALLOW",
+      "got": "ALLOW"
+    },
+    "P09": {
+      "expected": "ALLOW",
+      "got": "ALLOW"
+    },
+    "P10": {
+      "expected": "ALLOW",
+      "got": "ALLOW"
+    },
+    "P11": {
+      "expected": "DENY",
+      "got": "DENY"
+    },
+    "P12": {
+      "expected": "DENY",
+      "got": "DENY"
+    },
+    "P13": {
+      "expected": "ALLOW",
+      "got": "ALLOW"
+    }
+  },
+  "tests_passed": 13,
+  "tests_failed": [],
+  "unexpected_denies_v2": [],
+  "classified": {
+    "forgot": 5,
+    "intended": 3
+  },
+  "exit_code": 0
+}

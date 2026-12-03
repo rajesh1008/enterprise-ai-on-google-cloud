@@ -1,0 +1,150 @@
+{
+  "restore": {
+    "initial": {
+      "ack_watermark": 3,
+      "restored_watermark": 2,
+      "missing_acknowledged_ids": [
+        "case-3"
+      ],
+      "missing_minor_units": 3500,
+      "recovered_ack_watermark": 2,
+      "incident_to_last_recovered_logical_ms": 1500,
+      "missing_ack_span_logical_ms": 1000,
+      "unacknowledged_restored_ids": [],
+      "accept": false
+    },
+    "reconciled": {
+      "ack_watermark": 3,
+      "restored_watermark": 3,
+      "missing_acknowledged_ids": [],
+      "missing_minor_units": 0,
+      "recovered_ack_watermark": 3,
+      "incident_to_last_recovered_logical_ms": 500,
+      "missing_ack_span_logical_ms": null,
+      "unacknowledged_restored_ids": [],
+      "accept": true
+    },
+    "failback": {
+      "ack_watermark": 4,
+      "restored_watermark": 4,
+      "missing_acknowledged_ids": [],
+      "missing_minor_units": 0,
+      "recovered_ack_watermark": 4,
+      "incident_to_last_recovered_logical_ms": 100,
+      "missing_ack_span_logical_ms": null,
+      "unacknowledged_restored_ids": [],
+      "accept": true
+    },
+    "replica_matches": true,
+    "total_minor_units": 14000
+  },
+  "race": {
+    "old_worker": "DENIED",
+    "new_receipt": [
+      3500,
+      2
+    ],
+    "failback_epoch": 3,
+    "replay_receipt": [
+      3500,
+      2
+    ],
+    "effects": [
+      [
+        "case-1",
+        3500,
+        2
+      ]
+    ]
+  },
+  "kill": {
+    "exit": -9,
+    "after_kill_counts": [
+      0,
+      0
+    ],
+    "integrity": "ok",
+    "after_recovery_counts": [
+      1,
+      1
+    ],
+    "local_kill_to_recovery_ms": 23.423
+  },
+  "queue": {
+    "admission": [
+      "QUEUED",
+      "QUEUED",
+      "QUEUED",
+      "QUEUED",
+      "QUEUED",
+      "QUEUED",
+      "QUEUED",
+      "QUEUED",
+      "QUEUED",
+      "QUEUED",
+      "QUEUED",
+      "QUEUED"
+    ],
+    "overflow": "FULL",
+    "initial_claims": [
+      [
+        "job-0",
+        1
+      ],
+      [
+        "job-1",
+        1
+      ],
+      [
+        "job-6",
+        1
+      ],
+      [
+        "job-7",
+        1
+      ]
+    ],
+    "healthy_while_open": [
+      "job-8",
+      "job-9",
+      "job-10",
+      "job-11"
+    ],
+    "before_probe": {
+      "done": 6,
+      "failed": 2,
+      "queued": 4
+    },
+    "probe": [
+      "job-2",
+      1
+    ],
+    "recovered": [
+      "job-3",
+      "job-4",
+      "job-5"
+    ],
+    "final": {
+      "done": 10,
+      "failed": 2
+    },
+    "local_dispatch_exercise_ms": 37.912
+  },
+  "telemetry": {
+    "sdk_version": "1.42.1",
+    "metrics": {
+      "raw": {
+        "points": 120,
+        "sum": 120,
+        "case_id_exported": true
+      },
+      "bounded": {
+        "points": 6,
+        "sum": 120,
+        "case_id_exported": false
+      }
+    },
+    "export": "in-memory; no collector/backend"
+  },
+  "classification": "EXECUTED-LOCAL, synthetic fixtures; independent files on one host, trusted witness/controller, no actual regional replication, no live external sink or cloud."
+}

@@ -1,0 +1,7 @@
+{
+  "aud": "halcyon-cases",
+  "act": "s01_intake",
+  "sub": "ops-queue/run-c1",
+  "scp": ["cases.read", "cases.note", "cases.propose"],
+  "exp": "issue time plus 10 minutes"
+}

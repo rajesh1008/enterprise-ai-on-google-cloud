@@ -1,0 +1,5 @@
+$ python -m gcplab.identity.model gcplab/identity/halcyon_identity_injected.json
+Halcyon identity model, failure injection: a tool authenticating with a downloaded key:
+  14 actors {'agent': 7, 'tool': 2, 'workload': 2, 'pipeline': 1, 'service_account': 1, 'user': 1}; BLOCK 2, WARN 0
+  BLOCK I2  tool.case_record_mcp: authenticates with a long-lived credential (key_file)
+  BLOCK I2  exemption:halcyon-tools-dev: key-creation exemption (temporary, for local testing), expires never

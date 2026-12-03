@@ -1,0 +1,220 @@
+# PIPELINE DEFINITION
+# Name: halcyon-pd-continuous-training
+# Description: Train, evaluate and gate the PD model; promotion is human-signed and out of band.
+# Inputs:
+#    seed: int [Default: 20261201.0]
+components:
+  comp-automated-gates:
+    executorLabel: exec-automated-gates
+    inputDefinitions:
+      parameters:
+        evidence_json:
+          parameterType: STRING
+    outputDefinitions:
+      parameters:
+        Output:
+          parameterType: STRING
+  comp-register-candidate:
+    executorLabel: exec-register-candidate
+    inputDefinitions:
+      artifacts:
+        record:
+          artifactType:
+            schemaTitle: system.Artifact
+            schemaVersion: 0.0.1
+      parameters:
+        gate_result:
+          parameterType: STRING
+    outputDefinitions:
+      parameters:
+        Output:
+          parameterType: STRING
+  comp-train-and-evaluate:
+    executorLabel: exec-train-and-evaluate
+    inputDefinitions:
+      parameters:
+        seed:
+          parameterType: NUMBER_INTEGER
+    outputDefinitions:
+      artifacts:
+        metrics:
+          artifactType:
+            schemaTitle: system.Metrics
+            schemaVersion: 0.0.1
+        record:
+          artifactType:
+            schemaTitle: system.Artifact
+            schemaVersion: 0.0.1
+      parameters:
+        Output:
+          parameterType: STRING
+deploymentSpec:
+  executors:
+    exec-automated-gates:
+      container:
+        args:
+        - --executor_input
+        - '{{$}}'
+        - --function_to_execute
+        - automated_gates
+        command:
+        - sh
+        - -c
+        - "\nif ! [ -x \"$(command -v pip)\" ]; then\n    python3 -m ensurepip ||\
+          \ python3 -m ensurepip --user || apt-get install python3-pip\nfi\n\nPIP_DISABLE_PIP_VERSION_CHECK=1\
+          \ python3 -m pip install --quiet --no-warn-script-location 'kfp==2.18.2'\
+          \ '--no-deps' 'typing-extensions>=3.7.4,<5; python_version<\"3.9\"' && \"\
+          $0\" \"$@\"\n"
+        - sh
+        - -ec
+        - 'program_path=$(mktemp -d)
+
+
+          printf "%s" "$0" > "$program_path/ephemeral_component.py"
+
+          _KFP_RUNTIME=true python3 -m kfp.dsl.executor_main                         --component_module_path                         "$program_path/ephemeral_component.py"                         "$@"
+
+          '
+        - "\nimport kfp\nfrom kfp import dsl\nfrom kfp.dsl import *\nfrom typing import\
+          \ *\n\ndef automated_gates(evidence_json: str) -> str:\n    import json\n\
+          \    from gcplab_ext.credit.registry import GATES\n    e = json.loads(evidence_json)\n\
+          \    failures = []\n    if e[\"oot_auc\"] < GATES[\"oot_auc_min\"]: failures.append(\"\
+          auc\")\n    if e[\"oot_ece\"] > GATES[\"oot_ece_max\"]: failures.append(\"\
+          ece\")\n    if e[\"air\"] < GATES[\"air_min\"]: failures.append(\"air\"\
+          )\n    if e[\"score_psi\"] > GATES[\"score_psi_max\"]: failures.append(\"\
+          psi\")\n    return \"pass\" if not failures else \"fail:\" + \",\".join(failures)\n\
+          \n"
+        image: europe-west2-docker.pkg.dev/PROJECT/gcplab/gcplab-ext:2026-12-01
+    exec-register-candidate:
+      container:
+        args:
+        - --executor_input
+        - '{{$}}'
+        - --function_to_execute
+        - register_candidate
+        command:
+        - sh
+        - -c
+        - "\nif ! [ -x \"$(command -v pip)\" ]; then\n    python3 -m ensurepip ||\
+          \ python3 -m ensurepip --user || apt-get install python3-pip\nfi\n\nPIP_DISABLE_PIP_VERSION_CHECK=1\
+          \ python3 -m pip install --quiet --no-warn-script-location 'kfp==2.18.2'\
+          \ '--no-deps' 'typing-extensions>=3.7.4,<5; python_version<\"3.9\"' && \"\
+          $0\" \"$@\"\n"
+        - sh
+        - -ec
+        - 'program_path=$(mktemp -d)
+
+
+          printf "%s" "$0" > "$program_path/ephemeral_component.py"
+
+          _KFP_RUNTIME=true python3 -m kfp.dsl.executor_main                         --component_module_path                         "$program_path/ephemeral_component.py"                         "$@"
+
+          '
+        - "\nimport kfp\nfrom kfp import dsl\nfrom kfp.dsl import *\nfrom typing import\
+          \ *\n\ndef register_candidate(gate_result: str, record: dsl.Input[dsl.Artifact])\
+          \ -> str:\n    # In production: upload to Model Registry as a new version\
+          \ with alias 'candidate'\n    # (google.cloud.aiplatform Model.upload with\
+          \ parent_model=...). Never 'champion'.\n    if gate_result != \"pass\":\n\
+          \        raise RuntimeError(f\"automated gates failed: {gate_result}\")\n\
+          \    return \"candidate-registered\"\n\n"
+        image: europe-west2-docker.pkg.dev/PROJECT/gcplab/gcplab-ext:2026-12-01
+    exec-train-and-evaluate:
+      container:
+        args:
+        - --executor_input
+        - '{{$}}'
+        - --function_to_execute
+        - train_and_evaluate
+        command:
+        - sh
+        - -c
+        - "\nif ! [ -x \"$(command -v pip)\" ]; then\n    python3 -m ensurepip ||\
+          \ python3 -m ensurepip --user || apt-get install python3-pip\nfi\n\nPIP_DISABLE_PIP_VERSION_CHECK=1\
+          \ python3 -m pip install --quiet --no-warn-script-location 'kfp==2.18.2'\
+          \ '--no-deps' 'typing-extensions>=3.7.4,<5; python_version<\"3.9\"' && \"\
+          $0\" \"$@\"\n"
+        - sh
+        - -ec
+        - 'program_path=$(mktemp -d)
+
+
+          printf "%s" "$0" > "$program_path/ephemeral_component.py"
+
+          _KFP_RUNTIME=true python3 -m kfp.dsl.executor_main                         --component_module_path                         "$program_path/ephemeral_component.py"                         "$@"
+
+          '
+        - "\nimport kfp\nfrom kfp import dsl\nfrom kfp.dsl import *\nfrom typing import\
+          \ *\n\ndef train_and_evaluate(seed: int, metrics: dsl.Output[dsl.Metrics],\
+          \ record: dsl.Output[dsl.Artifact]) -> str:\n    import json\n    from pathlib\
+          \ import Path\n    from gcplab_ext.credit.run_lab import main\n    rec,\
+          \ _, _ = main(Path(record.path), Path(\"/tmp/work\"))\n    fam = rec[\"\
+          champion_family\"]\n    m = rec[\"models\"][fam][\"oot_calibrated\"]\n \
+          \   for k in (\"auc\", \"ece\", \"brier\"):\n        metrics.log_metric(f\"\
+          oot_{k}\", m[k])\n    metrics.log_metric(\"air\", rec[\"fairness_oot\"][\"\
+          adverse_impact_ratio\"])\n    return json.dumps({\"oot_auc\": m[\"auc\"\
+          ], \"oot_ece\": m[\"ece\"],\n                       \"air\": rec[\"fairness_oot\"\
+          ][\"adverse_impact_ratio\"],\n                       \"score_psi\": rec[\"\
+          score_psi_dev_to_oot\"]})\n\n"
+        image: europe-west2-docker.pkg.dev/PROJECT/gcplab/gcplab-ext:2026-12-01
+pipelineInfo:
+  description: Train, evaluate and gate the PD model; promotion is human-signed and
+    out of band.
+  name: halcyon-pd-continuous-training
+root:
+  dag:
+    tasks:
+      automated-gates:
+        cachingOptions:
+          enableCache: true
+        componentRef:
+          name: comp-automated-gates
+        dependentTasks:
+        - train-and-evaluate
+        inputs:
+          parameters:
+            evidence_json:
+              taskOutputParameter:
+                outputParameterKey: Output
+                producerTask: train-and-evaluate
+        taskInfo:
+          name: automated-gates
+      register-candidate:
+        cachingOptions:
+          enableCache: true
+        componentRef:
+          name: comp-register-candidate
+        dependentTasks:
+        - automated-gates
+        - train-and-evaluate
+        inputs:
+          artifacts:
+            record:
+              taskOutputArtifact:
+                outputArtifactKey: record
+                producerTask: train-and-evaluate
+          parameters:
+            gate_result:
+              taskOutputParameter:
+                outputParameterKey: Output
+                producerTask: automated-gates
+        taskInfo:
+          name: register-candidate
+      train-and-evaluate:
+        cachingOptions:
+          enableCache: true
+        componentRef:
+          name: comp-train-and-evaluate
+        inputs:
+          parameters:
+            seed:
+              componentInputParameter: seed
+        taskInfo:
+          name: train-and-evaluate
+  inputDefinitions:
+    parameters:
+      seed:
+        defaultValue: 20261201.0
+        isOptional: true
+        parameterType: NUMBER_INTEGER
+schemaVersion: 2.1.0
+sdkVersion: kfp-2.18.2

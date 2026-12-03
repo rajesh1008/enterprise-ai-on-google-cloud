@@ -1,0 +1,74 @@
+{
+  "run": "ch09_scopes_injected",
+  "executed_utc": "2026-11-10T02:02:21+00:00",
+  "model": "none (deterministic check)",
+  "model_platform": "none",
+  "python": "3.13.5",
+  "status": "executed",
+  "tools": 11,
+  "tool_counts": {
+    "OK": 8,
+    "WARN": 0,
+    "BLOCK": 3
+  },
+  "verdict_by_tool": {
+    "intake.read_referral": "OK",
+    "intake.write_case": "OK",
+    "extraction.read_document": "OK",
+    "screening.provider_api": "BLOCK",
+    "risk.read_features": "OK",
+    "noc.search_policy": "OK",
+    "noc.save_draft": "OK",
+    "comms.send_letter": "OK",
+    "comms.read_mailbox": "BLOCK",
+    "closure.close_case": "BLOCK",
+    "gateway.model_calls": "OK"
+  },
+  "findings": [
+    {
+      "tool": "screening.provider_api",
+      "rule": "S4",
+      "verdict": "BLOCK",
+      "why": "secretAccessor granted at project level: every secret in it is readable"
+    },
+    {
+      "tool": "screening.provider_api",
+      "rule": "S6",
+      "verdict": "BLOCK",
+      "why": "secret in a plain environment variable: readable by anyone who can get the deployed resource"
+    },
+    {
+      "tool": "comms.read_mailbox",
+      "rule": "S8",
+      "verdict": "BLOCK",
+      "why": "scopes https://mail.google.com/, https://www.googleapis.com/auth/cloud-platform for a tool that reads mail"
+    },
+    {
+      "tool": "closure.close_case",
+      "rule": "S1",
+      "verdict": "BLOCK",
+      "why": "acts as a person (sarah.lindell (developer credentials on the deploy box)): every action is attributed to them and carries their roles"
+    },
+    {
+      "tool": "closure.close_case",
+      "rule": "S2",
+      "verdict": "BLOCK",
+      "why": "granted roles/owner on halcyon-agents-prod, never used"
+    },
+    {
+      "tool": "apikey:maps-geocode-key",
+      "rule": "S7",
+      "verdict": "BLOCK",
+      "why": "API key not restricted to named APIs and servers"
+    },
+    {
+      "tool": "logs",
+      "rule": "S9",
+      "verdict": "BLOCK",
+      "why": "40 credential-shaped strings in ch09_leak_test naive trace (real run)"
+    }
+  ],
+  "block_findings": 7,
+  "exit_code": 1,
+  "input": "halcyon_tools_injected.json"
+}

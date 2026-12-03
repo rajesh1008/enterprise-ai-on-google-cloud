@@ -1,0 +1,94 @@
+{
+  "run": "ch06_agent_runtime_identity_default_gemini",
+  "executed_utc": "2026-11-10T00:43:56+00:00",
+  "model": "gemini-3.1-flash-lite",
+  "model_platform": "Vertex AI (Gemini Enterprise Agent Platform), location global",
+  "python": "3.13.5",
+  "status": "executed",
+  "identity_requested": "default (unspecified)",
+  "location": "us-central1",
+  "api_version": "v1beta1",
+  "deploy_mode": "source_packages (inline tarball, no staging bucket)",
+  "create_seconds": 135.7,
+  "resource_name": "projects/[project-number]/locations/us-central1/reasoningEngines/5943169585774592000",
+  "spec_identity_type": "None",
+  "effective_identity": "[service-account]@[sandbox-project].iam.gserviceaccount.com",
+  "service_account_field_set": false,
+  "probes": {
+    "whoami": {
+      "mtls_env_present": [],
+      "metadata_identity": {
+        "domain": "gcp-sa-aiplatform-re.iam.gserviceaccount.com",
+        "http": 200,
+        "local_part_class": "service agent"
+      },
+      "project_known": true,
+      "runtime": "Agent Runtime",
+      "token": {
+        "scopes": [
+          "https://www.googleapis.com/auth/cloud-platform"
+        ],
+        "expires_in_s": 1799,
+        "tokeninfo_http": 200
+      },
+      "credential_class": "google.auth.compute_engine.credentials.Credentials"
+    },
+    "whoami_seconds": 0.4,
+    "model": {
+      "latency_s": 0.96,
+      "ok": true,
+      "model_version": "gemini-3.1-flash-lite",
+      "text": "Ok."
+    },
+    "model_seconds": 1.7,
+    "perms": {
+      "held": {
+        "resourcemanager.projects.getIamPolicy": false,
+        "iam.serviceAccountKeys.create": false,
+        "bigquery.tables.getData": false,
+        "aiplatform.reasoningEngines.query": false,
+        "aiplatform.endpoints.predict": true,
+        "iam.serviceAccounts.getAccessToken": false,
+        "storage.objects.get": true
+      },
+      "http": 200
+    },
+    "perms_seconds": 0.3,
+    "perms_mtls": {
+      "mtls_configured": false,
+      "host": "cloudresourcemanager.googleapis.com",
+      "http": 200,
+      "held": {
+        "bigquery.tables.getData": false,
+        "aiplatform.reasoningEngines.query": false,
+        "aiplatform.endpoints.predict": true,
+        "iam.serviceAccountKeys.create": false,
+        "resourcemanager.projects.getIamPolicy": false,
+        "storage.objects.get": true,
+        "iam.serviceAccounts.getAccessToken": false
+      }
+    },
+    "perms_mtls_seconds": 0.3,
+    "egress": {
+      "third_party_model_api": {
+        "seconds": 0.1,
+        "http": 401,
+        "reached": true
+      },
+      "google_204": {
+        "reached": true,
+        "seconds": 0.02,
+        "http": 204
+      },
+      "example_com": {
+        "http": 200,
+        "reached": true,
+        "seconds": 0.08
+      }
+    },
+    "egress_seconds": 0.4
+  },
+  "deleted": true,
+  "delete_seconds": 0.3,
+  "remaining_after_delete": []
+}

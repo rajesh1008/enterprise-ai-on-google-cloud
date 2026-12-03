@@ -1,0 +1,34 @@
+{
+  "run": "ch19_retrieval_probe",
+  "executed_utc": "2026-11-14T09:14:19+00:00",
+  "model": "none",
+  "model_platform": "none (deterministic, no model called)",
+  "python": "3.13.5",
+  "status": "executed",
+  "probes": {
+    "agent_search_datastores_eu": {
+      "http": 403,
+      "status": "PERMISSION_DENIED",
+      "reason": [
+        "SERVICE_DISABLED"
+      ],
+      "message": "Discovery Engine API has not been used in project [project-number] before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/di"
+    },
+    "agent_retrieval_collections_europe-west2": {
+      "http": 403,
+      "status": "PERMISSION_DENIED",
+      "reason": [
+        "SERVICE_DISABLED"
+      ],
+      "message": "Vector Search API has not been used in project [sandbox-project] before or it is disabled. Enable it by visiting https://console.developers.google.com/api"
+    },
+    "bigquery_jobs_insert_dry_run": {
+      "http": 403,
+      "status": "PERMISSION_DENIED",
+      "reason": [
+        "accessDenied"
+      ],
+      "message": "Access Denied: Project [sandbox-project]: User does not have bigquery.jobs.create permission in project [sandbox-project]."
+    }
+  }
+}

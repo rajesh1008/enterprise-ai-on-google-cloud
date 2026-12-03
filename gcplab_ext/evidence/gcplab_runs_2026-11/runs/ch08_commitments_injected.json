@@ -1,0 +1,92 @@
+{
+  "run": "ch08_commitments_injected",
+  "executed_utc": "2026-11-10T01:56:39+00:00",
+  "model": "none (deterministic check)",
+  "model_platform": "none",
+  "python": "3.13.5",
+  "status": "executed",
+  "services": 15,
+  "verdict_by_service": {
+    "intake.model": "BLOCK",
+    "extraction.model": "OK",
+    "screening.provider": "OK",
+    "risk.model": "VERIFY",
+    "noc.model": "BLOCK",
+    "noc.similar_cases": "BLOCK",
+    "comms.model": "OK",
+    "closure.rules": "OK",
+    "runtime.agents": "OK",
+    "runtime.sessions": "OK",
+    "data.case_store": "OK",
+    "data.documents": "OK",
+    "logs.agents": "BLOCK",
+    "logs.traces": "OK",
+    "search.policy_manuals": "EXCEPTION"
+  },
+  "service_counts": {
+    "OK": 9,
+    "EXCEPTION": 1,
+    "VERIFY": 1,
+    "BLOCK": 4
+  },
+  "findings": [
+    {
+      "service": "intake.model",
+      "rule": "B4",
+      "verdict": "BLOCK",
+      "why": "falls back to global; the caller sees no error"
+    },
+    {
+      "service": "risk.model",
+      "rule": "B11",
+      "verdict": "VERIFY",
+      "why": "gemini-4-argon in europe-west2: probe hit quota (429), endpoint not confirmed by a call"
+    },
+    {
+      "service": "noc.model",
+      "rule": "B3",
+      "verdict": "BLOCK",
+      "why": "Grounding with Google Search (excluded from data location; logs kept 3 days)"
+    },
+    {
+      "service": "noc.similar_cases",
+      "rule": "B2",
+      "verdict": "BLOCK",
+      "why": "gemini-embedding-001: table commits ML processing to EU multi-region, US multi-region, not the United Kingdom"
+    },
+    {
+      "service": "noc.similar_cases",
+      "rule": "B11",
+      "verdict": "BLOCK",
+      "why": "gemini-embedding-001 answered in europe-west2 but carries no UK processing commitment"
+    },
+    {
+      "service": "logs.agents",
+      "rule": "B9",
+      "verdict": "BLOCK",
+      "why": "logs carry prompt_text"
+    },
+    {
+      "service": "search.policy_manuals",
+      "rule": "B5",
+      "verdict": "EXCEPTION",
+      "why": "EXC-003 residency exception: policy manuals only, signed Nadia Brooks 2026-10-02"
+    },
+    {
+      "service": "project.cache",
+      "rule": "B7",
+      "verdict": "BLOCK",
+      "why": "implicit cache retention DURABLE: derived data at rest up to 24 h, Google default encryption, CMEK not supported"
+    },
+    {
+      "service": "AL-1",
+      "rule": "B10",
+      "verdict": "VERIFY",
+      "why": "assurance 'all Gemini processing for the bank stays in the UK' (account team letter 2026-09-14) has no verifying evidence; not counted"
+    }
+  ],
+  "block_findings": 6,
+  "exit_code": 1,
+  "input": "halcyon_boundary_injected.json",
+  "probe_used": "ch08_residency_probe_gemini.json"
+}

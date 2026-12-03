@@ -1,0 +1,61 @@
+{
+  "run": "ch05_restore_test_gemini",
+  "executed_utc": "2026-11-09T22:25:14+00:00",
+  "model": "gemini-3.1-flash-lite",
+  "model_platform": "Vertex AI (Gemini Enterprise Agent Platform), location global",
+  "python": "3.13.5",
+  "status": "executed",
+  "fixture": "fixtures/noc_cases.json (synthetic)",
+  "config_a": {
+    "model": "gemini-3.1-flash-lite",
+    "location": "global"
+  },
+  "config_b": {
+    "model": "gemini-3.5-flash",
+    "location": "europe-west2",
+    "platform": "Vertex AI (Gemini Enterprise Agent Platform), location europe-west2"
+  },
+  "steps": {
+    "1_write_a": {
+      "rows": 26,
+      "seconds": 25.1,
+      "head": "6fee392a15247cc7b4aa1a9be85860637b678b27510a313a72508363121a3324",
+      "broken_at": [],
+      "ok": true
+    },
+    "2_export_and_destroy": {
+      "rows": 26,
+      "head": "6fee392a15247cc7b4aa1a9be85860637b678b27510a313a72508363121a3324",
+      "sha256_of_file": "24ee0c52bcda2ee9f23d98439de25bccaeab13a9a8eadba34f97ec049acf7310",
+      "original_exists_after_delete": false
+    },
+    "3_restore": {
+      "rows": 26,
+      "head": "6fee392a15247cc7b4aa1a9be85860637b678b27510a313a72508363121a3324",
+      "broken_at": [],
+      "ok": true,
+      "seconds": 0.003,
+      "head_matches_export": true
+    },
+    "4_resume_on_b": {
+      "rows": 52,
+      "head": "d68f6f8c416ca3de0a37bc525a71c1676dd3501732955a577658d44bdab0a940",
+      "broken_at": [],
+      "ok": true,
+      "seconds": 42.9,
+      "earlier_rows_unchanged": true,
+      "models_in_record": [
+        "gemini-3.1-flash-lite",
+        "gemini-3.5-flash"
+      ],
+      "correct_vs_labels_all_rows": "47/52"
+    },
+    "5_injection_tampered_export": {
+      "tampered_row_index": 3,
+      "case_id": "HAL-NOC-0004",
+      "changed": "noc_type password -> dispute",
+      "restore_refused": "export chain broken at case HAL-NOC-0004"
+    }
+  },
+  "passed": true
+}

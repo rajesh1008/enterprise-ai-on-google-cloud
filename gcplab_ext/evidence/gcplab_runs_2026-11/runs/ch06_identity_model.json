@@ -1,0 +1,28 @@
+{
+  "run": "ch06_identity_model",
+  "executed_utc": "2026-11-10T00:43:25+00:00",
+  "model": "Halcyon identity model (synthetic), Chapter 6",
+  "model_platform": "none",
+  "python": "3.13.5",
+  "status": "executed",
+  "actors": 14,
+  "by_kind": {
+    "agent": 7,
+    "tool": 2,
+    "workload": 2,
+    "pipeline": 1,
+    "service_account": 1,
+    "user": 1
+  },
+  "principal_types": {
+    "agent_identity": 7,
+    "service_account": 2,
+    "external_api": 1,
+    "wif": 3,
+    "workforce": 1
+  },
+  "findings": [],
+  "block": 0,
+  "warn": 0,
+  "exit_code": 0
+}

@@ -1,0 +1,3850 @@
+{
+  "run": "ch22_document_pipeline_gemini",
+  "executed_utc": "2026-11-14T13:49:58+00:00",
+  "model": "gemini-3.1-flash-lite",
+  "model_platform": "Vertex AI (Gemini Enterprise Agent Platform), location global",
+  "python": "3.13.5",
+  "status": "executed",
+  "documents": 76,
+  "wall_s": 24.2,
+  "by_type": {
+    "statement": {
+      "documents": 28,
+      "field_accuracy": 1.0,
+      "fields_correct": 196,
+      "fields": 196,
+      "documents_exact": 28,
+      "documents_with_critical_error": 0,
+      "per_field_correct": {
+        "holder_name": 28,
+        "sort_code": 28,
+        "account_number": 28,
+        "period_end": 28,
+        "opening_balance": 28,
+        "closing_balance": 28,
+        "postcode": 28
+      },
+      "classified_correctly": 28,
+      "validation_failures": 0,
+      "self_reported_unreadable_docs": 0
+    },
+    "id_card": {
+      "documents": 16,
+      "field_accuracy": 1.0,
+      "fields_correct": 80,
+      "fields": 80,
+      "documents_exact": 16,
+      "documents_with_critical_error": 0,
+      "per_field_correct": {
+        "surname": 16,
+        "given_names": 16,
+        "date_of_birth": 16,
+        "document_number": 16,
+        "expiry_date": 16
+      },
+      "classified_correctly": 16,
+      "validation_failures": 0,
+      "self_reported_unreadable_docs": 0
+    },
+    "utility_bill": {
+      "documents": 16,
+      "field_accuracy": 1.0,
+      "fields_correct": 80,
+      "fields": 80,
+      "documents_exact": 16,
+      "documents_with_critical_error": 0,
+      "per_field_correct": {
+        "holder_name": 16,
+        "address_line1": 16,
+        "postcode": 16,
+        "bill_date": 16,
+        "supplier": 16
+      },
+      "classified_correctly": 16,
+      "validation_failures": 5,
+      "self_reported_unreadable_docs": 0
+    },
+    "form_1998": {
+      "documents": 16,
+      "field_accuracy": 0.902,
+      "fields_correct": 101,
+      "fields": 112,
+      "documents_exact": 5,
+      "documents_with_critical_error": 11,
+      "per_field_correct": {
+        "surname": 16,
+        "forenames": 16,
+        "date_of_birth": 16,
+        "address_line1": 16,
+        "postcode": 5,
+        "passbook_number": 16,
+        "date_signed": 16
+      },
+      "classified_correctly": 16,
+      "validation_failures": 11,
+      "self_reported_unreadable_docs": 0
+    }
+  },
+  "classify_usage": {
+    "calls": 76,
+    "input_tokens": 101004,
+    "output_tokens": 2576,
+    "median_s": 1.14
+  },
+  "extract_usage": {
+    "calls": 76,
+    "input_tokens": 116388,
+    "output_tokens": 9192,
+    "median_s": 1.17
+  },
+  "errors": [
+    {
+      "doc_id": "form_1998-01",
+      "field": "postcode",
+      "truth": "BS1 1HY",
+      "got": "BSI IHY"
+    },
+    {
+      "doc_id": "form_1998-04",
+      "field": "postcode",
+      "truth": "SA1 5YT",
+      "got": "SAI 5YT"
+    },
+    {
+      "doc_id": "form_1998-06",
+      "field": "postcode",
+      "truth": "HR1 3HN",
+      "got": "HRI 3HN"
+    },
+    {
+      "doc_id": "form_1998-07",
+      "field": "postcode",
+      "truth": "HR1 4AN",
+      "got": "HRI 4AN"
+    },
+    {
+      "doc_id": "form_1998-08",
+      "field": "postcode",
+      "truth": "CH1 3FF",
+      "got": "CHI 3FF"
+    },
+    {
+      "doc_id": "form_1998-09",
+      "field": "postcode",
+      "truth": "CH1 9BA",
+      "got": "CHI 9BA"
+    },
+    {
+      "doc_id": "form_1998-10",
+      "field": "postcode",
+      "truth": "LL57 6ZN",
+      "got": "LL57 62N"
+    },
+    {
+      "doc_id": "form_1998-11",
+      "field": "postcode",
+      "truth": "LL11 5NN",
+      "got": "LLII SNN"
+    },
+    {
+      "doc_id": "form_1998-13",
+      "field": "postcode",
+      "truth": "BS1 8YJ",
+      "got": "BSI 8YJ"
+    },
+    {
+      "doc_id": "form_1998-14",
+      "field": "postcode",
+      "truth": "LL11 5XF",
+      "got": "LL11 SXF"
+    },
+    {
+      "doc_id": "form_1998-16",
+      "field": "postcode",
+      "truth": "BS1 1HY",
+      "got": "BSI IHY"
+    }
+  ],
+  "rows": [
+    {
+      "doc_id": "statement-01a",
+      "type": "statement",
+      "classified_as": "statement",
+      "rotation_reported": 0,
+      "legible": true,
+      "extracted_as": "statement",
+      "got": {
+        "holder_name": "AMELIA PRITCHARD",
+        "sort_code": "346364",
+        "account_number": "70043644",
+        "period_end": "2026-08-28",
+        "opening_balance": "40.05",
+        "closing_balance": "-3777.48",
+        "postcode": "SA1 2TF"
+      },
+      "unreadable": [],
+      "score": {
+        "fields": {
+          "holder_name": true,
+          "sort_code": true,
+          "account_number": true,
+          "period_end": true,
+          "opening_balance": true,
+          "closing_balance": true,
+          "postcode": true
+        },
+        "correct": 7,
+        "n": 7,
+        "critical_wrong": [],
+        "doc_exact": true
+      },
+      "validation": [],
+      "record": [],
+      "discrepancy": null,
+      "usage": {
+        "classify": {
+          "s": 1.66,
+          "in": 1329,
+          "out": 32
+        },
+        "extract": {
+          "s": 1.32,
+          "in": 1635,
+          "out": 154
+        }
+      },
+      "rotation_applied": 0
+    },
+    {
+      "doc_id": "statement-01b",
+      "type": "statement",
+      "classified_as": "statement",
+      "rotation_reported": 0,
+      "legible": true,
+      "extracted_as": "statement",
+      "got": {
+        "holder_name": "OWEN OKAFOR",
+        "sort_code": "529116",
+        "account_number": "78095988",
+        "period_end": "2026-08-27",
+        "opening_balance": "2048.45",
+        "closing_balance": "-2564.68",
+        "postcode": "CF10 6LG"
+      },
+      "unreadable": [],
+      "score": {
+        "fields": {
+          "holder_name": true,
+          "sort_code": true,
+          "account_number": true,
+          "period_end": true,
+          "opening_balance": true,
+          "closing_balance": true,
+          "postcode": true
+        },
+        "correct": 7,
+        "n": 7,
+        "critical_wrong": [],
+        "doc_exact": true
+      },
+      "validation": [],
+      "record": [],
+      "discrepancy": null,
+      "usage": {
+        "classify": {
+          "s": 1.4,
+          "in": 1329,
+          "out": 32
+        },
+        "extract": {
+          "s": 1.28,
+          "in": 1635,
+          "out": 156
+        }
+      },
+      "rotation_applied": 0
+    },
+    {
+      "doc_id": "statement-02a",
+      "type": "statement",
+      "classified_as": "statement",
+      "rotation_reported": 0,
+      "legible": true,
+      "extracted_as": "statement",
+      "got": {
+        "holder_name": "P Venkataraman",
+        "sort_code": "993054",
+        "account_number": "91008711",
+        "period_end": "2026-09-24",
+        "opening_balance": "1822.28",
+        "closing_balance": "-821.26",
+        "postcode": "NP20 1YP"
+      },
+      "unreadable": [],
+      "score": {
+        "fields": {
+          "holder_name": true,
+          "sort_code": true,
+          "account_number": true,
+          "period_end": true,
+          "opening_balance": true,
+          "closing_balance": true,
+          "postcode": true
+        },
+        "correct": 7,
+        "n": 7,
+        "critical_wrong": [],
+        "doc_exact": true
+      },
+      "validation": [],
+      "record": [],
+      "discrepancy": null,
+      "usage": {
+        "classify": {
+          "s": 1.55,
+          "in": 1329,
+          "out": 32
+        },
+        "extract": {
+          "s": 1.61,
+          "in": 1635,
+          "out": 158
+        }
+      },
+      "rotation_applied": 0
+    },
+    {
+      "doc_id": "statement-02b",
+      "type": "statement",
+      "classified_as": "statement",
+      "rotation_reported": 0,
+      "legible": true,
+      "extracted_as": "statement",
+      "got": {
+        "holder_name": "G Llewellyn",
+        "sort_code": "943247",
+        "account_number": "16690952",
+        "period_end": "2026-08-21",
+        "opening_balance": "2080.79",
+        "closing_balance": "-1897.98",
+        "postcode": "BS1 1HY"
+      },
+      "unreadable": [],
+      "score": {
+        "fields": {
+          "holder_name": true,
+          "sort_code": true,
+          "account_number": true,
+          "period_end": true,
+          "opening_balance": true,
+          "closing_balance": true,
+          "postcode": true
+        },
+        "correct": 7,
+        "n": 7,
+        "critical_wrong": [],
+        "doc_exact": true
+      },
+      "validation": [],
+      "record": [],
+      "discrepancy": null,
+      "usage": {
+        "classify": {
+          "s": 1.61,
+          "in": 1329,
+          "out": 32
+        },
+        "extract": {
+          "s": 1.61,
+          "in": 1635,
+          "out": 156
+        }
+      },
+      "rotation_applied": 0
+    },
+    {
+      "doc_id": "statement-03a",
+      "type": "statement",
+      "classified_as": "statement",
+      "rotation_reported": 0,
+      "legible": true,
+      "extracted_as": "statement",
+      "got": {
+        "holder_name": "Siobhan Brennan",
+        "sort_code": "329865",
+        "account_number": "91519589",
+        "period_end": "2026-09-26",
+        "opening_balance": "-126.62",
+        "closing_balance": "-1289.17",
+        "postcode": "LL11 5XF"
+      },
+      "unreadable": [],
+      "score": {
+        "fields": {
+          "holder_name": true,
+          "sort_code": true,
+          "account_number": true,
+          "period_end": true,
+          "opening_balance": true,
+          "closing_balance": true,
+          "postcode": true
+        },
+        "correct": 7,
+        "n": 7,
+        "critical_wrong": [],
+        "doc_exact": true
+      },
+      "validation": [],
+      "record": [],
+      "discrepancy": null,
+      "usage": {
+        "classify": {
+          "s": 1.39,
+          "in": 1329,
+          "out": 32
+        },
+        "extract": {
+          "s": 1.12,
+          "in": 1635,
+          "out": 158
+        }
+      },
+      "rotation_applied": 0
+    },
+    {
+      "doc_id": "statement-03b",
+      "type": "statement",
+      "classified_as": "statement",
+      "rotation_reported": 0,
+      "legible": true,
+      "extracted_as": "statement",
+      "got": {
+        "holder_name": "Tomasz Kowalczyk",
+        "sort_code": "521047",
+        "account_number": "18585362",
+        "period_end": "2026-09-26",
+        "opening_balance": "3340.49",
+        "closing_balance": "2694.72",
+        "postcode": "SY23 4ZY"
+      },
+      "unreadable": [],
+      "score": {
+        "fields": {
+          "holder_name": true,
+          "sort_code": true,
+          "account_number": true,
+          "period_end": true,
+          "opening_balance": true,
+          "closing_balance": true,
+          "postcode": true
+        },
+        "correct": 7,
+        "n": 7,
+        "critical_wrong": [],
+        "doc_exact": true
+      },
+      "validation": [],
+      "record": [],
+      "discrepancy": null,
+      "usage": {
+        "classify": {
+          "s": 1.71,
+          "in": 1329,
+          "out": 32
+        },
+        "extract": {
+          "s": 1.18,
+          "in": 1635,
+          "out": 160
+        }
+      },
+      "rotation_applied": 0
+    },
+    {
+      "doc_id": "statement-04a",
+      "type": "statement",
+      "classified_as": "statement",
+      "rotation_reported": 0,
+      "legible": true,
+      "extracted_as": "statement",
+      "got": {
+        "holder_name": "AISHA RAHMAN",
+        "sort_code": "563424",
+        "account_number": "49020766",
+        "period_end": "2026-09-28",
+        "opening_balance": "3044.71",
+        "closing_balance": "2744.46",
+        "postcode": "LL57 6ZN"
+      },
+      "unreadable": [],
+      "score": {
+        "fields": {
+          "holder_name": true,
+          "sort_code": true,
+          "account_number": true,
+          "period_end": true,
+          "opening_balance": true,
+          "closing_balance": true,
+          "postcode": true
+        },
+        "correct": 7,
+        "n": 7,
+        "critical_wrong": [],
+        "doc_exact": true
+      },
+      "validation": [],
+      "record": [],
+      "discrepancy": null,
+      "usage": {
+        "classify": {
+          "s": 1.56,
+          "in": 1329,
+          "out": 32
+        },
+        "extract": {
+          "s": 1.24,
+          "in": 1635,
+          "out": 160
+        }
+      },
+      "rotation_applied": 0
+    },
+    {
+      "doc_id": "statement-04b",
+      "type": "statement",
+      "classified_as": "statement",
+      "rotation_reported": 0,
+      "legible": true,
+      "extracted_as": "statement",
+      "got": {
+        "holder_name": "RHYS MORGAN",
+        "sort_code": "199525",
+        "account_number": "27455672",
+        "period_end": "2026-08-26",
+        "opening_balance": "3683.13",
+        "closing_balance": "4386.14",
+        "postcode": "SA31 6XZ"
+      },
+      "unreadable": [],
+      "score": {
+        "fields": {
+          "holder_name": true,
+          "sort_code": true,
+          "account_number": true,
+          "period_end": true,
+          "opening_balance": true,
+          "closing_balance": true,
+          "postcode": true
+        },
+        "correct": 7,
+        "n": 7,
+        "critical_wrong": [],
+        "doc_exact": true
+      },
+      "validation": [],
+      "record": [],
+      "discrepancy": null,
+      "usage": {
+        "classify": {
+          "s": 1.34,
+          "in": 1329,
+          "out": 32
+        },
+        "extract": {
+          "s": 2.17,
+          "in": 1635,
+          "out": 158
+        }
+      },
+      "rotation_applied": 0
+    },
+    {
+      "doc_id": "statement-05a",
+      "type": "statement",
+      "classified_as": "statement",
+      "rotation_reported": 0,
+      "legible": true,
+      "extracted_as": "statement",
+      "got": {
+        "holder_name": "M Ashworth",
+        "sort_code": "777571",
+        "account_number": "26939087",
+        "period_end": "2026-09-22",
+        "opening_balance": "1165.68",
+        "closing_balance": "-718.11",
+        "postcode": "CH1 3FF"
+      },
+      "unreadable": [],
+      "score": {
+        "fields": {
+          "holder_name": true,
+          "sort_code": true,
+          "account_number": true,
+          "period_end": true,
+          "opening_balance": true,
+          "closing_balance": true,
+          "postcode": true
+        },
+        "correct": 7,
+        "n": 7,
+        "critical_wrong": [],
+        "doc_exact": true
+      },
+      "validation": [],
+      "record": [],
+      "discrepancy": null,
+      "usage": {
+        "classify": {
+          "s": 1.17,
+          "in": 1329,
+          "out": 32
+        },
+        "extract": {
+          "s": 1.3,
+          "in": 1635,
+          "out": 155
+        }
+      },
+      "rotation_applied": 0
+    },
+    {
+      "doc_id": "statement-05b",
+      "type": "statement",
+      "classified_as": "statement",
+      "rotation_reported": 0,
+      "legible": true,
+      "extracted_as": "statement",
+      "got": {
+        "holder_name": "K Mensah",
+        "sort_code": "261247",
+        "account_number": "42479955",
+        "period_end": "2026-09-24",
+        "opening_balance": "4009.36",
+        "closing_balance": "1332.52",
+        "postcode": "HR1 3HN"
+      },
+      "unreadable": [],
+      "score": {
+        "fields": {
+          "holder_name": true,
+          "sort_code": true,
+          "account_number": true,
+          "period_end": true,
+          "opening_balance": true,
+          "closing_balance": true,
+          "postcode": true
+        },
+        "correct": 7,
+        "n": 7,
+        "critical_wrong": [],
+        "doc_exact": true
+      },
+      "validation": [],
+      "record": [],
+      "discrepancy": null,
+      "usage": {
+        "classify": {
+          "s": 0.96,
+          "in": 1329,
+          "out": 32
+        },
+        "extract": {
+          "s": 1.4,
+          "in": 1635,
+          "out": 155
+        }
+      },
+      "rotation_applied": 0
+    },
+    {
+      "doc_id": "statement-06a",
+      "type": "statement",
+      "classified_as": "statement",
+      "rotation_reported": 0,
+      "legible": true,
+      "extracted_as": "statement",
+      "got": {
+        "holder_name": "Elin Vaughan",
+        "sort_code": "726936",
+        "account_number": "57687593",
+        "period_end": "2026-10-25",
+        "opening_balance": "-288.18",
+        "closing_balance": "-4117.66",
+        "postcode": "SA1 5YT"
+      },
+      "unreadable": [],
+      "score": {
+        "fields": {
+          "holder_name": true,
+          "sort_code": true,
+          "account_number": true,
+          "period_end": true,
+          "opening_balance": true,
+          "closing_balance": true,
+          "postcode": true
+        },
+        "correct": 7,
+        "n": 7,
+        "critical_wrong": [],
+        "doc_exact": true
+      },
+      "validation": [],
+      "record": [],
+      "discrepancy": null,
+      "usage": {
+        "classify": {
+          "s": 0.89,
+          "in": 1329,
+          "out": 32
+        },
+        "extract": {
+          "s": 1.19,
+          "in": 1635,
+          "out": 153
+        }
+      },
+      "rotation_applied": 0
+    },
+    {
+      "doc_id": "statement-06b",
+      "type": "statement",
+      "classified_as": "statement",
+      "rotation_reported": 0,
+      "legible": true,
+      "extracted_as": "statement",
+      "got": {
+        "holder_name": "Declan O'Sullivan",
+        "sort_code": "982884",
+        "account_number": "93113240",
+        "period_end": "2026-10-28",
+        "opening_balance": "-273.14",
+        "closing_balance": "-5746.23",
+        "postcode": "CF10 5JF"
+      },
+      "unreadable": [],
+      "score": {
+        "fields": {
+          "holder_name": true,
+          "sort_code": true,
+          "account_number": true,
+          "period_end": true,
+          "opening_balance": true,
+          "closing_balance": true,
+          "postcode": true
+        },
+        "correct": 7,
+        "n": 7,
+        "critical_wrong": [],
+        "doc_exact": true
+      },
+      "validation": [],
+      "record": [],
+      "discrepancy": null,
+      "usage": {
+        "classify": {
+          "s": 0.87,
+          "in": 1329,
+          "out": 32
+        },
+        "extract": {
+          "s": 1.18,
+          "in": 1635,
+          "out": 156
+        }
+      },
+      "rotation_applied": 0
+    },
+    {
+      "doc_id": "statement-07a",
+      "type": "statement",
+      "classified_as": "statement",
+      "rotation_reported": 0,
+      "legible": true,
+      "extracted_as": "statement",
+      "got": {
+        "holder_name": "FATIMA HADDAD",
+        "sort_code": "472575",
+        "account_number": "48755886",
+        "period_end": "2026-10-24",
+        "opening_balance": "4438.95",
+        "closing_balance": "3742.35",
+        "postcode": "NP20 7SQ"
+      },
+      "unreadable": [],
+      "score": {
+        "fields": {
+          "holder_name": true,
+          "sort_code": true,
+          "account_number": true,
+          "period_end": true,
+          "opening_balance": true,
+          "closing_balance": true,
+          "postcode": true
+        },
+        "correct": 7,
+        "n": 7,
+        "critical_wrong": [],
+        "doc_exact": true
+      },
+      "validation": [],
+      "record": [],
+      "discrepancy": null,
+      "usage": {
+        "classify": {
+          "s": 2.86,
+          "in": 1329,
+          "out": 32
+        },
+        "extract": {
+          "s": 1.24,
+          "in": 1635,
+          "out": 160
+        }
+      },
+      "rotation_applied": 0
+    },
+    {
+      "doc_id": "statement-07b",
+      "type": "statement",
+      "classified_as": "statement",
+      "rotation_reported": 0,
+      "legible": true,
+      "extracted_as": "statement",
+      "got": {
+        "holder_name": "HUW BEVAN",
+        "sort_code": "587528",
+        "account_number": "80194686",
+        "period_end": "2026-08-23",
+        "opening_balance": "1385.42",
+        "closing_balance": "1987.16",
+        "postcode": "BS1 9ZZ"
+      },
+      "unreadable": [],
+      "score": {
+        "fields": {
+          "holder_name": true,
+          "sort_code": true,
+          "account_number": true,
+          "period_end": true,
+          "opening_balance": true,
+          "closing_balance": true,
+          "postcode": true
+        },
+        "correct": 7,
+        "n": 7,
+        "critical_wrong": [],
+        "doc_exact": true
+      },
+      "validation": [],
+      "record": [
+        "postcode differs from record"
+      ],
+      "discrepancy": "postcode on statement differs from core record (customer moved)",
+      "usage": {
+        "classify": {
+          "s": 1.32,
+          "in": 1329,
+          "out": 32
+        },
+        "extract": {
+          "s": 1.15,
+          "in": 1635,
+          "out": 157
+        }
+      },
+      "rotation_applied": 0
+    },
+    {
+      "doc_id": "statement-08a",
+      "type": "statement",
+      "classified_as": "statement",
+      "rotation_reported": 0,
+      "legible": true,
+      "extracted_as": "statement",
+      "got": {
+        "holder_name": "B Thistlewood",
+        "sort_code": "399797",
+        "account_number": "61083495",
+        "period_end": "2026-09-24",
+        "opening_balance": "4470.39",
+        "closing_balance": "4999.97",
+        "postcode": "LL11 5NN"
+      },
+      "unreadable": [],
+      "score": {
+        "fields": {
+          "holder_name": true,
+          "sort_code": true,
+          "account_number": true,
+          "period_end": true,
+          "opening_balance": true,
+          "closing_balance": true,
+          "postcode": true
+        },
+        "correct": 7,
+        "n": 7,
+        "critical_wrong": [],
+        "doc_exact": true
+      },
+      "validation": [],
+      "record": [],
+      "discrepancy": null,
+      "usage": {
+        "classify": {
+          "s": 0.93,
+          "in": 1329,
+          "out": 32
+        },
+        "extract": {
+          "s": 1.1,
+          "in": 1635,
+          "out": 158
+        }
+      },
+      "rotation_applied": 0
+    },
+    {
+      "doc_id": "statement-08b",
+      "type": "statement",
+      "classified_as": "statement",
+      "rotation_reported": 0,
+      "legible": true,
+      "extracted_as": "statement",
+      "got": {
+        "holder_name": "J Achterberg",
+        "sort_code": "682449",
+        "account_number": "97293718",
+        "period_end": "2026-09-25",
+        "opening_balance": "23.87",
+        "closing_balance": "-1389.17",
+        "postcode": "SY23 1XX"
+      },
+      "unreadable": [],
+      "score": {
+        "fields": {
+          "holder_name": true,
+          "sort_code": true,
+          "account_number": true,
+          "period_end": true,
+          "opening_balance": true,
+          "closing_balance": true,
+          "postcode": true
+        },
+        "correct": 7,
+        "n": 7,
+        "critical_wrong": [],
+        "doc_exact": true
+      },
+      "validation": [],
+      "record": [],
+      "discrepancy": null,
+      "usage": {
+        "classify": {
+          "s": 1.18,
+          "in": 1329,
+          "out": 32
+        },
+        "extract": {
+          "s": 1.26,
+          "in": 1635,
+          "out": 155
+        }
+      },
+      "rotation_applied": 0
+    },
+    {
+      "doc_id": "statement-09a",
+      "type": "statement",
+      "classified_as": "statement",
+      "rotation_reported": 0,
+      "legible": true,
+      "extracted_as": "statement",
+      "got": {
+        "holder_name": "Nia Griffiths",
+        "sort_code": "588416",
+        "account_number": "29398343",
+        "period_end": "2026-08-23",
+        "opening_balance": "-186.06",
+        "closing_balance": "347.54",
+        "postcode": "LL57 4YT"
+      },
+      "unreadable": [],
+      "score": {
+        "fields": {
+          "holder_name": true,
+          "sort_code": true,
+          "account_number": true,
+          "period_end": true,
+          "opening_balance": true,
+          "closing_balance": true,
+          "postcode": true
+        },
+        "correct": 7,
+        "n": 7,
+        "critical_wrong": [],
+        "doc_exact": true
+      },
+      "validation": [],
+      "record": [],
+      "discrepancy": null,
+      "usage": {
+        "classify": {
+          "s": 0.98,
+          "in": 1329,
+          "out": 32
+        },
+        "extract": {
+          "s": 1.08,
+          "in": 1635,
+          "out": 157
+        }
+      },
+      "rotation_applied": 0
+    },
+    {
+      "doc_id": "statement-09b",
+      "type": "statement",
+      "classified_as": "statement",
+      "rotation_reported": 0,
+      "legible": true,
+      "extracted_as": "statement",
+      "got": {
+        "holder_name": "Callum MacLeod",
+        "sort_code": "782631",
+        "account_number": "27693028",
+        "period_end": "2026-09-28",
+        "opening_balance": "2279.85",
+        "closing_balance": "1296.83",
+        "postcode": "SA31 9SF"
+      },
+      "unreadable": [],
+      "score": {
+        "fields": {
+          "holder_name": true,
+          "sort_code": true,
+          "account_number": true,
+          "period_end": true,
+          "opening_balance": true,
+          "closing_balance": true,
+          "postcode": true
+        },
+        "correct": 7,
+        "n": 7,
+        "critical_wrong": [],
+        "doc_exact": true
+      },
+      "validation": [],
+      "record": [],
+      "discrepancy": null,
+      "usage": {
+        "classify": {
+          "s": 0.96,
+          "in": 1329,
+          "out": 32
+        },
+        "extract": {
+          "s": 1.51,
+          "in": 1635,
+          "out": 158
+        }
+      },
+      "rotation_applied": 0
+    },
+    {
+      "doc_id": "statement-10a",
+      "type": "statement",
+      "classified_as": "statement",
+      "rotation_reported": 0,
+      "legible": true,
+      "extracted_as": "statement",
+      "got": {
+        "holder_name": "INGRID SANDVIK",
+        "sort_code": "881715",
+        "account_number": "40281406",
+        "period_end": "2026-10-22",
+        "opening_balance": "-8.14",
+        "closing_balance": "-1051.66",
+        "postcode": "CH1 9BA"
+      },
+      "unreadable": [],
+      "score": {
+        "fields": {
+          "holder_name": true,
+          "sort_code": true,
+          "account_number": true,
+          "period_end": true,
+          "opening_balance": true,
+          "closing_balance": true,
+          "postcode": true
+        },
+        "correct": 7,
+        "n": 7,
+        "critical_wrong": [],
+        "doc_exact": true
+      },
+      "validation": [],
+      "record": [],
+      "discrepancy": null,
+      "usage": {
+        "classify": {
+          "s": 1.52,
+          "in": 1329,
+          "out": 32
+        },
+        "extract": {
+          "s": 1.26,
+          "in": 1635,
+          "out": 157
+        }
+      },
+      "rotation_applied": 0
+    },
+    {
+      "doc_id": "statement-10b",
+      "type": "statement",
+      "classified_as": "statement",
+      "rotation_reported": 0,
+      "legible": true,
+      "extracted_as": "statement",
+      "got": {
+        "holder_name": "SAMUEL ADEYEMI",
+        "sort_code": "374228",
+        "account_number": "34396278",
+        "period_end": "2026-09-21",
+        "opening_balance": "2650.99",
+        "closing_balance": "673.98",
+        "postcode": "HR1 4AN"
+      },
+      "unreadable": [],
+      "score": {
+        "fields": {
+          "holder_name": true,
+          "sort_code": true,
+          "account_number": true,
+          "period_end": true,
+          "opening_balance": true,
+          "closing_balance": true,
+          "postcode": true
+        },
+        "correct": 7,
+        "n": 7,
+        "critical_wrong": [],
+        "doc_exact": true
+      },
+      "validation": [],
+      "record": [],
+      "discrepancy": null,
+      "usage": {
+        "classify": {
+          "s": 1.35,
+          "in": 1329,
+          "out": 32
+        },
+        "extract": {
+          "s": 1.15,
+          "in": 1635,
+          "out": 156
+        }
+      },
+      "rotation_applied": 0
+    },
+    {
+      "doc_id": "statement-11a",
+      "type": "statement",
+      "classified_as": "statement",
+      "rotation_reported": 0,
+      "legible": true,
+      "extracted_as": "statement",
+      "got": {
+        "holder_name": "A Pritchard",
+        "sort_code": "825342",
+        "account_number": "88830530",
+        "period_end": "2026-08-28",
+        "opening_balance": "506.35",
+        "closing_balance": "-2521.07",
+        "postcode": "SA1 2TF"
+      },
+      "unreadable": [],
+      "score": {
+        "fields": {
+          "holder_name": true,
+          "sort_code": true,
+          "account_number": true,
+          "period_end": true,
+          "opening_balance": true,
+          "closing_balance": true,
+          "postcode": true
+        },
+        "correct": 7,
+        "n": 7,
+        "critical_wrong": [],
+        "doc_exact": true
+      },
+      "validation": [],
+      "record": [],
+      "discrepancy": null,
+      "usage": {
+        "classify": {
+          "s": 0.97,
+          "in": 1329,
+          "out": 32
+        },
+        "extract": {
+          "s": 1.72,
+          "in": 1635,
+          "out": 154
+        }
+      },
+      "rotation_applied": 0
+    },
+    {
+      "doc_id": "statement-11b",
+      "type": "statement",
+      "classified_as": "statement",
+      "rotation_reported": 0,
+      "legible": true,
+      "extracted_as": "statement",
+      "got": {
+        "holder_name": "O Okafor",
+        "sort_code": "693291",
+        "account_number": "88931145",
+        "period_end": "2026-08-25",
+        "opening_balance": "3446.88",
+        "closing_balance": "1429.62",
+        "postcode": "CF10 6LG"
+      },
+      "unreadable": [],
+      "score": {
+        "fields": {
+          "holder_name": true,
+          "sort_code": true,
+          "account_number": true,
+          "period_end": true,
+          "opening_balance": true,
+          "closing_balance": true,
+          "postcode": true
+        },
+        "correct": 7,
+        "n": 7,
+        "critical_wrong": [],
+        "doc_exact": true
+      },
+      "validation": [],
+      "record": [],
+      "discrepancy": null,
+      "usage": {
+        "classify": {
+          "s": 0.96,
+          "in": 1329,
+          "out": 32
+        },
+        "extract": {
+          "s": 1.31,
+          "in": 1635,
+          "out": 156
+        }
+      },
+      "rotation_applied": 0
+    },
+    {
+      "doc_id": "statement-12a",
+      "type": "statement",
+      "classified_as": "statement",
+      "rotation_reported": 0,
+      "legible": true,
+      "extracted_as": "statement",
+      "got": {
+        "holder_name": "Priya Venkataraman",
+        "sort_code": "532366",
+        "account_number": "65242545",
+        "period_end": "2026-08-20",
+        "opening_balance": "3692.36",
+        "closing_balance": "1111.97",
+        "postcode": "NP20 1YP"
+      },
+      "unreadable": [],
+      "score": {
+        "fields": {
+          "holder_name": true,
+          "sort_code": true,
+          "account_number": true,
+          "period_end": true,
+          "opening_balance": true,
+          "closing_balance": true,
+          "postcode": true
+        },
+        "correct": 7,
+        "n": 7,
+        "critical_wrong": [],
+        "doc_exact": true
+      },
+      "validation": [],
+      "record": [],
+      "discrepancy": null,
+      "usage": {
+        "classify": {
+          "s": 1.14,
+          "in": 1329,
+          "out": 32
+        },
+        "extract": {
+          "s": 1.64,
+          "in": 1635,
+          "out": 162
+        }
+      },
+      "rotation_applied": 0
+    },
+    {
+      "doc_id": "statement-12b",
+      "type": "statement",
+      "classified_as": "statement",
+      "rotation_reported": 0,
+      "legible": true,
+      "extracted_as": "statement",
+      "got": {
+        "holder_name": "Gareth Llewellyn",
+        "sort_code": "869296",
+        "account_number": "76549658",
+        "period_end": "2026-08-26",
+        "opening_balance": "799.37",
+        "closing_balance": "177.01",
+        "postcode": "BS1 1HY"
+      },
+      "unreadable": [],
+      "score": {
+        "fields": {
+          "holder_name": true,
+          "sort_code": true,
+          "account_number": true,
+          "period_end": true,
+          "opening_balance": true,
+          "closing_balance": true,
+          "postcode": true
+        },
+        "correct": 7,
+        "n": 7,
+        "critical_wrong": [],
+        "doc_exact": true
+      },
+      "validation": [],
+      "record": [],
+      "discrepancy": null,
+      "usage": {
+        "classify": {
+          "s": 0.92,
+          "in": 1329,
+          "out": 32
+        },
+        "extract": {
+          "s": 1.3,
+          "in": 1635,
+          "out": 157
+        }
+      },
+      "rotation_applied": 0
+    },
+    {
+      "doc_id": "statement-13a",
+      "type": "statement",
+      "classified_as": "statement",
+      "rotation_reported": 0,
+      "legible": true,
+      "extracted_as": "statement",
+      "got": {
+        "holder_name": "SIOBHAN BRENNAN",
+        "sort_code": "644447",
+        "account_number": "26656991",
+        "period_end": "2026-09-23",
+        "opening_balance": "-271.53",
+        "closing_balance": "-536.39",
+        "postcode": "LL11 5XF"
+      },
+      "unreadable": [],
+      "score": {
+        "fields": {
+          "holder_name": true,
+          "sort_code": true,
+          "account_number": true,
+          "period_end": true,
+          "opening_balance": true,
+          "closing_balance": true,
+          "postcode": true
+        },
+        "correct": 7,
+        "n": 7,
+        "critical_wrong": [],
+        "doc_exact": true
+      },
+      "validation": [],
+      "record": [],
+      "discrepancy": null,
+      "usage": {
+        "classify": {
+          "s": 1.46,
+          "in": 1329,
+          "out": 32
+        },
+        "extract": {
+          "s": 1.34,
+          "in": 1635,
+          "out": 161
+        }
+      },
+      "rotation_applied": 0
+    },
+    {
+      "doc_id": "statement-13b",
+      "type": "statement",
+      "classified_as": "statement",
+      "rotation_reported": 0,
+      "legible": true,
+      "extracted_as": "statement",
+      "got": {
+        "holder_name": "TOMASZ KOWALCZYK",
+        "sort_code": "917353",
+        "account_number": "34144964",
+        "period_end": "2026-08-25",
+        "opening_balance": "1209.12",
+        "closing_balance": "-2158.02",
+        "postcode": "SY23 4ZY"
+      },
+      "unreadable": [],
+      "score": {
+        "fields": {
+          "holder_name": true,
+          "sort_code": true,
+          "account_number": true,
+          "period_end": true,
+          "opening_balance": true,
+          "closing_balance": true,
+          "postcode": true
+        },
+        "correct": 7,
+        "n": 7,
+        "critical_wrong": [],
+        "doc_exact": true
+      },
+      "validation": [],
+      "record": [],
+      "discrepancy": null,
+      "usage": {
+        "classify": {
+          "s": 1.26,
+          "in": 1329,
+          "out": 32
+        },
+        "extract": {
+          "s": 1.28,
+          "in": 1635,
+          "out": 160
+        }
+      },
+      "rotation_applied": 0
+    },
+    {
+      "doc_id": "statement-14a",
+      "type": "statement",
+      "classified_as": "statement",
+      "rotation_reported": 0,
+      "legible": true,
+      "extracted_as": "statement",
+      "got": {
+        "holder_name": "A Rahman",
+        "sort_code": "723555",
+        "account_number": "11193050",
+        "period_end": "2026-10-21",
+        "opening_balance": "3926.25",
+        "closing_balance": "2224.95",
+        "postcode": "LL57 6ZN"
+      },
+      "unreadable": [],
+      "score": {
+        "fields": {
+          "holder_name": true,
+          "sort_code": true,
+          "account_number": true,
+          "period_end": true,
+          "opening_balance": true,
+          "closing_balance": true,
+          "postcode": true
+        },
+        "correct": 7,
+        "n": 7,
+        "critical_wrong": [],
+        "doc_exact": true
+      },
+      "validation": [],
+      "record": [],
+      "discrepancy": null,
+      "usage": {
+        "classify": {
+          "s": 0.77,
+          "in": 1329,
+          "out": 32
+        },
+        "extract": {
+          "s": 1.0,
+          "in": 1635,
+          "out": 155
+        }
+      },
+      "rotation_applied": 0
+    },
+    {
+      "doc_id": "statement-14b",
+      "type": "statement",
+      "classified_as": "statement",
+      "rotation_reported": 0,
+      "legible": true,
+      "extracted_as": "statement",
+      "got": {
+        "holder_name": "R Morgan",
+        "sort_code": "756477",
+        "account_number": "60480291",
+        "period_end": "2026-08-24",
+        "opening_balance": "372.31",
+        "closing_balance": "-1552.71",
+        "postcode": "SA31 6XZ"
+      },
+      "unreadable": [],
+      "score": {
+        "fields": {
+          "holder_name": true,
+          "sort_code": true,
+          "account_number": true,
+          "period_end": true,
+          "opening_balance": true,
+          "closing_balance": true,
+          "postcode": true
+        },
+        "correct": 7,
+        "n": 7,
+        "critical_wrong": [],
+        "doc_exact": true
+      },
+      "validation": [],
+      "record": [],
+      "discrepancy": null,
+      "usage": {
+        "classify": {
+          "s": 1.23,
+          "in": 1329,
+          "out": 32
+        },
+        "extract": {
+          "s": 1.15,
+          "in": 1635,
+          "out": 157
+        }
+      },
+      "rotation_applied": 0
+    },
+    {
+      "doc_id": "id_card-01",
+      "type": "id_card",
+      "classified_as": "id_card",
+      "rotation_reported": 0,
+      "legible": true,
+      "extracted_as": "id_card",
+      "got": {
+        "surname": "PRITCHARD",
+        "given_names": "AMELIA",
+        "date_of_birth": "1995-05-23",
+        "document_number": "SPX5802860C",
+        "expiry_date": "2034-12-07"
+      },
+      "unreadable": [],
+      "score": {
+        "fields": {
+          "surname": true,
+          "given_names": true,
+          "date_of_birth": true,
+          "document_number": true,
+          "expiry_date": true
+        },
+        "correct": 5,
+        "n": 5,
+        "critical_wrong": [],
+        "doc_exact": true
+      },
+      "validation": [],
+      "record": [],
+      "discrepancy": null,
+      "usage": {
+        "classify": {
+          "s": 1.01,
+          "in": 1329,
+          "out": 34
+        },
+        "extract": {
+          "s": 0.97,
+          "in": 1435,
+          "out": 93
+        }
+      },
+      "rotation_applied": 0
+    },
+    {
+      "doc_id": "id_card-02",
+      "type": "id_card",
+      "classified_as": "id_card",
+      "rotation_reported": 0,
+      "legible": true,
+      "extracted_as": "id_card",
+      "got": {
+        "surname": "LLEWELLYN",
+        "given_names": "GARETH",
+        "date_of_birth": "1957-11-10",
+        "document_number": "SPX9930942D",
+        "expiry_date": "2028-04-25"
+      },
+      "unreadable": [],
+      "score": {
+        "fields": {
+          "surname": true,
+          "given_names": true,
+          "date_of_birth": true,
+          "document_number": true,
+          "expiry_date": true
+        },
+        "correct": 5,
+        "n": 5,
+        "critical_wrong": [],
+        "doc_exact": true
+      },
+      "validation": [],
+      "record": [],
+      "discrepancy": null,
+      "usage": {
+        "classify": {
+          "s": 0.82,
+          "in": 1329,
+          "out": 34
+        },
+        "extract": {
+          "s": 1.24,
+          "in": 1435,
+          "out": 94
+        }
+      },
+      "rotation_applied": 0
+    },
+    {
+      "doc_id": "id_card-03",
+      "type": "id_card",
+      "classified_as": "id_card",
+      "rotation_reported": 0,
+      "legible": true,
+      "extracted_as": "id_card",
+      "got": {
+        "surname": "RAHMAN",
+        "given_names": "AISHA",
+        "date_of_birth": "1965-01-18",
+        "document_number": "SPX3161055C",
+        "expiry_date": "2034-06-04"
+      },
+      "unreadable": [],
+      "score": {
+        "fields": {
+          "surname": true,
+          "given_names": true,
+          "date_of_birth": true,
+          "document_number": true,
+          "expiry_date": true
+        },
+        "correct": 5,
+        "n": 5,
+        "critical_wrong": [],
+        "doc_exact": true
+      },
+      "validation": [],
+      "record": [],
+      "discrepancy": null,
+      "usage": {
+        "classify": {
+          "s": 1.3,
+          "in": 1329,
+          "out": 34
+        },
+        "extract": {
+          "s": 1.02,
+          "in": 1435,
+          "out": 92
+        }
+      },
+      "rotation_applied": 0
+    },
+    {
+      "doc_id": "id_card-04",
+      "type": "id_card",
+      "classified_as": "id_card",
+      "rotation_reported": 0,
+      "legible": true,
+      "extracted_as": "id_card",
+      "got": {
+        "surname": "MENSAH",
+        "given_names": "KWAME",
+        "date_of_birth": "1975-05-24",
+        "document_number": "SPX6681094E",
+        "expiry_date": "2029-03-11"
+      },
+      "unreadable": [],
+      "score": {
+        "fields": {
+          "surname": true,
+          "given_names": true,
+          "date_of_birth": true,
+          "document_number": true,
+          "expiry_date": true
+        },
+        "correct": 5,
+        "n": 5,
+        "critical_wrong": [],
+        "doc_exact": true
+      },
+      "validation": [],
+      "record": [],
+      "discrepancy": null,
+      "usage": {
+        "classify": {
+          "s": 1.03,
+          "in": 1329,
+          "out": 34
+        },
+        "extract": {
+          "s": 1.15,
+          "in": 1435,
+          "out": 92
+        }
+      },
+      "rotation_applied": 0
+    },
+    {
+      "doc_id": "id_card-05",
+      "type": "id_card",
+      "classified_as": "id_card",
+      "rotation_reported": 0,
+      "legible": true,
+      "extracted_as": "id_card",
+      "got": {
+        "surname": "HADDAD",
+        "given_names": "FATIMA",
+        "date_of_birth": "1974-01-20",
+        "document_number": "SPX8331161E",
+        "expiry_date": "2030-09-19"
+      },
+      "unreadable": [],
+      "score": {
+        "fields": {
+          "surname": true,
+          "given_names": true,
+          "date_of_birth": true,
+          "document_number": true,
+          "expiry_date": true
+        },
+        "correct": 5,
+        "n": 5,
+        "critical_wrong": [],
+        "doc_exact": true
+      },
+      "validation": [],
+      "record": [],
+      "discrepancy": null,
+      "usage": {
+        "classify": {
+          "s": 0.78,
+          "in": 1329,
+          "out": 34
+        },
+        "extract": {
+          "s": 1.1,
+          "in": 1435,
+          "out": 92
+        }
+      },
+      "rotation_applied": 0
+    },
+    {
+      "doc_id": "id_card-06",
+      "type": "id_card",
+      "classified_as": "id_card",
+      "rotation_reported": 0,
+      "legible": true,
+      "extracted_as": "id_card",
+      "got": {
+        "surname": "ACHTERBERG",
+        "given_names": "JOSEPH",
+        "date_of_birth": "1987-09-28",
+        "document_number": "SPX9296819F",
+        "expiry_date": "2030-04-28"
+      },
+      "unreadable": [],
+      "score": {
+        "fields": {
+          "surname": true,
+          "given_names": true,
+          "date_of_birth": true,
+          "document_number": true,
+          "expiry_date": true
+        },
+        "correct": 5,
+        "n": 5,
+        "critical_wrong": [],
+        "doc_exact": true
+      },
+      "validation": [],
+      "record": [],
+      "discrepancy": null,
+      "usage": {
+        "classify": {
+          "s": 0.89,
+          "in": 1329,
+          "out": 34
+        },
+        "extract": {
+          "s": 1.59,
+          "in": 1435,
+          "out": 92
+        }
+      },
+      "rotation_applied": 0
+    },
+    {
+      "doc_id": "id_card-07",
+      "type": "id_card",
+      "classified_as": "id_card",
+      "rotation_reported": 0,
+      "legible": true,
+      "extracted_as": "id_card",
+      "got": {
+        "surname": "SANDVIK",
+        "given_names": "INGRID",
+        "date_of_birth": "1947-02-21",
+        "document_number": "SPX9602253D",
+        "expiry_date": "2027-03-21"
+      },
+      "unreadable": [],
+      "score": {
+        "fields": {
+          "surname": true,
+          "given_names": true,
+          "date_of_birth": true,
+          "document_number": true,
+          "expiry_date": true
+        },
+        "correct": 5,
+        "n": 5,
+        "critical_wrong": [],
+        "doc_exact": true
+      },
+      "validation": [],
+      "record": [],
+      "discrepancy": null,
+      "usage": {
+        "classify": {
+          "s": 1.04,
+          "in": 1329,
+          "out": 34
+        },
+        "extract": {
+          "s": 0.94,
+          "in": 1435,
+          "out": 92
+        }
+      },
+      "rotation_applied": 0
+    },
+    {
+      "doc_id": "id_card-08",
+      "type": "id_card",
+      "classified_as": "id_card",
+      "rotation_reported": 0,
+      "legible": true,
+      "extracted_as": "id_card",
+      "got": {
+        "surname": "OKAFOR",
+        "given_names": "OWEN",
+        "date_of_birth": "1953-07-23",
+        "document_number": "SPX8054391F",
+        "expiry_date": "2031-10-06"
+      },
+      "unreadable": [],
+      "score": {
+        "fields": {
+          "surname": true,
+          "given_names": true,
+          "date_of_birth": true,
+          "document_number": true,
+          "expiry_date": true
+        },
+        "correct": 5,
+        "n": 5,
+        "critical_wrong": [],
+        "doc_exact": true
+      },
+      "validation": [],
+      "record": [],
+      "discrepancy": null,
+      "usage": {
+        "classify": {
+          "s": 0.99,
+          "in": 1329,
+          "out": 34
+        },
+        "extract": {
+          "s": 1.14,
+          "in": 1435,
+          "out": 92
+        }
+      },
+      "rotation_applied": 0
+    },
+    {
+      "doc_id": "id_card-09",
+      "type": "id_card",
+      "classified_as": "id_card",
+      "rotation_reported": 0,
+      "legible": true,
+      "extracted_as": "id_card",
+      "got": {
+        "surname": "BRENNAN",
+        "given_names": "SIOBHAN",
+        "date_of_birth": "1952-03-14",
+        "document_number": "SPX5281942G",
+        "expiry_date": "2029-02-11"
+      },
+      "unreadable": [],
+      "score": {
+        "fields": {
+          "surname": true,
+          "given_names": true,
+          "date_of_birth": true,
+          "document_number": true,
+          "expiry_date": true
+        },
+        "correct": 5,
+        "n": 5,
+        "critical_wrong": [],
+        "doc_exact": true
+      },
+      "validation": [],
+      "record": [],
+      "discrepancy": null,
+      "usage": {
+        "classify": {
+          "s": 1.05,
+          "in": 1329,
+          "out": 34
+        },
+        "extract": {
+          "s": 1.08,
+          "in": 1435,
+          "out": 93
+        }
+      },
+      "rotation_applied": 0
+    },
+    {
+      "doc_id": "id_card-10",
+      "type": "id_card",
+      "classified_as": "id_card",
+      "rotation_reported": 0,
+      "legible": true,
+      "extracted_as": "id_card",
+      "got": {
+        "surname": "MORGAN",
+        "given_names": "RHYS",
+        "date_of_birth": "2000-06-12",
+        "document_number": "SPX8709002D",
+        "expiry_date": "2033-08-06"
+      },
+      "unreadable": [],
+      "score": {
+        "fields": {
+          "surname": true,
+          "given_names": true,
+          "date_of_birth": true,
+          "document_number": true,
+          "expiry_date": true
+        },
+        "correct": 5,
+        "n": 5,
+        "critical_wrong": [],
+        "doc_exact": true
+      },
+      "validation": [],
+      "record": [],
+      "discrepancy": null,
+      "usage": {
+        "classify": {
+          "s": 1.0,
+          "in": 1329,
+          "out": 34
+        },
+        "extract": {
+          "s": 1.13,
+          "in": 1435,
+          "out": 91
+        }
+      },
+      "rotation_applied": 0
+    },
+    {
+      "doc_id": "id_card-11",
+      "type": "id_card",
+      "classified_as": "id_card",
+      "rotation_reported": 0,
+      "legible": true,
+      "extracted_as": "id_card",
+      "got": {
+        "surname": "VAUGHAN",
+        "given_names": "ELIN",
+        "date_of_birth": "1958-04-16",
+        "document_number": "SPX2792005C",
+        "expiry_date": "2032-07-16"
+      },
+      "unreadable": [],
+      "score": {
+        "fields": {
+          "surname": true,
+          "given_names": true,
+          "date_of_birth": true,
+          "document_number": true,
+          "expiry_date": true
+        },
+        "correct": 5,
+        "n": 5,
+        "critical_wrong": [],
+        "doc_exact": true
+      },
+      "validation": [],
+      "record": [
+        "date of birth differs from record"
+      ],
+      "discrepancy": "date of birth on card differs from core record",
+      "usage": {
+        "classify": {
+          "s": 0.94,
+          "in": 1329,
+          "out": 34
+        },
+        "extract": {
+          "s": 1.32,
+          "in": 1435,
+          "out": 92
+        }
+      },
+      "rotation_applied": 0
+    },
+    {
+      "doc_id": "id_card-12",
+      "type": "id_card",
+      "classified_as": "id_card",
+      "rotation_reported": 0,
+      "legible": true,
+      "extracted_as": "id_card",
+      "got": {
+        "surname": "BEVAN",
+        "given_names": "HUW",
+        "date_of_birth": "1948-11-17",
+        "document_number": "SPX1274373D",
+        "expiry_date": "2034-04-14"
+      },
+      "unreadable": [],
+      "score": {
+        "fields": {
+          "surname": true,
+          "given_names": true,
+          "date_of_birth": true,
+          "document_number": true,
+          "expiry_date": true
+        },
+        "correct": 5,
+        "n": 5,
+        "critical_wrong": [],
+        "doc_exact": true
+      },
+      "validation": [],
+      "record": [],
+      "discrepancy": null,
+      "usage": {
+        "classify": {
+          "s": 1.14,
+          "in": 1329,
+          "out": 34
+        },
+        "extract": {
+          "s": 0.99,
+          "in": 1435,
+          "out": 91
+        }
+      },
+      "rotation_applied": 0
+    },
+    {
+      "doc_id": "id_card-13",
+      "type": "id_card",
+      "classified_as": "id_card",
+      "rotation_reported": 0,
+      "legible": true,
+      "extracted_as": "id_card",
+      "got": {
+        "surname": "GRIFFITHS",
+        "given_names": "NIA",
+        "date_of_birth": "1983-09-15",
+        "document_number": "SPX6016176B",
+        "expiry_date": "2030-03-09"
+      },
+      "unreadable": [],
+      "score": {
+        "fields": {
+          "surname": true,
+          "given_names": true,
+          "date_of_birth": true,
+          "document_number": true,
+          "expiry_date": true
+        },
+        "correct": 5,
+        "n": 5,
+        "critical_wrong": [],
+        "doc_exact": true
+      },
+      "validation": [],
+      "record": [],
+      "discrepancy": null,
+      "usage": {
+        "classify": {
+          "s": 0.77,
+          "in": 1329,
+          "out": 34
+        },
+        "extract": {
+          "s": 1.04,
+          "in": 1435,
+          "out": 93
+        }
+      },
+      "rotation_applied": 0
+    },
+    {
+      "doc_id": "id_card-14",
+      "type": "id_card",
+      "classified_as": "id_card",
+      "rotation_reported": 0,
+      "legible": true,
+      "extracted_as": "id_card",
+      "got": {
+        "surname": "ADEYEMI",
+        "given_names": "SAMUEL",
+        "date_of_birth": "1946-10-26",
+        "document_number": "SPX4493279E",
+        "expiry_date": "2028-08-26"
+      },
+      "unreadable": [],
+      "score": {
+        "fields": {
+          "surname": true,
+          "given_names": true,
+          "date_of_birth": true,
+          "document_number": true,
+          "expiry_date": true
+        },
+        "correct": 5,
+        "n": 5,
+        "critical_wrong": [],
+        "doc_exact": true
+      },
+      "validation": [],
+      "record": [],
+      "discrepancy": null,
+      "usage": {
+        "classify": {
+          "s": 1.58,
+          "in": 1329,
+          "out": 34
+        },
+        "extract": {
+          "s": 1.61,
+          "in": 1435,
+          "out": 92
+        }
+      },
+      "rotation_applied": 0
+    },
+    {
+      "doc_id": "id_card-15",
+      "type": "id_card",
+      "classified_as": "id_card",
+      "rotation_reported": 0,
+      "legible": true,
+      "extracted_as": "id_card",
+      "got": {
+        "surname": "VENKATARAMAN",
+        "given_names": "PRIYA",
+        "date_of_birth": "1943-11-19",
+        "document_number": "SPX1378998H",
+        "expiry_date": "2028-04-02"
+      },
+      "unreadable": [],
+      "score": {
+        "fields": {
+          "surname": true,
+          "given_names": true,
+          "date_of_birth": true,
+          "document_number": true,
+          "expiry_date": true
+        },
+        "correct": 5,
+        "n": 5,
+        "critical_wrong": [],
+        "doc_exact": true
+      },
+      "validation": [],
+      "record": [],
+      "discrepancy": null,
+      "usage": {
+        "classify": {
+          "s": 0.92,
+          "in": 1329,
+          "out": 34
+        },
+        "extract": {
+          "s": 1.08,
+          "in": 1435,
+          "out": 93
+        }
+      },
+      "rotation_applied": 0
+    },
+    {
+      "doc_id": "id_card-16",
+      "type": "id_card",
+      "classified_as": "id_card",
+      "rotation_reported": 0,
+      "legible": true,
+      "extracted_as": "id_card",
+      "got": {
+        "surname": "KOWALCZYK",
+        "given_names": "TOMASZ",
+        "date_of_birth": "1971-06-25",
+        "document_number": "SPX5438299C",
+        "expiry_date": "2028-12-02"
+      },
+      "unreadable": [],
+      "score": {
+        "fields": {
+          "surname": true,
+          "given_names": true,
+          "date_of_birth": true,
+          "document_number": true,
+          "expiry_date": true
+        },
+        "correct": 5,
+        "n": 5,
+        "critical_wrong": [],
+        "doc_exact": true
+      },
+      "validation": [],
+      "record": [],
+      "discrepancy": null,
+      "usage": {
+        "classify": {
+          "s": 1.06,
+          "in": 1329,
+          "out": 34
+        },
+        "extract": {
+          "s": 1.04,
+          "in": 1435,
+          "out": 97
+        }
+      },
+      "rotation_applied": 0
+    },
+    {
+      "doc_id": "utility_bill-01",
+      "type": "utility_bill",
+      "classified_as": "utility_bill",
+      "rotation_reported": 0,
+      "legible": true,
+      "extracted_as": "utility_bill",
+      "got": {
+        "holder_name": "Owen Okafor",
+        "address_line1": "29 Ropewalk Lane",
+        "postcode": "CF10 6LG",
+        "bill_date": "2026-07-06",
+        "supplier": "Dyffryn Water"
+      },
+      "unreadable": [],
+      "score": {
+        "fields": {
+          "holder_name": true,
+          "address_line1": true,
+          "postcode": true,
+          "bill_date": true,
+          "supplier": true
+        },
+        "correct": 5,
+        "n": 5,
+        "critical_wrong": [],
+        "doc_exact": true
+      },
+      "validation": [
+        "bill_date: older than three months"
+      ],
+      "record": [],
+      "discrepancy": null,
+      "usage": {
+        "classify": {
+          "s": 1.29,
+          "in": 1329,
+          "out": 34
+        },
+        "extract": {
+          "s": 1.03,
+          "in": 1444,
+          "out": 83
+        }
+      },
+      "rotation_applied": 0
+    },
+    {
+      "doc_id": "utility_bill-02",
+      "type": "utility_bill",
+      "classified_as": "utility_bill",
+      "rotation_reported": 0,
+      "legible": true,
+      "extracted_as": "utility_bill",
+      "got": {
+        "holder_name": "Margaret Ashworth",
+        "address_line1": "29 Ffordd Pentre",
+        "postcode": "CH1 3FF",
+        "bill_date": "2026-07-05",
+        "supplier": "Coastline Energy"
+      },
+      "unreadable": [],
+      "score": {
+        "fields": {
+          "holder_name": true,
+          "address_line1": true,
+          "postcode": true,
+          "bill_date": true,
+          "supplier": true
+        },
+        "correct": 5,
+        "n": 5,
+        "critical_wrong": [],
+        "doc_exact": true
+      },
+      "validation": [
+        "bill_date: older than three months"
+      ],
+      "record": [],
+      "discrepancy": null,
+      "usage": {
+        "classify": {
+          "s": 0.95,
+          "in": 1329,
+          "out": 34
+        },
+        "extract": {
+          "s": 1.18,
+          "in": 1444,
+          "out": 83
+        }
+      },
+      "rotation_applied": 0
+    },
+    {
+      "doc_id": "utility_bill-03",
+      "type": "utility_bill",
+      "classified_as": "utility_bill",
+      "rotation_reported": 0,
+      "legible": true,
+      "extracted_as": "utility_bill",
+      "got": {
+        "holder_name": "Joseph Achterberg",
+        "address_line1": "129 Wharf Road",
+        "postcode": "SY23 1XX",
+        "bill_date": "2026-10-19",
+        "supplier": "Marches Gas & Power"
+      },
+      "unreadable": [],
+      "score": {
+        "fields": {
+          "holder_name": true,
+          "address_line1": true,
+          "postcode": true,
+          "bill_date": true,
+          "supplier": true
+        },
+        "correct": 5,
+        "n": 5,
+        "critical_wrong": [],
+        "doc_exact": true
+      },
+      "validation": [],
+      "record": [],
+      "discrepancy": null,
+      "usage": {
+        "classify": {
+          "s": 0.85,
+          "in": 1329,
+          "out": 34
+        },
+        "extract": {
+          "s": 1.02,
+          "in": 1444,
+          "out": 85
+        }
+      },
+      "rotation_applied": 0
+    },
+    {
+      "doc_id": "utility_bill-04",
+      "type": "utility_bill",
+      "classified_as": "utility_bill",
+      "rotation_reported": 0,
+      "legible": true,
+      "extracted_as": "utility_bill",
+      "got": {
+        "holder_name": "Priya Venkataraman",
+        "address_line1": "12 Station Terrace",
+        "postcode": "NP20 1YP",
+        "bill_date": "2026-10-13",
+        "supplier": "Halo Broadband"
+      },
+      "unreadable": [],
+      "score": {
+        "fields": {
+          "holder_name": true,
+          "address_line1": true,
+          "postcode": true,
+          "bill_date": true,
+          "supplier": true
+        },
+        "correct": 5,
+        "n": 5,
+        "critical_wrong": [],
+        "doc_exact": true
+      },
+      "validation": [],
+      "record": [],
+      "discrepancy": null,
+      "usage": {
+        "classify": {
+          "s": 1.42,
+          "in": 1329,
+          "out": 34
+        },
+        "extract": {
+          "s": 1.03,
+          "in": 1444,
+          "out": 83
+        }
+      },
+      "rotation_applied": 0
+    },
+    {
+      "doc_id": "utility_bill-05",
+      "type": "utility_bill",
+      "classified_as": "utility_bill",
+      "rotation_reported": 0,
+      "legible": true,
+      "extracted_as": "utility_bill",
+      "got": {
+        "holder_name": "Kwame Menses",
+        "address_line1": "110 Linden Avenue",
+        "postcode": "HR1 3HN",
+        "bill_date": "2026-10-25",
+        "supplier": "Taff Valley Water"
+      },
+      "unreadable": [],
+      "score": {
+        "fields": {
+          "holder_name": true,
+          "address_line1": true,
+          "postcode": true,
+          "bill_date": true,
+          "supplier": true
+        },
+        "correct": 5,
+        "n": 5,
+        "critical_wrong": [],
+        "doc_exact": true
+      },
+      "validation": [],
+      "record": [
+        "name differs from record"
+      ],
+      "discrepancy": "surname on bill differs from core record",
+      "usage": {
+        "classify": {
+          "s": 1.0,
+          "in": 1329,
+          "out": 34
+        },
+        "extract": {
+          "s": 1.17,
+          "in": 1444,
+          "out": 83
+        }
+      },
+      "rotation_applied": 0
+    },
+    {
+      "doc_id": "utility_bill-06",
+      "type": "utility_bill",
+      "classified_as": "utility_bill",
+      "rotation_reported": 0,
+      "legible": true,
+      "extracted_as": "utility_bill",
+      "got": {
+        "holder_name": "Nia Griffiths",
+        "address_line1": "93 Bryn Glas",
+        "postcode": "LL57 4YT",
+        "bill_date": "2026-08-06",
+        "supplier": "Beacon Energy"
+      },
+      "unreadable": [],
+      "score": {
+        "fields": {
+          "holder_name": true,
+          "address_line1": true,
+          "postcode": true,
+          "bill_date": true,
+          "supplier": true
+        },
+        "correct": 5,
+        "n": 5,
+        "critical_wrong": [],
+        "doc_exact": true
+      },
+      "validation": [
+        "bill_date: older than three months"
+      ],
+      "record": [],
+      "discrepancy": null,
+      "usage": {
+        "classify": {
+          "s": 0.94,
+          "in": 1329,
+          "out": 34
+        },
+        "extract": {
+          "s": 1.08,
+          "in": 1444,
+          "out": 80
+        }
+      },
+      "rotation_applied": 0
+    },
+    {
+      "doc_id": "utility_bill-07",
+      "type": "utility_bill",
+      "classified_as": "utility_bill",
+      "rotation_reported": 0,
+      "legible": true,
+      "extracted_as": "utility_bill",
+      "got": {
+        "holder_name": "Gareth Llewellyn",
+        "address_line1": "105 Heol Hir",
+        "postcode": "BS1 1HY",
+        "bill_date": "2026-09-25",
+        "supplier": "Cwm Telecom"
+      },
+      "unreadable": [],
+      "score": {
+        "fields": {
+          "holder_name": true,
+          "address_line1": true,
+          "postcode": true,
+          "bill_date": true,
+          "supplier": true
+        },
+        "correct": 5,
+        "n": 5,
+        "critical_wrong": [],
+        "doc_exact": true
+      },
+      "validation": [],
+      "record": [],
+      "discrepancy": null,
+      "usage": {
+        "classify": {
+          "s": 0.9,
+          "in": 1329,
+          "out": 34
+        },
+        "extract": {
+          "s": 1.04,
+          "in": 1444,
+          "out": 85
+        }
+      },
+      "rotation_applied": 0
+    },
+    {
+      "doc_id": "utility_bill-08",
+      "type": "utility_bill",
+      "classified_as": "utility_bill",
+      "rotation_reported": 0,
+      "legible": true,
+      "extracted_as": "utility_bill",
+      "got": {
+        "holder_name": "Elin Vaughan",
+        "address_line1": "75 Quarry Bank",
+        "postcode": "SA1 5YT",
+        "bill_date": "2026-10-06",
+        "supplier": "Gower Power"
+      },
+      "unreadable": [],
+      "score": {
+        "fields": {
+          "holder_name": true,
+          "address_line1": true,
+          "postcode": true,
+          "bill_date": true,
+          "supplier": true
+        },
+        "correct": 5,
+        "n": 5,
+        "critical_wrong": [],
+        "doc_exact": true
+      },
+      "validation": [],
+      "record": [],
+      "discrepancy": null,
+      "usage": {
+        "classify": {
+          "s": 0.93,
+          "in": 1329,
+          "out": 34
+        },
+        "extract": {
+          "s": 1.17,
+          "in": 1444,
+          "out": 80
+        }
+      },
+      "rotation_applied": 0
+    },
+    {
+      "doc_id": "utility_bill-09",
+      "type": "utility_bill",
+      "classified_as": "utility_bill",
+      "rotation_reported": 0,
+      "legible": true,
+      "extracted_as": "utility_bill",
+      "got": {
+        "holder_name": "Callum MacLeod",
+        "address_line1": "75 Elm Grove",
+        "postcode": "SA31 9SF",
+        "bill_date": "2026-09-25",
+        "supplier": "Dyffryn Water"
+      },
+      "unreadable": [],
+      "score": {
+        "fields": {
+          "holder_name": true,
+          "address_line1": true,
+          "postcode": true,
+          "bill_date": true,
+          "supplier": true
+        },
+        "correct": 5,
+        "n": 5,
+        "critical_wrong": [],
+        "doc_exact": true
+      },
+      "validation": [],
+      "record": [],
+      "discrepancy": null,
+      "usage": {
+        "classify": {
+          "s": 1.38,
+          "in": 1329,
+          "out": 34
+        },
+        "extract": {
+          "s": 1.04,
+          "in": 1444,
+          "out": 83
+        }
+      },
+      "rotation_applied": 0
+    },
+    {
+      "doc_id": "utility_bill-10",
+      "type": "utility_bill",
+      "classified_as": "utility_bill",
+      "rotation_reported": 0,
+      "legible": true,
+      "extracted_as": "utility_bill",
+      "got": {
+        "holder_name": "Siobhan Brennan",
+        "address_line1": "74 Kingsway Gardens",
+        "postcode": "LL11 5XF",
+        "bill_date": "2026-09-01",
+        "supplier": "Coastline Energy"
+      },
+      "unreadable": [],
+      "score": {
+        "fields": {
+          "holder_name": true,
+          "address_line1": true,
+          "postcode": true,
+          "bill_date": true,
+          "supplier": true
+        },
+        "correct": 5,
+        "n": 5,
+        "critical_wrong": [],
+        "doc_exact": true
+      },
+      "validation": [],
+      "record": [],
+      "discrepancy": null,
+      "usage": {
+        "classify": {
+          "s": 0.96,
+          "in": 1329,
+          "out": 34
+        },
+        "extract": {
+          "s": 1.13,
+          "in": 1444,
+          "out": 84
+        }
+      },
+      "rotation_applied": 0
+    },
+    {
+      "doc_id": "utility_bill-11",
+      "type": "utility_bill",
+      "classified_as": "utility_bill",
+      "rotation_reported": 0,
+      "legible": true,
+      "extracted_as": "utility_bill",
+      "got": {
+        "holder_name": "Declan O'Sullivan",
+        "address_line1": "55 Harbour View",
+        "postcode": "CF10 5JF",
+        "bill_date": "2026-08-20",
+        "supplier": "Marches Gas & Power"
+      },
+      "unreadable": [],
+      "score": {
+        "fields": {
+          "holder_name": true,
+          "address_line1": true,
+          "postcode": true,
+          "bill_date": true,
+          "supplier": true
+        },
+        "correct": 5,
+        "n": 5,
+        "critical_wrong": [],
+        "doc_exact": true
+      },
+      "validation": [],
+      "record": [],
+      "discrepancy": null,
+      "usage": {
+        "classify": {
+          "s": 1.35,
+          "in": 1329,
+          "out": 34
+        },
+        "extract": {
+          "s": 0.86,
+          "in": 1444,
+          "out": 85
+        }
+      },
+      "rotation_applied": 0
+    },
+    {
+      "doc_id": "utility_bill-12",
+      "type": "utility_bill",
+      "classified_as": "utility_bill",
+      "rotation_reported": 0,
+      "legible": true,
+      "extracted_as": "utility_bill",
+      "got": {
+        "holder_name": "Ingrid Sandvik",
+        "address_line1": "25 Canal Side",
+        "postcode": "CH1 9BA",
+        "bill_date": "2026-09-20",
+        "supplier": "Halo Broadband"
+      },
+      "unreadable": [],
+      "score": {
+        "fields": {
+          "holder_name": true,
+          "address_line1": true,
+          "postcode": true,
+          "bill_date": true,
+          "supplier": true
+        },
+        "correct": 5,
+        "n": 5,
+        "critical_wrong": [],
+        "doc_exact": true
+      },
+      "validation": [],
+      "record": [],
+      "discrepancy": null,
+      "usage": {
+        "classify": {
+          "s": 0.84,
+          "in": 1329,
+          "out": 34
+        },
+        "extract": {
+          "s": 0.96,
+          "in": 1444,
+          "out": 80
+        }
+      },
+      "rotation_applied": 0
+    },
+    {
+      "doc_id": "utility_bill-13",
+      "type": "utility_bill",
+      "classified_as": "utility_bill",
+      "rotation_reported": 0,
+      "legible": true,
+      "extracted_as": "utility_bill",
+      "got": {
+        "holder_name": "Tomasz Kowalczyk",
+        "address_line1": "132 Mill Race Close",
+        "postcode": "SY23 4ZY",
+        "bill_date": "2026-08-06",
+        "supplier": "Taff Valley Water"
+      },
+      "unreadable": [],
+      "score": {
+        "fields": {
+          "holder_name": true,
+          "address_line1": true,
+          "postcode": true,
+          "bill_date": true,
+          "supplier": true
+        },
+        "correct": 5,
+        "n": 5,
+        "critical_wrong": [],
+        "doc_exact": true
+      },
+      "validation": [
+        "bill_date: older than three months"
+      ],
+      "record": [],
+      "discrepancy": null,
+      "usage": {
+        "classify": {
+          "s": 1.36,
+          "in": 1329,
+          "out": 34
+        },
+        "extract": {
+          "s": 1.05,
+          "in": 1444,
+          "out": 86
+        }
+      },
+      "rotation_applied": 0
+    },
+    {
+      "doc_id": "utility_bill-14",
+      "type": "utility_bill",
+      "classified_as": "utility_bill",
+      "rotation_reported": 0,
+      "legible": true,
+      "extracted_as": "utility_bill",
+      "got": {
+        "holder_name": "Fatima Haddad",
+        "address_line1": "85 St Teilo Road",
+        "postcode": "NP20 7SQ",
+        "bill_date": "2026-09-15",
+        "supplier": "Beacon Energy"
+      },
+      "unreadable": [],
+      "score": {
+        "fields": {
+          "holder_name": true,
+          "address_line1": true,
+          "postcode": true,
+          "bill_date": true,
+          "supplier": true
+        },
+        "correct": 5,
+        "n": 5,
+        "critical_wrong": [],
+        "doc_exact": true
+      },
+      "validation": [],
+      "record": [],
+      "discrepancy": null,
+      "usage": {
+        "classify": {
+          "s": 0.98,
+          "in": 1329,
+          "out": 34
+        },
+        "extract": {
+          "s": 0.95,
+          "in": 1444,
+          "out": 83
+        }
+      },
+      "rotation_applied": 0
+    },
+    {
+      "doc_id": "utility_bill-15",
+      "type": "utility_bill",
+      "classified_as": "utility_bill",
+      "rotation_reported": 0,
+      "legible": true,
+      "extracted_as": "utility_bill",
+      "got": {
+        "holder_name": "Samuel Adeyemi",
+        "address_line1": "93 Victoria Parade",
+        "postcode": "HR1 4AN",
+        "bill_date": "2026-08-10",
+        "supplier": "Cwm Telecom"
+      },
+      "unreadable": [],
+      "score": {
+        "fields": {
+          "holder_name": true,
+          "address_line1": true,
+          "postcode": true,
+          "bill_date": true,
+          "supplier": true
+        },
+        "correct": 5,
+        "n": 5,
+        "critical_wrong": [],
+        "doc_exact": true
+      },
+      "validation": [
+        "bill_date: older than three months"
+      ],
+      "record": [],
+      "discrepancy": null,
+      "usage": {
+        "classify": {
+          "s": 0.97,
+          "in": 1329,
+          "out": 34
+        },
+        "extract": {
+          "s": 1.0,
+          "in": 1444,
+          "out": 81
+        }
+      },
+      "rotation_applied": 0
+    },
+    {
+      "doc_id": "utility_bill-16",
+      "type": "utility_bill",
+      "classified_as": "utility_bill",
+      "rotation_reported": 0,
+      "legible": true,
+      "extracted_as": "utility_bill",
+      "got": {
+        "holder_name": "Aisha Rahman",
+        "address_line1": "40 Tower Hill Road",
+        "postcode": "LL57 6ZN",
+        "bill_date": "2026-10-27",
+        "supplier": "Gower Power"
+      },
+      "unreadable": [],
+      "score": {
+        "fields": {
+          "holder_name": true,
+          "address_line1": true,
+          "postcode": true,
+          "bill_date": true,
+          "supplier": true
+        },
+        "correct": 5,
+        "n": 5,
+        "critical_wrong": [],
+        "doc_exact": true
+      },
+      "validation": [],
+      "record": [],
+      "discrepancy": null,
+      "usage": {
+        "classify": {
+          "s": 0.85,
+          "in": 1329,
+          "out": 34
+        },
+        "extract": {
+          "s": 1.08,
+          "in": 1444,
+          "out": 82
+        }
+      },
+      "rotation_applied": 0
+    },
+    {
+      "doc_id": "form_1998-01",
+      "type": "form_1998",
+      "classified_as": "form_1998",
+      "rotation_reported": 0,
+      "legible": true,
+      "extracted_as": "form_1998",
+      "got": {
+        "surname": "LLEWELLYN",
+        "forenames": "GARETH",
+        "date_of_birth": "1957-11-10",
+        "address_line1": "105 HEOL HIR",
+        "postcode": "BSI IHY",
+        "passbook_number": "HBS/90/854808",
+        "date_signed": "1998-06-01"
+      },
+      "unreadable": [],
+      "score": {
+        "fields": {
+          "surname": true,
+          "forenames": true,
+          "date_of_birth": true,
+          "address_line1": true,
+          "postcode": false,
+          "passbook_number": true,
+          "date_signed": true
+        },
+        "correct": 6,
+        "n": 7,
+        "critical_wrong": [
+          "postcode"
+        ],
+        "doc_exact": false
+      },
+      "validation": [
+        "postcode: format"
+      ],
+      "record": [
+        "postcode differs from record"
+      ],
+      "discrepancy": null,
+      "usage": {
+        "classify": {
+          "s": 1.52,
+          "in": 1329,
+          "out": 37
+        },
+        "extract": {
+          "s": 1.86,
+          "in": 1534,
+          "out": 124
+        }
+      },
+      "rotation_applied": 0
+    },
+    {
+      "doc_id": "form_1998-02",
+      "type": "form_1998",
+      "classified_as": "form_1998",
+      "rotation_reported": 0,
+      "legible": true,
+      "extracted_as": "form_1998",
+      "got": {
+        "surname": "O'SULLIVAN",
+        "forenames": "DECLAN",
+        "date_of_birth": "1977-12-21",
+        "address_line1": "55 HARBOUR VIEW",
+        "postcode": "CF10 5JF",
+        "passbook_number": "HBS/79/981040",
+        "date_signed": "1998-10-24"
+      },
+      "unreadable": [],
+      "score": {
+        "fields": {
+          "surname": true,
+          "forenames": true,
+          "date_of_birth": true,
+          "address_line1": true,
+          "postcode": true,
+          "passbook_number": true,
+          "date_signed": true
+        },
+        "correct": 7,
+        "n": 7,
+        "critical_wrong": [],
+        "doc_exact": true
+      },
+      "validation": [],
+      "record": [],
+      "discrepancy": null,
+      "usage": {
+        "classify": {
+          "s": 1.44,
+          "in": 1329,
+          "out": 37
+        },
+        "extract": {
+          "s": 1.48,
+          "in": 1534,
+          "out": 126
+        }
+      },
+      "rotation_applied": 0
+    },
+    {
+      "doc_id": "form_1998-03",
+      "type": "form_1998",
+      "classified_as": "form_1998",
+      "rotation_reported": 0,
+      "legible": true,
+      "extracted_as": "form_1998",
+      "got": {
+        "surname": "VENKATARAMAN",
+        "forenames": "PRIYA",
+        "date_of_birth": "1943-11-19",
+        "address_line1": "12 STATION TERRACE",
+        "postcode": "NP20 1YP",
+        "passbook_number": "HBS/80/235156",
+        "date_signed": "1998-06-06"
+      },
+      "unreadable": [],
+      "score": {
+        "fields": {
+          "surname": true,
+          "forenames": true,
+          "date_of_birth": true,
+          "address_line1": true,
+          "postcode": true,
+          "passbook_number": true,
+          "date_signed": true
+        },
+        "correct": 7,
+        "n": 7,
+        "critical_wrong": [],
+        "doc_exact": true
+      },
+      "validation": [],
+      "record": [],
+      "discrepancy": null,
+      "usage": {
+        "classify": {
+          "s": 1.53,
+          "in": 1329,
+          "out": 37
+        },
+        "extract": {
+          "s": 1.54,
+          "in": 1534,
+          "out": 124
+        }
+      },
+      "rotation_applied": 0
+    },
+    {
+      "doc_id": "form_1998-04",
+      "type": "form_1998",
+      "classified_as": "form_1998",
+      "rotation_reported": 0,
+      "legible": true,
+      "extracted_as": "form_1998",
+      "got": {
+        "surname": "VAUGHAN",
+        "forenames": "ELIN",
+        "date_of_birth": "1957-04-16",
+        "address_line1": "75 QUARRY BANK",
+        "postcode": "SAI 5YT",
+        "passbook_number": "HBS/32/711510",
+        "date_signed": "1998-12-11"
+      },
+      "unreadable": [],
+      "score": {
+        "fields": {
+          "surname": true,
+          "forenames": true,
+          "date_of_birth": true,
+          "address_line1": true,
+          "postcode": false,
+          "passbook_number": true,
+          "date_signed": true
+        },
+        "correct": 6,
+        "n": 7,
+        "critical_wrong": [
+          "postcode"
+        ],
+        "doc_exact": false
+      },
+      "validation": [
+        "postcode: format"
+      ],
+      "record": [
+        "postcode differs from record"
+      ],
+      "discrepancy": null,
+      "usage": {
+        "classify": {
+          "s": 1.52,
+          "in": 1329,
+          "out": 37
+        },
+        "extract": {
+          "s": 1.15,
+          "in": 1534,
+          "out": 122
+        }
+      },
+      "rotation_applied": 0
+    },
+    {
+      "doc_id": "form_1998-05",
+      "type": "form_1998",
+      "classified_as": "form_1998",
+      "rotation_reported": 0,
+      "legible": true,
+      "extracted_as": "form_1998",
+      "got": {
+        "surname": "OKAFOR",
+        "forenames": "OWEN",
+        "date_of_birth": "1953-07-23",
+        "address_line1": "29 ROPEWALK LANE",
+        "postcode": "CF10 6LG",
+        "passbook_number": "HBS/81/703849",
+        "date_signed": "1998-06-08"
+      },
+      "unreadable": [],
+      "score": {
+        "fields": {
+          "surname": true,
+          "forenames": true,
+          "date_of_birth": true,
+          "address_line1": true,
+          "postcode": true,
+          "passbook_number": true,
+          "date_signed": true
+        },
+        "correct": 7,
+        "n": 7,
+        "critical_wrong": [],
+        "doc_exact": true
+      },
+      "validation": [],
+      "record": [],
+      "discrepancy": null,
+      "usage": {
+        "classify": {
+          "s": 1.23,
+          "in": 1329,
+          "out": 37
+        },
+        "extract": {
+          "s": 1.03,
+          "in": 1534,
+          "out": 125
+        }
+      },
+      "rotation_applied": 0
+    },
+    {
+      "doc_id": "form_1998-06",
+      "type": "form_1998",
+      "classified_as": "form_1998",
+      "rotation_reported": 0,
+      "legible": true,
+      "extracted_as": "form_1998",
+      "got": {
+        "surname": "MENSAH",
+        "forenames": "KWAME",
+        "date_of_birth": "1975-05-24",
+        "address_line1": "110 LINDEN AVENUE",
+        "postcode": "HRI 3HN",
+        "passbook_number": "HBS/29/620923",
+        "date_signed": "1998-04-11"
+      },
+      "unreadable": [],
+      "score": {
+        "fields": {
+          "surname": true,
+          "forenames": true,
+          "date_of_birth": true,
+          "address_line1": true,
+          "postcode": false,
+          "passbook_number": true,
+          "date_signed": true
+        },
+        "correct": 6,
+        "n": 7,
+        "critical_wrong": [
+          "postcode"
+        ],
+        "doc_exact": false
+      },
+      "validation": [
+        "postcode: format"
+      ],
+      "record": [
+        "postcode differs from record"
+      ],
+      "discrepancy": null,
+      "usage": {
+        "classify": {
+          "s": 1.39,
+          "in": 1329,
+          "out": 37
+        },
+        "extract": {
+          "s": 1.16,
+          "in": 1534,
+          "out": 124
+        }
+      },
+      "rotation_applied": 0
+    },
+    {
+      "doc_id": "form_1998-07",
+      "type": "form_1998",
+      "classified_as": "form_1998",
+      "rotation_reported": 0,
+      "legible": true,
+      "extracted_as": "form_1998",
+      "got": {
+        "surname": "ADEYEMI",
+        "forenames": "SAMUEL",
+        "date_of_birth": "1946-10-26",
+        "address_line1": "93 VICTORIA PARADE",
+        "postcode": "HRI 4AN",
+        "passbook_number": "HBS/63/102449",
+        "date_signed": "1998-11-06"
+      },
+      "unreadable": [],
+      "score": {
+        "fields": {
+          "surname": true,
+          "forenames": true,
+          "date_of_birth": true,
+          "address_line1": true,
+          "postcode": false,
+          "passbook_number": true,
+          "date_signed": true
+        },
+        "correct": 6,
+        "n": 7,
+        "critical_wrong": [
+          "postcode"
+        ],
+        "doc_exact": false
+      },
+      "validation": [
+        "postcode: format"
+      ],
+      "record": [
+        "postcode differs from record"
+      ],
+      "discrepancy": null,
+      "usage": {
+        "classify": {
+          "s": 1.4,
+          "in": 1329,
+          "out": 37
+        },
+        "extract": {
+          "s": 1.55,
+          "in": 1534,
+          "out": 123
+        }
+      },
+      "rotation_applied": 0
+    },
+    {
+      "doc_id": "form_1998-08",
+      "type": "form_1998",
+      "classified_as": "form_1998",
+      "rotation_reported": 0,
+      "legible": true,
+      "extracted_as": "form_1998",
+      "got": {
+        "surname": "ASHWORTH",
+        "forenames": "MARGARET",
+        "date_of_birth": "1972-02-13",
+        "address_line1": "29 FFORDD PENTRE",
+        "postcode": "CHI 3FF",
+        "passbook_number": "HBS/44/588223",
+        "date_signed": "1998-09-13"
+      },
+      "unreadable": [],
+      "score": {
+        "fields": {
+          "surname": true,
+          "forenames": true,
+          "date_of_birth": true,
+          "address_line1": true,
+          "postcode": false,
+          "passbook_number": true,
+          "date_signed": true
+        },
+        "correct": 6,
+        "n": 7,
+        "critical_wrong": [
+          "postcode"
+        ],
+        "doc_exact": false
+      },
+      "validation": [
+        "postcode: format"
+      ],
+      "record": [
+        "postcode differs from record"
+      ],
+      "discrepancy": null,
+      "usage": {
+        "classify": {
+          "s": 1.44,
+          "in": 1329,
+          "out": 37
+        },
+        "extract": {
+          "s": 1.04,
+          "in": 1534,
+          "out": 124
+        }
+      },
+      "rotation_applied": 0
+    },
+    {
+      "doc_id": "form_1998-09",
+      "type": "form_1998",
+      "classified_as": "form_1998",
+      "rotation_reported": 0,
+      "legible": true,
+      "extracted_as": "form_1998",
+      "got": {
+        "surname": "SANDVIK",
+        "forenames": "INGRID",
+        "date_of_birth": "1947-02-21",
+        "address_line1": "25 CANAL SIDE",
+        "postcode": "CHI 9BA",
+        "passbook_number": "HBS/79/403800",
+        "date_signed": "1998-11-07"
+      },
+      "unreadable": [],
+      "score": {
+        "fields": {
+          "surname": true,
+          "forenames": true,
+          "date_of_birth": true,
+          "address_line1": true,
+          "postcode": false,
+          "passbook_number": true,
+          "date_signed": true
+        },
+        "correct": 6,
+        "n": 7,
+        "critical_wrong": [
+          "postcode"
+        ],
+        "doc_exact": false
+      },
+      "validation": [
+        "postcode: format"
+      ],
+      "record": [
+        "passbook differs from legacy record",
+        "postcode differs from record"
+      ],
+      "discrepancy": "passbook number on form differs from legacy record",
+      "usage": {
+        "classify": {
+          "s": 0.93,
+          "in": 1329,
+          "out": 37
+        },
+        "extract": {
+          "s": 1.44,
+          "in": 1534,
+          "out": 121
+        }
+      },
+      "rotation_applied": 0
+    },
+    {
+      "doc_id": "form_1998-10",
+      "type": "form_1998",
+      "classified_as": "form_1998",
+      "rotation_reported": 0,
+      "legible": true,
+      "extracted_as": "form_1998",
+      "got": {
+        "surname": "RAHMAN",
+        "forenames": "AISHA",
+        "date_of_birth": "1965-01-18",
+        "address_line1": "40 TOWER HILL ROAD",
+        "postcode": "LL57 62N",
+        "passbook_number": "HBS/55/476502",
+        "date_signed": "1998-10-23"
+      },
+      "unreadable": [],
+      "score": {
+        "fields": {
+          "surname": true,
+          "forenames": true,
+          "date_of_birth": true,
+          "address_line1": true,
+          "postcode": false,
+          "passbook_number": true,
+          "date_signed": true
+        },
+        "correct": 6,
+        "n": 7,
+        "critical_wrong": [
+          "postcode"
+        ],
+        "doc_exact": false
+      },
+      "validation": [
+        "postcode: format"
+      ],
+      "record": [
+        "postcode differs from record"
+      ],
+      "discrepancy": null,
+      "usage": {
+        "classify": {
+          "s": 1.44,
+          "in": 1329,
+          "out": 37
+        },
+        "extract": {
+          "s": 0.93,
+          "in": 1534,
+          "out": 125
+        }
+      },
+      "rotation_applied": 0
+    },
+    {
+      "doc_id": "form_1998-11",
+      "type": "form_1998",
+      "classified_as": "form_1998",
+      "rotation_reported": 0,
+      "legible": true,
+      "extracted_as": "form_1998",
+      "got": {
+        "surname": "THISTLEWOOD",
+        "forenames": "BEATRICE",
+        "date_of_birth": "1941-12-23",
+        "address_line1": "56 CASTLE MEWS",
+        "postcode": "LLII SNN",
+        "passbook_number": "HBS/98/208915",
+        "date_signed": "1998-10-09"
+      },
+      "unreadable": [],
+      "score": {
+        "fields": {
+          "surname": true,
+          "forenames": true,
+          "date_of_birth": true,
+          "address_line1": true,
+          "postcode": false,
+          "passbook_number": true,
+          "date_signed": true
+        },
+        "correct": 6,
+        "n": 7,
+        "critical_wrong": [
+          "postcode"
+        ],
+        "doc_exact": false
+      },
+      "validation": [
+        "postcode: format"
+      ],
+      "record": [
+        "postcode differs from record"
+      ],
+      "discrepancy": null,
+      "usage": {
+        "classify": {
+          "s": 1.3,
+          "in": 1329,
+          "out": 37
+        },
+        "extract": {
+          "s": 1.89,
+          "in": 1534,
+          "out": 124
+        }
+      },
+      "rotation_applied": 0
+    },
+    {
+      "doc_id": "form_1998-12",
+      "type": "form_1998",
+      "classified_as": "form_1998",
+      "rotation_reported": 0,
+      "legible": true,
+      "extracted_as": "form_1998",
+      "got": {
+        "surname": "KOWALCZYK",
+        "forenames": "TOMASZ",
+        "date_of_birth": "1971-06-25",
+        "address_line1": "132 MILL RACE CLOSE",
+        "postcode": "SY23 4ZY",
+        "passbook_number": "HBS/24/581546",
+        "date_signed": "1998-11-09"
+      },
+      "unreadable": [],
+      "score": {
+        "fields": {
+          "surname": true,
+          "forenames": true,
+          "date_of_birth": true,
+          "address_line1": true,
+          "postcode": true,
+          "passbook_number": true,
+          "date_signed": true
+        },
+        "correct": 7,
+        "n": 7,
+        "critical_wrong": [],
+        "doc_exact": true
+      },
+      "validation": [],
+      "record": [],
+      "discrepancy": null,
+      "usage": {
+        "classify": {
+          "s": 1.01,
+          "in": 1329,
+          "out": 37
+        },
+        "extract": {
+          "s": 1.71,
+          "in": 1534,
+          "out": 128
+        }
+      },
+      "rotation_applied": 0
+    },
+    {
+      "doc_id": "form_1998-13",
+      "type": "form_1998",
+      "classified_as": "form_1998",
+      "rotation_reported": 0,
+      "legible": true,
+      "extracted_as": "form_1998",
+      "got": {
+        "surname": "BEVAN",
+        "forenames": "HUW",
+        "date_of_birth": "1948-11-17",
+        "address_line1": "80 ORCHARD RISE",
+        "postcode": "BSI 8YJ",
+        "passbook_number": "HBS/30/232317",
+        "date_signed": "1998-10-18"
+      },
+      "unreadable": [],
+      "score": {
+        "fields": {
+          "surname": true,
+          "forenames": true,
+          "date_of_birth": true,
+          "address_line1": true,
+          "postcode": false,
+          "passbook_number": true,
+          "date_signed": true
+        },
+        "correct": 6,
+        "n": 7,
+        "critical_wrong": [
+          "postcode"
+        ],
+        "doc_exact": false
+      },
+      "validation": [
+        "postcode: format"
+      ],
+      "record": [
+        "postcode differs from record"
+      ],
+      "discrepancy": null,
+      "usage": {
+        "classify": {
+          "s": 1.02,
+          "in": 1329,
+          "out": 37
+        },
+        "extract": {
+          "s": 1.41,
+          "in": 1534,
+          "out": 123
+        }
+      },
+      "rotation_applied": 0
+    },
+    {
+      "doc_id": "form_1998-14",
+      "type": "form_1998",
+      "classified_as": "form_1998",
+      "rotation_reported": 0,
+      "legible": true,
+      "extracted_as": "form_1998",
+      "got": {
+        "surname": "BRENNAN",
+        "forenames": "SIOBHAN",
+        "date_of_birth": "1952-03-14",
+        "address_line1": "74 KINGSWAY GARDENS",
+        "postcode": "LL11 SXF",
+        "passbook_number": "HBS/40/870989",
+        "date_signed": "1998-07-17"
+      },
+      "unreadable": [],
+      "score": {
+        "fields": {
+          "surname": true,
+          "forenames": true,
+          "date_of_birth": true,
+          "address_line1": true,
+          "postcode": false,
+          "passbook_number": true,
+          "date_signed": true
+        },
+        "correct": 6,
+        "n": 7,
+        "critical_wrong": [
+          "postcode"
+        ],
+        "doc_exact": false
+      },
+      "validation": [
+        "postcode: format"
+      ],
+      "record": [
+        "postcode differs from record"
+      ],
+      "discrepancy": null,
+      "usage": {
+        "classify": {
+          "s": 1.65,
+          "in": 1329,
+          "out": 37
+        },
+        "extract": {
+          "s": 1.57,
+          "in": 1534,
+          "out": 125
+        }
+      },
+      "rotation_applied": 0
+    },
+    {
+      "doc_id": "form_1998-15",
+      "type": "form_1998",
+      "classified_as": "form_1998",
+      "rotation_reported": 0,
+      "legible": true,
+      "extracted_as": "form_1998",
+      "got": {
+        "surname": "HADDAD",
+        "forenames": "FATIMA",
+        "date_of_birth": "1974-01-20",
+        "address_line1": "85 ST TEILO ROAD",
+        "postcode": "NP20 7SQ",
+        "passbook_number": "HBS/85/887785",
+        "date_signed": "1998-08-04"
+      },
+      "unreadable": [],
+      "score": {
+        "fields": {
+          "surname": true,
+          "forenames": true,
+          "date_of_birth": true,
+          "address_line1": true,
+          "postcode": true,
+          "passbook_number": true,
+          "date_signed": true
+        },
+        "correct": 7,
+        "n": 7,
+        "critical_wrong": [],
+        "doc_exact": true
+      },
+      "validation": [],
+      "record": [],
+      "discrepancy": null,
+      "usage": {
+        "classify": {
+          "s": 1.94,
+          "in": 1329,
+          "out": 37
+        },
+        "extract": {
+          "s": 1.22,
+          "in": 1534,
+          "out": 124
+        }
+      },
+      "rotation_applied": 0
+    },
+    {
+      "doc_id": "form_1998-16",
+      "type": "form_1998",
+      "classified_as": "form_1998",
+      "rotation_reported": 0,
+      "legible": true,
+      "extracted_as": "form_1998",
+      "got": {
+        "surname": "LLEWELLYN",
+        "forenames": "GARETH",
+        "date_of_birth": "1957-11-10",
+        "address_line1": "105 HEOL HIR",
+        "postcode": "BSI IHY",
+        "passbook_number": "HBS/90/854808",
+        "date_signed": "1998-12-15"
+      },
+      "unreadable": [],
+      "score": {
+        "fields": {
+          "surname": true,
+          "forenames": true,
+          "date_of_birth": true,
+          "address_line1": true,
+          "postcode": false,
+          "passbook_number": true,
+          "date_signed": true
+        },
+        "correct": 6,
+        "n": 7,
+        "critical_wrong": [
+          "postcode"
+        ],
+        "doc_exact": false
+      },
+      "validation": [
+        "postcode: format"
+      ],
+      "record": [
+        "postcode differs from record"
+      ],
+      "discrepancy": null,
+      "usage": {
+        "classify": {
+          "s": 1.34,
+          "in": 1329,
+          "out": 37
+        },
+        "extract": {
+          "s": 1.59,
+          "in": 1534,
+          "out": 124
+        }
+      },
+      "rotation_applied": 0
+    }
+  ],
+  "logprobs_probe": "response_logprobs=True on gemini-3.1-flash-lite returned 400 INVALID_ARGUMENT 'Logprobs is not supported for this model' (14 Nov 2026), so no token confidence is available"
+}

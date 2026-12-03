@@ -1,0 +1,102 @@
+{
+  "run": "ch07_sandbox_check_gemini",
+  "executed_utc": "2026-11-10T00:45:27+00:00",
+  "model": "gemini-3.1-flash-lite",
+  "model_platform": "Vertex AI (Gemini Enterprise Agent Platform), location global",
+  "python": "3.13.5",
+  "status": "executed",
+  "project_parent": {
+    "has_parent": false
+  },
+  "accesscontextmanager_api": "DISABLED",
+  "list_access_policies": {
+    "http": 403,
+    "status": "PERMISSION_DENIED",
+    "message": "Access Context Manager API has not been used in project [sandbox-project] before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/accesscontextmanager.goog"
+  },
+  "test_perimeter_permission_on_project": {
+    "http": 400,
+    "status": "INVALID_ARGUMENT",
+    "message": "Permission accesscontextmanager.servicePerimeters.create is not valid for this resource."
+  },
+  "dns_box_resolver": {
+    "restricted.googleapis.com": [
+      "198.18.0.1"
+    ],
+    "private.googleapis.com": [
+      "198.18.0.1"
+    ],
+    "aiplatform.googleapis.com": [
+      "198.18.0.1"
+    ],
+    "europe-west2-aiplatform.googleapis.com": [
+      "198.18.0.1"
+    ],
+    "generativelanguage.googleapis.com": [
+      "198.18.0.1"
+    ],
+    "accesscontextmanager.googleapis.com": [
+      "198.18.0.1"
+    ]
+  },
+  "dns_public_doh": {
+    "restricted.googleapis.com": [
+      "199.36.153.4",
+      "199.36.153.5",
+      "199.36.153.6",
+      "199.36.153.7"
+    ],
+    "private.googleapis.com": [
+      "199.36.153.10",
+      "199.36.153.11",
+      "199.36.153.8",
+      "199.36.153.9"
+    ],
+    "aiplatform.googleapis.com": [
+      "142.250.134.95",
+      "142.250.143.95",
+      "142.250.146.95",
+      "142.251.106.95",
+      "142.251.126.95",
+      "192.178.173.95",
+      "192.178.211.95"
+    ],
+    "europe-west2-aiplatform.googleapis.com": [
+      "172.217.112.4",
+      "172.217.113.4",
+      "172.217.114.4",
+      "172.217.115.4",
+      "172.217.116.4",
+      "172.217.117.4",
+      "172.217.118.4",
+      "172.217.119.4"
+    ],
+    "generativelanguage.googleapis.com": [
+      "172.217.112.4",
+      "172.217.113.4",
+      "172.217.114.4",
+      "172.217.115.4",
+      "172.217.116.4",
+      "172.217.117.4",
+      "172.217.118.4",
+      "172.217.119.4"
+    ],
+    "accesscontextmanager.googleapis.com": [
+      "172.217.112.4",
+      "172.217.113.4",
+      "172.217.114.4",
+      "172.217.115.4",
+      "172.217.116.4",
+      "172.217.117.4",
+      "172.217.118.4",
+      "172.217.119.4"
+    ]
+  },
+  "public_path_model_call": {
+    "ok": true,
+    "endpoint": "aiplatform.googleapis.com (global), public internet",
+    "model_version": "gemini-3.1-flash-lite",
+    "latency_s": 1.06,
+    "caller_network": "the book's build box, outside any Google Cloud network, no access level"
+  }
+}

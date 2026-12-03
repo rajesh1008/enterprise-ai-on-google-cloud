@@ -1,0 +1,188 @@
+{
+  "run": "ch23_corpus_controls",
+  "executed_utc": "2026-11-14T14:05:49+00:00",
+  "model": "none",
+  "model_platform": "none (deterministic, no model called)",
+  "python": "3.13.5",
+  "status": "executed",
+  "documents": 48,
+  "corpora": {
+    "lending": [
+      "Head of Lending Policy",
+      12,
+      "grp-lending-staff",
+      "on change, within 1 hour"
+    ],
+    "mortgages": [
+      "Head of Mortgage Operations",
+      12,
+      "grp-mortgage-staff",
+      "on change, within 1 hour"
+    ],
+    "fincrime": [
+      "Head of Financial Crime Operations",
+      6,
+      "grp-fincrime-analysts",
+      "on change, within 1 hour"
+    ],
+    "payments": [
+      "Head of Payments Operations",
+      6,
+      "grp-payments-ops",
+      "on change, within 1 hour"
+    ],
+    "service": [
+      "Head of Customer Service",
+      12,
+      "grp-service-staff",
+      "on change, within 1 hour"
+    ],
+    "operations": [
+      "Chief Operating Officer",
+      12,
+      "grp-ops-staff",
+      "on change, within 1 hour"
+    ]
+  },
+  "findings": [
+    {
+      "control": "FRS-1 review within the corpus freshness rule",
+      "doc": "LEN-05",
+      "detail": "review due 2026-09-03, 72 days overdue",
+      "severity": "medium"
+    },
+    {
+      "control": "OWN-1 named owner and approver are current staff",
+      "doc": "MOR-02",
+      "detail": "owner Hana Ishikawa: left 2026-06-30",
+      "severity": "high"
+    },
+    {
+      "control": "OWN-1 named owner and approver are current staff",
+      "doc": "MOR-04",
+      "detail": "owner Hana Ishikawa: left 2026-06-30",
+      "severity": "high"
+    },
+    {
+      "control": "OWN-1 named owner and approver are current staff",
+      "doc": "MOR-06",
+      "detail": "owner Hana Ishikawa: left 2026-06-30",
+      "severity": "high"
+    },
+    {
+      "control": "FRS-1 review within the corpus freshness rule",
+      "doc": "MOR-06",
+      "detail": "review due 2026-08-03, 103 days overdue",
+      "severity": "medium"
+    },
+    {
+      "control": "OWN-1 named owner and approver are current staff",
+      "doc": "MOR-08",
+      "detail": "owner Hana Ishikawa: left 2026-06-30",
+      "severity": "high"
+    },
+    {
+      "control": "FRS-1 review within the corpus freshness rule",
+      "doc": "FIN-03",
+      "detail": "review due 2026-07-05, 132 days overdue",
+      "severity": "medium"
+    },
+    {
+      "control": "FRS-1 review within the corpus freshness rule",
+      "doc": "FIN-06",
+      "detail": "review due 2026-08-05, 101 days overdue",
+      "severity": "medium"
+    },
+    {
+      "control": "OWN-1 named owner and approver are current staff",
+      "doc": "PAY-02",
+      "detail": "owner Marcus Webb: left 2026-03-31",
+      "severity": "high"
+    },
+    {
+      "control": "FRS-1 review within the corpus freshness rule",
+      "doc": "PAY-03",
+      "detail": "review due 2026-07-05, 132 days overdue",
+      "severity": "medium"
+    },
+    {
+      "control": "OWN-1 named owner and approver are current staff",
+      "doc": "PAY-04",
+      "detail": "owner Marcus Webb: left 2026-03-31",
+      "severity": "high"
+    },
+    {
+      "control": "OWN-1 named owner and approver are current staff",
+      "doc": "PAY-06",
+      "detail": "owner Marcus Webb: left 2026-03-31",
+      "severity": "high"
+    },
+    {
+      "control": "OWN-1 named owner and approver are current staff",
+      "doc": "PAY-08",
+      "detail": "owner Marcus Webb: left 2026-03-31",
+      "severity": "high"
+    },
+    {
+      "control": "OWN-2 owner and approver are different people",
+      "doc": "SER-03",
+      "detail": "both Sian Morris",
+      "severity": "high"
+    },
+    {
+      "control": "FRS-1 review within the corpus freshness rule",
+      "doc": "SER-07",
+      "detail": "review due 2026-07-03, 134 days overdue",
+      "severity": "medium"
+    },
+    {
+      "control": "OWN-2 owner and approver are different people",
+      "doc": "OPE-05",
+      "detail": "both Carys Lloyd",
+      "severity": "high"
+    },
+    {
+      "control": "ACC-1 index access metadata matches the registry",
+      "doc": "FIN-05@1.0",
+      "detail": "index grp-fincrime-analysts vs registry grp-fincrime-kyc-only",
+      "severity": "high"
+    },
+    {
+      "control": "IDX-2 indexed content matches the registered version",
+      "doc": "OPE-01@1.0",
+      "detail": "content hash differs",
+      "severity": "high"
+    }
+  ],
+  "by_control": {
+    "FRS-1 review within the corpus freshness rule": 6,
+    "OWN-1 named owner and approver are current staff": 8,
+    "OWN-2 owner and approver are different people": 2,
+    "ACC-1 index access metadata matches the registry": 1,
+    "IDX-2 indexed content matches the registered version": 1
+  },
+  "seeded": {
+    "owners_left": [
+      "Hana Ishikawa (left 2026-06-30)",
+      "Marcus Webb (left 2026-03-31)"
+    ],
+    "self_approval": [
+      "SER-03",
+      "OPE-05"
+    ],
+    "overdue_review": [
+      "LEN-05",
+      "MOR-06",
+      "FIN-03",
+      "FIN-06",
+      "PAY-03",
+      "SER-07"
+    ],
+    "access_drift": [
+      "FIN-05"
+    ],
+    "content_drift": [
+      "OPE-01"
+    ]
+  }
+}

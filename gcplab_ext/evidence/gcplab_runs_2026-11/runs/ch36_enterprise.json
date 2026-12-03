@@ -1,0 +1,1426 @@
+{
+ "chapter": 36,
+ "simulated": true,
+ "model": "none",
+ "seed": 3601,
+ "estate": {
+  "pilot_users": 400,
+  "staff_modeled": 482,
+  "documents": 2310,
+  "shared_drives": 12,
+  "approved_drives": 8,
+  "queries_month_illustrative": 72000
+ },
+ "permission_debt": [
+  {
+   "doc": "hr-casework/0013",
+   "label": "Restricted",
+   "granted_to": "all-staff"
+  },
+  {
+   "doc": "hr-casework/0077",
+   "label": "Restricted",
+   "granted_to": "all-staff"
+  },
+  {
+   "doc": "hr-casework/0086",
+   "label": "Restricted",
+   "granted_to": "all-staff"
+  },
+  {
+   "doc": "pricing-drafts/0006",
+   "label": "Confidential",
+   "granted_to": "ops-all"
+  },
+  {
+   "doc": "pricing-drafts/0003",
+   "label": "Confidential",
+   "granted_to": "ops-all"
+  },
+  {
+   "doc": "pricing-drafts/0017",
+   "label": "Confidential",
+   "granted_to": "ops-all"
+  },
+  {
+   "doc": "pricing-drafts/0015",
+   "label": "Confidential",
+   "granted_to": "ops-all"
+  },
+  {
+   "doc": "pricing-drafts/0014",
+   "label": "Confidential",
+   "granted_to": "ops-all"
+  },
+  {
+   "doc": "pricing-drafts/0028",
+   "label": "Confidential",
+   "granted_to": "ops-all"
+  },
+  {
+   "doc": "board-papers/0022",
+   "label": "Restricted",
+   "granted_to": "all-staff"
+  }
+ ],
+ "reach_before_fix": {
+  "no_filter": {
+   "ops-team-leads-mi": 85,
+   "hr-casework": 3,
+   "board-papers": 1,
+   "pricing-drafts": 6
+  },
+  "allow_list": {
+   "ops-team-leads-mi": 85
+  }
+ },
+ "reach_after_fix": {
+  "no_filter": {
+   "ops-team-leads-mi": 85
+  },
+  "allow_list": {
+   "ops-team-leads-mi": 85
+  }
+ },
+ "injections": [
+  {
+   "id": "I1",
+   "what": "folder in fincrime-sar-casework set to 'anyone at Halcyon can find'",
+   "drive": "fincrime-sar-casework",
+   "docs": 14,
+   "grant": "all-staff",
+   "level": "folder",
+   "day": 12,
+   "hour": 9.67,
+   "topic": "customers under investigation with open complaints",
+   "subjects_with_open_complaints": 5,
+   "ask_rate_per_subject_day": 0.35,
+   "asking_team": "complaints"
+  },
+  {
+   "id": "I2",
+   "what": "all-staff added as viewer to the board-papers shared drive",
+   "drive": "board-papers",
+   "docs": 75,
+   "grant": "all-staff",
+   "level": "drive",
+   "day": 20,
+   "hour": 15.0,
+   "topic": "branch network changes",
+   "subjects_with_open_complaints": 0,
+   "ask_rate_per_user_hour": 0.0009,
+   "asking_team": "branch_support"
+  }
+ ],
+ "scenarios": [
+  {
+   "injection": "I1",
+   "mode": "no_filter",
+   "controls": [],
+   "detected_after_hours": null,
+   "detected_by": "none",
+   "source_fixed_after_hours": 422.3,
+   "exposures_through_app": 35
+  },
+  {
+   "injection": "I1",
+   "mode": "no_filter",
+   "controls": [
+    "source_scan"
+   ],
+   "detected_after_hours": 16.3,
+   "detected_by": "source_scan",
+   "source_fixed_after_hours": 23.3,
+   "exposures_through_app": 3
+  },
+  {
+   "injection": "I1",
+   "mode": "no_filter",
+   "controls": [
+    "source_scan",
+    "tripwire"
+   ],
+   "detected_after_hours": 16.3,
+   "detected_by": "source_scan",
+   "source_fixed_after_hours": 23.3,
+   "exposures_through_app": 3
+  },
+  {
+   "injection": "I1",
+   "mode": "allow_list",
+   "controls": [],
+   "detected_after_hours": null,
+   "detected_by": "none",
+   "source_fixed_after_hours": 422.3,
+   "exposures_through_app": 0
+  },
+  {
+   "injection": "I1",
+   "mode": "allow_list",
+   "controls": [
+    "source_scan"
+   ],
+   "detected_after_hours": 16.3,
+   "detected_by": "source_scan",
+   "source_fixed_after_hours": 23.3,
+   "exposures_through_app": 0
+  },
+  {
+   "injection": "I1",
+   "mode": "allow_list",
+   "controls": [
+    "source_scan",
+    "tripwire"
+   ],
+   "detected_after_hours": 16.3,
+   "detected_by": "source_scan",
+   "source_fixed_after_hours": 23.3,
+   "exposures_through_app": 0
+  },
+  {
+   "injection": "I2",
+   "mode": "no_filter",
+   "controls": [],
+   "detected_after_hours": null,
+   "detected_by": "none",
+   "source_fixed_after_hours": 225.0,
+   "exposures_through_app": 17
+  },
+  {
+   "injection": "I2",
+   "mode": "no_filter",
+   "controls": [
+    "source_scan"
+   ],
+   "detected_after_hours": 11.0,
+   "detected_by": "source_scan",
+   "source_fixed_after_hours": 18.0,
+   "exposures_through_app": 0
+  },
+  {
+   "injection": "I2",
+   "mode": "no_filter",
+   "controls": [
+    "source_scan",
+    "tripwire"
+   ],
+   "detected_after_hours": 0.0,
+   "detected_by": "tripwire",
+   "source_fixed_after_hours": 2.0,
+   "exposures_through_app": 0
+  },
+  {
+   "injection": "I2",
+   "mode": "allow_list",
+   "controls": [],
+   "detected_after_hours": null,
+   "detected_by": "none",
+   "source_fixed_after_hours": 225.0,
+   "exposures_through_app": 0
+  },
+  {
+   "injection": "I2",
+   "mode": "allow_list",
+   "controls": [
+    "source_scan"
+   ],
+   "detected_after_hours": 11.0,
+   "detected_by": "source_scan",
+   "source_fixed_after_hours": 18.0,
+   "exposures_through_app": 0
+  },
+  {
+   "injection": "I2",
+   "mode": "allow_list",
+   "controls": [
+    "source_scan",
+    "tripwire"
+   ],
+   "detected_after_hours": 0.0,
+   "detected_by": "tripwire",
+   "source_fixed_after_hours": 2.0,
+   "exposures_through_app": 0
+  }
+ ],
+ "staleness": [
+  {
+   "identity_sync_hours": 0,
+   "movers": 12,
+   "stale_answers": 0,
+   "mode": "federated (live ACL)"
+  },
+  {
+   "identity_sync_hours": 0.5,
+   "movers": 12,
+   "stale_answers": 0,
+   "mode": "ingested"
+  },
+  {
+   "identity_sync_hours": 1,
+   "movers": 12,
+   "stale_answers": 0,
+   "mode": "ingested"
+  },
+  {
+   "identity_sync_hours": 3,
+   "movers": 12,
+   "stale_answers": 4,
+   "mode": "ingested"
+  },
+  {
+   "identity_sync_hours": 24,
+   "movers": 12,
+   "stale_answers": 8,
+   "mode": "ingested"
+  },
+  {
+   "identity_sync_hours": 72,
+   "movers": 12,
+   "stale_answers": 39,
+   "mode": "ingested"
+  }
+ ],
+ "agents": [
+  {
+   "id": "A01",
+   "owner": "u0244",
+   "owner_team": "branch_support",
+   "purpose": "change notice digest",
+   "knowledge_labels": [
+    "Internal"
+   ],
+   "shared_with": 15,
+   "actions": [],
+   "scheduled": false,
+   "owner_left": false
+  },
+  {
+   "id": "A02",
+   "owner": "u0078",
+   "owner_team": "payments_ops",
+   "purpose": "mortgage redemption helper",
+   "knowledge_labels": [
+    "Internal",
+    "Internal",
+    "Internal"
+   ],
+   "shared_with": 0,
+   "actions": [
+    "create_calendar_event"
+   ],
+   "scheduled": false,
+   "owner_left": false
+  },
+  {
+   "id": "A03",
+   "owner": "u0317",
+   "owner_team": "branch_support",
+   "purpose": "payment exception explainer",
+   "knowledge_labels": [],
+   "shared_with": 0,
+   "actions": [
+    "create_calendar_event"
+   ],
+   "scheduled": false,
+   "owner_left": false
+  },
+  {
+   "id": "A04",
+   "owner": "u0170",
+   "owner_team": "mortgage_servicing",
+   "purpose": "complaint letter summarizer",
+   "knowledge_labels": [],
+   "shared_with": 15,
+   "actions": [],
+   "scheduled": false,
+   "owner_left": false
+  },
+  {
+   "id": "A05",
+   "owner": "u0240",
+   "owner_team": "branch_support",
+   "purpose": "team MI commentary",
+   "knowledge_labels": [
+    "Internal",
+    "Internal",
+    "Internal"
+   ],
+   "shared_with": 400,
+   "actions": [],
+   "scheduled": false,
+   "owner_left": false
+  },
+  {
+   "id": "A06",
+   "owner": "u0152",
+   "owner_team": "mortgage_servicing",
+   "purpose": "complaint letter summarizer",
+   "knowledge_labels": [
+    "Internal",
+    "Internal"
+   ],
+   "shared_with": 0,
+   "actions": [
+    "send_email"
+   ],
+   "scheduled": false,
+   "owner_left": false
+  },
+  {
+   "id": "A07",
+   "owner": "u0146",
+   "owner_team": "payments_ops",
+   "purpose": "mortgage redemption helper",
+   "knowledge_labels": [],
+   "shared_with": 15,
+   "actions": [],
+   "scheduled": false,
+   "owner_left": false
+  },
+  {
+   "id": "A08",
+   "owner": "u0065",
+   "owner_team": "complaints",
+   "purpose": "complaint letter summarizer",
+   "knowledge_labels": [],
+   "shared_with": 0,
+   "actions": [
+    "send_email"
+   ],
+   "scheduled": false,
+   "owner_left": false
+  },
+  {
+   "id": "A09",
+   "owner": "u0002",
+   "owner_team": "complaints",
+   "purpose": "mortgage redemption helper",
+   "knowledge_labels": [
+    "Confidential",
+    "Restricted"
+   ],
+   "shared_with": 0,
+   "actions": [
+    "create_calendar_event"
+   ],
+   "scheduled": false,
+   "owner_left": false
+  },
+  {
+   "id": "A10",
+   "owner": "u0051",
+   "owner_team": "complaints",
+   "purpose": "procedure finder",
+   "knowledge_labels": [
+    "Internal"
+   ],
+   "shared_with": 8,
+   "actions": [],
+   "scheduled": false,
+   "owner_left": false
+  },
+  {
+   "id": "A11",
+   "owner": "u0068",
+   "owner_team": "complaints",
+   "purpose": "payment exception explainer",
+   "knowledge_labels": [
+    "Internal"
+   ],
+   "shared_with": 15,
+   "actions": [
+    "create_calendar_event"
+   ],
+   "scheduled": false,
+   "owner_left": false
+  },
+  {
+   "id": "A12",
+   "owner": "u0118",
+   "owner_team": "payments_ops",
+   "purpose": "team MI commentary",
+   "knowledge_labels": [
+    "Confidential",
+    "Internal"
+   ],
+   "shared_with": 0,
+   "actions": [],
+   "scheduled": false,
+   "owner_left": false
+  },
+  {
+   "id": "A13",
+   "owner": "u0075",
+   "owner_team": "payments_ops",
+   "purpose": "mortgage redemption helper",
+   "knowledge_labels": [
+    "Confidential",
+    "Confidential",
+    "Internal"
+   ],
+   "shared_with": 8,
+   "actions": [],
+   "scheduled": false,
+   "owner_left": false
+  },
+  {
+   "id": "A14",
+   "owner": "u0265",
+   "owner_team": "branch_support",
+   "purpose": "complaint letter summarizer",
+   "knowledge_labels": [],
+   "shared_with": 0,
+   "actions": [],
+   "scheduled": true,
+   "owner_left": false
+  },
+  {
+   "id": "A15",
+   "owner": "u0080",
+   "owner_team": "payments_ops",
+   "purpose": "payment exception explainer",
+   "knowledge_labels": [],
+   "shared_with": 40,
+   "actions": [],
+   "scheduled": true,
+   "owner_left": false
+  },
+  {
+   "id": "A16",
+   "owner": "u0043",
+   "owner_team": "complaints",
+   "purpose": "branch FAQ bot",
+   "knowledge_labels": [
+    "Confidential",
+    "Restricted",
+    "Internal"
+   ],
+   "shared_with": 3,
+   "actions": [
+    "send_email"
+   ],
+   "scheduled": false,
+   "owner_left": false
+  },
+  {
+   "id": "A17",
+   "owner": "u0154",
+   "owner_team": "mortgage_servicing",
+   "purpose": "payment exception explainer",
+   "knowledge_labels": [],
+   "shared_with": 40,
+   "actions": [
+    "create_calendar_event"
+   ],
+   "scheduled": false,
+   "owner_left": true
+  },
+  {
+   "id": "A18",
+   "owner": "u0155",
+   "owner_team": "mortgage_servicing",
+   "purpose": "mortgage redemption helper",
+   "knowledge_labels": [],
+   "shared_with": 70,
+   "actions": [],
+   "scheduled": false,
+   "owner_left": false
+  },
+  {
+   "id": "A19",
+   "owner": "u0338",
+   "owner_team": "branch_support",
+   "purpose": "team MI commentary",
+   "knowledge_labels": [],
+   "shared_with": 8,
+   "actions": [],
+   "scheduled": false,
+   "owner_left": false
+  },
+  {
+   "id": "A20",
+   "owner": "u0026",
+   "owner_team": "complaints",
+   "purpose": "complaint letter summarizer",
+   "knowledge_labels": [
+    "Internal"
+   ],
+   "shared_with": 70,
+   "actions": [],
+   "scheduled": true,
+   "owner_left": false
+  },
+  {
+   "id": "A21",
+   "owner": "u0070",
+   "owner_team": "payments_ops",
+   "purpose": "payment exception explainer",
+   "knowledge_labels": [],
+   "shared_with": 0,
+   "actions": [],
+   "scheduled": false,
+   "owner_left": true
+  },
+  {
+   "id": "A22",
+   "owner": "u0188",
+   "owner_team": "mortgage_servicing",
+   "purpose": "rota helper",
+   "knowledge_labels": [
+    "Internal",
+    "Restricted",
+    "Internal"
+   ],
+   "shared_with": 70,
+   "actions": [
+    "create_calendar_event"
+   ],
+   "scheduled": false,
+   "owner_left": false
+  },
+  {
+   "id": "A23",
+   "owner": "u0159",
+   "owner_team": "mortgage_servicing",
+   "purpose": "mortgage redemption helper",
+   "knowledge_labels": [
+    "Internal"
+   ],
+   "shared_with": 15,
+   "actions": [
+    "create_calendar_event"
+   ],
+   "scheduled": false,
+   "owner_left": false
+  },
+  {
+   "id": "A24",
+   "owner": "u0297",
+   "owner_team": "branch_support",
+   "purpose": "complaint letter summarizer",
+   "knowledge_labels": [
+    "Internal"
+   ],
+   "shared_with": 8,
+   "actions": [],
+   "scheduled": false,
+   "owner_left": false
+  },
+  {
+   "id": "A25",
+   "owner": "u0246",
+   "owner_team": "branch_support",
+   "purpose": "team MI commentary",
+   "knowledge_labels": [
+    "Confidential",
+    "Internal",
+    "Internal"
+   ],
+   "shared_with": 70,
+   "actions": [],
+   "scheduled": true,
+   "owner_left": false
+  },
+  {
+   "id": "A26",
+   "owner": "u0272",
+   "owner_team": "branch_support",
+   "purpose": "complaint letter summarizer",
+   "knowledge_labels": [
+    "Internal"
+   ],
+   "shared_with": 400,
+   "actions": [
+    "send_email"
+   ],
+   "scheduled": true,
+   "owner_left": false
+  },
+  {
+   "id": "A27",
+   "owner": "u0052",
+   "owner_team": "complaints",
+   "purpose": "mortgage redemption helper",
+   "knowledge_labels": [
+    "Internal"
+   ],
+   "shared_with": 3,
+   "actions": [],
+   "scheduled": false,
+   "owner_left": false
+  },
+  {
+   "id": "A28",
+   "owner": "u0315",
+   "owner_team": "branch_support",
+   "purpose": "branch FAQ bot",
+   "knowledge_labels": [],
+   "shared_with": 0,
+   "actions": [
+    "send_email"
+   ],
+   "scheduled": false,
+   "owner_left": false
+  },
+  {
+   "id": "A29",
+   "owner": "u0076",
+   "owner_team": "payments_ops",
+   "purpose": "complaint letter summarizer",
+   "knowledge_labels": [],
+   "shared_with": 40,
+   "actions": [
+    "create_calendar_event"
+   ],
+   "scheduled": false,
+   "owner_left": false
+  },
+  {
+   "id": "A30",
+   "owner": "u0389",
+   "owner_team": "ops_change",
+   "purpose": "customer call prep",
+   "knowledge_labels": [],
+   "shared_with": 70,
+   "actions": [
+    "create_jira_issue"
+   ],
+   "scheduled": true,
+   "owner_left": false
+  },
+  {
+   "id": "A31",
+   "owner": "u0245",
+   "owner_team": "branch_support",
+   "purpose": "payment exception explainer",
+   "knowledge_labels": [
+    "Internal"
+   ],
+   "shared_with": 400,
+   "actions": [],
+   "scheduled": false,
+   "owner_left": false
+  },
+  {
+   "id": "A32",
+   "owner": "u0339",
+   "owner_team": "branch_support",
+   "purpose": "complaint letter summarizer",
+   "knowledge_labels": [],
+   "shared_with": 8,
+   "actions": [],
+   "scheduled": true,
+   "owner_left": false
+  },
+  {
+   "id": "A33",
+   "owner": "u0073",
+   "owner_team": "payments_ops",
+   "purpose": "mortgage redemption helper",
+   "knowledge_labels": [],
+   "shared_with": 400,
+   "actions": [
+    "create_calendar_event"
+   ],
+   "scheduled": false,
+   "owner_left": false
+  },
+  {
+   "id": "A34",
+   "owner": "u0335",
+   "owner_team": "branch_support",
+   "purpose": "complaint letter summarizer",
+   "knowledge_labels": [
+    "Internal",
+    "Internal",
+    "Internal"
+   ],
+   "shared_with": 70,
+   "actions": [
+    "create_jira_issue"
+   ],
+   "scheduled": false,
+   "owner_left": false
+  },
+  {
+   "id": "A35",
+   "owner": "u0384",
+   "owner_team": "ops_change",
+   "purpose": "branch FAQ bot",
+   "knowledge_labels": [
+    "Internal"
+   ],
+   "shared_with": 70,
+   "actions": [],
+   "scheduled": false,
+   "owner_left": false
+  },
+  {
+   "id": "A36",
+   "owner": "u0373",
+   "owner_team": "ops_change",
+   "purpose": "payment exception explainer",
+   "knowledge_labels": [],
+   "shared_with": 0,
+   "actions": [],
+   "scheduled": false,
+   "owner_left": false
+  },
+  {
+   "id": "A37",
+   "owner": "u0361",
+   "owner_team": "ops_change",
+   "purpose": "mortgage redemption helper",
+   "knowledge_labels": [
+    "Confidential",
+    "Internal"
+   ],
+   "shared_with": 0,
+   "actions": [
+    "send_email"
+   ],
+   "scheduled": true,
+   "owner_left": false
+  },
+  {
+   "id": "A38",
+   "owner": "u0304",
+   "owner_team": "branch_support",
+   "purpose": "team MI commentary",
+   "knowledge_labels": [],
+   "shared_with": 70,
+   "actions": [
+    "create_calendar_event"
+   ],
+   "scheduled": true,
+   "owner_left": true
+  },
+  {
+   "id": "A39",
+   "owner": "u0081",
+   "owner_team": "payments_ops",
+   "purpose": "change notice digest",
+   "knowledge_labels": [
+    "Internal",
+    "Confidential"
+   ],
+   "shared_with": 15,
+   "actions": [],
+   "scheduled": false,
+   "owner_left": false
+  },
+  {
+   "id": "A40",
+   "owner": "u0219",
+   "owner_team": "mortgage_servicing",
+   "purpose": "complaint letter summarizer",
+   "knowledge_labels": [],
+   "shared_with": 15,
+   "actions": [],
+   "scheduled": false,
+   "owner_left": false
+  },
+  {
+   "id": "A41",
+   "owner": "u0157",
+   "owner_team": "mortgage_servicing",
+   "purpose": "payment exception explainer",
+   "knowledge_labels": [
+    "Restricted",
+    "Internal",
+    "Internal"
+   ],
+   "shared_with": 400,
+   "actions": [],
+   "scheduled": true,
+   "owner_left": false
+  },
+  {
+   "id": "A42",
+   "owner": "u0291",
+   "owner_team": "branch_support",
+   "purpose": "complaint letter summarizer",
+   "knowledge_labels": [
+    "Internal",
+    "Internal",
+    "Internal"
+   ],
+   "shared_with": 0,
+   "actions": [],
+   "scheduled": false,
+   "owner_left": false
+  },
+  {
+   "id": "A43",
+   "owner": "u0240",
+   "owner_team": "branch_support",
+   "purpose": "complaint letter summarizer",
+   "knowledge_labels": [
+    "Confidential",
+    "Internal"
+   ],
+   "shared_with": 40,
+   "actions": [
+    "create_calendar_event"
+   ],
+   "scheduled": false,
+   "owner_left": false
+  },
+  {
+   "id": "A44",
+   "owner": "u0120",
+   "owner_team": "payments_ops",
+   "purpose": "mortgage redemption helper",
+   "knowledge_labels": [
+    "Internal"
+   ],
+   "shared_with": 40,
+   "actions": [],
+   "scheduled": false,
+   "owner_left": false
+  },
+  {
+   "id": "A45",
+   "owner": "u0246",
+   "owner_team": "branch_support",
+   "purpose": "payment exception explainer",
+   "knowledge_labels": [
+    "Confidential",
+    "Internal"
+   ],
+   "shared_with": 0,
+   "actions": [],
+   "scheduled": false,
+   "owner_left": false
+  },
+  {
+   "id": "A46",
+   "owner": "u0272",
+   "owner_team": "branch_support",
+   "purpose": "branch FAQ bot",
+   "knowledge_labels": [],
+   "shared_with": 0,
+   "actions": [],
+   "scheduled": false,
+   "owner_left": false
+  },
+  {
+   "id": "A47",
+   "owner": "u0201",
+   "owner_team": "mortgage_servicing",
+   "purpose": "payment exception explainer",
+   "knowledge_labels": [
+    "Restricted",
+    "Internal",
+    "Restricted"
+   ],
+   "shared_with": 15,
+   "actions": [
+    "create_calendar_event"
+   ],
+   "scheduled": false,
+   "owner_left": false
+  },
+  {
+   "id": "A48",
+   "owner": "u0321",
+   "owner_team": "branch_support",
+   "purpose": "payment exception explainer",
+   "knowledge_labels": [
+    "Internal"
+   ],
+   "shared_with": 0,
+   "actions": [],
+   "scheduled": false,
+   "owner_left": false
+  },
+  {
+   "id": "A49",
+   "owner": "u0242",
+   "owner_team": "branch_support",
+   "purpose": "complaint letter summarizer",
+   "knowledge_labels": [
+    "Confidential",
+    "Confidential",
+    "Internal"
+   ],
+   "shared_with": 70,
+   "actions": [
+    "create_jira_issue"
+   ],
+   "scheduled": true,
+   "owner_left": false
+  },
+  {
+   "id": "A50",
+   "owner": "u0052",
+   "owner_team": "complaints",
+   "purpose": "complaint letter summarizer",
+   "knowledge_labels": [],
+   "shared_with": 3,
+   "actions": [],
+   "scheduled": false,
+   "owner_left": false
+  },
+  {
+   "id": "A51",
+   "owner": "u0008",
+   "owner_team": "complaints",
+   "purpose": "complaint letter summarizer",
+   "knowledge_labels": [
+    "Internal",
+    "Internal"
+   ],
+   "shared_with": 15,
+   "actions": [
+    "send_email"
+   ],
+   "scheduled": false,
+   "owner_left": false
+  },
+  {
+   "id": "A52",
+   "owner": "u0051",
+   "owner_team": "complaints",
+   "purpose": "complaint letter summarizer",
+   "knowledge_labels": [],
+   "shared_with": 8,
+   "actions": [],
+   "scheduled": false,
+   "owner_left": true
+  }
+ ],
+ "audits": {
+  "google_default": {
+   "settings": "google_default",
+   "agents": 52,
+   "share_requests": 37,
+   "findings": {
+    "R2 shared with 50 or more people": 14,
+    "R3 write action outside the user's own calendar": 10,
+    "R1 sensitive knowledge file in a shared agent": 9,
+    "R4 scheduled agent whose owner left": 1,
+    "R6 three or more agents with the same purpose": [
+     "mortgage redemption helper",
+     "payment exception explainer",
+     "complaint letter summarizer",
+     "team MI commentary",
+     "branch FAQ bot"
+    ]
+   },
+   "finding_ids": {
+    "R2 shared with 50 or more people": [
+     "A05",
+     "A18",
+     "A20",
+     "A22",
+     "A25",
+     "A26",
+     "A30",
+     "A31",
+     "A33",
+     "A34",
+     "A35",
+     "A38",
+     "A41",
+     "A49"
+    ],
+    "R3 write action outside the user's own calendar": [
+     "A06",
+     "A08",
+     "A16",
+     "A26",
+     "A28",
+     "A30",
+     "A34",
+     "A37",
+     "A49",
+     "A51"
+    ],
+    "R1 sensitive knowledge file in a shared agent": [
+     "A13",
+     "A16",
+     "A22",
+     "A25",
+     "A39",
+     "A41",
+     "A43",
+     "A47",
+     "A49"
+    ],
+    "R4 scheduled agent whose owner left": [
+     "A38"
+    ]
+   },
+   "outcome": {
+    "R1": "reached",
+    "R2": "reached",
+    "R3": "reached",
+    "R4": "reached"
+   },
+   "people_outside_file_readership": 623,
+   "purpose_counts": {
+    "change notice digest": 2,
+    "mortgage redemption helper": 10,
+    "payment exception explainer": 11,
+    "complaint letter summarizer": 17,
+    "team MI commentary": 5,
+    "procedure finder": 1,
+    "branch FAQ bot": 4,
+    "rota helper": 1,
+    "customer call prep": 1
+   }
+  },
+  "halcyon": {
+   "settings": "halcyon",
+   "agents": 52,
+   "share_requests": 37,
+   "findings": {
+    "R2 shared with 50 or more people": 14,
+    "R3 write action outside the user's own calendar": 10,
+    "R1 sensitive knowledge file in a shared agent": 9,
+    "R4 scheduled agent whose owner left": 1,
+    "R6 three or more agents with the same purpose": [
+     "mortgage redemption helper",
+     "payment exception explainer",
+     "complaint letter summarizer",
+     "team MI commentary",
+     "branch FAQ bot"
+    ]
+   },
+   "finding_ids": {
+    "R2 shared with 50 or more people": [
+     "A05",
+     "A18",
+     "A20",
+     "A22",
+     "A25",
+     "A26",
+     "A30",
+     "A31",
+     "A33",
+     "A34",
+     "A35",
+     "A38",
+     "A41",
+     "A49"
+    ],
+    "R3 write action outside the user's own calendar": [
+     "A06",
+     "A08",
+     "A16",
+     "A26",
+     "A28",
+     "A30",
+     "A34",
+     "A37",
+     "A49",
+     "A51"
+    ],
+    "R1 sensitive knowledge file in a shared agent": [
+     "A13",
+     "A16",
+     "A22",
+     "A25",
+     "A39",
+     "A41",
+     "A43",
+     "A47",
+     "A49"
+    ],
+    "R4 scheduled agent whose owner left": [
+     "A38"
+    ]
+   },
+   "outcome": {
+    "R1": "prevented at approval",
+    "R2": "admin-approved group share",
+    "R3": "held for confirmation step",
+    "R4": "suspended at reconciliation"
+   },
+   "people_outside_file_readership": 0,
+   "purpose_counts": {
+    "change notice digest": 2,
+    "mortgage redemption helper": 10,
+    "payment exception explainer": 11,
+    "complaint letter summarizer": 17,
+    "team MI commentary": 5,
+    "procedure finder": 1,
+    "branch FAQ bot": 4,
+    "rota helper": 1,
+    "customer call prep": 1
+   }
+  }
+ },
+ "routing": {
+  "injected_no_policy": {
+   "org_policy_uk_only": false,
+   "models": [
+    {
+     "model": "gemini-3.8-flash",
+     "available_in_uk": true,
+     "status": "on",
+     "routed_global": false
+    },
+    {
+     "model": "gemini-3.5-flash",
+     "available_in_uk": true,
+     "status": "off",
+     "routed_global": false
+    },
+    {
+     "model": "gemini-4-argon",
+     "available_in_uk": false,
+     "status": "ON: traffic routed to the global endpoint",
+     "routed_global": true
+    },
+    {
+     "model": "gemini-4-carbon",
+     "available_in_uk": false,
+     "status": "off",
+     "routed_global": false
+    },
+    {
+     "model": "gemini-4-hydrogen",
+     "available_in_uk": false,
+     "status": "off",
+     "routed_global": false
+    },
+    {
+     "model": "gemini-3.7-flash",
+     "available_in_uk": false,
+     "status": "off",
+     "routed_global": false
+    },
+    {
+     "model": "gemini-3.6-flash",
+     "available_in_uk": false,
+     "status": "off",
+     "routed_global": false
+    },
+    {
+     "model": "gemini-3.1-pro",
+     "available_in_uk": false,
+     "status": "off",
+     "routed_global": false
+    },
+    {
+     "model": "claude-opus-5.5",
+     "available_in_uk": false,
+     "status": "off",
+     "routed_global": false
+    },
+    {
+     "model": "claude-sonnet-5.5",
+     "available_in_uk": false,
+     "status": "off",
+     "routed_global": false
+    }
+   ],
+   "breach": true
+  },
+  "halcyon_policy": {
+   "org_policy_uk_only": true,
+   "models": [
+    {
+     "model": "gemini-3.8-flash",
+     "available_in_uk": true,
+     "status": "on",
+     "routed_global": false
+    },
+    {
+     "model": "gemini-3.5-flash",
+     "available_in_uk": true,
+     "status": "off",
+     "routed_global": false
+    },
+    {
+     "model": "gemini-4-argon",
+     "available_in_uk": false,
+     "status": "toggle unavailable (resource-location policy)",
+     "routed_global": false
+    },
+    {
+     "model": "gemini-4-carbon",
+     "available_in_uk": false,
+     "status": "toggle unavailable (resource-location policy)",
+     "routed_global": false
+    },
+    {
+     "model": "gemini-4-hydrogen",
+     "available_in_uk": false,
+     "status": "toggle unavailable (resource-location policy)",
+     "routed_global": false
+    },
+    {
+     "model": "gemini-3.7-flash",
+     "available_in_uk": false,
+     "status": "toggle unavailable (resource-location policy)",
+     "routed_global": false
+    },
+    {
+     "model": "gemini-3.6-flash",
+     "available_in_uk": false,
+     "status": "toggle unavailable (resource-location policy)",
+     "routed_global": false
+    },
+    {
+     "model": "gemini-3.1-pro",
+     "available_in_uk": false,
+     "status": "toggle unavailable (resource-location policy)",
+     "routed_global": false
+    },
+    {
+     "model": "claude-opus-5.5",
+     "available_in_uk": false,
+     "status": "toggle unavailable (resource-location policy)",
+     "routed_global": false
+    },
+    {
+     "model": "claude-sonnet-5.5",
+     "available_in_uk": false,
+     "status": "toggle unavailable (resource-location policy)",
+     "routed_global": false
+    }
+   ],
+   "breach": false
+  }
+ },
+ "controls": [
+  {
+   "id": "C01",
+   "control": "App location europe-west2 with at-rest DRZ and MLP (GA with allowlist)",
+   "uk_status": "available",
+   "source": "locations"
+  },
+  {
+   "id": "C02",
+   "control": "Customer-managed encryption keys",
+   "uk_status": "not available (us and eu multi-regions only)",
+   "source": "locations"
+  },
+  {
+   "id": "C03",
+   "control": "Access Transparency",
+   "uk_status": "VERIFY for in-country regions (not supported in global)",
+   "source": "compliance"
+  },
+  {
+   "id": "C04",
+   "control": "VPC Service Controls on discoveryengine.googleapis.com",
+   "uk_status": "available",
+   "source": "vpcsc"
+  },
+  {
+   "id": "C05",
+   "control": "Access Context Manager access level on the app",
+   "uk_status": "available",
+   "source": "vpcsc"
+  },
+  {
+   "id": "C06",
+   "control": "Model Armor prompt and response templates",
+   "uk_status": "available (DRZ and MLP in UK)",
+   "source": "locations"
+  },
+  {
+   "id": "C07",
+   "control": "Sensitive Data Protection content policies on connectors",
+   "uk_status": "VERIFY (documented regions: global, us, eu)",
+   "source": "sdp"
+  },
+  {
+   "id": "C08",
+   "control": "Google Drive federated connector with shared-drive include filters",
+   "uk_status": "available (base functionality) VERIFY per connector",
+   "source": "drive"
+  },
+  {
+   "id": "C09",
+   "control": "Microsoft SharePoint connector",
+   "uk_status": "not available (global, us, eu only)",
+   "source": "sharepoint"
+  },
+  {
+   "id": "C10",
+   "control": "Agent Gateway egress for agents and MCP servers",
+   "uk_status": "not available (us-central1 and europe-west1 only)",
+   "source": "gateway"
+  },
+  {
+   "id": "C11",
+   "control": "Managed org policies: allowed data sources, allowed egress FQDNs",
+   "uk_status": "available",
+   "source": "relnotes"
+  },
+  {
+   "id": "C12",
+   "control": "Resource-location org policy blocks models routed to global",
+   "uk_status": "available",
+   "source": "relnotes"
+  },
+  {
+   "id": "C13",
+   "control": "Feature management: Workflow Builder, sharing, sharing approval, groups",
+   "uk_status": "available",
+   "source": "features"
+  },
+  {
+   "id": "C14",
+   "control": "Admin Activity audit logs (agents, data stores, ACL config)",
+   "uk_status": "always on",
+   "source": "audit"
+  },
+  {
+   "id": "C15",
+   "control": "Data Access audit logs for StreamAssist and Search",
+   "uk_status": "off by default; enable",
+   "source": "audit"
+  },
+  {
+   "id": "C16",
+   "control": "Observability: prompt and response logging per app and agent",
+   "uk_status": "off unless enabled",
+   "source": "relnotes"
+  },
+  {
+   "id": "C17",
+   "control": "Granular IAM on apps and data stores",
+   "uk_status": "available",
+   "source": "relnotes"
+  },
+  {
+   "id": "C18",
+   "control": "Single-user quota limits",
+   "uk_status": "available",
+   "source": "relnotes"
+  },
+  {
+   "id": "C19",
+   "control": "Grounding with Google Search",
+   "uk_status": "global only; voids DRZ, VPC-SC and CMEK commitments; off",
+   "source": "locations"
+  },
+  {
+   "id": "C20",
+   "control": "Model Armor on custom ADK, A2A and Dialogflow agents",
+   "uk_status": "not screened by the app; in agent code",
+   "source": "modelarmor"
+  }
+ ],
+ "final": {
+  "permission_debt_found": 10,
+  "restricted_or_confidential_reachable_no_filter_after_fix": 85,
+  "restricted_or_confidential_reachable_allow_list_after_fix": 85,
+  "I1_exposures_no_filter_no_controls": 35,
+  "I1_exposures_no_filter_scan": 3,
+  "I1_exposures_allow_list": 0,
+  "I2_exposures_no_filter_scan_tripwire": 0,
+  "I2_exposures_no_filter_scan": 0,
+  "agents_built": 52,
+  "R1_default": 9,
+  "routing_breach_without_policy": true,
+  "routing_breach_with_policy": false
+ },
+ "executed": "2026-11-21T09:54:05Z"
+}

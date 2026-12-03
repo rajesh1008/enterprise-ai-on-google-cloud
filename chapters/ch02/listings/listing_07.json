@@ -1,0 +1,2 @@
+{"agent": "2 document extraction", "model": "Llama 4 Scout 17B-16E",
+ "data": "customer", "purpose": "open-weights fallback proposed by a data science team"}

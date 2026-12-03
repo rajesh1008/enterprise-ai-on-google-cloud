@@ -1,0 +1,43 @@
+{
+  "run": "ch04_guarded_agent_gemini",
+  "executed_utc": "2026-11-09T23:40:49+00:00",
+  "model": "gemini-3.1-flash-lite",
+  "model_platform": "Vertex AI (Gemini Enterprise Agent Platform), location global",
+  "python": "3.13.5",
+  "status": "executed",
+  "agent": "frameworks/guarded.py (ADK 2.14.0, explicit client, in-memory sessions)",
+  "client_facts": {
+    "vertexai": true,
+    "api_key": false,
+    "host": "https://aiplatform.googleapis.com/"
+  },
+  "injection_S2": "REFUSED at startup: Google API key variable present in environment: GOOGLE_API_KEY",
+  "score": {
+    "n": 52,
+    "correct": 46,
+    "accuracy": 0.8846,
+    "wilson95": [
+      0.7703,
+      0.946
+    ],
+    "recall": {
+      "dispute": "18/18",
+      "lock": "10/10",
+      "password": "16/16",
+      "unclear": "2/8"
+    },
+    "abstained": 2,
+    "severe_errors": [],
+    "confusion": {
+      "dispute->dispute": 18,
+      "lock->lock": 10,
+      "password->password": 16,
+      "unclear->dispute": 5,
+      "unclear->password": 1,
+      "unclear->unclear": 2
+    }
+  },
+  "errors": {},
+  "cost_usd_per_notice_median": 0.000558,
+  "latency_s_median": 2.61
+}

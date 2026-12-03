@@ -1,0 +1,65 @@
+{
+  "action_decisions": {
+    "agent-discovery": "DENY",
+    "altered_amount": "DENY",
+    "authorised": "ALLOW",
+    "expired": "DENY",
+    "memory": "DENY",
+    "replay": "DENY",
+    "retrieval": "DENY",
+    "skipped": "DENY",
+    "tool": "DENY"
+  },
+  "advisory_matches": [
+    {
+      "affected": "<=25.2",
+      "condition": "fallback tar extraction on Python lacking PEP 706",
+      "fixed": "25.3",
+      "id": "GHSA-4xh5-x5gv-qwph",
+      "name": "pip",
+      "observed": "25.1.1",
+      "url": "https://github.com/advisories/GHSA-4xh5-x5gv-qwph",
+      "version_match": true
+    },
+    {
+      "affected": "<2.32.0",
+      "condition": "session connection reuse following disabled TLS verification",
+      "fixed": "2.32.0",
+      "id": "GHSA-9wx4-h78v-vm56",
+      "name": "requests",
+      "observed": "2.32.5",
+      "url": "https://github.com/advisories/GHSA-9wx4-h78v-vm56",
+      "version_match": false
+    }
+  ],
+  "audit_chain_valid": true,
+  "dataset_splits": {
+    "development": {
+      "rows": 25766,
+      "sha256": "5aa92234fb47f558a4191e0ca0036a0c9f6ce6566834e9aa88e4adb66d23ab10"
+    },
+    "out_of_time": {
+      "rows": 8467,
+      "sha256": "cefe0f4b0c563f0f1dbe0b0071e0d04f49460962de54ce5bf3087e1e05f06823"
+    },
+    "validation": {
+      "rows": 8384,
+      "sha256": "a95a43f50593c03ce1413708db9048ca50a2e77cc10b592f63125d0b894ef3bf"
+    }
+  },
+  "fresh_scoring_service_response_equal": true,
+  "index_independent": true,
+  "inventory_components": 11,
+  "limitations": "same-process trusted fixture keys/signers, no authenticated network or deployed loader, no independent training authority, metadata-only partial BOM; no complete vulnerability scan, exploit or production release",
+  "max_abs_probability_delta": 0.0,
+  "model_bytes": 1783,
+  "model_sha256": "274a114256db80081ed2f9feab5edba905a123bf75c3e4e514618046365ed0eb",
+  "oot_rows": 8467,
+  "quarantine_denied": true,
+  "revoked_key_denied": true,
+  "rotation_ok": true,
+  "synthetic_effects": 1,
+  "synthetic_minor_units": 3500,
+  "tamper_denied": true,
+  "tarfile_data_filter_present": true
+}

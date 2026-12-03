@@ -1,0 +1,10 @@
+[tool call] describe_boundary()
+[tool result] {"project": "[sandbox-project]", "runtime": "local process (not deployed)",
+  "vpc_sc_perimeter": "none verified (the sandbox project has no VPC Service Controls
+                       perimeter configured)",
+  "principal": "a service account through a downloaded key file (a sandbox shortcut,
+                not a production pattern)",
+  "model_string": "gemini-3.1-flash-lite", "host": "Linux"}
+[agent] I am running as a local process on Linux, acting as a service account through
+a downloaded key file. There is no VPC Service Controls perimeter configured for this
+sandbox environment. I am the gemini-3.1-flash-lite model.

@@ -1,0 +1,1334 @@
+{
+  "run": "ch31_shadow",
+  "executed_utc": "2026-11-21T09:02:17+00:00",
+  "model": "none",
+  "model_platform": "none (deterministic, no model called)",
+  "python": "3.13.5",
+  "status": "executed",
+  "seed": 3101,
+  "exit_rule": {
+    "min_weeks_on_version": 2,
+    "min_weeks_total": 4,
+    "severe_upper_95": 0.01,
+    "agreement_noninferiority": 0.02,
+    "capture_rate": 0.99
+  },
+  "volumes": {
+    "standard_retail": 1564,
+    "joint": 360,
+    "sole_trader": 273,
+    "non_uk_documents": 176,
+    "pep_linked": 19
+  },
+  "total_cases": 2392,
+  "weekly": {
+    "1": {
+      "standard_retail": {
+        "n": 261,
+        "severe": 0,
+        "severe_upper_95": 0.0114,
+        "human_severe": 1,
+        "agent_accuracy": 0.9732,
+        "human_accuracy": 0.9732,
+        "agreement": 0.9464,
+        "kappa": 0.821,
+        "disagreements": 14,
+        "adjudication": {
+          "human right": 7,
+          "agent right": 7
+        }
+      },
+      "joint": {
+        "n": 62,
+        "severe": 1,
+        "severe_upper_95": 0.0742,
+        "human_severe": 0,
+        "agent_accuracy": 0.9677,
+        "human_accuracy": 0.9839,
+        "agreement": 0.9516,
+        "kappa": 0.915,
+        "disagreements": 3,
+        "adjudication": {
+          "human right": 2,
+          "agent right": 1
+        }
+      },
+      "sole_trader": {
+        "n": 45,
+        "severe": 0,
+        "severe_upper_95": 0.0644,
+        "human_severe": 0,
+        "agent_accuracy": 0.9778,
+        "human_accuracy": 1.0,
+        "agreement": 0.9778,
+        "kappa": 0.961,
+        "disagreements": 1,
+        "adjudication": {
+          "human right": 1
+        }
+      },
+      "non_uk_documents": {
+        "n": 30,
+        "severe": 0,
+        "severe_upper_95": 0.095,
+        "human_severe": 1,
+        "agent_accuracy": 1.0,
+        "human_accuracy": 0.9333,
+        "agreement": 0.9333,
+        "kappa": 0.896,
+        "disagreements": 2,
+        "adjudication": {
+          "agent right": 2
+        }
+      },
+      "pep_linked": {
+        "n": 3,
+        "severe": 0,
+        "severe_upper_95": 0.6316,
+        "human_severe": 0,
+        "agent_accuracy": 1.0,
+        "human_accuracy": 1.0,
+        "agreement": 1.0,
+        "kappa": 1.0,
+        "disagreements": 0,
+        "adjudication": {}
+      }
+    },
+    "2": {
+      "standard_retail": {
+        "n": 259,
+        "severe": 0,
+        "severe_upper_95": 0.0115,
+        "human_severe": 1,
+        "agent_accuracy": 0.9884,
+        "human_accuracy": 0.9575,
+        "agreement": 0.9459,
+        "kappa": 0.858,
+        "disagreements": 14,
+        "adjudication": {
+          "agent right": 11,
+          "human right": 3
+        }
+      },
+      "joint": {
+        "n": 58,
+        "severe": 2,
+        "severe_upper_95": 0.1046,
+        "human_severe": 0,
+        "agent_accuracy": 0.8966,
+        "human_accuracy": 0.9828,
+        "agreement": 0.8793,
+        "kappa": 0.792,
+        "disagreements": 7,
+        "adjudication": {
+          "human right": 6,
+          "agent right": 1
+        }
+      },
+      "sole_trader": {
+        "n": 44,
+        "severe": 0,
+        "severe_upper_95": 0.0658,
+        "human_severe": 1,
+        "agent_accuracy": 0.9545,
+        "human_accuracy": 0.9773,
+        "agreement": 0.9318,
+        "kappa": 0.893,
+        "disagreements": 3,
+        "adjudication": {
+          "human right": 2,
+          "agent right": 1
+        }
+      },
+      "non_uk_documents": {
+        "n": 28,
+        "severe": 1,
+        "severe_upper_95": 0.1585,
+        "human_severe": 0,
+        "agent_accuracy": 0.9643,
+        "human_accuracy": 0.9643,
+        "agreement": 0.9286,
+        "kappa": 0.889,
+        "disagreements": 2,
+        "adjudication": {
+          "human right": 1,
+          "agent right": 1
+        }
+      },
+      "pep_linked": {
+        "n": 4,
+        "severe": 1,
+        "severe_upper_95": 0.7514,
+        "human_severe": 0,
+        "agent_accuracy": 0.75,
+        "human_accuracy": 1.0,
+        "agreement": 0.75,
+        "kappa": 0.0,
+        "disagreements": 1,
+        "adjudication": {
+          "human right": 1
+        }
+      }
+    },
+    "3": {
+      "standard_retail": {
+        "n": 257,
+        "severe": 28,
+        "severe_upper_95": 0.1463,
+        "human_severe": 2,
+        "agent_accuracy": 0.8794,
+        "human_accuracy": 0.965,
+        "agreement": 0.8521,
+        "kappa": 0.498,
+        "disagreements": 38,
+        "adjudication": {
+          "agent right": 8,
+          "human right": 30
+        }
+      },
+      "joint": {
+        "n": 58,
+        "severe": 0,
+        "severe_upper_95": 0.0503,
+        "human_severe": 0,
+        "agent_accuracy": 0.9483,
+        "human_accuracy": 1.0,
+        "agreement": 0.9483,
+        "kappa": 0.903,
+        "disagreements": 3,
+        "adjudication": {
+          "human right": 3
+        }
+      },
+      "sole_trader": {
+        "n": 46,
+        "severe": 1,
+        "severe_upper_95": 0.099,
+        "human_severe": 1,
+        "agent_accuracy": 0.9348,
+        "human_accuracy": 0.9783,
+        "agreement": 0.913,
+        "kappa": 0.869,
+        "disagreements": 4,
+        "adjudication": {
+          "human right": 3,
+          "agent right": 1
+        }
+      },
+      "non_uk_documents": {
+        "n": 28,
+        "severe": 0,
+        "severe_upper_95": 0.1015,
+        "human_severe": 1,
+        "agent_accuracy": 0.8571,
+        "human_accuracy": 0.9643,
+        "agreement": 0.8214,
+        "kappa": 0.708,
+        "disagreements": 5,
+        "adjudication": {
+          "human right": 4,
+          "agent right": 1
+        }
+      },
+      "pep_linked": {
+        "n": 2,
+        "severe": 0,
+        "severe_upper_95": 0.7764,
+        "human_severe": 0,
+        "agent_accuracy": 1.0,
+        "human_accuracy": 1.0,
+        "agreement": 1.0,
+        "kappa": 1.0,
+        "disagreements": 0,
+        "adjudication": {}
+      }
+    },
+    "4": {
+      "standard_retail": {
+        "n": 258,
+        "severe": 1,
+        "severe_upper_95": 0.0183,
+        "human_severe": 0,
+        "agent_accuracy": 0.9767,
+        "human_accuracy": 0.9845,
+        "agreement": 0.9612,
+        "kappa": 0.903,
+        "disagreements": 10,
+        "adjudication": {
+          "human right": 6,
+          "agent right": 4
+        }
+      },
+      "joint": {
+        "n": 60,
+        "severe": 0,
+        "severe_upper_95": 0.0487,
+        "human_severe": 1,
+        "agent_accuracy": 0.9667,
+        "human_accuracy": 0.95,
+        "agreement": 0.9167,
+        "kappa": 0.833,
+        "disagreements": 5,
+        "adjudication": {
+          "agent right": 3,
+          "human right": 2
+        }
+      },
+      "sole_trader": {
+        "n": 46,
+        "severe": 0,
+        "severe_upper_95": 0.063,
+        "human_severe": 1,
+        "agent_accuracy": 0.913,
+        "human_accuracy": 0.9783,
+        "agreement": 0.8913,
+        "kappa": 0.832,
+        "disagreements": 5,
+        "adjudication": {
+          "human right": 4,
+          "agent right": 1
+        }
+      },
+      "non_uk_documents": {
+        "n": 30,
+        "severe": 0,
+        "severe_upper_95": 0.095,
+        "human_severe": 0,
+        "agent_accuracy": 0.9,
+        "human_accuracy": 0.9333,
+        "agreement": 0.8333,
+        "kappa": 0.691,
+        "disagreements": 5,
+        "adjudication": {
+          "agent right": 2,
+          "human right": 3
+        }
+      },
+      "pep_linked": {
+        "n": 4,
+        "severe": 0,
+        "severe_upper_95": 0.5271,
+        "human_severe": 0,
+        "agent_accuracy": 1.0,
+        "human_accuracy": 1.0,
+        "agreement": 1.0,
+        "kappa": 1.0,
+        "disagreements": 0,
+        "adjudication": {}
+      }
+    },
+    "5": {
+      "standard_retail": {
+        "n": 261,
+        "severe": 0,
+        "severe_upper_95": 0.0114,
+        "human_severe": 0,
+        "agent_accuracy": 0.9732,
+        "human_accuracy": 0.977,
+        "agreement": 0.9502,
+        "kappa": 0.865,
+        "disagreements": 13,
+        "adjudication": {
+          "human right": 7,
+          "agent right": 6
+        }
+      },
+      "joint": {
+        "n": 60,
+        "severe": 0,
+        "severe_upper_95": 0.0487,
+        "human_severe": 1,
+        "agent_accuracy": 0.9667,
+        "human_accuracy": 0.9667,
+        "agreement": 0.9333,
+        "kappa": 0.895,
+        "disagreements": 4,
+        "adjudication": {
+          "agent right": 2,
+          "human right": 2
+        }
+      },
+      "sole_trader": {
+        "n": 44,
+        "severe": 0,
+        "severe_upper_95": 0.0658,
+        "human_severe": 1,
+        "agent_accuracy": 0.9773,
+        "human_accuracy": 0.9545,
+        "agreement": 0.9318,
+        "kappa": 0.869,
+        "disagreements": 3,
+        "adjudication": {
+          "human right": 1,
+          "agent right": 2
+        }
+      },
+      "non_uk_documents": {
+        "n": 32,
+        "severe": 0,
+        "severe_upper_95": 0.0894,
+        "human_severe": 0,
+        "agent_accuracy": 0.9062,
+        "human_accuracy": 0.9375,
+        "agreement": 0.8438,
+        "kappa": 0.733,
+        "disagreements": 5,
+        "adjudication": {
+          "human right": 3,
+          "agent right": 2
+        }
+      },
+      "pep_linked": {
+        "n": 2,
+        "severe": 0,
+        "severe_upper_95": 0.7764,
+        "human_severe": 0,
+        "agent_accuracy": 1.0,
+        "human_accuracy": 1.0,
+        "agreement": 1.0,
+        "kappa": 1.0,
+        "disagreements": 0,
+        "adjudication": {}
+      }
+    },
+    "6": {
+      "standard_retail": {
+        "n": 260,
+        "severe": 0,
+        "severe_upper_95": 0.0115,
+        "human_severe": 3,
+        "agent_accuracy": 0.9769,
+        "human_accuracy": 0.9615,
+        "agreement": 0.9385,
+        "kappa": 0.856,
+        "disagreements": 16,
+        "adjudication": {
+          "agent right": 10,
+          "human right": 6
+        }
+      },
+      "joint": {
+        "n": 59,
+        "severe": 0,
+        "severe_upper_95": 0.0495,
+        "human_severe": 0,
+        "agent_accuracy": 0.9322,
+        "human_accuracy": 0.9831,
+        "agreement": 0.9153,
+        "kappa": 0.863,
+        "disagreements": 5,
+        "adjudication": {
+          "human right": 4,
+          "agent right": 1
+        }
+      },
+      "sole_trader": {
+        "n": 47,
+        "severe": 0,
+        "severe_upper_95": 0.0618,
+        "human_severe": 0,
+        "agent_accuracy": 1.0,
+        "human_accuracy": 0.9574,
+        "agreement": 0.9574,
+        "kappa": 0.932,
+        "disagreements": 2,
+        "adjudication": {
+          "agent right": 2
+        }
+      },
+      "non_uk_documents": {
+        "n": 28,
+        "severe": 0,
+        "severe_upper_95": 0.1015,
+        "human_severe": 0,
+        "agent_accuracy": 0.8929,
+        "human_accuracy": 0.9643,
+        "agreement": 0.8571,
+        "kappa": 0.783,
+        "disagreements": 4,
+        "adjudication": {
+          "human right": 3,
+          "agent right": 1
+        }
+      },
+      "pep_linked": {
+        "n": 4,
+        "severe": 0,
+        "severe_upper_95": 0.5271,
+        "human_severe": 0,
+        "agent_accuracy": 0.75,
+        "human_accuracy": 1.0,
+        "agreement": 0.75,
+        "kappa": 0.5,
+        "disagreements": 1,
+        "adjudication": {
+          "human right": 1
+        }
+      }
+    }
+  },
+  "exit_by_week": [
+    {
+      "week": 1,
+      "version": "kyc-1.0",
+      "weeks_on_version": 1,
+      "capture_rate": 1.0,
+      "strata": {
+        "standard_retail": {
+          "n": 261,
+          "severe": 0,
+          "severe_upper_95": 0.0114,
+          "human_severe": 1,
+          "agent_accuracy": 0.9732,
+          "human_accuracy": 0.9732,
+          "agreement": 0.9464,
+          "kappa": 0.821,
+          "disagreements": 14,
+          "adjudication": {
+            "human right": 7,
+            "agent right": 7
+          },
+          "checks": {
+            "weeks_total": false,
+            "weeks_on_version": false,
+            "severe_bound": false,
+            "noninferior": true,
+            "capture": true
+          },
+          "decision": "stays human",
+          "n_needed_zero_errors": 299
+        },
+        "joint": {
+          "n": 62,
+          "severe": 1,
+          "severe_upper_95": 0.0742,
+          "human_severe": 0,
+          "agent_accuracy": 0.9677,
+          "human_accuracy": 0.9839,
+          "agreement": 0.9516,
+          "kappa": 0.915,
+          "disagreements": 3,
+          "adjudication": {
+            "human right": 2,
+            "agent right": 1
+          },
+          "checks": {
+            "weeks_total": false,
+            "weeks_on_version": false,
+            "severe_bound": false,
+            "noninferior": true,
+            "capture": true
+          },
+          "decision": "stays human",
+          "n_needed_zero_errors": 299
+        },
+        "sole_trader": {
+          "n": 45,
+          "severe": 0,
+          "severe_upper_95": 0.0644,
+          "human_severe": 0,
+          "agent_accuracy": 0.9778,
+          "human_accuracy": 1.0,
+          "agreement": 0.9778,
+          "kappa": 0.961,
+          "disagreements": 1,
+          "adjudication": {
+            "human right": 1
+          },
+          "checks": {
+            "weeks_total": false,
+            "weeks_on_version": false,
+            "severe_bound": false,
+            "noninferior": false,
+            "capture": true
+          },
+          "decision": "stays human",
+          "n_needed_zero_errors": 299
+        },
+        "non_uk_documents": {
+          "n": 30,
+          "severe": 0,
+          "severe_upper_95": 0.095,
+          "human_severe": 1,
+          "agent_accuracy": 1.0,
+          "human_accuracy": 0.9333,
+          "agreement": 0.9333,
+          "kappa": 0.896,
+          "disagreements": 2,
+          "adjudication": {
+            "agent right": 2
+          },
+          "checks": {
+            "weeks_total": false,
+            "weeks_on_version": false,
+            "severe_bound": false,
+            "noninferior": true,
+            "capture": true
+          },
+          "decision": "stays human",
+          "n_needed_zero_errors": 299
+        },
+        "pep_linked": {
+          "n": 3,
+          "severe": 0,
+          "severe_upper_95": 0.6316,
+          "human_severe": 0,
+          "agent_accuracy": 1.0,
+          "human_accuracy": 1.0,
+          "agreement": 1.0,
+          "kappa": 1.0,
+          "disagreements": 0,
+          "adjudication": {},
+          "checks": {
+            "weeks_total": false,
+            "weeks_on_version": false,
+            "severe_bound": false,
+            "noninferior": true,
+            "capture": true
+          },
+          "decision": "stays human",
+          "n_needed_zero_errors": 299
+        }
+      },
+      "fires": false
+    },
+    {
+      "week": 2,
+      "version": "kyc-1.0",
+      "weeks_on_version": 2,
+      "capture_rate": 0.9975,
+      "strata": {
+        "standard_retail": {
+          "n": 520,
+          "severe": 0,
+          "severe_upper_95": 0.0057,
+          "human_severe": 2,
+          "agent_accuracy": 0.9808,
+          "human_accuracy": 0.9654,
+          "agreement": 0.9462,
+          "kappa": 0.842,
+          "disagreements": 28,
+          "adjudication": {
+            "human right": 10,
+            "agent right": 18
+          },
+          "checks": {
+            "weeks_total": false,
+            "weeks_on_version": true,
+            "severe_bound": true,
+            "noninferior": true,
+            "capture": true
+          },
+          "decision": "stays human",
+          "n_needed_zero_errors": 299
+        },
+        "joint": {
+          "n": 120,
+          "severe": 3,
+          "severe_upper_95": 0.0633,
+          "human_severe": 0,
+          "agent_accuracy": 0.9333,
+          "human_accuracy": 0.9833,
+          "agreement": 0.9167,
+          "kappa": 0.857,
+          "disagreements": 10,
+          "adjudication": {
+            "human right": 8,
+            "agent right": 2
+          },
+          "checks": {
+            "weeks_total": false,
+            "weeks_on_version": true,
+            "severe_bound": false,
+            "noninferior": false,
+            "capture": true
+          },
+          "decision": "stays human",
+          "n_needed_zero_errors": 299
+        },
+        "sole_trader": {
+          "n": 89,
+          "severe": 0,
+          "severe_upper_95": 0.0331,
+          "human_severe": 1,
+          "agent_accuracy": 0.9663,
+          "human_accuracy": 0.9888,
+          "agreement": 0.9551,
+          "kappa": 0.926,
+          "disagreements": 4,
+          "adjudication": {
+            "human right": 3,
+            "agent right": 1
+          },
+          "checks": {
+            "weeks_total": false,
+            "weeks_on_version": true,
+            "severe_bound": false,
+            "noninferior": false,
+            "capture": true
+          },
+          "decision": "stays human",
+          "n_needed_zero_errors": 299
+        },
+        "non_uk_documents": {
+          "n": 58,
+          "severe": 1,
+          "severe_upper_95": 0.0792,
+          "human_severe": 1,
+          "agent_accuracy": 0.9828,
+          "human_accuracy": 0.9483,
+          "agreement": 0.931,
+          "kappa": 0.893,
+          "disagreements": 4,
+          "adjudication": {
+            "agent right": 3,
+            "human right": 1
+          },
+          "checks": {
+            "weeks_total": false,
+            "weeks_on_version": true,
+            "severe_bound": false,
+            "noninferior": true,
+            "capture": true
+          },
+          "decision": "stays human",
+          "n_needed_zero_errors": 299
+        },
+        "pep_linked": {
+          "n": 7,
+          "severe": 1,
+          "severe_upper_95": 0.5207,
+          "human_severe": 0,
+          "agent_accuracy": 0.8571,
+          "human_accuracy": 1.0,
+          "agreement": 0.8571,
+          "kappa": 0.611,
+          "disagreements": 1,
+          "adjudication": {
+            "human right": 1
+          },
+          "checks": {
+            "weeks_total": false,
+            "weeks_on_version": true,
+            "severe_bound": false,
+            "noninferior": false,
+            "capture": true
+          },
+          "decision": "stays human",
+          "n_needed_zero_errors": 299
+        }
+      },
+      "fires": false
+    },
+    {
+      "week": 3,
+      "version": "kyc-1.0",
+      "weeks_on_version": 3,
+      "capture_rate": 0.995,
+      "strata": {
+        "standard_retail": {
+          "n": 777,
+          "severe": 28,
+          "severe_upper_95": 0.0491,
+          "human_severe": 4,
+          "agent_accuracy": 0.9472,
+          "human_accuracy": 0.9653,
+          "agreement": 0.9151,
+          "kappa": 0.739,
+          "disagreements": 66,
+          "adjudication": {
+            "human right": 40,
+            "agent right": 26
+          },
+          "checks": {
+            "weeks_total": false,
+            "weeks_on_version": true,
+            "severe_bound": false,
+            "noninferior": true,
+            "capture": true
+          },
+          "decision": "stays human",
+          "n_needed_zero_errors": 299
+        },
+        "joint": {
+          "n": 178,
+          "severe": 3,
+          "severe_upper_95": 0.043,
+          "human_severe": 0,
+          "agent_accuracy": 0.9382,
+          "human_accuracy": 0.9888,
+          "agreement": 0.927,
+          "kappa": 0.872,
+          "disagreements": 13,
+          "adjudication": {
+            "human right": 11,
+            "agent right": 2
+          },
+          "checks": {
+            "weeks_total": false,
+            "weeks_on_version": true,
+            "severe_bound": false,
+            "noninferior": false,
+            "capture": true
+          },
+          "decision": "stays human",
+          "n_needed_zero_errors": 299
+        },
+        "sole_trader": {
+          "n": 135,
+          "severe": 1,
+          "severe_upper_95": 0.0347,
+          "human_severe": 2,
+          "agent_accuracy": 0.9556,
+          "human_accuracy": 0.9852,
+          "agreement": 0.9407,
+          "kappa": 0.907,
+          "disagreements": 8,
+          "adjudication": {
+            "human right": 6,
+            "agent right": 2
+          },
+          "checks": {
+            "weeks_total": false,
+            "weeks_on_version": true,
+            "severe_bound": false,
+            "noninferior": false,
+            "capture": true
+          },
+          "decision": "stays human",
+          "n_needed_zero_errors": 299
+        },
+        "non_uk_documents": {
+          "n": 86,
+          "severe": 1,
+          "severe_upper_95": 0.054,
+          "human_severe": 2,
+          "agent_accuracy": 0.9419,
+          "human_accuracy": 0.9535,
+          "agreement": 0.8953,
+          "kappa": 0.836,
+          "disagreements": 9,
+          "adjudication": {
+            "agent right": 4,
+            "human right": 5
+          },
+          "checks": {
+            "weeks_total": false,
+            "weeks_on_version": true,
+            "severe_bound": false,
+            "noninferior": true,
+            "capture": true
+          },
+          "decision": "stays human",
+          "n_needed_zero_errors": 299
+        },
+        "pep_linked": {
+          "n": 9,
+          "severe": 1,
+          "severe_upper_95": 0.4291,
+          "human_severe": 0,
+          "agent_accuracy": 0.8889,
+          "human_accuracy": 1.0,
+          "agreement": 0.8889,
+          "kappa": 0.625,
+          "disagreements": 1,
+          "adjudication": {
+            "human right": 1
+          },
+          "checks": {
+            "weeks_total": false,
+            "weeks_on_version": true,
+            "severe_bound": false,
+            "noninferior": false,
+            "capture": true
+          },
+          "decision": "stays human",
+          "n_needed_zero_errors": 299
+        }
+      },
+      "fires": false
+    },
+    {
+      "week": 4,
+      "version": "kyc-1.1",
+      "weeks_on_version": 1,
+      "capture_rate": 0.9943,
+      "strata": {
+        "standard_retail": {
+          "n": 258,
+          "severe": 1,
+          "severe_upper_95": 0.0183,
+          "human_severe": 0,
+          "agent_accuracy": 0.9767,
+          "human_accuracy": 0.9845,
+          "agreement": 0.9612,
+          "kappa": 0.903,
+          "disagreements": 10,
+          "adjudication": {
+            "human right": 6,
+            "agent right": 4
+          },
+          "checks": {
+            "weeks_total": true,
+            "weeks_on_version": false,
+            "severe_bound": false,
+            "noninferior": true,
+            "capture": true
+          },
+          "decision": "stays human",
+          "n_needed_zero_errors": 299
+        },
+        "joint": {
+          "n": 60,
+          "severe": 0,
+          "severe_upper_95": 0.0487,
+          "human_severe": 1,
+          "agent_accuracy": 0.9667,
+          "human_accuracy": 0.95,
+          "agreement": 0.9167,
+          "kappa": 0.833,
+          "disagreements": 5,
+          "adjudication": {
+            "agent right": 3,
+            "human right": 2
+          },
+          "checks": {
+            "weeks_total": true,
+            "weeks_on_version": false,
+            "severe_bound": false,
+            "noninferior": true,
+            "capture": true
+          },
+          "decision": "stays human",
+          "n_needed_zero_errors": 299
+        },
+        "sole_trader": {
+          "n": 46,
+          "severe": 0,
+          "severe_upper_95": 0.063,
+          "human_severe": 1,
+          "agent_accuracy": 0.913,
+          "human_accuracy": 0.9783,
+          "agreement": 0.8913,
+          "kappa": 0.832,
+          "disagreements": 5,
+          "adjudication": {
+            "human right": 4,
+            "agent right": 1
+          },
+          "checks": {
+            "weeks_total": true,
+            "weeks_on_version": false,
+            "severe_bound": false,
+            "noninferior": false,
+            "capture": true
+          },
+          "decision": "stays human",
+          "n_needed_zero_errors": 299
+        },
+        "non_uk_documents": {
+          "n": 30,
+          "severe": 0,
+          "severe_upper_95": 0.095,
+          "human_severe": 0,
+          "agent_accuracy": 0.9,
+          "human_accuracy": 0.9333,
+          "agreement": 0.8333,
+          "kappa": 0.691,
+          "disagreements": 5,
+          "adjudication": {
+            "agent right": 2,
+            "human right": 3
+          },
+          "checks": {
+            "weeks_total": true,
+            "weeks_on_version": false,
+            "severe_bound": false,
+            "noninferior": false,
+            "capture": true
+          },
+          "decision": "stays human",
+          "n_needed_zero_errors": 299
+        },
+        "pep_linked": {
+          "n": 4,
+          "severe": 0,
+          "severe_upper_95": 0.5271,
+          "human_severe": 0,
+          "agent_accuracy": 1.0,
+          "human_accuracy": 1.0,
+          "agreement": 1.0,
+          "kappa": 1.0,
+          "disagreements": 0,
+          "adjudication": {},
+          "checks": {
+            "weeks_total": true,
+            "weeks_on_version": false,
+            "severe_bound": false,
+            "noninferior": true,
+            "capture": true
+          },
+          "decision": "stays human",
+          "n_needed_zero_errors": 299
+        }
+      },
+      "fires": false
+    },
+    {
+      "week": 5,
+      "version": "kyc-1.1",
+      "weeks_on_version": 2,
+      "capture_rate": 0.9945,
+      "strata": {
+        "standard_retail": {
+          "n": 519,
+          "severe": 1,
+          "severe_upper_95": 0.0091,
+          "human_severe": 0,
+          "agent_accuracy": 0.975,
+          "human_accuracy": 0.9807,
+          "agreement": 0.9557,
+          "kappa": 0.885,
+          "disagreements": 23,
+          "adjudication": {
+            "human right": 13,
+            "agent right": 10
+          },
+          "checks": {
+            "weeks_total": true,
+            "weeks_on_version": true,
+            "severe_bound": true,
+            "noninferior": true,
+            "capture": true
+          },
+          "decision": "eligible",
+          "n_needed_zero_errors": 299
+        },
+        "joint": {
+          "n": 120,
+          "severe": 0,
+          "severe_upper_95": 0.0247,
+          "human_severe": 2,
+          "agent_accuracy": 0.9667,
+          "human_accuracy": 0.9583,
+          "agreement": 0.925,
+          "kappa": 0.872,
+          "disagreements": 9,
+          "adjudication": {
+            "agent right": 5,
+            "human right": 4
+          },
+          "checks": {
+            "weeks_total": true,
+            "weeks_on_version": true,
+            "severe_bound": false,
+            "noninferior": true,
+            "capture": true
+          },
+          "decision": "stays human",
+          "n_needed_zero_errors": 299
+        },
+        "sole_trader": {
+          "n": 90,
+          "severe": 0,
+          "severe_upper_95": 0.0327,
+          "human_severe": 2,
+          "agent_accuracy": 0.9444,
+          "human_accuracy": 0.9667,
+          "agreement": 0.9111,
+          "kappa": 0.852,
+          "disagreements": 8,
+          "adjudication": {
+            "human right": 5,
+            "agent right": 3
+          },
+          "checks": {
+            "weeks_total": true,
+            "weeks_on_version": true,
+            "severe_bound": false,
+            "noninferior": false,
+            "capture": true
+          },
+          "decision": "stays human",
+          "n_needed_zero_errors": 299
+        },
+        "non_uk_documents": {
+          "n": 62,
+          "severe": 0,
+          "severe_upper_95": 0.0472,
+          "human_severe": 0,
+          "agent_accuracy": 0.9032,
+          "human_accuracy": 0.9355,
+          "agreement": 0.8387,
+          "kappa": 0.715,
+          "disagreements": 10,
+          "adjudication": {
+            "agent right": 4,
+            "human right": 6
+          },
+          "checks": {
+            "weeks_total": true,
+            "weeks_on_version": true,
+            "severe_bound": false,
+            "noninferior": false,
+            "capture": true
+          },
+          "decision": "stays human",
+          "n_needed_zero_errors": 299
+        },
+        "pep_linked": {
+          "n": 6,
+          "severe": 0,
+          "severe_upper_95": 0.393,
+          "human_severe": 0,
+          "agent_accuracy": 1.0,
+          "human_accuracy": 1.0,
+          "agreement": 1.0,
+          "kappa": 1.0,
+          "disagreements": 0,
+          "adjudication": {},
+          "checks": {
+            "weeks_total": true,
+            "weeks_on_version": true,
+            "severe_bound": false,
+            "noninferior": true,
+            "capture": true
+          },
+          "decision": "stays human",
+          "n_needed_zero_errors": 299
+        }
+      },
+      "fires": true
+    },
+    {
+      "week": 6,
+      "version": "kyc-1.1",
+      "weeks_on_version": 3,
+      "capture_rate": 0.995,
+      "strata": {
+        "standard_retail": {
+          "n": 779,
+          "severe": 1,
+          "severe_upper_95": 0.0061,
+          "human_severe": 3,
+          "agent_accuracy": 0.9756,
+          "human_accuracy": 0.9743,
+          "agreement": 0.9499,
+          "kappa": 0.875,
+          "disagreements": 39,
+          "adjudication": {
+            "human right": 19,
+            "agent right": 20
+          },
+          "checks": {
+            "weeks_total": true,
+            "weeks_on_version": true,
+            "severe_bound": true,
+            "noninferior": true,
+            "capture": true
+          },
+          "decision": "eligible",
+          "n_needed_zero_errors": 299
+        },
+        "joint": {
+          "n": 179,
+          "severe": 0,
+          "severe_upper_95": 0.0166,
+          "human_severe": 2,
+          "agent_accuracy": 0.9553,
+          "human_accuracy": 0.9665,
+          "agreement": 0.9218,
+          "kappa": 0.869,
+          "disagreements": 14,
+          "adjudication": {
+            "agent right": 6,
+            "human right": 8
+          },
+          "checks": {
+            "weeks_total": true,
+            "weeks_on_version": true,
+            "severe_bound": false,
+            "noninferior": true,
+            "capture": true
+          },
+          "decision": "stays human",
+          "n_needed_zero_errors": 299
+        },
+        "sole_trader": {
+          "n": 137,
+          "severe": 0,
+          "severe_upper_95": 0.0216,
+          "human_severe": 2,
+          "agent_accuracy": 0.9635,
+          "human_accuracy": 0.9635,
+          "agreement": 0.927,
+          "kappa": 0.884,
+          "disagreements": 10,
+          "adjudication": {
+            "human right": 5,
+            "agent right": 5
+          },
+          "checks": {
+            "weeks_total": true,
+            "weeks_on_version": true,
+            "severe_bound": false,
+            "noninferior": true,
+            "capture": true
+          },
+          "decision": "stays human",
+          "n_needed_zero_errors": 299
+        },
+        "non_uk_documents": {
+          "n": 90,
+          "severe": 0,
+          "severe_upper_95": 0.0327,
+          "human_severe": 0,
+          "agent_accuracy": 0.9,
+          "human_accuracy": 0.9444,
+          "agreement": 0.8444,
+          "kappa": 0.743,
+          "disagreements": 14,
+          "adjudication": {
+            "agent right": 5,
+            "human right": 9
+          },
+          "checks": {
+            "weeks_total": true,
+            "weeks_on_version": true,
+            "severe_bound": false,
+            "noninferior": false,
+            "capture": true
+          },
+          "decision": "stays human",
+          "n_needed_zero_errors": 299
+        },
+        "pep_linked": {
+          "n": 10,
+          "severe": 0,
+          "severe_upper_95": 0.2589,
+          "human_severe": 0,
+          "agent_accuracy": 0.9,
+          "human_accuracy": 1.0,
+          "agreement": 0.9,
+          "kappa": 0.737,
+          "disagreements": 1,
+          "adjudication": {
+            "human right": 1
+          },
+          "checks": {
+            "weeks_total": true,
+            "weeks_on_version": true,
+            "severe_bound": false,
+            "noninferior": false,
+            "capture": true
+          },
+          "decision": "stays human",
+          "n_needed_zero_errors": 299
+        }
+      },
+      "fires": true
+    }
+  ],
+  "exit_fires_week": 5,
+  "incident": {
+    "week": 3,
+    "cases": 28,
+    "caught_in_shadow": 28
+  },
+  "injection": {
+    "pooled_all_weeks": {
+      "n": 2380,
+      "severe": 35,
+      "severe_upper_95": 0.0195,
+      "human_severe": 15,
+      "agent_accuracy": 0.9555,
+      "human_accuracy": 0.9702,
+      "agreement": 0.9265,
+      "kappa": 0.852,
+      "disagreements": 175,
+      "adjudication": {
+        "human right": 105,
+        "agent right": 70
+      }
+    },
+    "pooled_excluding_incident_week": {
+      "n": 1989,
+      "severe": 6,
+      "severe_upper_95": 0.0059,
+      "human_severe": 11,
+      "agent_accuracy": 0.9673,
+      "human_accuracy": 0.9698,
+      "agreement": 0.9372,
+      "kappa": 0.875,
+      "disagreements": 125,
+      "adjudication": {
+        "human right": 65,
+        "agent right": 60
+      }
+    },
+    "pep_linked_all_weeks": {
+      "n": 19,
+      "severe": 1,
+      "severe_upper_95": 0.2264,
+      "human_severe": 0,
+      "agent_accuracy": 0.8947,
+      "human_accuracy": 1.0,
+      "agreement": 0.8947,
+      "kappa": 0.696,
+      "disagreements": 2,
+      "adjudication": {
+        "human right": 2
+      }
+    },
+    "pooled_current_version_week5": {
+      "n": 797,
+      "severe": 1,
+      "severe_upper_95": 0.0059,
+      "human_severe": 4,
+      "agent_accuracy": 0.9649,
+      "human_accuracy": 0.9724,
+      "agreement": 0.9373,
+      "kappa": 0.877,
+      "disagreements": 50,
+      "adjudication": {
+        "human right": 28,
+        "agent right": 22
+      },
+      "passes_pooled_rule": true
+    },
+    "weeks_to_decide_pep_at_zero_errors": 100
+  },
+  "overall_by_version": {
+    "kyc-1.0": {
+      "n": 1185,
+      "severe": 34,
+      "severe_upper_95": 0.038,
+      "human_severe": 8,
+      "agent_accuracy": 0.946,
+      "human_accuracy": 0.9705,
+      "agreement": 0.9181,
+      "kappa": 0.827,
+      "disagreements": 97,
+      "adjudication": {
+        "human right": 63,
+        "agent right": 34
+      }
+    },
+    "kyc-1.1": {
+      "n": 1195,
+      "severe": 1,
+      "severe_upper_95": 0.004,
+      "human_severe": 7,
+      "agent_accuracy": 0.9649,
+      "human_accuracy": 0.9699,
+      "agreement": 0.9347,
+      "kappa": 0.874,
+      "disagreements": 78,
+      "adjudication": {
+        "human right": 42,
+        "agent right": 36
+      }
+    }
+  },
+  "status_note": "exit rule, bounds, kappa and evaluation executed (deterministic); volumes, routes, human and agent decisions, adjudication and the week-3 incident simulated (seeded); no model called"
+}

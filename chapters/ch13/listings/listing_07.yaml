@@ -1,0 +1,18 @@
+- claim_case:
+    try:
+      call: http.post
+      args:
+        url: '${gw + "/mcp/halcyon-cases/mcp"}'
+        auth: {type: OIDC}
+        body: {jsonrpc: "2.0", id: 1, method: tools/call,
+               params: {name: claim_case, arguments: {key: '${idem_key}'}}}
+      result: claim
+    except:
+      as: e
+      steps:
+        - duplicate:
+            switch:
+              - condition: '${e.code == 409}'
+                return: {outcome: duplicate, key: '${idem_key}'}
+        - reraise:
+            raise: '${e}'

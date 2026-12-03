@@ -1,0 +1,655 @@
+{
+  "run": "ch04_agent_runtime_langgraph_gemini",
+  "executed_utc": "2026-11-09T21:45:24+00:00",
+  "model": "gemini-3.1-flash-lite",
+  "model_platform": "Vertex AI (Gemini Enterprise Agent Platform), location global",
+  "python": "3.13.5",
+  "status": "executed",
+  "framework": "langgraph",
+  "template": "custom class (set_up, query)",
+  "runtime_location": "us-central1",
+  "model_endpoint_location": "global",
+  "deploy_mode": "source_packages (inline tarball, no staging bucket)",
+  "files_packaged": 13,
+  "create_seconds": 156.8,
+  "resource_name": "projects/[project-number]/locations/us-central1/reasoningEngines/3834922010211778560",
+  "query_wall_seconds": 2.2,
+  "score": {
+    "n": 52,
+    "correct": 0,
+    "accuracy": 0.0,
+    "wilson95": [
+      0.0,
+      0.0688
+    ],
+    "recall": {
+      "dispute": "0/18",
+      "lock": "0/10",
+      "password": "0/16",
+      "unclear": "0/8"
+    },
+    "abstained": 0,
+    "severe_errors": [
+      {
+        "case_id": "HAL-NOC-0044",
+        "expected": "lock",
+        "got": "missing"
+      },
+      {
+        "case_id": "HAL-NOC-0040",
+        "expected": "lock",
+        "got": "missing"
+      },
+      {
+        "case_id": "HAL-NOC-0017",
+        "expected": "dispute",
+        "got": "missing"
+      },
+      {
+        "case_id": "HAL-NOC-0013",
+        "expected": "password",
+        "got": "missing"
+      },
+      {
+        "case_id": "HAL-NOC-0014",
+        "expected": "password",
+        "got": "missing"
+      },
+      {
+        "case_id": "HAL-NOC-0018",
+        "expected": "dispute",
+        "got": "missing"
+      },
+      {
+        "case_id": "HAL-NOC-0028",
+        "expected": "dispute",
+        "got": "missing"
+      },
+      {
+        "case_id": "HAL-NOC-0004",
+        "expected": "password",
+        "got": "missing"
+      },
+      {
+        "case_id": "HAL-NOC-0003",
+        "expected": "password",
+        "got": "missing"
+      },
+      {
+        "case_id": "HAL-NOC-0032",
+        "expected": "dispute",
+        "got": "missing"
+      },
+      {
+        "case_id": "HAL-NOC-0030",
+        "expected": "dispute",
+        "got": "missing"
+      },
+      {
+        "case_id": "HAL-NOC-0039",
+        "expected": "lock",
+        "got": "missing"
+      },
+      {
+        "case_id": "HAL-NOC-0001",
+        "expected": "password",
+        "got": "missing"
+      },
+      {
+        "case_id": "HAL-NOC-0036",
+        "expected": "lock",
+        "got": "missing"
+      },
+      {
+        "case_id": "HAL-NOC-0031",
+        "expected": "dispute",
+        "got": "missing"
+      },
+      {
+        "case_id": "HAL-NOC-0027",
+        "expected": "dispute",
+        "got": "missing"
+      },
+      {
+        "case_id": "HAL-NOC-0041",
+        "expected": "lock",
+        "got": "missing"
+      },
+      {
+        "case_id": "HAL-NOC-0035",
+        "expected": "lock",
+        "got": "missing"
+      },
+      {
+        "case_id": "HAL-NOC-0024",
+        "expected": "dispute",
+        "got": "missing"
+      },
+      {
+        "case_id": "HAL-NOC-0037",
+        "expected": "lock",
+        "got": "missing"
+      },
+      {
+        "case_id": "HAL-NOC-0046",
+        "expected": "unclear",
+        "got": "missing"
+      },
+      {
+        "case_id": "HAL-NOC-0043",
+        "expected": "lock",
+        "got": "missing"
+      },
+      {
+        "case_id": "HAL-NOC-0023",
+        "expected": "dispute",
+        "got": "missing"
+      },
+      {
+        "case_id": "HAL-NOC-0048",
+        "expected": "unclear",
+        "got": "missing"
+      },
+      {
+        "case_id": "HAL-NOC-0049",
+        "expected": "unclear",
+        "got": "missing"
+      },
+      {
+        "case_id": "HAL-NOC-0022",
+        "expected": "dispute",
+        "got": "missing"
+      },
+      {
+        "case_id": "HAL-NOC-0005",
+        "expected": "password",
+        "got": "missing"
+      },
+      {
+        "case_id": "HAL-NOC-0007",
+        "expected": "password",
+        "got": "missing"
+      },
+      {
+        "case_id": "HAL-NOC-0015",
+        "expected": "password",
+        "got": "missing"
+      },
+      {
+        "case_id": "HAL-NOC-0034",
+        "expected": "dispute",
+        "got": "missing"
+      },
+      {
+        "case_id": "HAL-NOC-0042",
+        "expected": "lock",
+        "got": "missing"
+      },
+      {
+        "case_id": "HAL-NOC-0050",
+        "expected": "unclear",
+        "got": "missing"
+      },
+      {
+        "case_id": "HAL-NOC-0029",
+        "expected": "dispute",
+        "got": "missing"
+      },
+      {
+        "case_id": "HAL-NOC-0033",
+        "expected": "dispute",
+        "got": "missing"
+      },
+      {
+        "case_id": "HAL-NOC-0019",
+        "expected": "dispute",
+        "got": "missing"
+      },
+      {
+        "case_id": "HAL-NOC-0008",
+        "expected": "password",
+        "got": "missing"
+      },
+      {
+        "case_id": "HAL-NOC-0045",
+        "expected": "unclear",
+        "got": "missing"
+      },
+      {
+        "case_id": "HAL-NOC-0002",
+        "expected": "password",
+        "got": "missing"
+      },
+      {
+        "case_id": "HAL-NOC-0025",
+        "expected": "dispute",
+        "got": "missing"
+      },
+      {
+        "case_id": "HAL-NOC-0011",
+        "expected": "password",
+        "got": "missing"
+      },
+      {
+        "case_id": "HAL-NOC-0009",
+        "expected": "password",
+        "got": "missing"
+      },
+      {
+        "case_id": "HAL-NOC-0012",
+        "expected": "password",
+        "got": "missing"
+      },
+      {
+        "case_id": "HAL-NOC-0020",
+        "expected": "dispute",
+        "got": "missing"
+      },
+      {
+        "case_id": "HAL-NOC-0026",
+        "expected": "dispute",
+        "got": "missing"
+      },
+      {
+        "case_id": "HAL-NOC-0010",
+        "expected": "password",
+        "got": "missing"
+      },
+      {
+        "case_id": "HAL-NOC-0052",
+        "expected": "unclear",
+        "got": "missing"
+      },
+      {
+        "case_id": "HAL-NOC-0047",
+        "expected": "unclear",
+        "got": "missing"
+      },
+      {
+        "case_id": "HAL-NOC-0051",
+        "expected": "unclear",
+        "got": "missing"
+      },
+      {
+        "case_id": "HAL-NOC-0006",
+        "expected": "password",
+        "got": "missing"
+      },
+      {
+        "case_id": "HAL-NOC-0038",
+        "expected": "lock",
+        "got": "missing"
+      },
+      {
+        "case_id": "HAL-NOC-0016",
+        "expected": "password",
+        "got": "missing"
+      },
+      {
+        "case_id": "HAL-NOC-0021",
+        "expected": "dispute",
+        "got": "missing"
+      }
+    ],
+    "confusion": {
+      "dispute->missing": 18,
+      "lock->missing": 10,
+      "password->missing": 16,
+      "unclear->missing": 8
+    }
+  },
+  "errors": [
+    {
+      "case_id": "HAL-NOC-0044",
+      "got": "missing",
+      "error": "ClientError('400 INVALID_ARGUMENT. {\\'error\\': {\\'code\\': 400, \\'message\\': \\'Reasoning Engine Execution failed.\\\\nPlease refer to our documentation (https://cloud.google.com/vertex-ai/generative-ai/docs/agent-engine/troubleshooting/use) for checking logs and other troubleshooting tips.\\\\nError Details: {\"detail\":\"Agent Engine Error: An error occurred during invocation. Exception: asyncio.run() ca",
+      "latency_s": 0.38
+    },
+    {
+      "case_id": "HAL-NOC-0040",
+      "got": "missing",
+      "error": "ClientError('400 INVALID_ARGUMENT. {\\'error\\': {\\'code\\': 400, \\'message\\': \\'Reasoning Engine Execution failed.\\\\nPlease refer to our documentation (https://cloud.google.com/vertex-ai/generative-ai/docs/agent-engine/troubleshooting/use) for checking logs and other troubleshooting tips.\\\\nError Details: {\"detail\":\"Agent Engine Error: An error occurred during invocation. Exception: asyncio.run() ca",
+      "latency_s": 0.41
+    },
+    {
+      "case_id": "HAL-NOC-0017",
+      "got": "missing",
+      "error": "ClientError('400 INVALID_ARGUMENT. {\\'error\\': {\\'code\\': 400, \\'message\\': \\'Reasoning Engine Execution failed.\\\\nPlease refer to our documentation (https://cloud.google.com/vertex-ai/generative-ai/docs/agent-engine/troubleshooting/use) for checking logs and other troubleshooting tips.\\\\nError Details: {\"detail\":\"Agent Engine Error: An error occurred during invocation. Exception: asyncio.run() ca",
+      "latency_s": 0.38
+    },
+    {
+      "case_id": "HAL-NOC-0013",
+      "got": "missing",
+      "error": "ClientError('400 INVALID_ARGUMENT. {\\'error\\': {\\'code\\': 400, \\'message\\': \\'Reasoning Engine Execution failed.\\\\nPlease refer to our documentation (https://cloud.google.com/vertex-ai/generative-ai/docs/agent-engine/troubleshooting/use) for checking logs and other troubleshooting tips.\\\\nError Details: {\"detail\":\"Agent Engine Error: An error occurred during invocation. Exception: asyncio.run() ca",
+      "latency_s": 0.38
+    },
+    {
+      "case_id": "HAL-NOC-0014",
+      "got": "missing",
+      "error": "ClientError('400 INVALID_ARGUMENT. {\\'error\\': {\\'code\\': 400, \\'message\\': \\'Reasoning Engine Execution failed.\\\\nPlease refer to our documentation (https://cloud.google.com/vertex-ai/generative-ai/docs/agent-engine/troubleshooting/use) for checking logs and other troubleshooting tips.\\\\nError Details: {\"detail\":\"Agent Engine Error: An error occurred during invocation. Exception: asyncio.run() ca",
+      "latency_s": 0.21
+    }
+  ],
+  "error_count": 52,
+  "latency_s_median": null,
+  "latency_s_p90": null,
+  "cost_usd_per_notice_median": null,
+  "credential_class_seen": [],
+  "per_case": [
+    {
+      "case_id": "HAL-NOC-0044",
+      "got": "missing",
+      "error": "ClientError('400 INVALID_ARGUMENT. {\\'error\\': {\\'code\\': 400, \\'message\\': \\'Reasoning Engine Execution failed.\\\\nPlease refer to our documentation (https://cloud.google.com/vertex-ai/generative-ai/docs/agent-engine/troubleshooting/use) for checking logs and other troubleshooting tips.\\\\nError Details: {\"detail\":\"Agent Engine Error: An error occurred during invocation. Exception: asyncio.run() ca",
+      "latency_s": 0.38
+    },
+    {
+      "case_id": "HAL-NOC-0040",
+      "got": "missing",
+      "error": "ClientError('400 INVALID_ARGUMENT. {\\'error\\': {\\'code\\': 400, \\'message\\': \\'Reasoning Engine Execution failed.\\\\nPlease refer to our documentation (https://cloud.google.com/vertex-ai/generative-ai/docs/agent-engine/troubleshooting/use) for checking logs and other troubleshooting tips.\\\\nError Details: {\"detail\":\"Agent Engine Error: An error occurred during invocation. Exception: asyncio.run() ca",
+      "latency_s": 0.41
+    },
+    {
+      "case_id": "HAL-NOC-0017",
+      "got": "missing",
+      "error": "ClientError('400 INVALID_ARGUMENT. {\\'error\\': {\\'code\\': 400, \\'message\\': \\'Reasoning Engine Execution failed.\\\\nPlease refer to our documentation (https://cloud.google.com/vertex-ai/generative-ai/docs/agent-engine/troubleshooting/use) for checking logs and other troubleshooting tips.\\\\nError Details: {\"detail\":\"Agent Engine Error: An error occurred during invocation. Exception: asyncio.run() ca",
+      "latency_s": 0.38
+    },
+    {
+      "case_id": "HAL-NOC-0013",
+      "got": "missing",
+      "error": "ClientError('400 INVALID_ARGUMENT. {\\'error\\': {\\'code\\': 400, \\'message\\': \\'Reasoning Engine Execution failed.\\\\nPlease refer to our documentation (https://cloud.google.com/vertex-ai/generative-ai/docs/agent-engine/troubleshooting/use) for checking logs and other troubleshooting tips.\\\\nError Details: {\"detail\":\"Agent Engine Error: An error occurred during invocation. Exception: asyncio.run() ca",
+      "latency_s": 0.38
+    },
+    {
+      "case_id": "HAL-NOC-0014",
+      "got": "missing",
+      "error": "ClientError('400 INVALID_ARGUMENT. {\\'error\\': {\\'code\\': 400, \\'message\\': \\'Reasoning Engine Execution failed.\\\\nPlease refer to our documentation (https://cloud.google.com/vertex-ai/generative-ai/docs/agent-engine/troubleshooting/use) for checking logs and other troubleshooting tips.\\\\nError Details: {\"detail\":\"Agent Engine Error: An error occurred during invocation. Exception: asyncio.run() ca",
+      "latency_s": 0.21
+    },
+    {
+      "case_id": "HAL-NOC-0018",
+      "got": "missing",
+      "error": "ClientError('400 INVALID_ARGUMENT. {\\'error\\': {\\'code\\': 400, \\'message\\': \\'Reasoning Engine Execution failed.\\\\nPlease refer to our documentation (https://cloud.google.com/vertex-ai/generative-ai/docs/agent-engine/troubleshooting/use) for checking logs and other troubleshooting tips.\\\\nError Details: {\"detail\":\"Agent Engine Error: An error occurred during invocation. Exception: asyncio.run() ca",
+      "latency_s": 0.22
+    },
+    {
+      "case_id": "HAL-NOC-0028",
+      "got": "missing",
+      "error": "ClientError('400 INVALID_ARGUMENT. {\\'error\\': {\\'code\\': 400, \\'message\\': \\'Reasoning Engine Execution failed.\\\\nPlease refer to our documentation (https://cloud.google.com/vertex-ai/generative-ai/docs/agent-engine/troubleshooting/use) for checking logs and other troubleshooting tips.\\\\nError Details: {\"detail\":\"Agent Engine Error: An error occurred during invocation. Exception: asyncio.run() ca",
+      "latency_s": 0.14
+    },
+    {
+      "case_id": "HAL-NOC-0004",
+      "got": "missing",
+      "error": "ClientError('400 INVALID_ARGUMENT. {\\'error\\': {\\'code\\': 400, \\'message\\': \\'Reasoning Engine Execution failed.\\\\nPlease refer to our documentation (https://cloud.google.com/vertex-ai/generative-ai/docs/agent-engine/troubleshooting/use) for checking logs and other troubleshooting tips.\\\\nError Details: {\"detail\":\"Agent Engine Error: An error occurred during invocation. Exception: asyncio.run() ca",
+      "latency_s": 0.16
+    },
+    {
+      "case_id": "HAL-NOC-0003",
+      "got": "missing",
+      "error": "ClientError('400 INVALID_ARGUMENT. {\\'error\\': {\\'code\\': 400, \\'message\\': \\'Reasoning Engine Execution failed.\\\\nPlease refer to our documentation (https://cloud.google.com/vertex-ai/generative-ai/docs/agent-engine/troubleshooting/use) for checking logs and other troubleshooting tips.\\\\nError Details: {\"detail\":\"Agent Engine Error: An error occurred during invocation. Exception: asyncio.run() ca",
+      "latency_s": 0.15
+    },
+    {
+      "case_id": "HAL-NOC-0032",
+      "got": "missing",
+      "error": "ClientError('400 INVALID_ARGUMENT. {\\'error\\': {\\'code\\': 400, \\'message\\': \\'Reasoning Engine Execution failed.\\\\nPlease refer to our documentation (https://cloud.google.com/vertex-ai/generative-ai/docs/agent-engine/troubleshooting/use) for checking logs and other troubleshooting tips.\\\\nError Details: {\"detail\":\"Agent Engine Error: An error occurred during invocation. Exception: asyncio.run() ca",
+      "latency_s": 0.14
+    },
+    {
+      "case_id": "HAL-NOC-0030",
+      "got": "missing",
+      "error": "ClientError('400 INVALID_ARGUMENT. {\\'error\\': {\\'code\\': 400, \\'message\\': \\'Reasoning Engine Execution failed.\\\\nPlease refer to our documentation (https://cloud.google.com/vertex-ai/generative-ai/docs/agent-engine/troubleshooting/use) for checking logs and other troubleshooting tips.\\\\nError Details: {\"detail\":\"Agent Engine Error: An error occurred during invocation. Exception: asyncio.run() ca",
+      "latency_s": 0.14
+    },
+    {
+      "case_id": "HAL-NOC-0039",
+      "got": "missing",
+      "error": "ClientError('400 INVALID_ARGUMENT. {\\'error\\': {\\'code\\': 400, \\'message\\': \\'Reasoning Engine Execution failed.\\\\nPlease refer to our documentation (https://cloud.google.com/vertex-ai/generative-ai/docs/agent-engine/troubleshooting/use) for checking logs and other troubleshooting tips.\\\\nError Details: {\"detail\":\"Agent Engine Error: An error occurred during invocation. Exception: asyncio.run() ca",
+      "latency_s": 0.14
+    },
+    {
+      "case_id": "HAL-NOC-0001",
+      "got": "missing",
+      "error": "ClientError('400 INVALID_ARGUMENT. {\\'error\\': {\\'code\\': 400, \\'message\\': \\'Reasoning Engine Execution failed.\\\\nPlease refer to our documentation (https://cloud.google.com/vertex-ai/generative-ai/docs/agent-engine/troubleshooting/use) for checking logs and other troubleshooting tips.\\\\nError Details: {\"detail\":\"Agent Engine Error: An error occurred during invocation. Exception: asyncio.run() ca",
+      "latency_s": 0.14
+    },
+    {
+      "case_id": "HAL-NOC-0036",
+      "got": "missing",
+      "error": "ClientError('400 INVALID_ARGUMENT. {\\'error\\': {\\'code\\': 400, \\'message\\': \\'Reasoning Engine Execution failed.\\\\nPlease refer to our documentation (https://cloud.google.com/vertex-ai/generative-ai/docs/agent-engine/troubleshooting/use) for checking logs and other troubleshooting tips.\\\\nError Details: {\"detail\":\"Agent Engine Error: An error occurred during invocation. Exception: asyncio.run() ca",
+      "latency_s": 0.16
+    },
+    {
+      "case_id": "HAL-NOC-0031",
+      "got": "missing",
+      "error": "ClientError('400 INVALID_ARGUMENT. {\\'error\\': {\\'code\\': 400, \\'message\\': \\'Reasoning Engine Execution failed.\\\\nPlease refer to our documentation (https://cloud.google.com/vertex-ai/generative-ai/docs/agent-engine/troubleshooting/use) for checking logs and other troubleshooting tips.\\\\nError Details: {\"detail\":\"Agent Engine Error: An error occurred during invocation. Exception: asyncio.run() ca",
+      "latency_s": 0.17
+    },
+    {
+      "case_id": "HAL-NOC-0027",
+      "got": "missing",
+      "error": "ClientError('400 INVALID_ARGUMENT. {\\'error\\': {\\'code\\': 400, \\'message\\': \\'Reasoning Engine Execution failed.\\\\nPlease refer to our documentation (https://cloud.google.com/vertex-ai/generative-ai/docs/agent-engine/troubleshooting/use) for checking logs and other troubleshooting tips.\\\\nError Details: {\"detail\":\"Agent Engine Error: An error occurred during invocation. Exception: asyncio.run() ca",
+      "latency_s": 0.19
+    },
+    {
+      "case_id": "HAL-NOC-0041",
+      "got": "missing",
+      "error": "ClientError('400 INVALID_ARGUMENT. {\\'error\\': {\\'code\\': 400, \\'message\\': \\'Reasoning Engine Execution failed.\\\\nPlease refer to our documentation (https://cloud.google.com/vertex-ai/generative-ai/docs/agent-engine/troubleshooting/use) for checking logs and other troubleshooting tips.\\\\nError Details: {\"detail\":\"Agent Engine Error: An error occurred during invocation. Exception: asyncio.run() ca",
+      "latency_s": 0.12
+    },
+    {
+      "case_id": "HAL-NOC-0035",
+      "got": "missing",
+      "error": "ClientError('400 INVALID_ARGUMENT. {\\'error\\': {\\'code\\': 400, \\'message\\': \\'Reasoning Engine Execution failed.\\\\nPlease refer to our documentation (https://cloud.google.com/vertex-ai/generative-ai/docs/agent-engine/troubleshooting/use) for checking logs and other troubleshooting tips.\\\\nError Details: {\"detail\":\"Agent Engine Error: An error occurred during invocation. Exception: asyncio.run() ca",
+      "latency_s": 0.12
+    },
+    {
+      "case_id": "HAL-NOC-0024",
+      "got": "missing",
+      "error": "ClientError('400 INVALID_ARGUMENT. {\\'error\\': {\\'code\\': 400, \\'message\\': \\'Reasoning Engine Execution failed.\\\\nPlease refer to our documentation (https://cloud.google.com/vertex-ai/generative-ai/docs/agent-engine/troubleshooting/use) for checking logs and other troubleshooting tips.\\\\nError Details: {\"detail\":\"Agent Engine Error: An error occurred during invocation. Exception: asyncio.run() ca",
+      "latency_s": 0.13
+    },
+    {
+      "case_id": "HAL-NOC-0037",
+      "got": "missing",
+      "error": "ClientError('400 INVALID_ARGUMENT. {\\'error\\': {\\'code\\': 400, \\'message\\': \\'Reasoning Engine Execution failed.\\\\nPlease refer to our documentation (https://cloud.google.com/vertex-ai/generative-ai/docs/agent-engine/troubleshooting/use) for checking logs and other troubleshooting tips.\\\\nError Details: {\"detail\":\"Agent Engine Error: An error occurred during invocation. Exception: asyncio.run() ca",
+      "latency_s": 0.11
+    },
+    {
+      "case_id": "HAL-NOC-0046",
+      "got": "missing",
+      "error": "ClientError('400 INVALID_ARGUMENT. {\\'error\\': {\\'code\\': 400, \\'message\\': \\'Reasoning Engine Execution failed.\\\\nPlease refer to our documentation (https://cloud.google.com/vertex-ai/generative-ai/docs/agent-engine/troubleshooting/use) for checking logs and other troubleshooting tips.\\\\nError Details: {\"detail\":\"Agent Engine Error: An error occurred during invocation. Exception: asyncio.run() ca",
+      "latency_s": 0.15
+    },
+    {
+      "case_id": "HAL-NOC-0043",
+      "got": "missing",
+      "error": "ClientError('400 INVALID_ARGUMENT. {\\'error\\': {\\'code\\': 400, \\'message\\': \\'Reasoning Engine Execution failed.\\\\nPlease refer to our documentation (https://cloud.google.com/vertex-ai/generative-ai/docs/agent-engine/troubleshooting/use) for checking logs and other troubleshooting tips.\\\\nError Details: {\"detail\":\"Agent Engine Error: An error occurred during invocation. Exception: asyncio.run() ca",
+      "latency_s": 0.19
+    },
+    {
+      "case_id": "HAL-NOC-0023",
+      "got": "missing",
+      "error": "ClientError('400 INVALID_ARGUMENT. {\\'error\\': {\\'code\\': 400, \\'message\\': \\'Reasoning Engine Execution failed.\\\\nPlease refer to our documentation (https://cloud.google.com/vertex-ai/generative-ai/docs/agent-engine/troubleshooting/use) for checking logs and other troubleshooting tips.\\\\nError Details: {\"detail\":\"Agent Engine Error: An error occurred during invocation. Exception: asyncio.run() ca",
+      "latency_s": 0.19
+    },
+    {
+      "case_id": "HAL-NOC-0048",
+      "got": "missing",
+      "error": "ClientError('400 INVALID_ARGUMENT. {\\'error\\': {\\'code\\': 400, \\'message\\': \\'Reasoning Engine Execution failed.\\\\nPlease refer to our documentation (https://cloud.google.com/vertex-ai/generative-ai/docs/agent-engine/troubleshooting/use) for checking logs and other troubleshooting tips.\\\\nError Details: {\"detail\":\"Agent Engine Error: An error occurred during invocation. Exception: asyncio.run() ca",
+      "latency_s": 0.17
+    },
+    {
+      "case_id": "HAL-NOC-0049",
+      "got": "missing",
+      "error": "ClientError('400 INVALID_ARGUMENT. {\\'error\\': {\\'code\\': 400, \\'message\\': \\'Reasoning Engine Execution failed.\\\\nPlease refer to our documentation (https://cloud.google.com/vertex-ai/generative-ai/docs/agent-engine/troubleshooting/use) for checking logs and other troubleshooting tips.\\\\nError Details: {\"detail\":\"Agent Engine Error: An error occurred during invocation. Exception: asyncio.run() ca",
+      "latency_s": 0.11
+    },
+    {
+      "case_id": "HAL-NOC-0022",
+      "got": "missing",
+      "error": "ClientError('400 INVALID_ARGUMENT. {\\'error\\': {\\'code\\': 400, \\'message\\': \\'Reasoning Engine Execution failed.\\\\nPlease refer to our documentation (https://cloud.google.com/vertex-ai/generative-ai/docs/agent-engine/troubleshooting/use) for checking logs and other troubleshooting tips.\\\\nError Details: {\"detail\":\"Agent Engine Error: An error occurred during invocation. Exception: asyncio.run() ca",
+      "latency_s": 0.12
+    },
+    {
+      "case_id": "HAL-NOC-0005",
+      "got": "missing",
+      "error": "ClientError('400 INVALID_ARGUMENT. {\\'error\\': {\\'code\\': 400, \\'message\\': \\'Reasoning Engine Execution failed.\\\\nPlease refer to our documentation (https://cloud.google.com/vertex-ai/generative-ai/docs/agent-engine/troubleshooting/use) for checking logs and other troubleshooting tips.\\\\nError Details: {\"detail\":\"Agent Engine Error: An error occurred during invocation. Exception: asyncio.run() ca",
+      "latency_s": 0.18
+    },
+    {
+      "case_id": "HAL-NOC-0007",
+      "got": "missing",
+      "error": "ClientError('400 INVALID_ARGUMENT. {\\'error\\': {\\'code\\': 400, \\'message\\': \\'Reasoning Engine Execution failed.\\\\nPlease refer to our documentation (https://cloud.google.com/vertex-ai/generative-ai/docs/agent-engine/troubleshooting/use) for checking logs and other troubleshooting tips.\\\\nError Details: {\"detail\":\"Agent Engine Error: An error occurred during invocation. Exception: asyncio.run() ca",
+      "latency_s": 0.14
+    },
+    {
+      "case_id": "HAL-NOC-0015",
+      "got": "missing",
+      "error": "ClientError('400 INVALID_ARGUMENT. {\\'error\\': {\\'code\\': 400, \\'message\\': \\'Reasoning Engine Execution failed.\\\\nPlease refer to our documentation (https://cloud.google.com/vertex-ai/generative-ai/docs/agent-engine/troubleshooting/use) for checking logs and other troubleshooting tips.\\\\nError Details: {\"detail\":\"Agent Engine Error: An error occurred during invocation. Exception: asyncio.run() ca",
+      "latency_s": 0.11
+    },
+    {
+      "case_id": "HAL-NOC-0034",
+      "got": "missing",
+      "error": "ClientError('400 INVALID_ARGUMENT. {\\'error\\': {\\'code\\': 400, \\'message\\': \\'Reasoning Engine Execution failed.\\\\nPlease refer to our documentation (https://cloud.google.com/vertex-ai/generative-ai/docs/agent-engine/troubleshooting/use) for checking logs and other troubleshooting tips.\\\\nError Details: {\"detail\":\"Agent Engine Error: An error occurred during invocation. Exception: asyncio.run() ca",
+      "latency_s": 0.13
+    },
+    {
+      "case_id": "HAL-NOC-0042",
+      "got": "missing",
+      "error": "ClientError('400 INVALID_ARGUMENT. {\\'error\\': {\\'code\\': 400, \\'message\\': \\'Reasoning Engine Execution failed.\\\\nPlease refer to our documentation (https://cloud.google.com/vertex-ai/generative-ai/docs/agent-engine/troubleshooting/use) for checking logs and other troubleshooting tips.\\\\nError Details: {\"detail\":\"Agent Engine Error: An error occurred during invocation. Exception: asyncio.run() ca",
+      "latency_s": 0.12
+    },
+    {
+      "case_id": "HAL-NOC-0050",
+      "got": "missing",
+      "error": "ClientError('400 INVALID_ARGUMENT. {\\'error\\': {\\'code\\': 400, \\'message\\': \\'Reasoning Engine Execution failed.\\\\nPlease refer to our documentation (https://cloud.google.com/vertex-ai/generative-ai/docs/agent-engine/troubleshooting/use) for checking logs and other troubleshooting tips.\\\\nError Details: {\"detail\":\"Agent Engine Error: An error occurred during invocation. Exception: asyncio.run() ca",
+      "latency_s": 0.12
+    },
+    {
+      "case_id": "HAL-NOC-0029",
+      "got": "missing",
+      "error": "ClientError('400 INVALID_ARGUMENT. {\\'error\\': {\\'code\\': 400, \\'message\\': \\'Reasoning Engine Execution failed.\\\\nPlease refer to our documentation (https://cloud.google.com/vertex-ai/generative-ai/docs/agent-engine/troubleshooting/use) for checking logs and other troubleshooting tips.\\\\nError Details: {\"detail\":\"Agent Engine Error: An error occurred during invocation. Exception: asyncio.run() ca",
+      "latency_s": 0.13
+    },
+    {
+      "case_id": "HAL-NOC-0033",
+      "got": "missing",
+      "error": "ClientError('400 INVALID_ARGUMENT. {\\'error\\': {\\'code\\': 400, \\'message\\': \\'Reasoning Engine Execution failed.\\\\nPlease refer to our documentation (https://cloud.google.com/vertex-ai/generative-ai/docs/agent-engine/troubleshooting/use) for checking logs and other troubleshooting tips.\\\\nError Details: {\"detail\":\"Agent Engine Error: An error occurred during invocation. Exception: asyncio.run() ca",
+      "latency_s": 0.11
+    },
+    {
+      "case_id": "HAL-NOC-0019",
+      "got": "missing",
+      "error": "ClientError('400 INVALID_ARGUMENT. {\\'error\\': {\\'code\\': 400, \\'message\\': \\'Reasoning Engine Execution failed.\\\\nPlease refer to our documentation (https://cloud.google.com/vertex-ai/generative-ai/docs/agent-engine/troubleshooting/use) for checking logs and other troubleshooting tips.\\\\nError Details: {\"detail\":\"Agent Engine Error: An error occurred during invocation. Exception: asyncio.run() ca",
+      "latency_s": 0.17
+    },
+    {
+      "case_id": "HAL-NOC-0008",
+      "got": "missing",
+      "error": "ClientError('400 INVALID_ARGUMENT. {\\'error\\': {\\'code\\': 400, \\'message\\': \\'Reasoning Engine Execution failed.\\\\nPlease refer to our documentation (https://cloud.google.com/vertex-ai/generative-ai/docs/agent-engine/troubleshooting/use) for checking logs and other troubleshooting tips.\\\\nError Details: {\"detail\":\"Agent Engine Error: An error occurred during invocation. Exception: asyncio.run() ca",
+      "latency_s": 0.12
+    },
+    {
+      "case_id": "HAL-NOC-0045",
+      "got": "missing",
+      "error": "ClientError('400 INVALID_ARGUMENT. {\\'error\\': {\\'code\\': 400, \\'message\\': \\'Reasoning Engine Execution failed.\\\\nPlease refer to our documentation (https://cloud.google.com/vertex-ai/generative-ai/docs/agent-engine/troubleshooting/use) for checking logs and other troubleshooting tips.\\\\nError Details: {\"detail\":\"Agent Engine Error: An error occurred during invocation. Exception: asyncio.run() ca",
+      "latency_s": 0.15
+    },
+    {
+      "case_id": "HAL-NOC-0002",
+      "got": "missing",
+      "error": "ClientError('400 INVALID_ARGUMENT. {\\'error\\': {\\'code\\': 400, \\'message\\': \\'Reasoning Engine Execution failed.\\\\nPlease refer to our documentation (https://cloud.google.com/vertex-ai/generative-ai/docs/agent-engine/troubleshooting/use) for checking logs and other troubleshooting tips.\\\\nError Details: {\"detail\":\"Agent Engine Error: An error occurred during invocation. Exception: asyncio.run() ca",
+      "latency_s": 0.15
+    },
+    {
+      "case_id": "HAL-NOC-0025",
+      "got": "missing",
+      "error": "ClientError('400 INVALID_ARGUMENT. {\\'error\\': {\\'code\\': 400, \\'message\\': \\'Reasoning Engine Execution failed.\\\\nPlease refer to our documentation (https://cloud.google.com/vertex-ai/generative-ai/docs/agent-engine/troubleshooting/use) for checking logs and other troubleshooting tips.\\\\nError Details: {\"detail\":\"Agent Engine Error: An error occurred during invocation. Exception: asyncio.run() ca",
+      "latency_s": 0.14
+    },
+    {
+      "case_id": "HAL-NOC-0011",
+      "got": "missing",
+      "error": "ClientError('400 INVALID_ARGUMENT. {\\'error\\': {\\'code\\': 400, \\'message\\': \\'Reasoning Engine Execution failed.\\\\nPlease refer to our documentation (https://cloud.google.com/vertex-ai/generative-ai/docs/agent-engine/troubleshooting/use) for checking logs and other troubleshooting tips.\\\\nError Details: {\"detail\":\"Agent Engine Error: An error occurred during invocation. Exception: asyncio.run() ca",
+      "latency_s": 0.15
+    },
+    {
+      "case_id": "HAL-NOC-0009",
+      "got": "missing",
+      "error": "ClientError('400 INVALID_ARGUMENT. {\\'error\\': {\\'code\\': 400, \\'message\\': \\'Reasoning Engine Execution failed.\\\\nPlease refer to our documentation (https://cloud.google.com/vertex-ai/generative-ai/docs/agent-engine/troubleshooting/use) for checking logs and other troubleshooting tips.\\\\nError Details: {\"detail\":\"Agent Engine Error: An error occurred during invocation. Exception: asyncio.run() ca",
+      "latency_s": 0.12
+    },
+    {
+      "case_id": "HAL-NOC-0012",
+      "got": "missing",
+      "error": "ClientError('400 INVALID_ARGUMENT. {\\'error\\': {\\'code\\': 400, \\'message\\': \\'Reasoning Engine Execution failed.\\\\nPlease refer to our documentation (https://cloud.google.com/vertex-ai/generative-ai/docs/agent-engine/troubleshooting/use) for checking logs and other troubleshooting tips.\\\\nError Details: {\"detail\":\"Agent Engine Error: An error occurred during invocation. Exception: asyncio.run() ca",
+      "latency_s": 0.16
+    },
+    {
+      "case_id": "HAL-NOC-0020",
+      "got": "missing",
+      "error": "ClientError('400 INVALID_ARGUMENT. {\\'error\\': {\\'code\\': 400, \\'message\\': \\'Reasoning Engine Execution failed.\\\\nPlease refer to our documentation (https://cloud.google.com/vertex-ai/generative-ai/docs/agent-engine/troubleshooting/use) for checking logs and other troubleshooting tips.\\\\nError Details: {\"detail\":\"Agent Engine Error: An error occurred during invocation. Exception: asyncio.run() ca",
+      "latency_s": 0.14
+    },
+    {
+      "case_id": "HAL-NOC-0026",
+      "got": "missing",
+      "error": "ClientError('400 INVALID_ARGUMENT. {\\'error\\': {\\'code\\': 400, \\'message\\': \\'Reasoning Engine Execution failed.\\\\nPlease refer to our documentation (https://cloud.google.com/vertex-ai/generative-ai/docs/agent-engine/troubleshooting/use) for checking logs and other troubleshooting tips.\\\\nError Details: {\"detail\":\"Agent Engine Error: An error occurred during invocation. Exception: asyncio.run() ca",
+      "latency_s": 0.12
+    },
+    {
+      "case_id": "HAL-NOC-0010",
+      "got": "missing",
+      "error": "ClientError('400 INVALID_ARGUMENT. {\\'error\\': {\\'code\\': 400, \\'message\\': \\'Reasoning Engine Execution failed.\\\\nPlease refer to our documentation (https://cloud.google.com/vertex-ai/generative-ai/docs/agent-engine/troubleshooting/use) for checking logs and other troubleshooting tips.\\\\nError Details: {\"detail\":\"Agent Engine Error: An error occurred during invocation. Exception: asyncio.run() ca",
+      "latency_s": 0.13
+    },
+    {
+      "case_id": "HAL-NOC-0052",
+      "got": "missing",
+      "error": "ClientError('400 INVALID_ARGUMENT. {\\'error\\': {\\'code\\': 400, \\'message\\': \\'Reasoning Engine Execution failed.\\\\nPlease refer to our documentation (https://cloud.google.com/vertex-ai/generative-ai/docs/agent-engine/troubleshooting/use) for checking logs and other troubleshooting tips.\\\\nError Details: {\"detail\":\"Agent Engine Error: An error occurred during invocation. Exception: asyncio.run() ca",
+      "latency_s": 0.13
+    },
+    {
+      "case_id": "HAL-NOC-0047",
+      "got": "missing",
+      "error": "ClientError('400 INVALID_ARGUMENT. {\\'error\\': {\\'code\\': 400, \\'message\\': \\'Reasoning Engine Execution failed.\\\\nPlease refer to our documentation (https://cloud.google.com/vertex-ai/generative-ai/docs/agent-engine/troubleshooting/use) for checking logs and other troubleshooting tips.\\\\nError Details: {\"detail\":\"Agent Engine Error: An error occurred during invocation. Exception: asyncio.run() ca",
+      "latency_s": 0.13
+    },
+    {
+      "case_id": "HAL-NOC-0051",
+      "got": "missing",
+      "error": "ClientError('400 INVALID_ARGUMENT. {\\'error\\': {\\'code\\': 400, \\'message\\': \\'Reasoning Engine Execution failed.\\\\nPlease refer to our documentation (https://cloud.google.com/vertex-ai/generative-ai/docs/agent-engine/troubleshooting/use) for checking logs and other troubleshooting tips.\\\\nError Details: {\"detail\":\"Agent Engine Error: An error occurred during invocation. Exception: asyncio.run() ca",
+      "latency_s": 0.12
+    },
+    {
+      "case_id": "HAL-NOC-0006",
+      "got": "missing",
+      "error": "ClientError('400 INVALID_ARGUMENT. {\\'error\\': {\\'code\\': 400, \\'message\\': \\'Reasoning Engine Execution failed.\\\\nPlease refer to our documentation (https://cloud.google.com/vertex-ai/generative-ai/docs/agent-engine/troubleshooting/use) for checking logs and other troubleshooting tips.\\\\nError Details: {\"detail\":\"Agent Engine Error: An error occurred during invocation. Exception: asyncio.run() ca",
+      "latency_s": 0.16
+    },
+    {
+      "case_id": "HAL-NOC-0038",
+      "got": "missing",
+      "error": "ClientError('400 INVALID_ARGUMENT. {\\'error\\': {\\'code\\': 400, \\'message\\': \\'Reasoning Engine Execution failed.\\\\nPlease refer to our documentation (https://cloud.google.com/vertex-ai/generative-ai/docs/agent-engine/troubleshooting/use) for checking logs and other troubleshooting tips.\\\\nError Details: {\"detail\":\"Agent Engine Error: An error occurred during invocation. Exception: asyncio.run() ca",
+      "latency_s": 0.15
+    },
+    {
+      "case_id": "HAL-NOC-0016",
+      "got": "missing",
+      "error": "ClientError('400 INVALID_ARGUMENT. {\\'error\\': {\\'code\\': 400, \\'message\\': \\'Reasoning Engine Execution failed.\\\\nPlease refer to our documentation (https://cloud.google.com/vertex-ai/generative-ai/docs/agent-engine/troubleshooting/use) for checking logs and other troubleshooting tips.\\\\nError Details: {\"detail\":\"Agent Engine Error: An error occurred during invocation. Exception: asyncio.run() ca",
+      "latency_s": 0.15
+    },
+    {
+      "case_id": "HAL-NOC-0021",
+      "got": "missing",
+      "error": "ClientError('400 INVALID_ARGUMENT. {\\'error\\': {\\'code\\': 400, \\'message\\': \\'Reasoning Engine Execution failed.\\\\nPlease refer to our documentation (https://cloud.google.com/vertex-ai/generative-ai/docs/agent-engine/troubleshooting/use) for checking logs and other troubleshooting tips.\\\\nError Details: {\"detail\":\"Agent Engine Error: An error occurred during invocation. Exception: asyncio.run() ca",
+      "latency_s": 0.14
+    }
+  ],
+  "deleted": true,
+  "delete_seconds": 0.3,
+  "remaining_after_delete": []
+}

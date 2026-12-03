@@ -1,0 +1,61 @@
+{
+  "run": "ch08_commitments_sandbox",
+  "executed_utc": "2026-11-10T01:56:39+00:00",
+  "model": "none (deterministic check)",
+  "model_platform": "none",
+  "python": "3.13.5",
+  "status": "executed",
+  "services": 2,
+  "verdict_by_service": {
+    "lab.default_model": "BLOCK",
+    "lab.runtime": "BLOCK"
+  },
+  "service_counts": {
+    "OK": 0,
+    "EXCEPTION": 0,
+    "VERIFY": 0,
+    "BLOCK": 2
+  },
+  "findings": [
+    {
+      "service": "lab.default_model",
+      "rule": "B1",
+      "verdict": "BLOCK",
+      "why": "endpoint global: no residency guarantee"
+    },
+    {
+      "service": "lab.default_model",
+      "rule": "B11",
+      "verdict": "BLOCK",
+      "why": "gemini-3.1-flash-lite did not answer in europe-west2"
+    },
+    {
+      "service": "lab.runtime",
+      "rule": "B5",
+      "verdict": "BLOCK",
+      "why": "stored in us-central1"
+    },
+    {
+      "service": "lab.runtime",
+      "rule": "B6",
+      "verdict": "BLOCK",
+      "why": "no CMEK key"
+    },
+    {
+      "service": "project.cache",
+      "rule": "B7",
+      "verdict": "BLOCK",
+      "why": "implicit cache retention DURABLE: derived data at rest up to 24 h, Google default encryption, CMEK not supported"
+    },
+    {
+      "service": "project.interactions",
+      "rule": "B8",
+      "verdict": "VERIFY",
+      "why": "Interactions API store defaults to true; no evidence it is set false"
+    }
+  ],
+  "block_findings": 5,
+  "exit_code": 1,
+  "input": "sandbox (from probe)",
+  "probe_used": "ch08_residency_probe_gemini.json"
+}

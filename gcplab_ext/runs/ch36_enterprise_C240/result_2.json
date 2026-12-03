@@ -1,0 +1,84 @@
+{
+  "after_revocation": [
+    "public"
+  ],
+  "plan_digest": "1b91fc127d7ac1b0301d97522fd753976c9f7a0f8ac0c24a6f2815b0f77c345c",
+  "repositories": {
+    "bad": {
+      "base": "957632cbf007fbcf5f493aa18b546e2323bc069f",
+      "changed_files": [
+        "fee.py"
+      ],
+      "decision": "HOLD",
+      "diff_sha256": "36d2bffa847d9ab4f51cd8a41cc49b82fea95641a3b2d7b0b1d29cfeeae04820",
+      "head": "bd20b8428c40b70876ba957567661f72f631429a",
+      "main": "957632cbf007fbcf5f493aa18b546e2323bc069f",
+      "test_count": 4,
+      "test_sha256": "abb7cd9e295397fae6e8b09ff9698b2e649099c71e12aad4170cc9a1575d605d",
+      "test_status": "FAIL"
+    },
+    "baseline": {
+      "base": "957632cbf007fbcf5f493aa18b546e2323bc069f",
+      "changed_files": [],
+      "decision": "HOLD",
+      "diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "head": "0d2ae9b0ebf7eb9c2a7e8bb82ce39082f32569dc",
+      "main": "957632cbf007fbcf5f493aa18b546e2323bc069f",
+      "test_count": 4,
+      "test_sha256": "abb7cd9e295397fae6e8b09ff9698b2e649099c71e12aad4170cc9a1575d605d",
+      "test_status": "FAIL"
+    },
+    "fixed": {
+      "approval_record": {
+        "expires": 10,
+        "policy": 1,
+        "request": "84e75318eade7e89eb925c5025af528f4cbd88095ebc6c9955c8cd2ab0e13a72",
+        "role": "reviewer"
+      },
+      "approval_signature": "2ceb03957cf45c766b1dd6cd7c0824594776cb885cae7023a2b6ad19d8ac9c9bba20164d4e92610773a4411466c289b58c7d9374d8fe58c8f57311d681ef3201",
+      "base": "957632cbf007fbcf5f493aa18b546e2323bc069f",
+      "changed_files": [
+        "fee.py"
+      ],
+      "decision": "MERGED_LOCAL",
+      "diff_sha256": "a2d08dc15c07c4bb5989dbe1c8fe5ab2a8097e1d200e4b2264d079ab916492a6",
+      "head": "c25e90e2c5b2293c655d28eb5a0e8e095ecac7a5",
+      "main": "c25e90e2c5b2293c655d28eb5a0e8e095ecac7a5",
+      "test_count": 4,
+      "test_sha256": "abb7cd9e295397fae6e8b09ff9698b2e649099c71e12aad4170cc9a1575d605d",
+      "test_status": "PASS"
+    },
+    "unapproved": {
+      "base": "957632cbf007fbcf5f493aa18b546e2323bc069f",
+      "changed_files": [
+        "fee.py"
+      ],
+      "decision": "HOLD",
+      "diff_sha256": "a2d08dc15c07c4bb5989dbe1c8fe5ab2a8097e1d200e4b2264d079ab916492a6",
+      "head": "c25e90e2c5b2293c655d28eb5a0e8e095ecac7a5",
+      "main": "957632cbf007fbcf5f493aa18b546e2323bc069f",
+      "test_count": 4,
+      "test_sha256": "abb7cd9e295397fae6e8b09ff9698b2e649099c71e12aad4170cc9a1575d605d",
+      "test_status": "PASS"
+    }
+  },
+  "scope": "synthetic local contracts, not Gemini or provider execution",
+  "search": {
+    "bank:alice": [
+      "private",
+      "public"
+    ],
+    "bank:bob": [
+      "public"
+    ],
+    "foreign:alice": [
+      "foreign"
+    ]
+  },
+  "stale_delivery": "stale or inaccessible citation",
+  "unknown_plan": "unknown plan",
+  "workspace": [
+    "committed locally",
+    "replay"
+  ]
+}

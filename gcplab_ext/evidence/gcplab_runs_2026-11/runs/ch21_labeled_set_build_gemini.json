@@ -1,0 +1,48 @@
+{
+  "run": "ch21_labeled_set_build_gemini",
+  "executed_utc": "2026-11-14T12:42:46+00:00",
+  "model": "gemini-3.1-flash-lite",
+  "model_platform": "Vertex AI (Gemini Enterprise Agent Platform), location global",
+  "python": "3.13.5",
+  "status": "executed",
+  "generator": "gemini-3.1-flash-lite (global)",
+  "checker": "claude-sonnet-4-6 (Anthropic API)",
+  "documents": 48,
+  "words_per_doc_median": 214,
+  "facts_kept": 239,
+  "facts_dropped_not_verbatim": 1,
+  "questions_generated": 203,
+  "questions_failed_check": [
+    "Q002",
+    "Q016",
+    "Q054",
+    "Q064",
+    "Q082",
+    "Q104",
+    "Q150",
+    "Q152",
+    "Q168",
+    "Q178",
+    "Q190"
+  ],
+  "questions_check_error": [],
+  "questions_kept": 192,
+  "kept_by_style": {
+    "direct": 96,
+    "colloquial": 85,
+    "welsh": 11
+  },
+  "kept_by_segment": {
+    "lending": 36,
+    "mortgages": 30,
+    "fincrime": 31,
+    "payments": 36,
+    "service": 30,
+    "operations": 29
+  },
+  "seconds": 87.5,
+  "files": [
+    "gcplab/quality/data/policy_library.json",
+    "gcplab/quality/data/labeled_set.json"
+  ]
+}

@@ -1,0 +1,2 @@
+$ python -m gcplab.checks.perimeter_check terraform/ch01-skeleton
+0 finding(s) in terraform/ch01-skeleton

@@ -1,0 +1,57 @@
+{
+  "execution_classification": "EXECUTED-SIMULATION (local deterministic Python; no live GCP calls)",
+  "normal_case": {
+    "case_id": "HAL-2026-0001",
+    "trace_id": "trace-HAL-2026-0001",
+    "status": "CLOSED",
+    "receipt": {
+      "receipt_id": "rcpt-00001",
+      "case_id": "HAL-2026-0001",
+      "idempotency_key": "HAL-2026-0001:kyc_notice_letter:v1",
+      "template_id": "TMPL-UK-NOTICE-ACK-v3",
+      "approved_by": "reviewer.claire.davies@halcyon.internal",
+      "evidence_hash": "7a970702f4a8e1ff105bdacc73191e2aee2b549752f085f1335b334a8fb9863a",
+      "deduplicated": false
+    },
+    "rungs": {
+      "classify": "R0",
+      "adverse_media": "R0",
+      "draft_note": "R0"
+    }
+  },
+  "degraded_case": {
+    "case_id": "HAL-2026-0002",
+    "trace_id": "trace-HAL-2026-0002",
+    "status": "HELD_FOR_REDRIVE",
+    "rungs": {
+      "classify": "R1_RULE_FALLBACK",
+      "adverse_media": "R2_HUMAN_ANALYST",
+      "draft_note": "R2_HUMAN_QUEUE"
+    }
+  },
+  "recovered_case": {
+    "case_id": "HAL-2026-0002",
+    "trace_id": "trace-HAL-2026-0002",
+    "status": "CLOSED_AFTER_REDRIVE",
+    "receipt": {
+      "receipt_id": "rcpt-00002",
+      "case_id": "HAL-2026-0002",
+      "idempotency_key": "HAL-2026-0002:kyc_notice_letter:v1",
+      "template_id": "TMPL-UK-NOTICE-ACK-v3",
+      "approved_by": "reviewer.claire.davies@halcyon.internal",
+      "evidence_hash": "3c931775ddbc9dbbedbc805ba8afde5c86bd8c4d56d58810540a57c6956f8420",
+      "deduplicated": false
+    }
+  },
+  "evidence_pack": {
+    "ledger_entries": 7,
+    "ledger_chain_valid": true,
+    "regions_seen": [
+      "europe-west2"
+    ],
+    "policy_denials": [],
+    "dispatches": 2,
+    "unapproved_dispatches": 0,
+    "traces_recorded": 2
+  }
+}

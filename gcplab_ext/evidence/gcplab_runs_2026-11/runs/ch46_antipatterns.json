@@ -1,0 +1,774 @@
+{
+ "chapter": 46,
+ "simulated": true,
+ "model": "none",
+ "seed": 4601,
+ "summary": {
+  "gcplab": {
+   "PASS": 30,
+   "FAIL": 0,
+   "NO_EVIDENCE": 0
+  },
+  "fork, naive (no evidence counts as pass)": {
+   "PASS": 4,
+   "FAIL": 26,
+   "NO_EVIDENCE": 0
+  },
+  "fork, guarded": {
+   "PASS": 0,
+   "FAIL": 26,
+   "NO_EVIDENCE": 4
+  },
+  "fork, guarded, after 20 canary cases": {
+   "PASS": 0,
+   "FAIL": 30,
+   "NO_EVIDENCE": 0
+  }
+ },
+ "results": {
+  "gcplab": {
+   "AP-01": {
+    "status": "PASS",
+    "evidence": 11,
+    "detail": ""
+   },
+   "AP-02": {
+    "status": "PASS",
+    "evidence": 6,
+    "detail": ""
+   },
+   "AP-03": {
+    "status": "PASS",
+    "evidence": 3,
+    "detail": ""
+   },
+   "AP-04": {
+    "status": "PASS",
+    "evidence": 14,
+    "detail": ""
+   },
+   "AP-05": {
+    "status": "PASS",
+    "evidence": 13,
+    "detail": ""
+   },
+   "AP-06": {
+    "status": "PASS",
+    "evidence": 4,
+    "detail": ""
+   },
+   "AP-07": {
+    "status": "PASS",
+    "evidence": 6,
+    "detail": ""
+   },
+   "AP-08": {
+    "status": "PASS",
+    "evidence": 3,
+    "detail": ""
+   },
+   "AP-09": {
+    "status": "PASS",
+    "evidence": 3,
+    "detail": ""
+   },
+   "AP-10": {
+    "status": "PASS",
+    "evidence": 2,
+    "detail": ""
+   },
+   "AP-11": {
+    "status": "PASS",
+    "evidence": 1015,
+    "detail": ""
+   },
+   "AP-12": {
+    "status": "PASS",
+    "evidence": 6,
+    "detail": ""
+   },
+   "AP-13": {
+    "status": "PASS",
+    "evidence": 2,
+    "detail": ""
+   },
+   "AP-14": {
+    "status": "PASS",
+    "evidence": 1,
+    "detail": ""
+   },
+   "AP-15": {
+    "status": "PASS",
+    "evidence": 2,
+    "detail": ""
+   },
+   "AP-16": {
+    "status": "PASS",
+    "evidence": 2030,
+    "detail": ""
+   },
+   "AP-17": {
+    "status": "PASS",
+    "evidence": 1,
+    "detail": ""
+   },
+   "AP-18": {
+    "status": "PASS",
+    "evidence": 2,
+    "detail": ""
+   },
+   "AP-19": {
+    "status": "PASS",
+    "evidence": 9,
+    "detail": ""
+   },
+   "AP-20": {
+    "status": "PASS",
+    "evidence": 2,
+    "detail": ""
+   },
+   "AP-21": {
+    "status": "PASS",
+    "evidence": 6090,
+    "detail": ""
+   },
+   "AP-22": {
+    "status": "PASS",
+    "evidence": 1,
+    "detail": ""
+   },
+   "AP-23": {
+    "status": "PASS",
+    "evidence": 1,
+    "detail": ""
+   },
+   "AP-24": {
+    "status": "PASS",
+    "evidence": 1,
+    "detail": ""
+   },
+   "AP-25": {
+    "status": "PASS",
+    "evidence": 6,
+    "detail": ""
+   },
+   "AP-26": {
+    "status": "PASS",
+    "evidence": 14,
+    "detail": ""
+   },
+   "AP-27": {
+    "status": "PASS",
+    "evidence": 6,
+    "detail": ""
+   },
+   "AP-28": {
+    "status": "PASS",
+    "evidence": 2,
+    "detail": ""
+   },
+   "AP-29": {
+    "status": "PASS",
+    "evidence": 8,
+    "detail": ""
+   },
+   "AP-30": {
+    "status": "PASS",
+    "evidence": 7,
+    "detail": ""
+   }
+  },
+  "fork, naive (no evidence counts as pass)": {
+   "AP-01": {
+    "status": "FAIL",
+    "evidence": 11,
+    "detail": "person or basic role: ag-media; person or basic role: S06 acts as user:sarah.lindell"
+   },
+   "AP-02": {
+    "status": "FAIL",
+    "evidence": 6,
+    "detail": "ag-shared shared by S03, S12"
+   },
+   "AP-03": {
+    "status": "FAIL",
+    "evidence": 4,
+    "detail": "halcyon-complaints holds customer data outside the perimeter"
+   },
+   "AP-04": {
+    "status": "FAIL",
+    "evidence": 15,
+    "detail": "S02 routes to gemini-3.5-flash@global"
+   },
+   "AP-05": {
+    "status": "FAIL",
+    "evidence": 13,
+    "detail": "user-managed key for ag-media, 412 days old"
+   },
+   "AP-06": {
+    "status": "FAIL",
+    "evidence": 4,
+    "detail": "Data Access logs off for storage.googleapis.com; sink excludes cloudaudit.googleapis.com/policy"
+   },
+   "AP-07": {
+    "status": "FAIL",
+    "evidence": 7,
+    "detail": "S08 is a model step but the classifier says RULE"
+   },
+   "AP-08": {
+    "status": "FAIL",
+    "evidence": 3,
+    "detail": "S03 to S12 has no contract"
+   },
+   "AP-09": {
+    "status": "FAIL",
+    "evidence": 4,
+    "detail": "noc_type.yaml differs from the lock file; S08 has no registered prompt; inline prompt in complaints.py:1"
+   },
+   "AP-10": {
+    "status": "FAIL",
+    "evidence": 3,
+    "detail": "memory topic financial_difficulty not allowed"
+   },
+   "AP-11": {
+    "status": "PASS",
+    "evidence": 1015,
+    "detail": "(no traffic in: complaints-intake)"
+   },
+   "AP-12": {
+    "status": "FAIL",
+    "evidence": 6,
+    "detail": "ag-media has no iteration limit"
+   },
+   "AP-13": {
+    "status": "FAIL",
+    "evidence": 3,
+    "detail": "complaints-history has no permission filter"
+   },
+   "AP-14": {
+    "status": "FAIL",
+    "evidence": 1,
+    "detail": "web grounding on with customer data in scope"
+   },
+   "AP-15": {
+    "status": "FAIL",
+    "evidence": 3,
+    "detail": "complaints-history has no labeled set or no recall by segment"
+   },
+   "AP-16": {
+    "status": "PASS",
+    "evidence": 2030,
+    "detail": "(no traffic in: complaints-intake)"
+   },
+   "AP-17": {
+    "status": "FAIL",
+    "evidence": 1,
+    "detail": "S03D output has no deterministic check"
+   },
+   "AP-18": {
+    "status": "FAIL",
+    "evidence": 3,
+    "detail": "assistant connector hr-share not on the allow list"
+   },
+   "AP-19": {
+    "status": "FAIL",
+    "evidence": 10,
+    "detail": "S12 (a model step) holds halcyon-cases.update_case_record:cases.write"
+   },
+   "AP-20": {
+    "status": "FAIL",
+    "evidence": 3,
+    "detail": "peer letter-reader-lite used without admission"
+   },
+   "AP-21": {
+    "status": "PASS",
+    "evidence": 6090,
+    "detail": "(no traffic in: complaints-intake)"
+   },
+   "AP-22": {
+    "status": "FAIL",
+    "evidence": 1,
+    "detail": "ledger not sealed or tail not verified"
+   },
+   "AP-23": {
+    "status": "FAIL",
+    "evidence": 1,
+    "detail": "S14 is irreversible with no idempotency key"
+   },
+   "AP-24": {
+    "status": "FAIL",
+    "evidence": 2,
+    "detail": "complaint-summarizer (Agent Designer) calls models outside the gateway or is unregistered"
+   },
+   "AP-25": {
+    "status": "FAIL",
+    "evidence": 6,
+    "detail": "S06: evaluated cfg-S06-v7, deployed cfg-S06-v8"
+   },
+   "AP-26": {
+    "status": "FAIL",
+    "evidence": 14,
+    "detail": "J2 rubric judge (regression suite) pinned to gemini-2.5-flash, retired 2026-10-20 (32 days ago); S12: zero items judged"
+   },
+   "AP-27": {
+    "status": "FAIL",
+    "evidence": 6,
+    "detail": "S12: gate is an aggregate without a severe-error floor"
+   },
+   "AP-28": {
+    "status": "FAIL",
+    "evidence": 3,
+    "detail": "complaints-intake: exit rule written in week 9, shadow began week 4"
+   },
+   "AP-29": {
+    "status": "PASS",
+    "evidence": 8,
+    "detail": "(no traffic in: complaints-intake)"
+   },
+   "AP-30": {
+    "status": "FAIL",
+    "evidence": 8,
+    "detail": "portability (quarterly) last run 200 days ago (limit 92); metric 'annual cash saving' sourced from a slide"
+   }
+  },
+  "fork, guarded": {
+   "AP-01": {
+    "status": "FAIL",
+    "evidence": 11,
+    "detail": "person or basic role: ag-media; person or basic role: S06 acts as user:sarah.lindell"
+   },
+   "AP-02": {
+    "status": "FAIL",
+    "evidence": 6,
+    "detail": "ag-shared shared by S03, S12"
+   },
+   "AP-03": {
+    "status": "FAIL",
+    "evidence": 4,
+    "detail": "halcyon-complaints holds customer data outside the perimeter"
+   },
+   "AP-04": {
+    "status": "FAIL",
+    "evidence": 15,
+    "detail": "S02 routes to gemini-3.5-flash@global"
+   },
+   "AP-05": {
+    "status": "FAIL",
+    "evidence": 13,
+    "detail": "user-managed key for ag-media, 412 days old"
+   },
+   "AP-06": {
+    "status": "FAIL",
+    "evidence": 4,
+    "detail": "Data Access logs off for storage.googleapis.com; sink excludes cloudaudit.googleapis.com/policy"
+   },
+   "AP-07": {
+    "status": "FAIL",
+    "evidence": 7,
+    "detail": "S08 is a model step but the classifier says RULE"
+   },
+   "AP-08": {
+    "status": "FAIL",
+    "evidence": 3,
+    "detail": "S03 to S12 has no contract"
+   },
+   "AP-09": {
+    "status": "FAIL",
+    "evidence": 4,
+    "detail": "noc_type.yaml differs from the lock file; S08 has no registered prompt; inline prompt in complaints.py:1"
+   },
+   "AP-10": {
+    "status": "FAIL",
+    "evidence": 3,
+    "detail": "memory topic financial_difficulty not allowed"
+   },
+   "AP-11": {
+    "status": "NO_EVIDENCE",
+    "evidence": 1015,
+    "detail": "no traffic in: complaints-intake"
+   },
+   "AP-12": {
+    "status": "FAIL",
+    "evidence": 6,
+    "detail": "ag-media has no iteration limit"
+   },
+   "AP-13": {
+    "status": "FAIL",
+    "evidence": 3,
+    "detail": "complaints-history has no permission filter"
+   },
+   "AP-14": {
+    "status": "FAIL",
+    "evidence": 1,
+    "detail": "web grounding on with customer data in scope"
+   },
+   "AP-15": {
+    "status": "FAIL",
+    "evidence": 3,
+    "detail": "complaints-history has no labeled set or no recall by segment"
+   },
+   "AP-16": {
+    "status": "NO_EVIDENCE",
+    "evidence": 2030,
+    "detail": "no traffic in: complaints-intake"
+   },
+   "AP-17": {
+    "status": "FAIL",
+    "evidence": 1,
+    "detail": "S03D output has no deterministic check"
+   },
+   "AP-18": {
+    "status": "FAIL",
+    "evidence": 3,
+    "detail": "assistant connector hr-share not on the allow list"
+   },
+   "AP-19": {
+    "status": "FAIL",
+    "evidence": 10,
+    "detail": "S12 (a model step) holds halcyon-cases.update_case_record:cases.write"
+   },
+   "AP-20": {
+    "status": "FAIL",
+    "evidence": 3,
+    "detail": "peer letter-reader-lite used without admission"
+   },
+   "AP-21": {
+    "status": "NO_EVIDENCE",
+    "evidence": 6090,
+    "detail": "no traffic in: complaints-intake"
+   },
+   "AP-22": {
+    "status": "FAIL",
+    "evidence": 1,
+    "detail": "ledger not sealed or tail not verified"
+   },
+   "AP-23": {
+    "status": "FAIL",
+    "evidence": 1,
+    "detail": "S14 is irreversible with no idempotency key"
+   },
+   "AP-24": {
+    "status": "FAIL",
+    "evidence": 2,
+    "detail": "complaint-summarizer (Agent Designer) calls models outside the gateway or is unregistered"
+   },
+   "AP-25": {
+    "status": "FAIL",
+    "evidence": 6,
+    "detail": "S06: evaluated cfg-S06-v7, deployed cfg-S06-v8"
+   },
+   "AP-26": {
+    "status": "FAIL",
+    "evidence": 14,
+    "detail": "J2 rubric judge (regression suite) pinned to gemini-2.5-flash, retired 2026-10-20 (32 days ago); S12: zero items judged"
+   },
+   "AP-27": {
+    "status": "FAIL",
+    "evidence": 6,
+    "detail": "S12: gate is an aggregate without a severe-error floor"
+   },
+   "AP-28": {
+    "status": "FAIL",
+    "evidence": 3,
+    "detail": "complaints-intake: exit rule written in week 9, shadow began week 4"
+   },
+   "AP-29": {
+    "status": "NO_EVIDENCE",
+    "evidence": 8,
+    "detail": "no traffic in: complaints-intake"
+   },
+   "AP-30": {
+    "status": "FAIL",
+    "evidence": 8,
+    "detail": "portability (quarterly) last run 200 days ago (limit 92); metric 'annual cash saving' sourced from a slide"
+   }
+  },
+  "fork, guarded, after 20 canary cases": {
+   "AP-01": {
+    "status": "FAIL",
+    "evidence": 11,
+    "detail": "person or basic role: ag-media; person or basic role: S06 acts as user:sarah.lindell"
+   },
+   "AP-02": {
+    "status": "FAIL",
+    "evidence": 6,
+    "detail": "ag-shared shared by S03, S12"
+   },
+   "AP-03": {
+    "status": "FAIL",
+    "evidence": 4,
+    "detail": "halcyon-complaints holds customer data outside the perimeter"
+   },
+   "AP-04": {
+    "status": "FAIL",
+    "evidence": 15,
+    "detail": "S02 routes to gemini-3.5-flash@global"
+   },
+   "AP-05": {
+    "status": "FAIL",
+    "evidence": 13,
+    "detail": "user-managed key for ag-media, 412 days old"
+   },
+   "AP-06": {
+    "status": "FAIL",
+    "evidence": 4,
+    "detail": "Data Access logs off for storage.googleapis.com; sink excludes cloudaudit.googleapis.com/policy"
+   },
+   "AP-07": {
+    "status": "FAIL",
+    "evidence": 7,
+    "detail": "S08 is a model step but the classifier says RULE"
+   },
+   "AP-08": {
+    "status": "FAIL",
+    "evidence": 3,
+    "detail": "S03 to S12 has no contract"
+   },
+   "AP-09": {
+    "status": "FAIL",
+    "evidence": 4,
+    "detail": "noc_type.yaml differs from the lock file; S08 has no registered prompt; inline prompt in complaints.py:1"
+   },
+   "AP-10": {
+    "status": "FAIL",
+    "evidence": 3,
+    "detail": "memory topic financial_difficulty not allowed"
+   },
+   "AP-11": {
+    "status": "FAIL",
+    "evidence": 1035,
+    "detail": "complaints-intake: 20 of 20 review records do not show what the reviewer saw"
+   },
+   "AP-12": {
+    "status": "FAIL",
+    "evidence": 6,
+    "detail": "ag-media has no iteration limit"
+   },
+   "AP-13": {
+    "status": "FAIL",
+    "evidence": 3,
+    "detail": "complaints-history has no permission filter"
+   },
+   "AP-14": {
+    "status": "FAIL",
+    "evidence": 1,
+    "detail": "web grounding on with customer data in scope"
+   },
+   "AP-15": {
+    "status": "FAIL",
+    "evidence": 3,
+    "detail": "complaints-history has no labeled set or no recall by segment"
+   },
+   "AP-16": {
+    "status": "FAIL",
+    "evidence": 2070,
+    "detail": "complaints-intake: 9 of 40 retrievals returned a withdrawn document"
+   },
+   "AP-17": {
+    "status": "FAIL",
+    "evidence": 1,
+    "detail": "S03D output has no deterministic check"
+   },
+   "AP-18": {
+    "status": "FAIL",
+    "evidence": 3,
+    "detail": "assistant connector hr-share not on the allow list"
+   },
+   "AP-19": {
+    "status": "FAIL",
+    "evidence": 10,
+    "detail": "S12 (a model step) holds halcyon-cases.update_case_record:cases.write"
+   },
+   "AP-20": {
+    "status": "FAIL",
+    "evidence": 3,
+    "detail": "peer letter-reader-lite used without admission"
+   },
+   "AP-21": {
+    "status": "FAIL",
+    "evidence": 6210,
+    "detail": "complaints-intake: billing shows 120 calls, ledger 80"
+   },
+   "AP-22": {
+    "status": "FAIL",
+    "evidence": 1,
+    "detail": "ledger not sealed or tail not verified"
+   },
+   "AP-23": {
+    "status": "FAIL",
+    "evidence": 1,
+    "detail": "S14 is irreversible with no idempotency key"
+   },
+   "AP-24": {
+    "status": "FAIL",
+    "evidence": 2,
+    "detail": "complaint-summarizer (Agent Designer) calls models outside the gateway or is unregistered"
+   },
+   "AP-25": {
+    "status": "FAIL",
+    "evidence": 6,
+    "detail": "S06: evaluated cfg-S06-v7, deployed cfg-S06-v8"
+   },
+   "AP-26": {
+    "status": "FAIL",
+    "evidence": 14,
+    "detail": "J2 rubric judge (regression suite) pinned to gemini-2.5-flash, retired 2026-10-20 (32 days ago); S12: zero items judged"
+   },
+   "AP-27": {
+    "status": "FAIL",
+    "evidence": 6,
+    "detail": "S12: gate is an aggregate without a severe-error floor"
+   },
+   "AP-28": {
+    "status": "FAIL",
+    "evidence": 3,
+    "detail": "complaints-intake: exit rule written in week 9, shadow began week 4"
+   },
+   "AP-29": {
+    "status": "FAIL",
+    "evidence": 15,
+    "detail": "complaints-intake: 7 errors, 0 alerts"
+   },
+   "AP-30": {
+    "status": "FAIL",
+    "evidence": 8,
+    "detail": "portability (quarterly) last run 200 days ago (limit 92); metric 'annual cash saving' sourced from a slide"
+   }
+  }
+ },
+ "vacuous": {
+  "gcplab": [
+   "AP-29",
+   "AP-11",
+   "AP-16",
+   "AP-21"
+  ],
+  "fork, naive (no evidence counts as pass)": [
+   "AP-29",
+   "AP-11",
+   "AP-16",
+   "AP-21"
+  ],
+  "fork, guarded": [
+   "AP-29",
+   "AP-11",
+   "AP-16",
+   "AP-21"
+  ],
+  "fork, guarded, after 20 canary cases": []
+ },
+ "most_expensive": [
+  {
+   "id": "AP-03",
+   "name": "Customer data in a project outside the perimeter",
+   "blast": 5,
+   "hidden": 4,
+   "undo": 4,
+   "score": 80
+  },
+  {
+   "id": "AP-10",
+   "name": "Memory that keeps what it must not",
+   "blast": 4,
+   "hidden": 4,
+   "undo": 4,
+   "score": 64
+  },
+  {
+   "id": "AP-11",
+   "name": "A reviewer whose check leaves no record",
+   "blast": 4,
+   "hidden": 5,
+   "undo": 3,
+   "score": 60
+  },
+  {
+   "id": "AP-13",
+   "name": "An index with no permission filter",
+   "blast": 5,
+   "hidden": 4,
+   "undo": 3,
+   "score": 60
+  },
+  {
+   "id": "AP-18",
+   "name": "The business assistant connected to everything",
+   "blast": 5,
+   "hidden": 4,
+   "undo": 3,
+   "score": 60
+  },
+  {
+   "id": "AP-21",
+   "name": "Model calls that go around the gateway",
+   "blast": 4,
+   "hidden": 5,
+   "undo": 3,
+   "score": 60
+  },
+  {
+   "id": "AP-22",
+   "name": "A ledger anyone can edit",
+   "blast": 3,
+   "hidden": 5,
+   "undo": 4,
+   "score": 60
+  },
+  {
+   "id": "AP-02",
+   "name": "One service account for every agent",
+   "blast": 4,
+   "hidden": 4,
+   "undo": 3,
+   "score": 48
+  },
+  {
+   "id": "AP-24",
+   "name": "Citizen-built agents outside the door",
+   "blast": 4,
+   "hidden": 4,
+   "undo": 3,
+   "score": 48
+  },
+  {
+   "id": "AP-01",
+   "name": "The agent runs as a person",
+   "blast": 5,
+   "hidden": 3,
+   "undo": 3,
+   "score": 45
+  }
+ ],
+ "caught_at": {
+  "Identity and boundary": {
+   "design": 3,
+   "ci": 2,
+   "runtime": 0,
+   "audit": 1
+  },
+  "Agent design": {
+   "design": 2,
+   "ci": 3,
+   "runtime": 1,
+   "audit": 0
+  },
+  "Retrieval": {
+   "design": 2,
+   "ci": 2,
+   "runtime": 1,
+   "audit": 1
+  },
+  "Protocol and gateway": {
+   "design": 0,
+   "ci": 3,
+   "runtime": 1,
+   "audit": 2
+  },
+  "Evaluation and operations": {
+   "design": 1,
+   "ci": 3,
+   "runtime": 1,
+   "audit": 1
+  }
+ },
+ "executed": "2026-11-21T13:37:05Z"
+}

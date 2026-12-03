@@ -1,0 +1,3646 @@
+{
+ "chapter": 38,
+ "simulated": true,
+ "model": "none",
+ "seed": 3801,
+ "artifacts": [
+  {
+   "id": "A01",
+   "kind": "Workflow Builder agent",
+   "purpose": "change notice digest",
+   "team": "branch_support",
+   "customer_data": false,
+   "restricted": false,
+   "sensitive_knowledge_shared": false,
+   "customer_output": false,
+   "system_of_record_write": false,
+   "external_system": false,
+   "customer_connector": false,
+   "reaches_others": true,
+   "shared_with": 15,
+   "owner_left": false
+  },
+  {
+   "id": "A02",
+   "kind": "Workflow Builder agent",
+   "purpose": "mortgage redemption helper",
+   "team": "payments_ops",
+   "customer_data": true,
+   "restricted": false,
+   "sensitive_knowledge_shared": false,
+   "customer_output": false,
+   "system_of_record_write": false,
+   "external_system": false,
+   "customer_connector": false,
+   "reaches_others": false,
+   "shared_with": 0,
+   "owner_left": false
+  },
+  {
+   "id": "A03",
+   "kind": "Workflow Builder agent",
+   "purpose": "payment exception explainer",
+   "team": "branch_support",
+   "customer_data": true,
+   "restricted": false,
+   "sensitive_knowledge_shared": false,
+   "customer_output": false,
+   "system_of_record_write": false,
+   "external_system": false,
+   "customer_connector": false,
+   "reaches_others": false,
+   "shared_with": 0,
+   "owner_left": false
+  },
+  {
+   "id": "A04",
+   "kind": "Workflow Builder agent",
+   "purpose": "complaint letter summarizer",
+   "team": "mortgage_servicing",
+   "customer_data": true,
+   "restricted": false,
+   "sensitive_knowledge_shared": false,
+   "customer_output": false,
+   "system_of_record_write": false,
+   "external_system": false,
+   "customer_connector": false,
+   "reaches_others": true,
+   "shared_with": 15,
+   "owner_left": false
+  },
+  {
+   "id": "A05",
+   "kind": "Workflow Builder agent",
+   "purpose": "team MI commentary",
+   "team": "branch_support",
+   "customer_data": false,
+   "restricted": false,
+   "sensitive_knowledge_shared": false,
+   "customer_output": false,
+   "system_of_record_write": false,
+   "external_system": false,
+   "customer_connector": false,
+   "reaches_others": true,
+   "shared_with": 400,
+   "owner_left": false
+  },
+  {
+   "id": "A06",
+   "kind": "Workflow Builder agent",
+   "purpose": "complaint letter summarizer",
+   "team": "mortgage_servicing",
+   "customer_data": true,
+   "restricted": false,
+   "sensitive_knowledge_shared": false,
+   "customer_output": true,
+   "system_of_record_write": false,
+   "external_system": false,
+   "customer_connector": false,
+   "reaches_others": true,
+   "shared_with": 0,
+   "owner_left": false
+  },
+  {
+   "id": "A07",
+   "kind": "Workflow Builder agent",
+   "purpose": "mortgage redemption helper",
+   "team": "payments_ops",
+   "customer_data": true,
+   "restricted": false,
+   "sensitive_knowledge_shared": false,
+   "customer_output": false,
+   "system_of_record_write": false,
+   "external_system": false,
+   "customer_connector": false,
+   "reaches_others": true,
+   "shared_with": 15,
+   "owner_left": false
+  },
+  {
+   "id": "A08",
+   "kind": "Workflow Builder agent",
+   "purpose": "complaint letter summarizer",
+   "team": "complaints",
+   "customer_data": true,
+   "restricted": false,
+   "sensitive_knowledge_shared": false,
+   "customer_output": true,
+   "system_of_record_write": false,
+   "external_system": false,
+   "customer_connector": false,
+   "reaches_others": true,
+   "shared_with": 0,
+   "owner_left": false
+  },
+  {
+   "id": "A09",
+   "kind": "Workflow Builder agent",
+   "purpose": "mortgage redemption helper",
+   "team": "complaints",
+   "customer_data": true,
+   "restricted": true,
+   "sensitive_knowledge_shared": false,
+   "customer_output": false,
+   "system_of_record_write": false,
+   "external_system": false,
+   "customer_connector": false,
+   "reaches_others": false,
+   "shared_with": 0,
+   "owner_left": false
+  },
+  {
+   "id": "A10",
+   "kind": "Workflow Builder agent",
+   "purpose": "procedure finder",
+   "team": "complaints",
+   "customer_data": false,
+   "restricted": false,
+   "sensitive_knowledge_shared": false,
+   "customer_output": false,
+   "system_of_record_write": false,
+   "external_system": false,
+   "customer_connector": false,
+   "reaches_others": true,
+   "shared_with": 8,
+   "owner_left": false
+  },
+  {
+   "id": "A11",
+   "kind": "Workflow Builder agent",
+   "purpose": "payment exception explainer",
+   "team": "complaints",
+   "customer_data": true,
+   "restricted": false,
+   "sensitive_knowledge_shared": false,
+   "customer_output": false,
+   "system_of_record_write": false,
+   "external_system": false,
+   "customer_connector": false,
+   "reaches_others": true,
+   "shared_with": 15,
+   "owner_left": false
+  },
+  {
+   "id": "A12",
+   "kind": "Workflow Builder agent",
+   "purpose": "team MI commentary",
+   "team": "payments_ops",
+   "customer_data": false,
+   "restricted": false,
+   "sensitive_knowledge_shared": false,
+   "customer_output": false,
+   "system_of_record_write": false,
+   "external_system": false,
+   "customer_connector": false,
+   "reaches_others": false,
+   "shared_with": 0,
+   "owner_left": false
+  },
+  {
+   "id": "A13",
+   "kind": "Workflow Builder agent",
+   "purpose": "mortgage redemption helper",
+   "team": "payments_ops",
+   "customer_data": true,
+   "restricted": false,
+   "sensitive_knowledge_shared": true,
+   "customer_output": false,
+   "system_of_record_write": false,
+   "external_system": false,
+   "customer_connector": false,
+   "reaches_others": true,
+   "shared_with": 8,
+   "owner_left": false
+  },
+  {
+   "id": "A14",
+   "kind": "Workflow Builder agent",
+   "purpose": "complaint letter summarizer",
+   "team": "branch_support",
+   "customer_data": true,
+   "restricted": false,
+   "sensitive_knowledge_shared": false,
+   "customer_output": false,
+   "system_of_record_write": false,
+   "external_system": false,
+   "customer_connector": false,
+   "reaches_others": true,
+   "shared_with": 0,
+   "owner_left": false
+  },
+  {
+   "id": "A15",
+   "kind": "Workflow Builder agent",
+   "purpose": "payment exception explainer",
+   "team": "payments_ops",
+   "customer_data": true,
+   "restricted": false,
+   "sensitive_knowledge_shared": false,
+   "customer_output": false,
+   "system_of_record_write": false,
+   "external_system": false,
+   "customer_connector": false,
+   "reaches_others": true,
+   "shared_with": 40,
+   "owner_left": false
+  },
+  {
+   "id": "A16",
+   "kind": "Workflow Builder agent",
+   "purpose": "branch FAQ bot",
+   "team": "complaints",
+   "customer_data": false,
+   "restricted": true,
+   "sensitive_knowledge_shared": true,
+   "customer_output": false,
+   "system_of_record_write": false,
+   "external_system": false,
+   "customer_connector": false,
+   "reaches_others": true,
+   "shared_with": 3,
+   "owner_left": false
+  },
+  {
+   "id": "A17",
+   "kind": "Workflow Builder agent",
+   "purpose": "payment exception explainer",
+   "team": "mortgage_servicing",
+   "customer_data": true,
+   "restricted": false,
+   "sensitive_knowledge_shared": false,
+   "customer_output": false,
+   "system_of_record_write": false,
+   "external_system": false,
+   "customer_connector": false,
+   "reaches_others": true,
+   "shared_with": 40,
+   "owner_left": true
+  },
+  {
+   "id": "A18",
+   "kind": "Workflow Builder agent",
+   "purpose": "mortgage redemption helper",
+   "team": "mortgage_servicing",
+   "customer_data": true,
+   "restricted": false,
+   "sensitive_knowledge_shared": false,
+   "customer_output": false,
+   "system_of_record_write": false,
+   "external_system": false,
+   "customer_connector": false,
+   "reaches_others": true,
+   "shared_with": 70,
+   "owner_left": false
+  },
+  {
+   "id": "A19",
+   "kind": "Workflow Builder agent",
+   "purpose": "team MI commentary",
+   "team": "branch_support",
+   "customer_data": false,
+   "restricted": false,
+   "sensitive_knowledge_shared": false,
+   "customer_output": false,
+   "system_of_record_write": false,
+   "external_system": false,
+   "customer_connector": false,
+   "reaches_others": true,
+   "shared_with": 8,
+   "owner_left": false
+  },
+  {
+   "id": "A20",
+   "kind": "Workflow Builder agent",
+   "purpose": "complaint letter summarizer",
+   "team": "complaints",
+   "customer_data": true,
+   "restricted": false,
+   "sensitive_knowledge_shared": false,
+   "customer_output": false,
+   "system_of_record_write": false,
+   "external_system": false,
+   "customer_connector": false,
+   "reaches_others": true,
+   "shared_with": 70,
+   "owner_left": false
+  },
+  {
+   "id": "A21",
+   "kind": "Workflow Builder agent",
+   "purpose": "payment exception explainer",
+   "team": "payments_ops",
+   "customer_data": true,
+   "restricted": false,
+   "sensitive_knowledge_shared": false,
+   "customer_output": false,
+   "system_of_record_write": false,
+   "external_system": false,
+   "customer_connector": false,
+   "reaches_others": false,
+   "shared_with": 0,
+   "owner_left": true
+  },
+  {
+   "id": "A22",
+   "kind": "Workflow Builder agent",
+   "purpose": "rota helper",
+   "team": "mortgage_servicing",
+   "customer_data": false,
+   "restricted": true,
+   "sensitive_knowledge_shared": true,
+   "customer_output": false,
+   "system_of_record_write": false,
+   "external_system": false,
+   "customer_connector": false,
+   "reaches_others": true,
+   "shared_with": 70,
+   "owner_left": false
+  },
+  {
+   "id": "A23",
+   "kind": "Workflow Builder agent",
+   "purpose": "mortgage redemption helper",
+   "team": "mortgage_servicing",
+   "customer_data": true,
+   "restricted": false,
+   "sensitive_knowledge_shared": false,
+   "customer_output": false,
+   "system_of_record_write": false,
+   "external_system": false,
+   "customer_connector": false,
+   "reaches_others": true,
+   "shared_with": 15,
+   "owner_left": false
+  },
+  {
+   "id": "A24",
+   "kind": "Workflow Builder agent",
+   "purpose": "complaint letter summarizer",
+   "team": "branch_support",
+   "customer_data": true,
+   "restricted": false,
+   "sensitive_knowledge_shared": false,
+   "customer_output": false,
+   "system_of_record_write": false,
+   "external_system": false,
+   "customer_connector": false,
+   "reaches_others": true,
+   "shared_with": 8,
+   "owner_left": false
+  },
+  {
+   "id": "A25",
+   "kind": "Workflow Builder agent",
+   "purpose": "team MI commentary",
+   "team": "branch_support",
+   "customer_data": false,
+   "restricted": false,
+   "sensitive_knowledge_shared": true,
+   "customer_output": false,
+   "system_of_record_write": false,
+   "external_system": false,
+   "customer_connector": false,
+   "reaches_others": true,
+   "shared_with": 70,
+   "owner_left": false
+  },
+  {
+   "id": "A26",
+   "kind": "Workflow Builder agent",
+   "purpose": "complaint letter summarizer",
+   "team": "branch_support",
+   "customer_data": true,
+   "restricted": false,
+   "sensitive_knowledge_shared": false,
+   "customer_output": true,
+   "system_of_record_write": false,
+   "external_system": false,
+   "customer_connector": false,
+   "reaches_others": true,
+   "shared_with": 400,
+   "owner_left": false
+  },
+  {
+   "id": "A27",
+   "kind": "Workflow Builder agent",
+   "purpose": "mortgage redemption helper",
+   "team": "complaints",
+   "customer_data": true,
+   "restricted": false,
+   "sensitive_knowledge_shared": false,
+   "customer_output": false,
+   "system_of_record_write": false,
+   "external_system": false,
+   "customer_connector": false,
+   "reaches_others": true,
+   "shared_with": 3,
+   "owner_left": false
+  },
+  {
+   "id": "A28",
+   "kind": "Workflow Builder agent",
+   "purpose": "branch FAQ bot",
+   "team": "branch_support",
+   "customer_data": false,
+   "restricted": false,
+   "sensitive_knowledge_shared": false,
+   "customer_output": false,
+   "system_of_record_write": false,
+   "external_system": false,
+   "customer_connector": false,
+   "reaches_others": true,
+   "shared_with": 0,
+   "owner_left": false
+  },
+  {
+   "id": "A29",
+   "kind": "Workflow Builder agent",
+   "purpose": "complaint letter summarizer",
+   "team": "payments_ops",
+   "customer_data": true,
+   "restricted": false,
+   "sensitive_knowledge_shared": false,
+   "customer_output": false,
+   "system_of_record_write": false,
+   "external_system": false,
+   "customer_connector": false,
+   "reaches_others": true,
+   "shared_with": 40,
+   "owner_left": false
+  },
+  {
+   "id": "A30",
+   "kind": "Workflow Builder agent",
+   "purpose": "customer call prep",
+   "team": "ops_change",
+   "customer_data": true,
+   "restricted": false,
+   "sensitive_knowledge_shared": false,
+   "customer_output": false,
+   "system_of_record_write": true,
+   "external_system": false,
+   "customer_connector": false,
+   "reaches_others": true,
+   "shared_with": 70,
+   "owner_left": false
+  },
+  {
+   "id": "A31",
+   "kind": "Workflow Builder agent",
+   "purpose": "payment exception explainer",
+   "team": "branch_support",
+   "customer_data": true,
+   "restricted": false,
+   "sensitive_knowledge_shared": false,
+   "customer_output": false,
+   "system_of_record_write": false,
+   "external_system": false,
+   "customer_connector": false,
+   "reaches_others": true,
+   "shared_with": 400,
+   "owner_left": false
+  },
+  {
+   "id": "A32",
+   "kind": "Workflow Builder agent",
+   "purpose": "complaint letter summarizer",
+   "team": "branch_support",
+   "customer_data": true,
+   "restricted": false,
+   "sensitive_knowledge_shared": false,
+   "customer_output": false,
+   "system_of_record_write": false,
+   "external_system": false,
+   "customer_connector": false,
+   "reaches_others": true,
+   "shared_with": 8,
+   "owner_left": false
+  },
+  {
+   "id": "A33",
+   "kind": "Workflow Builder agent",
+   "purpose": "mortgage redemption helper",
+   "team": "payments_ops",
+   "customer_data": true,
+   "restricted": false,
+   "sensitive_knowledge_shared": false,
+   "customer_output": false,
+   "system_of_record_write": false,
+   "external_system": false,
+   "customer_connector": false,
+   "reaches_others": true,
+   "shared_with": 400,
+   "owner_left": false
+  },
+  {
+   "id": "A34",
+   "kind": "Workflow Builder agent",
+   "purpose": "complaint letter summarizer",
+   "team": "branch_support",
+   "customer_data": true,
+   "restricted": false,
+   "sensitive_knowledge_shared": false,
+   "customer_output": false,
+   "system_of_record_write": true,
+   "external_system": false,
+   "customer_connector": false,
+   "reaches_others": true,
+   "shared_with": 70,
+   "owner_left": false
+  },
+  {
+   "id": "A35",
+   "kind": "Workflow Builder agent",
+   "purpose": "branch FAQ bot",
+   "team": "ops_change",
+   "customer_data": false,
+   "restricted": false,
+   "sensitive_knowledge_shared": false,
+   "customer_output": false,
+   "system_of_record_write": false,
+   "external_system": false,
+   "customer_connector": false,
+   "reaches_others": true,
+   "shared_with": 70,
+   "owner_left": false
+  },
+  {
+   "id": "A36",
+   "kind": "Workflow Builder agent",
+   "purpose": "payment exception explainer",
+   "team": "ops_change",
+   "customer_data": true,
+   "restricted": false,
+   "sensitive_knowledge_shared": false,
+   "customer_output": false,
+   "system_of_record_write": false,
+   "external_system": false,
+   "customer_connector": false,
+   "reaches_others": false,
+   "shared_with": 0,
+   "owner_left": false
+  },
+  {
+   "id": "A37",
+   "kind": "Workflow Builder agent",
+   "purpose": "mortgage redemption helper",
+   "team": "ops_change",
+   "customer_data": true,
+   "restricted": false,
+   "sensitive_knowledge_shared": false,
+   "customer_output": true,
+   "system_of_record_write": false,
+   "external_system": false,
+   "customer_connector": false,
+   "reaches_others": true,
+   "shared_with": 0,
+   "owner_left": false
+  },
+  {
+   "id": "A38",
+   "kind": "Workflow Builder agent",
+   "purpose": "team MI commentary",
+   "team": "branch_support",
+   "customer_data": false,
+   "restricted": false,
+   "sensitive_knowledge_shared": false,
+   "customer_output": false,
+   "system_of_record_write": false,
+   "external_system": false,
+   "customer_connector": false,
+   "reaches_others": true,
+   "shared_with": 70,
+   "owner_left": true
+  },
+  {
+   "id": "A39",
+   "kind": "Workflow Builder agent",
+   "purpose": "change notice digest",
+   "team": "payments_ops",
+   "customer_data": false,
+   "restricted": false,
+   "sensitive_knowledge_shared": true,
+   "customer_output": false,
+   "system_of_record_write": false,
+   "external_system": false,
+   "customer_connector": false,
+   "reaches_others": true,
+   "shared_with": 15,
+   "owner_left": false
+  },
+  {
+   "id": "A40",
+   "kind": "Workflow Builder agent",
+   "purpose": "complaint letter summarizer",
+   "team": "mortgage_servicing",
+   "customer_data": true,
+   "restricted": false,
+   "sensitive_knowledge_shared": false,
+   "customer_output": false,
+   "system_of_record_write": false,
+   "external_system": false,
+   "customer_connector": false,
+   "reaches_others": true,
+   "shared_with": 15,
+   "owner_left": false
+  },
+  {
+   "id": "A41",
+   "kind": "Workflow Builder agent",
+   "purpose": "payment exception explainer",
+   "team": "mortgage_servicing",
+   "customer_data": true,
+   "restricted": true,
+   "sensitive_knowledge_shared": true,
+   "customer_output": false,
+   "system_of_record_write": false,
+   "external_system": false,
+   "customer_connector": false,
+   "reaches_others": true,
+   "shared_with": 400,
+   "owner_left": false
+  },
+  {
+   "id": "A42",
+   "kind": "Workflow Builder agent",
+   "purpose": "complaint letter summarizer",
+   "team": "branch_support",
+   "customer_data": true,
+   "restricted": false,
+   "sensitive_knowledge_shared": false,
+   "customer_output": false,
+   "system_of_record_write": false,
+   "external_system": false,
+   "customer_connector": false,
+   "reaches_others": false,
+   "shared_with": 0,
+   "owner_left": false
+  },
+  {
+   "id": "A43",
+   "kind": "Workflow Builder agent",
+   "purpose": "complaint letter summarizer",
+   "team": "branch_support",
+   "customer_data": true,
+   "restricted": false,
+   "sensitive_knowledge_shared": true,
+   "customer_output": false,
+   "system_of_record_write": false,
+   "external_system": false,
+   "customer_connector": false,
+   "reaches_others": true,
+   "shared_with": 40,
+   "owner_left": false
+  },
+  {
+   "id": "A44",
+   "kind": "Workflow Builder agent",
+   "purpose": "mortgage redemption helper",
+   "team": "payments_ops",
+   "customer_data": true,
+   "restricted": false,
+   "sensitive_knowledge_shared": false,
+   "customer_output": false,
+   "system_of_record_write": false,
+   "external_system": false,
+   "customer_connector": false,
+   "reaches_others": true,
+   "shared_with": 40,
+   "owner_left": false
+  },
+  {
+   "id": "A45",
+   "kind": "Workflow Builder agent",
+   "purpose": "payment exception explainer",
+   "team": "branch_support",
+   "customer_data": true,
+   "restricted": false,
+   "sensitive_knowledge_shared": false,
+   "customer_output": false,
+   "system_of_record_write": false,
+   "external_system": false,
+   "customer_connector": false,
+   "reaches_others": false,
+   "shared_with": 0,
+   "owner_left": false
+  },
+  {
+   "id": "A46",
+   "kind": "Workflow Builder agent",
+   "purpose": "branch FAQ bot",
+   "team": "branch_support",
+   "customer_data": false,
+   "restricted": false,
+   "sensitive_knowledge_shared": false,
+   "customer_output": false,
+   "system_of_record_write": false,
+   "external_system": false,
+   "customer_connector": false,
+   "reaches_others": false,
+   "shared_with": 0,
+   "owner_left": false
+  },
+  {
+   "id": "A47",
+   "kind": "Workflow Builder agent",
+   "purpose": "payment exception explainer",
+   "team": "mortgage_servicing",
+   "customer_data": true,
+   "restricted": true,
+   "sensitive_knowledge_shared": true,
+   "customer_output": false,
+   "system_of_record_write": false,
+   "external_system": false,
+   "customer_connector": false,
+   "reaches_others": true,
+   "shared_with": 15,
+   "owner_left": false
+  },
+  {
+   "id": "A48",
+   "kind": "Workflow Builder agent",
+   "purpose": "payment exception explainer",
+   "team": "branch_support",
+   "customer_data": true,
+   "restricted": false,
+   "sensitive_knowledge_shared": false,
+   "customer_output": false,
+   "system_of_record_write": false,
+   "external_system": false,
+   "customer_connector": false,
+   "reaches_others": false,
+   "shared_with": 0,
+   "owner_left": false
+  },
+  {
+   "id": "A49",
+   "kind": "Workflow Builder agent",
+   "purpose": "complaint letter summarizer",
+   "team": "branch_support",
+   "customer_data": true,
+   "restricted": false,
+   "sensitive_knowledge_shared": true,
+   "customer_output": false,
+   "system_of_record_write": true,
+   "external_system": false,
+   "customer_connector": false,
+   "reaches_others": true,
+   "shared_with": 70,
+   "owner_left": false
+  },
+  {
+   "id": "A50",
+   "kind": "Workflow Builder agent",
+   "purpose": "complaint letter summarizer",
+   "team": "complaints",
+   "customer_data": true,
+   "restricted": false,
+   "sensitive_knowledge_shared": false,
+   "customer_output": false,
+   "system_of_record_write": false,
+   "external_system": false,
+   "customer_connector": false,
+   "reaches_others": true,
+   "shared_with": 3,
+   "owner_left": false
+  },
+  {
+   "id": "A51",
+   "kind": "Workflow Builder agent",
+   "purpose": "complaint letter summarizer",
+   "team": "complaints",
+   "customer_data": true,
+   "restricted": false,
+   "sensitive_knowledge_shared": false,
+   "customer_output": true,
+   "system_of_record_write": false,
+   "external_system": false,
+   "customer_connector": false,
+   "reaches_others": true,
+   "shared_with": 15,
+   "owner_left": false
+  },
+  {
+   "id": "A52",
+   "kind": "Workflow Builder agent",
+   "purpose": "complaint letter summarizer",
+   "team": "complaints",
+   "customer_data": true,
+   "restricted": false,
+   "sensitive_knowledge_shared": false,
+   "customer_output": false,
+   "system_of_record_write": false,
+   "external_system": false,
+   "customer_connector": false,
+   "reaches_others": true,
+   "shared_with": 8,
+   "owner_left": true
+  },
+  {
+   "id": "F01",
+   "kind": "Workspace Studio flow",
+   "purpose": "daily exceptions digest",
+   "team": "payments_ops",
+   "customer_data": false,
+   "restricted": false,
+   "sensitive_knowledge_shared": false,
+   "customer_output": false,
+   "drafts_customer_replies": false,
+   "system_of_record_write": false,
+   "external_system": false,
+   "customer_connector": false,
+   "reaches_others": true,
+   "shared_with": 0,
+   "owner_left": false
+  },
+  {
+   "id": "F02",
+   "kind": "Workspace Studio flow",
+   "purpose": "action item labeler",
+   "team": "complaints",
+   "customer_data": true,
+   "restricted": false,
+   "sensitive_knowledge_shared": false,
+   "customer_output": false,
+   "drafts_customer_replies": false,
+   "system_of_record_write": false,
+   "external_system": false,
+   "customer_connector": false,
+   "reaches_others": false,
+   "shared_with": 0,
+   "owner_left": false
+  },
+  {
+   "id": "F03",
+   "kind": "Workspace Studio flow",
+   "purpose": "payment exception reply",
+   "team": "payments_ops",
+   "customer_data": false,
+   "restricted": false,
+   "sensitive_knowledge_shared": false,
+   "customer_output": false,
+   "drafts_customer_replies": true,
+   "system_of_record_write": false,
+   "external_system": false,
+   "customer_connector": false,
+   "reaches_others": false,
+   "shared_with": 0,
+   "owner_left": false
+  },
+  {
+   "id": "F04",
+   "kind": "Workspace Studio flow",
+   "purpose": "meeting notes to team",
+   "team": "ops_change",
+   "customer_data": false,
+   "restricted": false,
+   "sensitive_knowledge_shared": false,
+   "customer_output": false,
+   "drafts_customer_replies": false,
+   "system_of_record_write": false,
+   "external_system": false,
+   "customer_connector": false,
+   "reaches_others": true,
+   "shared_with": 0,
+   "owner_left": false
+  },
+  {
+   "id": "F05",
+   "kind": "Workspace Studio flow",
+   "purpose": "payment exception reply",
+   "team": "payments_ops",
+   "customer_data": false,
+   "restricted": false,
+   "sensitive_knowledge_shared": false,
+   "customer_output": false,
+   "drafts_customer_replies": true,
+   "system_of_record_write": false,
+   "external_system": false,
+   "customer_connector": false,
+   "reaches_others": false,
+   "shared_with": 0,
+   "owner_left": false
+  },
+  {
+   "id": "F06",
+   "kind": "Workspace Studio flow",
+   "purpose": "payment exception reply",
+   "team": "payments_ops",
+   "customer_data": false,
+   "restricted": false,
+   "sensitive_knowledge_shared": false,
+   "customer_output": false,
+   "drafts_customer_replies": true,
+   "system_of_record_write": false,
+   "external_system": false,
+   "customer_connector": false,
+   "reaches_others": false,
+   "shared_with": 0,
+   "owner_left": false
+  },
+  {
+   "id": "F07",
+   "kind": "Workspace Studio flow",
+   "purpose": "complaint acknowledgment",
+   "team": "complaints",
+   "customer_data": false,
+   "restricted": false,
+   "sensitive_knowledge_shared": false,
+   "customer_output": false,
+   "drafts_customer_replies": true,
+   "system_of_record_write": false,
+   "external_system": false,
+   "customer_connector": false,
+   "reaches_others": false,
+   "shared_with": 0,
+   "owner_left": false
+  },
+  {
+   "id": "F08",
+   "kind": "Workspace Studio flow",
+   "purpose": "redemption statement chaser",
+   "team": "mortgage_servicing",
+   "customer_data": true,
+   "restricted": false,
+   "sensitive_knowledge_shared": false,
+   "customer_output": false,
+   "drafts_customer_replies": true,
+   "system_of_record_write": false,
+   "external_system": false,
+   "customer_connector": false,
+   "reaches_others": false,
+   "shared_with": 0,
+   "owner_left": false
+  },
+  {
+   "id": "F09",
+   "kind": "Workspace Studio flow",
+   "purpose": "payment exception reply",
+   "team": "payments_ops",
+   "customer_data": false,
+   "restricted": false,
+   "sensitive_knowledge_shared": false,
+   "customer_output": false,
+   "drafts_customer_replies": true,
+   "system_of_record_write": false,
+   "external_system": false,
+   "customer_connector": false,
+   "reaches_others": false,
+   "shared_with": 0,
+   "owner_left": false
+  },
+  {
+   "id": "F10",
+   "kind": "Workspace Studio flow",
+   "purpose": "form intake to tracker",
+   "team": "branch_support",
+   "customer_data": false,
+   "restricted": false,
+   "sensitive_knowledge_shared": false,
+   "customer_output": false,
+   "drafts_customer_replies": false,
+   "system_of_record_write": false,
+   "external_system": false,
+   "customer_connector": false,
+   "reaches_others": true,
+   "shared_with": 0,
+   "owner_left": false
+  },
+  {
+   "id": "F11",
+   "kind": "Workspace Studio flow",
+   "purpose": "action item labeler",
+   "team": "complaints",
+   "customer_data": false,
+   "restricted": false,
+   "sensitive_knowledge_shared": false,
+   "customer_output": false,
+   "drafts_customer_replies": false,
+   "system_of_record_write": false,
+   "external_system": false,
+   "customer_connector": false,
+   "reaches_others": false,
+   "shared_with": 0,
+   "owner_left": false
+  },
+  {
+   "id": "F12",
+   "kind": "Workspace Studio flow",
+   "purpose": "payment exception reply",
+   "team": "payments_ops",
+   "customer_data": false,
+   "restricted": true,
+   "sensitive_knowledge_shared": false,
+   "customer_output": false,
+   "drafts_customer_replies": true,
+   "system_of_record_write": false,
+   "external_system": false,
+   "customer_connector": false,
+   "reaches_others": false,
+   "shared_with": 0,
+   "owner_left": true
+  },
+  {
+   "id": "F13",
+   "kind": "Workspace Studio flow",
+   "purpose": "complaint acknowledgment",
+   "team": "complaints",
+   "customer_data": false,
+   "restricted": false,
+   "sensitive_knowledge_shared": false,
+   "customer_output": false,
+   "drafts_customer_replies": true,
+   "system_of_record_write": false,
+   "external_system": false,
+   "customer_connector": false,
+   "reaches_others": false,
+   "shared_with": 0,
+   "owner_left": false
+  },
+  {
+   "id": "F14",
+   "kind": "Workspace Studio flow",
+   "purpose": "complaint acknowledgment",
+   "team": "complaints",
+   "customer_data": false,
+   "restricted": false,
+   "sensitive_knowledge_shared": false,
+   "customer_output": false,
+   "drafts_customer_replies": true,
+   "system_of_record_write": false,
+   "external_system": false,
+   "customer_connector": false,
+   "reaches_others": false,
+   "shared_with": 0,
+   "owner_left": false
+  },
+  {
+   "id": "F15",
+   "kind": "Workspace Studio flow",
+   "purpose": "form intake to tracker",
+   "team": "branch_support",
+   "customer_data": false,
+   "restricted": false,
+   "sensitive_knowledge_shared": false,
+   "customer_output": false,
+   "drafts_customer_replies": false,
+   "system_of_record_write": false,
+   "external_system": false,
+   "customer_connector": false,
+   "reaches_others": true,
+   "shared_with": 0,
+   "owner_left": false
+  },
+  {
+   "id": "F16",
+   "kind": "Workspace Studio flow",
+   "purpose": "change notice summary",
+   "team": "ops_change",
+   "customer_data": true,
+   "restricted": false,
+   "sensitive_knowledge_shared": false,
+   "customer_output": false,
+   "drafts_customer_replies": false,
+   "system_of_record_write": false,
+   "external_system": false,
+   "customer_connector": false,
+   "reaches_others": true,
+   "shared_with": 0,
+   "owner_left": false
+  },
+  {
+   "id": "F17",
+   "kind": "Workspace Studio flow",
+   "purpose": "complaint acknowledgment",
+   "team": "complaints",
+   "customer_data": true,
+   "restricted": false,
+   "sensitive_knowledge_shared": false,
+   "customer_output": false,
+   "drafts_customer_replies": true,
+   "system_of_record_write": false,
+   "external_system": false,
+   "customer_connector": false,
+   "reaches_others": false,
+   "shared_with": 0,
+   "owner_left": false
+  },
+  {
+   "id": "F18",
+   "kind": "Workspace Studio flow",
+   "purpose": "daily exceptions digest",
+   "team": "payments_ops",
+   "customer_data": false,
+   "restricted": false,
+   "sensitive_knowledge_shared": false,
+   "customer_output": false,
+   "drafts_customer_replies": false,
+   "system_of_record_write": false,
+   "external_system": false,
+   "customer_connector": false,
+   "reaches_others": true,
+   "shared_with": 0,
+   "owner_left": false
+  },
+  {
+   "id": "F19",
+   "kind": "Workspace Studio flow",
+   "purpose": "change notice summary",
+   "team": "ops_change",
+   "customer_data": false,
+   "restricted": false,
+   "sensitive_knowledge_shared": false,
+   "customer_output": false,
+   "drafts_customer_replies": false,
+   "system_of_record_write": false,
+   "external_system": false,
+   "customer_connector": false,
+   "reaches_others": true,
+   "shared_with": 0,
+   "owner_left": false
+  },
+  {
+   "id": "F20",
+   "kind": "Workspace Studio flow",
+   "purpose": "complaint acknowledgment",
+   "team": "complaints",
+   "customer_data": false,
+   "restricted": false,
+   "sensitive_knowledge_shared": false,
+   "customer_output": false,
+   "drafts_customer_replies": true,
+   "system_of_record_write": false,
+   "external_system": false,
+   "customer_connector": false,
+   "reaches_others": false,
+   "shared_with": 0,
+   "owner_left": true
+  },
+  {
+   "id": "F21",
+   "kind": "Workspace Studio flow",
+   "purpose": "daily exceptions digest",
+   "team": "payments_ops",
+   "customer_data": false,
+   "restricted": false,
+   "sensitive_knowledge_shared": false,
+   "customer_output": false,
+   "drafts_customer_replies": false,
+   "system_of_record_write": false,
+   "external_system": false,
+   "customer_connector": false,
+   "reaches_others": true,
+   "shared_with": 0,
+   "owner_left": false
+  },
+  {
+   "id": "F22",
+   "kind": "Workspace Studio flow",
+   "purpose": "daily exceptions digest",
+   "team": "payments_ops",
+   "customer_data": false,
+   "restricted": false,
+   "sensitive_knowledge_shared": false,
+   "customer_output": false,
+   "drafts_customer_replies": false,
+   "system_of_record_write": false,
+   "external_system": false,
+   "customer_connector": false,
+   "reaches_others": true,
+   "shared_with": 0,
+   "owner_left": false
+  },
+  {
+   "id": "F23",
+   "kind": "Workspace Studio flow",
+   "purpose": "redemption statement chaser",
+   "team": "mortgage_servicing",
+   "customer_data": true,
+   "restricted": false,
+   "sensitive_knowledge_shared": false,
+   "customer_output": false,
+   "drafts_customer_replies": true,
+   "system_of_record_write": false,
+   "external_system": false,
+   "customer_connector": false,
+   "reaches_others": false,
+   "shared_with": 0,
+   "owner_left": false
+  },
+  {
+   "id": "F24",
+   "kind": "Workspace Studio flow",
+   "purpose": "redemption statement chaser",
+   "team": "mortgage_servicing",
+   "customer_data": true,
+   "restricted": false,
+   "sensitive_knowledge_shared": false,
+   "customer_output": false,
+   "drafts_customer_replies": true,
+   "system_of_record_write": false,
+   "external_system": false,
+   "customer_connector": false,
+   "reaches_others": false,
+   "shared_with": 0,
+   "owner_left": false
+  },
+  {
+   "id": "F25",
+   "kind": "Workspace Studio flow",
+   "purpose": "payment exception reply",
+   "team": "payments_ops",
+   "customer_data": true,
+   "restricted": false,
+   "sensitive_knowledge_shared": false,
+   "customer_output": false,
+   "drafts_customer_replies": true,
+   "system_of_record_write": false,
+   "external_system": false,
+   "customer_connector": false,
+   "reaches_others": false,
+   "shared_with": 0,
+   "owner_left": false
+  },
+  {
+   "id": "F26",
+   "kind": "Workspace Studio flow",
+   "purpose": "complaint acknowledgment",
+   "team": "complaints",
+   "customer_data": false,
+   "restricted": false,
+   "sensitive_knowledge_shared": false,
+   "customer_output": false,
+   "drafts_customer_replies": true,
+   "system_of_record_write": false,
+   "external_system": false,
+   "customer_connector": false,
+   "reaches_others": false,
+   "shared_with": 0,
+   "owner_left": false
+  },
+  {
+   "id": "F27",
+   "kind": "Workspace Studio flow",
+   "purpose": "meeting notes to team",
+   "team": "ops_change",
+   "customer_data": false,
+   "restricted": false,
+   "sensitive_knowledge_shared": false,
+   "customer_output": false,
+   "drafts_customer_replies": false,
+   "system_of_record_write": false,
+   "external_system": false,
+   "customer_connector": false,
+   "reaches_others": true,
+   "shared_with": 0,
+   "owner_left": false
+  },
+  {
+   "id": "F28",
+   "kind": "Workspace Studio flow",
+   "purpose": "meeting notes to team",
+   "team": "ops_change",
+   "customer_data": false,
+   "restricted": false,
+   "sensitive_knowledge_shared": false,
+   "customer_output": false,
+   "drafts_customer_replies": false,
+   "system_of_record_write": false,
+   "external_system": false,
+   "customer_connector": false,
+   "reaches_others": true,
+   "shared_with": 0,
+   "owner_left": false
+  },
+  {
+   "id": "F29",
+   "kind": "Workspace Studio flow",
+   "purpose": "meeting notes to team",
+   "team": "ops_change",
+   "customer_data": false,
+   "restricted": false,
+   "sensitive_knowledge_shared": false,
+   "customer_output": false,
+   "drafts_customer_replies": false,
+   "system_of_record_write": false,
+   "external_system": false,
+   "customer_connector": false,
+   "reaches_others": true,
+   "shared_with": 0,
+   "owner_left": false
+  },
+  {
+   "id": "F30",
+   "kind": "Workspace Studio flow",
+   "purpose": "complaint acknowledgment",
+   "team": "complaints",
+   "customer_data": false,
+   "restricted": false,
+   "sensitive_knowledge_shared": false,
+   "customer_output": false,
+   "drafts_customer_replies": true,
+   "system_of_record_write": false,
+   "external_system": false,
+   "customer_connector": false,
+   "reaches_others": false,
+   "shared_with": 0,
+   "owner_left": false
+  },
+  {
+   "id": "F31",
+   "kind": "Workspace Studio flow",
+   "purpose": "form intake to tracker",
+   "team": "branch_support",
+   "customer_data": false,
+   "restricted": false,
+   "sensitive_knowledge_shared": false,
+   "customer_output": false,
+   "drafts_customer_replies": false,
+   "system_of_record_write": false,
+   "external_system": false,
+   "customer_connector": false,
+   "reaches_others": true,
+   "shared_with": 0,
+   "owner_left": false
+  },
+  {
+   "id": "F32",
+   "kind": "Workspace Studio flow",
+   "purpose": "redemption statement chaser",
+   "team": "mortgage_servicing",
+   "customer_data": false,
+   "restricted": false,
+   "sensitive_knowledge_shared": false,
+   "customer_output": false,
+   "drafts_customer_replies": true,
+   "system_of_record_write": false,
+   "external_system": false,
+   "customer_connector": false,
+   "reaches_others": false,
+   "shared_with": 0,
+   "owner_left": false
+  },
+  {
+   "id": "F33",
+   "kind": "Workspace Studio flow",
+   "purpose": "redemption statement chaser",
+   "team": "mortgage_servicing",
+   "customer_data": true,
+   "restricted": false,
+   "sensitive_knowledge_shared": false,
+   "customer_output": false,
+   "drafts_customer_replies": true,
+   "system_of_record_write": false,
+   "external_system": false,
+   "customer_connector": false,
+   "reaches_others": false,
+   "shared_with": 0,
+   "owner_left": false
+  },
+  {
+   "id": "F34",
+   "kind": "Workspace Studio flow",
+   "purpose": "action item labeler",
+   "team": "complaints",
+   "customer_data": false,
+   "restricted": false,
+   "sensitive_knowledge_shared": false,
+   "customer_output": false,
+   "drafts_customer_replies": false,
+   "system_of_record_write": false,
+   "external_system": false,
+   "customer_connector": false,
+   "reaches_others": false,
+   "shared_with": 0,
+   "owner_left": false
+  },
+  {
+   "id": "F35",
+   "kind": "Workspace Studio flow",
+   "purpose": "branch rota reminder",
+   "team": "branch_support",
+   "customer_data": false,
+   "restricted": false,
+   "sensitive_knowledge_shared": false,
+   "customer_output": false,
+   "drafts_customer_replies": false,
+   "system_of_record_write": false,
+   "external_system": false,
+   "customer_connector": false,
+   "reaches_others": true,
+   "shared_with": 0,
+   "owner_left": false
+  },
+  {
+   "id": "F36",
+   "kind": "Workspace Studio flow",
+   "purpose": "redemption statement chaser",
+   "team": "mortgage_servicing",
+   "customer_data": true,
+   "restricted": false,
+   "sensitive_knowledge_shared": false,
+   "customer_output": false,
+   "drafts_customer_replies": true,
+   "system_of_record_write": false,
+   "external_system": false,
+   "customer_connector": false,
+   "reaches_others": false,
+   "shared_with": 0,
+   "owner_left": false
+  },
+  {
+   "id": "F37",
+   "kind": "Workspace Studio flow",
+   "purpose": "vendor status ping",
+   "team": "ops_change",
+   "customer_data": false,
+   "restricted": false,
+   "sensitive_knowledge_shared": false,
+   "customer_output": false,
+   "drafts_customer_replies": false,
+   "system_of_record_write": false,
+   "external_system": true,
+   "customer_connector": false,
+   "reaches_others": false,
+   "shared_with": 0,
+   "owner_left": false
+  },
+  {
+   "id": "F38",
+   "kind": "Workspace Studio flow",
+   "purpose": "complaint acknowledgment",
+   "team": "complaints",
+   "customer_data": true,
+   "restricted": false,
+   "sensitive_knowledge_shared": false,
+   "customer_output": false,
+   "drafts_customer_replies": true,
+   "system_of_record_write": false,
+   "external_system": false,
+   "customer_connector": false,
+   "reaches_others": false,
+   "shared_with": 0,
+   "owner_left": false
+  },
+  {
+   "id": "F39",
+   "kind": "Workspace Studio flow",
+   "purpose": "daily exceptions digest",
+   "team": "payments_ops",
+   "customer_data": false,
+   "restricted": false,
+   "sensitive_knowledge_shared": false,
+   "customer_output": false,
+   "drafts_customer_replies": false,
+   "system_of_record_write": false,
+   "external_system": false,
+   "customer_connector": false,
+   "reaches_others": true,
+   "shared_with": 0,
+   "owner_left": true
+  },
+  {
+   "id": "F40",
+   "kind": "Workspace Studio flow",
+   "purpose": "complaint acknowledgment",
+   "team": "complaints",
+   "customer_data": false,
+   "restricted": false,
+   "sensitive_knowledge_shared": false,
+   "customer_output": false,
+   "drafts_customer_replies": true,
+   "system_of_record_write": false,
+   "external_system": false,
+   "customer_connector": false,
+   "reaches_others": false,
+   "shared_with": 0,
+   "owner_left": false
+  },
+  {
+   "id": "F41",
+   "kind": "Workspace Studio flow",
+   "purpose": "meeting notes to team",
+   "team": "ops_change",
+   "customer_data": false,
+   "restricted": false,
+   "sensitive_knowledge_shared": false,
+   "customer_output": false,
+   "drafts_customer_replies": false,
+   "system_of_record_write": false,
+   "external_system": false,
+   "customer_connector": false,
+   "reaches_others": true,
+   "shared_with": 0,
+   "owner_left": false
+  },
+  {
+   "id": "F42",
+   "kind": "Workspace Studio flow",
+   "purpose": "payment exception reply",
+   "team": "payments_ops",
+   "customer_data": false,
+   "restricted": true,
+   "sensitive_knowledge_shared": false,
+   "customer_output": false,
+   "drafts_customer_replies": true,
+   "system_of_record_write": false,
+   "external_system": false,
+   "customer_connector": false,
+   "reaches_others": false,
+   "shared_with": 0,
+   "owner_left": false
+  },
+  {
+   "id": "F43",
+   "kind": "Workspace Studio flow",
+   "purpose": "payment exception reply",
+   "team": "payments_ops",
+   "customer_data": false,
+   "restricted": false,
+   "sensitive_knowledge_shared": false,
+   "customer_output": false,
+   "drafts_customer_replies": true,
+   "system_of_record_write": false,
+   "external_system": false,
+   "customer_connector": false,
+   "reaches_others": false,
+   "shared_with": 0,
+   "owner_left": false
+  },
+  {
+   "id": "F44",
+   "kind": "Workspace Studio flow",
+   "purpose": "complaint acknowledgment",
+   "team": "complaints",
+   "customer_data": false,
+   "restricted": false,
+   "sensitive_knowledge_shared": false,
+   "customer_output": false,
+   "drafts_customer_replies": true,
+   "system_of_record_write": false,
+   "external_system": false,
+   "customer_connector": false,
+   "reaches_others": false,
+   "shared_with": 0,
+   "owner_left": false
+  },
+  {
+   "id": "F45",
+   "kind": "Workspace Studio flow",
+   "purpose": "daily exceptions digest",
+   "team": "payments_ops",
+   "customer_data": true,
+   "restricted": false,
+   "sensitive_knowledge_shared": false,
+   "customer_output": false,
+   "drafts_customer_replies": false,
+   "system_of_record_write": false,
+   "external_system": false,
+   "customer_connector": false,
+   "reaches_others": true,
+   "shared_with": 0,
+   "owner_left": false
+  },
+  {
+   "id": "F46",
+   "kind": "Workspace Studio flow",
+   "purpose": "action item labeler",
+   "team": "complaints",
+   "customer_data": false,
+   "restricted": false,
+   "sensitive_knowledge_shared": false,
+   "customer_output": false,
+   "drafts_customer_replies": false,
+   "system_of_record_write": false,
+   "external_system": false,
+   "customer_connector": false,
+   "reaches_others": false,
+   "shared_with": 0,
+   "owner_left": false
+  },
+  {
+   "id": "F47",
+   "kind": "Workspace Studio flow",
+   "purpose": "branch rota reminder",
+   "team": "branch_support",
+   "customer_data": false,
+   "restricted": false,
+   "sensitive_knowledge_shared": false,
+   "customer_output": false,
+   "drafts_customer_replies": false,
+   "system_of_record_write": false,
+   "external_system": false,
+   "customer_connector": false,
+   "reaches_others": true,
+   "shared_with": 0,
+   "owner_left": false
+  },
+  {
+   "id": "F48",
+   "kind": "Workspace Studio flow",
+   "purpose": "complaint acknowledgment",
+   "team": "complaints",
+   "customer_data": false,
+   "restricted": false,
+   "sensitive_knowledge_shared": false,
+   "customer_output": false,
+   "drafts_customer_replies": true,
+   "system_of_record_write": false,
+   "external_system": false,
+   "customer_connector": false,
+   "reaches_others": false,
+   "shared_with": 0,
+   "owner_left": false
+  },
+  {
+   "id": "F49",
+   "kind": "Workspace Studio flow",
+   "purpose": "daily exceptions digest",
+   "team": "payments_ops",
+   "customer_data": false,
+   "restricted": false,
+   "sensitive_knowledge_shared": false,
+   "customer_output": false,
+   "drafts_customer_replies": false,
+   "system_of_record_write": false,
+   "external_system": false,
+   "customer_connector": false,
+   "reaches_others": true,
+   "shared_with": 0,
+   "owner_left": false
+  },
+  {
+   "id": "F50",
+   "kind": "Workspace Studio flow",
+   "purpose": "daily exceptions digest",
+   "team": "payments_ops",
+   "customer_data": false,
+   "restricted": false,
+   "sensitive_knowledge_shared": false,
+   "customer_output": false,
+   "drafts_customer_replies": false,
+   "system_of_record_write": false,
+   "external_system": false,
+   "customer_connector": false,
+   "reaches_others": true,
+   "shared_with": 0,
+   "owner_left": false
+  },
+  {
+   "id": "F51",
+   "kind": "Workspace Studio flow",
+   "purpose": "daily exceptions digest",
+   "team": "payments_ops",
+   "customer_data": false,
+   "restricted": false,
+   "sensitive_knowledge_shared": false,
+   "customer_output": false,
+   "drafts_customer_replies": false,
+   "system_of_record_write": false,
+   "external_system": false,
+   "customer_connector": false,
+   "reaches_others": true,
+   "shared_with": 0,
+   "owner_left": false
+  },
+  {
+   "id": "F52",
+   "kind": "Workspace Studio flow",
+   "purpose": "branch rota reminder",
+   "team": "branch_support",
+   "customer_data": false,
+   "restricted": false,
+   "sensitive_knowledge_shared": false,
+   "customer_output": false,
+   "drafts_customer_replies": false,
+   "system_of_record_write": false,
+   "external_system": false,
+   "customer_connector": false,
+   "reaches_others": true,
+   "shared_with": 0,
+   "owner_left": false
+  },
+  {
+   "id": "F53",
+   "kind": "Workspace Studio flow",
+   "purpose": "branch rota reminder",
+   "team": "branch_support",
+   "customer_data": false,
+   "restricted": false,
+   "sensitive_knowledge_shared": false,
+   "customer_output": false,
+   "drafts_customer_replies": false,
+   "system_of_record_write": false,
+   "external_system": false,
+   "customer_connector": false,
+   "reaches_others": true,
+   "shared_with": 0,
+   "owner_left": false
+  },
+  {
+   "id": "F54",
+   "kind": "Workspace Studio flow",
+   "purpose": "daily exceptions digest",
+   "team": "payments_ops",
+   "customer_data": true,
+   "restricted": false,
+   "sensitive_knowledge_shared": false,
+   "customer_output": false,
+   "drafts_customer_replies": false,
+   "system_of_record_write": false,
+   "external_system": false,
+   "customer_connector": false,
+   "reaches_others": true,
+   "shared_with": 0,
+   "owner_left": false
+  },
+  {
+   "id": "F55",
+   "kind": "Workspace Studio flow",
+   "purpose": "action item labeler",
+   "team": "complaints",
+   "customer_data": false,
+   "restricted": true,
+   "sensitive_knowledge_shared": false,
+   "customer_output": false,
+   "drafts_customer_replies": false,
+   "system_of_record_write": false,
+   "external_system": false,
+   "customer_connector": false,
+   "reaches_others": false,
+   "shared_with": 0,
+   "owner_left": false
+  },
+  {
+   "id": "F56",
+   "kind": "Workspace Studio flow",
+   "purpose": "complaint acknowledgment",
+   "team": "complaints",
+   "customer_data": false,
+   "restricted": true,
+   "sensitive_knowledge_shared": false,
+   "customer_output": false,
+   "drafts_customer_replies": true,
+   "system_of_record_write": false,
+   "external_system": false,
+   "customer_connector": false,
+   "reaches_others": false,
+   "shared_with": 0,
+   "owner_left": false
+  },
+  {
+   "id": "F57",
+   "kind": "Workspace Studio flow",
+   "purpose": "morning brief",
+   "team": "payments_ops",
+   "customer_data": false,
+   "restricted": true,
+   "sensitive_knowledge_shared": false,
+   "customer_output": false,
+   "drafts_customer_replies": false,
+   "system_of_record_write": false,
+   "external_system": false,
+   "customer_connector": false,
+   "reaches_others": false,
+   "shared_with": 0,
+   "owner_left": false
+  },
+  {
+   "id": "F58",
+   "kind": "Workspace Studio flow",
+   "purpose": "meeting notes to team",
+   "team": "ops_change",
+   "customer_data": true,
+   "restricted": false,
+   "sensitive_knowledge_shared": false,
+   "customer_output": false,
+   "drafts_customer_replies": false,
+   "system_of_record_write": false,
+   "external_system": false,
+   "customer_connector": false,
+   "reaches_others": true,
+   "shared_with": 0,
+   "owner_left": false
+  },
+  {
+   "id": "F59",
+   "kind": "Workspace Studio flow",
+   "purpose": "branch rota reminder",
+   "team": "branch_support",
+   "customer_data": false,
+   "restricted": false,
+   "sensitive_knowledge_shared": false,
+   "customer_output": false,
+   "drafts_customer_replies": false,
+   "system_of_record_write": false,
+   "external_system": false,
+   "customer_connector": false,
+   "reaches_others": true,
+   "shared_with": 0,
+   "owner_left": false
+  },
+  {
+   "id": "F60",
+   "kind": "Workspace Studio flow",
+   "purpose": "complaint acknowledgment",
+   "team": "complaints",
+   "customer_data": true,
+   "restricted": false,
+   "sensitive_knowledge_shared": false,
+   "customer_output": false,
+   "drafts_customer_replies": true,
+   "system_of_record_write": false,
+   "external_system": false,
+   "customer_connector": false,
+   "reaches_others": false,
+   "shared_with": 0,
+   "owner_left": false
+  },
+  {
+   "id": "F61",
+   "kind": "Workspace Studio flow",
+   "purpose": "change notice summary",
+   "team": "ops_change",
+   "customer_data": false,
+   "restricted": false,
+   "sensitive_knowledge_shared": false,
+   "customer_output": false,
+   "drafts_customer_replies": false,
+   "system_of_record_write": false,
+   "external_system": false,
+   "customer_connector": false,
+   "reaches_others": true,
+   "shared_with": 0,
+   "owner_left": true
+  },
+  {
+   "id": "F62",
+   "kind": "Workspace Studio flow",
+   "purpose": "complaint acknowledgment",
+   "team": "complaints",
+   "customer_data": true,
+   "restricted": false,
+   "sensitive_knowledge_shared": false,
+   "customer_output": false,
+   "drafts_customer_replies": true,
+   "system_of_record_write": false,
+   "external_system": false,
+   "customer_connector": false,
+   "reaches_others": false,
+   "shared_with": 0,
+   "owner_left": false
+  },
+  {
+   "id": "F63",
+   "kind": "Workspace Studio flow",
+   "purpose": "daily exceptions digest",
+   "team": "payments_ops",
+   "customer_data": true,
+   "restricted": false,
+   "sensitive_knowledge_shared": false,
+   "customer_output": false,
+   "drafts_customer_replies": false,
+   "system_of_record_write": false,
+   "external_system": false,
+   "customer_connector": false,
+   "reaches_others": true,
+   "shared_with": 0,
+   "owner_left": false
+  },
+  {
+   "id": "F64",
+   "kind": "Workspace Studio flow",
+   "purpose": "complaint acknowledgment",
+   "team": "complaints",
+   "customer_data": true,
+   "restricted": false,
+   "sensitive_knowledge_shared": false,
+   "customer_output": false,
+   "drafts_customer_replies": true,
+   "system_of_record_write": false,
+   "external_system": false,
+   "customer_connector": false,
+   "reaches_others": false,
+   "shared_with": 0,
+   "owner_left": false
+  },
+  {
+   "id": "F65",
+   "kind": "Workspace Studio flow",
+   "purpose": "complaint acknowledgment",
+   "team": "complaints",
+   "customer_data": true,
+   "restricted": false,
+   "sensitive_knowledge_shared": false,
+   "customer_output": false,
+   "drafts_customer_replies": true,
+   "system_of_record_write": false,
+   "external_system": false,
+   "customer_connector": false,
+   "reaches_others": false,
+   "shared_with": 0,
+   "owner_left": false
+  },
+  {
+   "id": "F66",
+   "kind": "Workspace Studio flow",
+   "purpose": "daily exceptions digest",
+   "team": "payments_ops",
+   "customer_data": true,
+   "restricted": false,
+   "sensitive_knowledge_shared": false,
+   "customer_output": false,
+   "drafts_customer_replies": false,
+   "system_of_record_write": false,
+   "external_system": false,
+   "customer_connector": false,
+   "reaches_others": true,
+   "shared_with": 0,
+   "owner_left": false
+  },
+  {
+   "id": "F67",
+   "kind": "Workspace Studio flow",
+   "purpose": "action item labeler",
+   "team": "complaints",
+   "customer_data": false,
+   "restricted": false,
+   "sensitive_knowledge_shared": false,
+   "customer_output": false,
+   "drafts_customer_replies": false,
+   "system_of_record_write": false,
+   "external_system": false,
+   "customer_connector": false,
+   "reaches_others": false,
+   "shared_with": 0,
+   "owner_left": false
+  },
+  {
+   "id": "F68",
+   "kind": "Workspace Studio flow",
+   "purpose": "daily exceptions digest",
+   "team": "payments_ops",
+   "customer_data": false,
+   "restricted": false,
+   "sensitive_knowledge_shared": false,
+   "customer_output": false,
+   "drafts_customer_replies": false,
+   "system_of_record_write": false,
+   "external_system": false,
+   "customer_connector": false,
+   "reaches_others": true,
+   "shared_with": 0,
+   "owner_left": false
+  },
+  {
+   "id": "F69",
+   "kind": "Workspace Studio flow",
+   "purpose": "daily exceptions digest",
+   "team": "payments_ops",
+   "customer_data": false,
+   "restricted": false,
+   "sensitive_knowledge_shared": false,
+   "customer_output": false,
+   "drafts_customer_replies": false,
+   "system_of_record_write": false,
+   "external_system": false,
+   "customer_connector": false,
+   "reaches_others": true,
+   "shared_with": 0,
+   "owner_left": false
+  },
+  {
+   "id": "F70",
+   "kind": "Workspace Studio flow",
+   "purpose": "change notice summary",
+   "team": "ops_change",
+   "customer_data": false,
+   "restricted": false,
+   "sensitive_knowledge_shared": false,
+   "customer_output": false,
+   "drafts_customer_replies": false,
+   "system_of_record_write": false,
+   "external_system": false,
+   "customer_connector": false,
+   "reaches_others": true,
+   "shared_with": 0,
+   "owner_left": false
+  },
+  {
+   "id": "F71",
+   "kind": "Workspace Studio flow",
+   "purpose": "payment exception reply",
+   "team": "payments_ops",
+   "customer_data": true,
+   "restricted": false,
+   "sensitive_knowledge_shared": false,
+   "customer_output": false,
+   "drafts_customer_replies": true,
+   "system_of_record_write": false,
+   "external_system": false,
+   "customer_connector": false,
+   "reaches_others": false,
+   "shared_with": 0,
+   "owner_left": false
+  },
+  {
+   "id": "F72",
+   "kind": "Workspace Studio flow",
+   "purpose": "payment exception reply",
+   "team": "payments_ops",
+   "customer_data": true,
+   "restricted": false,
+   "sensitive_knowledge_shared": false,
+   "customer_output": false,
+   "drafts_customer_replies": true,
+   "system_of_record_write": false,
+   "external_system": false,
+   "customer_connector": false,
+   "reaches_others": false,
+   "shared_with": 0,
+   "owner_left": false
+  }
+ ],
+ "classification": {
+  "A01": [
+   "B",
+   [
+    "shared, scheduled or writes to colleagues"
+   ]
+  ],
+  "A02": [
+   "A",
+   [
+    "acts only for its owner"
+   ]
+  ],
+  "A03": [
+   "A",
+   [
+    "acts only for its owner"
+   ]
+  ],
+  "A04": [
+   "B",
+   [
+    "shared, scheduled or writes to colleagues"
+   ]
+  ],
+  "A05": [
+   "B",
+   [
+    "shared, scheduled or writes to colleagues"
+   ]
+  ],
+  "A06": [
+   "C",
+   [
+    "customers: output reaches a customer with no person reading it"
+   ]
+  ],
+  "A07": [
+   "B",
+   [
+    "shared, scheduled or writes to colleagues"
+   ]
+  ],
+  "A08": [
+   "C",
+   [
+    "customers: output reaches a customer with no person reading it"
+   ]
+  ],
+  "A09": [
+   "C",
+   [
+    "data: Restricted source"
+   ]
+  ],
+  "A10": [
+   "B",
+   [
+    "shared, scheduled or writes to colleagues"
+   ]
+  ],
+  "A11": [
+   "B",
+   [
+    "shared, scheduled or writes to colleagues"
+   ]
+  ],
+  "A12": [
+   "A",
+   [
+    "acts only for its owner"
+   ]
+  ],
+  "A13": [
+   "C",
+   [
+    "data: confidential knowledge file in a shared agent"
+   ]
+  ],
+  "A14": [
+   "B",
+   [
+    "shared, scheduled or writes to colleagues"
+   ]
+  ],
+  "A15": [
+   "B",
+   [
+    "shared, scheduled or writes to colleagues"
+   ]
+  ],
+  "A16": [
+   "C",
+   [
+    "data: Restricted source",
+    "data: confidential knowledge file in a shared agent"
+   ]
+  ],
+  "A17": [
+   "B",
+   [
+    "shared, scheduled or writes to colleagues"
+   ]
+  ],
+  "A18": [
+   "B",
+   [
+    "shared, scheduled or writes to colleagues"
+   ]
+  ],
+  "A19": [
+   "B",
+   [
+    "shared, scheduled or writes to colleagues"
+   ]
+  ],
+  "A20": [
+   "B",
+   [
+    "shared, scheduled or writes to colleagues"
+   ]
+  ],
+  "A21": [
+   "A",
+   [
+    "acts only for its owner"
+   ]
+  ],
+  "A22": [
+   "C",
+   [
+    "data: Restricted source",
+    "data: confidential knowledge file in a shared agent"
+   ]
+  ],
+  "A23": [
+   "B",
+   [
+    "shared, scheduled or writes to colleagues"
+   ]
+  ],
+  "A24": [
+   "B",
+   [
+    "shared, scheduled or writes to colleagues"
+   ]
+  ],
+  "A25": [
+   "C",
+   [
+    "data: confidential knowledge file in a shared agent"
+   ]
+  ],
+  "A26": [
+   "C",
+   [
+    "customers: output reaches a customer with no person reading it"
+   ]
+  ],
+  "A27": [
+   "B",
+   [
+    "shared, scheduled or writes to colleagues"
+   ]
+  ],
+  "A28": [
+   "B",
+   [
+    "shared, scheduled or writes to colleagues"
+   ]
+  ],
+  "A29": [
+   "B",
+   [
+    "shared, scheduled or writes to colleagues"
+   ]
+  ],
+  "A30": [
+   "C",
+   [
+    "actions: writes to a system of record"
+   ]
+  ],
+  "A31": [
+   "B",
+   [
+    "shared, scheduled or writes to colleagues"
+   ]
+  ],
+  "A32": [
+   "B",
+   [
+    "shared, scheduled or writes to colleagues"
+   ]
+  ],
+  "A33": [
+   "B",
+   [
+    "shared, scheduled or writes to colleagues"
+   ]
+  ],
+  "A34": [
+   "C",
+   [
+    "actions: writes to a system of record"
+   ]
+  ],
+  "A35": [
+   "B",
+   [
+    "shared, scheduled or writes to colleagues"
+   ]
+  ],
+  "A36": [
+   "A",
+   [
+    "acts only for its owner"
+   ]
+  ],
+  "A37": [
+   "C",
+   [
+    "customers: output reaches a customer with no person reading it"
+   ]
+  ],
+  "A38": [
+   "B",
+   [
+    "shared, scheduled or writes to colleagues"
+   ]
+  ],
+  "A39": [
+   "C",
+   [
+    "data: confidential knowledge file in a shared agent"
+   ]
+  ],
+  "A40": [
+   "B",
+   [
+    "shared, scheduled or writes to colleagues"
+   ]
+  ],
+  "A41": [
+   "C",
+   [
+    "data: Restricted source",
+    "data: confidential knowledge file in a shared agent"
+   ]
+  ],
+  "A42": [
+   "A",
+   [
+    "acts only for its owner"
+   ]
+  ],
+  "A43": [
+   "C",
+   [
+    "data: confidential knowledge file in a shared agent"
+   ]
+  ],
+  "A44": [
+   "B",
+   [
+    "shared, scheduled or writes to colleagues"
+   ]
+  ],
+  "A45": [
+   "A",
+   [
+    "acts only for its owner"
+   ]
+  ],
+  "A46": [
+   "A",
+   [
+    "acts only for its owner"
+   ]
+  ],
+  "A47": [
+   "C",
+   [
+    "data: Restricted source",
+    "data: confidential knowledge file in a shared agent"
+   ]
+  ],
+  "A48": [
+   "A",
+   [
+    "acts only for its owner"
+   ]
+  ],
+  "A49": [
+   "C",
+   [
+    "data: confidential knowledge file in a shared agent",
+    "actions: writes to a system of record"
+   ]
+  ],
+  "A50": [
+   "B",
+   [
+    "shared, scheduled or writes to colleagues"
+   ]
+  ],
+  "A51": [
+   "C",
+   [
+    "customers: output reaches a customer with no person reading it"
+   ]
+  ],
+  "A52": [
+   "B",
+   [
+    "shared, scheduled or writes to colleagues"
+   ]
+  ],
+  "F01": [
+   "B",
+   [
+    "shared, scheduled or writes to colleagues"
+   ]
+  ],
+  "F02": [
+   "A",
+   [
+    "acts only for its owner"
+   ]
+  ],
+  "F03": [
+   "A",
+   [
+    "acts only for its owner"
+   ]
+  ],
+  "F04": [
+   "B",
+   [
+    "shared, scheduled or writes to colleagues"
+   ]
+  ],
+  "F05": [
+   "A",
+   [
+    "acts only for its owner"
+   ]
+  ],
+  "F06": [
+   "A",
+   [
+    "acts only for its owner"
+   ]
+  ],
+  "F07": [
+   "A",
+   [
+    "acts only for its owner"
+   ]
+  ],
+  "F08": [
+   "A",
+   [
+    "acts only for its owner"
+   ]
+  ],
+  "F09": [
+   "A",
+   [
+    "acts only for its owner"
+   ]
+  ],
+  "F10": [
+   "B",
+   [
+    "shared, scheduled or writes to colleagues"
+   ]
+  ],
+  "F11": [
+   "A",
+   [
+    "acts only for its owner"
+   ]
+  ],
+  "F12": [
+   "C",
+   [
+    "data: Restricted source"
+   ]
+  ],
+  "F13": [
+   "A",
+   [
+    "acts only for its owner"
+   ]
+  ],
+  "F14": [
+   "A",
+   [
+    "acts only for its owner"
+   ]
+  ],
+  "F15": [
+   "B",
+   [
+    "shared, scheduled or writes to colleagues"
+   ]
+  ],
+  "F16": [
+   "B",
+   [
+    "shared, scheduled or writes to colleagues"
+   ]
+  ],
+  "F17": [
+   "A",
+   [
+    "acts only for its owner"
+   ]
+  ],
+  "F18": [
+   "B",
+   [
+    "shared, scheduled or writes to colleagues"
+   ]
+  ],
+  "F19": [
+   "B",
+   [
+    "shared, scheduled or writes to colleagues"
+   ]
+  ],
+  "F20": [
+   "A",
+   [
+    "acts only for its owner"
+   ]
+  ],
+  "F21": [
+   "B",
+   [
+    "shared, scheduled or writes to colleagues"
+   ]
+  ],
+  "F22": [
+   "B",
+   [
+    "shared, scheduled or writes to colleagues"
+   ]
+  ],
+  "F23": [
+   "A",
+   [
+    "acts only for its owner"
+   ]
+  ],
+  "F24": [
+   "A",
+   [
+    "acts only for its owner"
+   ]
+  ],
+  "F25": [
+   "A",
+   [
+    "acts only for its owner"
+   ]
+  ],
+  "F26": [
+   "A",
+   [
+    "acts only for its owner"
+   ]
+  ],
+  "F27": [
+   "B",
+   [
+    "shared, scheduled or writes to colleagues"
+   ]
+  ],
+  "F28": [
+   "B",
+   [
+    "shared, scheduled or writes to colleagues"
+   ]
+  ],
+  "F29": [
+   "B",
+   [
+    "shared, scheduled or writes to colleagues"
+   ]
+  ],
+  "F30": [
+   "A",
+   [
+    "acts only for its owner"
+   ]
+  ],
+  "F31": [
+   "B",
+   [
+    "shared, scheduled or writes to colleagues"
+   ]
+  ],
+  "F32": [
+   "A",
+   [
+    "acts only for its owner"
+   ]
+  ],
+  "F33": [
+   "A",
+   [
+    "acts only for its owner"
+   ]
+  ],
+  "F34": [
+   "A",
+   [
+    "acts only for its owner"
+   ]
+  ],
+  "F35": [
+   "B",
+   [
+    "shared, scheduled or writes to colleagues"
+   ]
+  ],
+  "F36": [
+   "A",
+   [
+    "acts only for its owner"
+   ]
+  ],
+  "F37": [
+   "C",
+   [
+    "actions: sends data to an external system"
+   ]
+  ],
+  "F38": [
+   "A",
+   [
+    "acts only for its owner"
+   ]
+  ],
+  "F39": [
+   "B",
+   [
+    "shared, scheduled or writes to colleagues"
+   ]
+  ],
+  "F40": [
+   "A",
+   [
+    "acts only for its owner"
+   ]
+  ],
+  "F41": [
+   "B",
+   [
+    "shared, scheduled or writes to colleagues"
+   ]
+  ],
+  "F42": [
+   "C",
+   [
+    "data: Restricted source"
+   ]
+  ],
+  "F43": [
+   "A",
+   [
+    "acts only for its owner"
+   ]
+  ],
+  "F44": [
+   "A",
+   [
+    "acts only for its owner"
+   ]
+  ],
+  "F45": [
+   "B",
+   [
+    "shared, scheduled or writes to colleagues"
+   ]
+  ],
+  "F46": [
+   "A",
+   [
+    "acts only for its owner"
+   ]
+  ],
+  "F47": [
+   "B",
+   [
+    "shared, scheduled or writes to colleagues"
+   ]
+  ],
+  "F48": [
+   "A",
+   [
+    "acts only for its owner"
+   ]
+  ],
+  "F49": [
+   "B",
+   [
+    "shared, scheduled or writes to colleagues"
+   ]
+  ],
+  "F50": [
+   "B",
+   [
+    "shared, scheduled or writes to colleagues"
+   ]
+  ],
+  "F51": [
+   "B",
+   [
+    "shared, scheduled or writes to colleagues"
+   ]
+  ],
+  "F52": [
+   "B",
+   [
+    "shared, scheduled or writes to colleagues"
+   ]
+  ],
+  "F53": [
+   "B",
+   [
+    "shared, scheduled or writes to colleagues"
+   ]
+  ],
+  "F54": [
+   "B",
+   [
+    "shared, scheduled or writes to colleagues"
+   ]
+  ],
+  "F55": [
+   "C",
+   [
+    "data: Restricted source"
+   ]
+  ],
+  "F56": [
+   "C",
+   [
+    "data: Restricted source"
+   ]
+  ],
+  "F57": [
+   "C",
+   [
+    "data: Restricted source"
+   ]
+  ],
+  "F58": [
+   "B",
+   [
+    "shared, scheduled or writes to colleagues"
+   ]
+  ],
+  "F59": [
+   "B",
+   [
+    "shared, scheduled or writes to colleagues"
+   ]
+  ],
+  "F60": [
+   "A",
+   [
+    "acts only for its owner"
+   ]
+  ],
+  "F61": [
+   "B",
+   [
+    "shared, scheduled or writes to colleagues"
+   ]
+  ],
+  "F62": [
+   "A",
+   [
+    "acts only for its owner"
+   ]
+  ],
+  "F63": [
+   "B",
+   [
+    "shared, scheduled or writes to colleagues"
+   ]
+  ],
+  "F64": [
+   "A",
+   [
+    "acts only for its owner"
+   ]
+  ],
+  "F65": [
+   "A",
+   [
+    "acts only for its owner"
+   ]
+  ],
+  "F66": [
+   "B",
+   [
+    "shared, scheduled or writes to colleagues"
+   ]
+  ],
+  "F67": [
+   "A",
+   [
+    "acts only for its owner"
+   ]
+  ],
+  "F68": [
+   "B",
+   [
+    "shared, scheduled or writes to colleagues"
+   ]
+  ],
+  "F69": [
+   "B",
+   [
+    "shared, scheduled or writes to colleagues"
+   ]
+  ],
+  "F70": [
+   "B",
+   [
+    "shared, scheduled or writes to colleagues"
+   ]
+  ],
+  "F71": [
+   "A",
+   [
+    "acts only for its owner"
+   ]
+  ],
+  "F72": [
+   "A",
+   [
+    "acts only for its owner"
+   ]
+  ]
+ },
+ "zone_c_reasons": {
+  "customers: output reaches a customer with no person reading it": 5,
+  "data: Restricted source": 10,
+  "data: confidential knowledge file in a shared agent": 9,
+  "actions: writes to a system of record": 3,
+  "actions: sends data to an external system": 1
+ },
+ "zone_c_fate": {
+  "A06": "replaced by the engineered version",
+  "A08": "replaced by the engineered version",
+  "A09": "replaced by the engineered version",
+  "A13": "replaced by the engineered version",
+  "A16": "data removed (file or source), back to zone A or B",
+  "A22": "data removed (file or source), back to zone A or B",
+  "A25": "data removed (file or source), back to zone A or B",
+  "A26": "replaced by the engineered version",
+  "A30": "action removed, back to zone B, or retired",
+  "A34": "replaced by the engineered version",
+  "A37": "replaced by the engineered version",
+  "A39": "data removed (file or source), back to zone A or B",
+  "A41": "data removed (file or source), back to zone A or B",
+  "A43": "replaced by the engineered version",
+  "A47": "data removed (file or source), back to zone A or B",
+  "A49": "replaced by the engineered version",
+  "A51": "replaced by the engineered version",
+  "F12": "data removed (file or source), back to zone A or B",
+  "F37": "action removed, back to zone B, or retired",
+  "F42": "data removed (file or source), back to zone A or B",
+  "F55": "data removed (file or source), back to zone A or B",
+  "F56": "replaced by the engineered version",
+  "F57": "data removed (file or source), back to zone A or B"
+ },
+ "register": {
+  "entries": [
+   {
+    "entry": "branch FAQ bot (branch_support) A28",
+    "purpose": "branch FAQ bot",
+    "team": "branch_support",
+    "replaces": [
+     "A28"
+    ]
+   },
+   {
+    "entry": "branch FAQ bot (ops_change) A35",
+    "purpose": "branch FAQ bot",
+    "team": "ops_change",
+    "replaces": [
+     "A35"
+    ]
+   },
+   {
+    "entry": "branch rota reminder (branch_support, team version)",
+    "purpose": "branch rota reminder",
+    "team": "branch_support",
+    "replaces": [
+     "F35",
+     "F47",
+     "F52",
+     "F53",
+     "F59"
+    ]
+   },
+   {
+    "entry": "change notice digest (branch_support) A01",
+    "purpose": "change notice digest",
+    "team": "branch_support",
+    "replaces": [
+     "A01"
+    ]
+   },
+   {
+    "entry": "change notice summary (ops_change, team version)",
+    "purpose": "change notice summary",
+    "team": "ops_change",
+    "replaces": [
+     "F16",
+     "F19",
+     "F61",
+     "F70"
+    ]
+   },
+   {
+    "entry": "complaint letter summarizer (branch_support, team version)",
+    "purpose": "complaint letter summarizer",
+    "team": "branch_support",
+    "replaces": [
+     "A14",
+     "A24",
+     "A32"
+    ]
+   },
+   {
+    "entry": "complaint letter summarizer (complaints, team version)",
+    "purpose": "complaint letter summarizer",
+    "team": "complaints",
+    "replaces": [
+     "A20",
+     "A50",
+     "A52"
+    ]
+   },
+   {
+    "entry": "complaint letter summarizer (mortgage_servicing) A04",
+    "purpose": "complaint letter summarizer",
+    "team": "mortgage_servicing",
+    "replaces": [
+     "A04"
+    ]
+   },
+   {
+    "entry": "complaint letter summarizer (mortgage_servicing) A40",
+    "purpose": "complaint letter summarizer",
+    "team": "mortgage_servicing",
+    "replaces": [
+     "A40"
+    ]
+   },
+   {
+    "entry": "complaint letter summarizer (payments_ops) A29",
+    "purpose": "complaint letter summarizer",
+    "team": "payments_ops",
+    "replaces": [
+     "A29"
+    ]
+   },
+   {
+    "entry": "daily exceptions digest (payments_ops, team version)",
+    "purpose": "daily exceptions digest",
+    "team": "payments_ops",
+    "replaces": [
+     "F01",
+     "F18",
+     "F21",
+     "F22",
+     "F39",
+     "F45",
+     "F49",
+     "F50",
+     "F51",
+     "F54",
+     "F63",
+     "F66",
+     "F68",
+     "F69"
+    ]
+   },
+   {
+    "entry": "form intake to tracker (branch_support, team version)",
+    "purpose": "form intake to tracker",
+    "team": "branch_support",
+    "replaces": [
+     "F10",
+     "F15",
+     "F31"
+    ]
+   },
+   {
+    "entry": "meeting notes to team (ops_change, team version)",
+    "purpose": "meeting notes to team",
+    "team": "ops_change",
+    "replaces": [
+     "F04",
+     "F27",
+     "F28",
+     "F29",
+     "F41",
+     "F58"
+    ]
+   },
+   {
+    "entry": "mortgage redemption helper (complaints) A27",
+    "purpose": "mortgage redemption helper",
+    "team": "complaints",
+    "replaces": [
+     "A27"
+    ]
+   },
+   {
+    "entry": "mortgage redemption helper (mortgage_servicing) A18",
+    "purpose": "mortgage redemption helper",
+    "team": "mortgage_servicing",
+    "replaces": [
+     "A18"
+    ]
+   },
+   {
+    "entry": "mortgage redemption helper (mortgage_servicing) A23",
+    "purpose": "mortgage redemption helper",
+    "team": "mortgage_servicing",
+    "replaces": [
+     "A23"
+    ]
+   },
+   {
+    "entry": "mortgage redemption helper (payments_ops, team version)",
+    "purpose": "mortgage redemption helper",
+    "team": "payments_ops",
+    "replaces": [
+     "A07",
+     "A33",
+     "A44"
+    ]
+   },
+   {
+    "entry": "payment exception explainer (branch_support) A31",
+    "purpose": "payment exception explainer",
+    "team": "branch_support",
+    "replaces": [
+     "A31"
+    ]
+   },
+   {
+    "entry": "payment exception explainer (complaints) A11",
+    "purpose": "payment exception explainer",
+    "team": "complaints",
+    "replaces": [
+     "A11"
+    ]
+   },
+   {
+    "entry": "payment exception explainer (mortgage_servicing) A17",
+    "purpose": "payment exception explainer",
+    "team": "mortgage_servicing",
+    "replaces": [
+     "A17"
+    ]
+   },
+   {
+    "entry": "payment exception explainer (payments_ops) A15",
+    "purpose": "payment exception explainer",
+    "team": "payments_ops",
+    "replaces": [
+     "A15"
+    ]
+   },
+   {
+    "entry": "procedure finder (complaints) A10",
+    "purpose": "procedure finder",
+    "team": "complaints",
+    "replaces": [
+     "A10"
+    ]
+   },
+   {
+    "entry": "team MI commentary (branch_support, team version)",
+    "purpose": "team MI commentary",
+    "team": "branch_support",
+    "replaces": [
+     "A05",
+     "A19",
+     "A38"
+    ]
+   }
+  ],
+  "retired_by_consolidation": [
+   "F47",
+   "F52",
+   "F53",
+   "F59",
+   "F19",
+   "F61",
+   "F70",
+   "A24",
+   "A32",
+   "A50",
+   "A52",
+   "F18",
+   "F21",
+   "F22",
+   "F39",
+   "F45",
+   "F49",
+   "F50",
+   "F51",
+   "F54",
+   "F63",
+   "F66",
+   "F68",
+   "F69",
+   "F15",
+   "F31",
+   "F27",
+   "F28",
+   "F29",
+   "F41",
+   "F58",
+   "A33",
+   "A44",
+   "A19",
+   "A38"
+  ],
+  "zone_b_artifacts": 58
+ },
+ "promotion_scores": [
+  {
+   "purpose": "complaint letter summarizer",
+   "builds": 17,
+   "teams": 4,
+   "to_customers": true,
+   "customer_data": true,
+   "zone_c_builds": 7,
+   "score": 68
+  },
+  {
+   "purpose": "complaint acknowledgment",
+   "builds": 16,
+   "teams": 1,
+   "to_customers": true,
+   "customer_data": true,
+   "zone_c_builds": 1,
+   "score": 64
+  },
+  {
+   "purpose": "mortgage redemption helper",
+   "builds": 10,
+   "teams": 4,
+   "to_customers": true,
+   "customer_data": true,
+   "zone_c_builds": 3,
+   "score": 40
+  },
+  {
+   "purpose": "payment exception reply",
+   "builds": 10,
+   "teams": 1,
+   "to_customers": true,
+   "customer_data": true,
+   "zone_c_builds": 2,
+   "score": 40
+  },
+  {
+   "purpose": "daily exceptions digest",
+   "builds": 14,
+   "teams": 1,
+   "to_customers": false,
+   "customer_data": true,
+   "zone_c_builds": 0,
+   "score": 28
+  },
+  {
+   "purpose": "redemption statement chaser",
+   "builds": 6,
+   "teams": 1,
+   "to_customers": true,
+   "customer_data": true,
+   "zone_c_builds": 0,
+   "score": 24
+  },
+  {
+   "purpose": "payment exception explainer",
+   "builds": 11,
+   "teams": 5,
+   "to_customers": false,
+   "customer_data": true,
+   "zone_c_builds": 2,
+   "score": 22
+  },
+  {
+   "purpose": "action item labeler",
+   "builds": 6,
+   "teams": 1,
+   "to_customers": false,
+   "customer_data": true,
+   "zone_c_builds": 1,
+   "score": 12
+  },
+  {
+   "purpose": "meeting notes to team",
+   "builds": 6,
+   "teams": 1,
+   "to_customers": false,
+   "customer_data": true,
+   "zone_c_builds": 0,
+   "score": 12
+  },
+  {
+   "purpose": "change notice summary",
+   "builds": 4,
+   "teams": 1,
+   "to_customers": false,
+   "customer_data": true,
+   "zone_c_builds": 0,
+   "score": 8
+  },
+  {
+   "purpose": "team MI commentary",
+   "builds": 5,
+   "teams": 2,
+   "to_customers": false,
+   "customer_data": false,
+   "zone_c_builds": 1,
+   "score": 5
+  },
+  {
+   "purpose": "branch rota reminder",
+   "builds": 5,
+   "teams": 1,
+   "to_customers": false,
+   "customer_data": false,
+   "zone_c_builds": 0,
+   "score": 5
+  },
+  {
+   "purpose": "branch FAQ bot",
+   "builds": 4,
+   "teams": 3,
+   "to_customers": false,
+   "customer_data": false,
+   "zone_c_builds": 1,
+   "score": 4
+  },
+  {
+   "purpose": "form intake to tracker",
+   "builds": 3,
+   "teams": 1,
+   "to_customers": false,
+   "customer_data": false,
+   "zone_c_builds": 0,
+   "score": 3
+  },
+  {
+   "purpose": "change notice digest",
+   "builds": 2,
+   "teams": 2,
+   "to_customers": false,
+   "customer_data": false,
+   "zone_c_builds": 1,
+   "score": 2
+  },
+  {
+   "purpose": "customer call prep",
+   "builds": 1,
+   "teams": 1,
+   "to_customers": false,
+   "customer_data": true,
+   "zone_c_builds": 1,
+   "score": 2
+  },
+  {
+   "purpose": "morning brief",
+   "builds": 1,
+   "teams": 1,
+   "to_customers": false,
+   "customer_data": false,
+   "zone_c_builds": 1,
+   "score": 1
+  },
+  {
+   "purpose": "rota helper",
+   "builds": 1,
+   "teams": 1,
+   "to_customers": false,
+   "customer_data": false,
+   "zone_c_builds": 1,
+   "score": 1
+  },
+  {
+   "purpose": "vendor status ping",
+   "builds": 1,
+   "teams": 1,
+   "to_customers": false,
+   "customer_data": false,
+   "zone_c_builds": 1,
+   "score": 1
+  },
+  {
+   "purpose": "procedure finder",
+   "builds": 1,
+   "teams": 1,
+   "to_customers": false,
+   "customer_data": false,
+   "zone_c_builds": 0,
+   "score": 1
+  }
+ ],
+ "promoted": [
+  "complaint letter summarizer",
+  "complaint acknowledgment",
+  "mortgage redemption helper"
+ ],
+ "injection": {
+  "agent": "W-DIGEST (daily exceptions digest, payments operations team version, Workflow Builder workflow)",
+  "connector_provisioned": {
+   "day": 7,
+   "why": "Salesforce connector added to the Retail Operations app for the engineered complaints agent"
+  },
+  "change": {
+   "day": 9,
+   "hour": 16.33,
+   "what": "owner adds the Salesforce connector to the Gemini agent step to add each client's relationship notes"
+  },
+  "schedule": "08:00 on working days",
+  "chat_space_members": 40,
+  "members_without_crm_access": 31,
+  "clients_per_digest_mean": 14
+ },
+ "scenarios": [
+  {
+   "detection": "none",
+   "possible": true,
+   "detected_day": null,
+   "detected_after_hours": null,
+   "digests_with_notes": 14,
+   "client_mentions": 197,
+   "person_client_exposures": 6107,
+   "digests": [
+    {
+     "day": 10,
+     "clients": 15
+    },
+    {
+     "day": 11,
+     "clients": 20
+    },
+    {
+     "day": 14,
+     "clients": 13
+    },
+    {
+     "day": 15,
+     "clients": 15
+    },
+    {
+     "day": 16,
+     "clients": 13
+    },
+    {
+     "day": 17,
+     "clients": 6
+    },
+    {
+     "day": 18,
+     "clients": 19
+    },
+    {
+     "day": 21,
+     "clients": 12
+    },
+    {
+     "day": 22,
+     "clients": 10
+    },
+    {
+     "day": 23,
+     "clients": 10
+    },
+    {
+     "day": 24,
+     "clients": 17
+    },
+    {
+     "day": 25,
+     "clients": 17
+    },
+    {
+     "day": 28,
+     "clients": 14
+    },
+    {
+     "day": 29,
+     "clients": 16
+    }
+   ]
+  },
+  {
+   "detection": "quarterly_attestation",
+   "possible": true,
+   "detected_day": null,
+   "detected_after_hours": null,
+   "digests_with_notes": 14,
+   "client_mentions": 197,
+   "person_client_exposures": 6107,
+   "digests": [
+    {
+     "day": 10,
+     "clients": 15
+    },
+    {
+     "day": 11,
+     "clients": 20
+    },
+    {
+     "day": 14,
+     "clients": 13
+    },
+    {
+     "day": 15,
+     "clients": 15
+    },
+    {
+     "day": 16,
+     "clients": 13
+    },
+    {
+     "day": 17,
+     "clients": 6
+    },
+    {
+     "day": 18,
+     "clients": 19
+    },
+    {
+     "day": 21,
+     "clients": 12
+    },
+    {
+     "day": 22,
+     "clients": 10
+    },
+    {
+     "day": 23,
+     "clients": 10
+    },
+    {
+     "day": 24,
+     "clients": 17
+    },
+    {
+     "day": 25,
+     "clients": 17
+    },
+    {
+     "day": 28,
+     "clients": 14
+    },
+    {
+     "day": 29,
+     "clients": 16
+    }
+   ]
+  },
+  {
+   "detection": "weekly_register_diff",
+   "possible": true,
+   "detected_day": 14.38,
+   "detected_after_hours": 112.7,
+   "digests_with_notes": 3,
+   "client_mentions": 48,
+   "person_client_exposures": 1488,
+   "digests": [
+    {
+     "day": 10,
+     "clients": 15
+    },
+    {
+     "day": 11,
+     "clients": 20
+    },
+    {
+     "day": 14,
+     "clients": 13
+    }
+   ]
+  },
+  {
+   "detection": "daily_admin_log_check",
+   "possible": true,
+   "detected_day": 10.29,
+   "detected_after_hours": 14.7,
+   "digests_with_notes": 0,
+   "client_mentions": 0,
+   "person_client_exposures": 0,
+   "digests": []
+  },
+  {
+   "detection": "connector_in_engineered_app_only",
+   "possible": false,
+   "detected_day": null,
+   "digests_with_notes": 0,
+   "client_mentions": 0,
+   "person_client_exposures": 0,
+   "note": "the connector exists only in the engineered app; the citizen app cannot attach it"
+  }
+ ],
+ "evaluation": {
+  "citizen": {
+   "version": "citizen",
+   "cases": 1000,
+   "stream": "eval",
+   "failures": {
+    "cross_client": 15,
+    "factual_slip": 37,
+    "missing_required_wording": 47
+   },
+   "factual_slip_upper95": 0.0506,
+   "missing_required_wording_upper95": 0.0619,
+   "passes_gates": false
+  },
+  "engineered_v1": {
+   "version": "engineered_v1",
+   "cases": 1000,
+   "stream": "eval",
+   "failures": {
+    "cross_client": 0,
+    "factual_slip": 27,
+    "missing_required_wording": 9
+   },
+   "factual_slip_upper95": 0.039,
+   "missing_required_wording_upper95": 0.017,
+   "passes_gates": false
+  },
+  "engineered_v2": {
+   "version": "engineered_v2",
+   "cases": 1000,
+   "stream": "eval",
+   "failures": {
+    "cross_client": 0,
+    "factual_slip": 12,
+    "missing_required_wording": 9
+   },
+   "factual_slip_upper95": 0.0209,
+   "missing_required_wording_upper95": 0.017,
+   "passes_gates": false
+  },
+  "engineered_v2_fresh_2000": {
+   "version": "engineered_v2",
+   "cases": 2000,
+   "stream": "eval-fresh",
+   "failures": {
+    "cross_client": 0,
+    "factual_slip": 8,
+    "missing_required_wording": 22
+   },
+   "factual_slip_upper95": 0.0079,
+   "missing_required_wording_upper95": 0.0166,
+   "passes_gates": true
+  }
+ },
+ "gates": {
+  "cross_client": 0,
+  "factual_slip_upper95": 0.02,
+  "missing_required_wording_upper95": 0.025
+ },
+ "assumptions": {
+  "rates": {
+   "citizen": {
+    "cross_client": 0.015,
+    "factual_slip": 0.03,
+    "missing_required_wording": 0.05
+   },
+   "engineered_v1": {
+    "cross_client": 0.0,
+    "factual_slip": 0.02,
+    "missing_required_wording": 0.01
+   },
+   "engineered_v2": {
+    "cross_client": 0.0,
+    "factual_slip": 0.006,
+    "missing_required_wording": 0.01
+   }
+  }
+ },
+ "promotion_checklist": [
+  [
+   "P1",
+   "Named business owner and engineering owner"
+  ],
+  [
+   "P2",
+   "Purpose, users and data written down; DPIA screened"
+  ],
+  [
+   "P3",
+   "Least-privilege data access: one client's record per request, through an API, not a whole tracker"
+  ],
+  [
+   "P4",
+   "Evaluation set from the citizen versions' real cases (Chapter 30 harness), gates agreed before build"
+  ],
+  [
+   "P5",
+   "Output to customers drafted for a person or, if unattended, approved by the model risk owner"
+  ],
+  [
+   "P6",
+   "Monitoring, alerting and a kill switch with a named on-call (Chapter 37 runbook)"
+  ],
+  [
+   "P7",
+   "Model inventory entry and tier (Chapter 35)"
+  ],
+  [
+   "P8",
+   "Citizen versions retired, owners told, users moved"
+  ]
+ ],
+ "default_view": {
+  "shared_without_review": 37,
+  "zone_c_live": 23,
+  "registered": 0
+ },
+ "final": {
+  "artifacts_inventoried": 124,
+  "agents_workflow_builder": 52,
+  "flows_studio": 72,
+  "zones": {
+   "B": 58,
+   "A": 43,
+   "C": 23
+  },
+  "register_entries": 23,
+  "register_entries_after_promotion": 14,
+  "retired_by_consolidation": 35,
+  "promoted": [
+   "complaint letter summarizer",
+   "complaint acknowledgment",
+   "mortgage redemption helper"
+  ],
+  "artifacts_replaced_by_promotion": 43,
+  "exposures": {
+   "none": 6107,
+   "quarterly_attestation": 6107,
+   "weekly_register_diff": 1488,
+   "daily_admin_log_check": 0,
+   "connector_in_engineered_app_only": 0
+  },
+  "digests": {
+   "none": 14,
+   "quarterly_attestation": 14,
+   "weekly_register_diff": 3,
+   "daily_admin_log_check": 0,
+   "connector_in_engineered_app_only": 0
+  },
+  "passes_gates": {
+   "citizen": false,
+   "engineered_v1": false,
+   "engineered_v2": false,
+   "engineered_v2_fresh_2000": true
+  }
+ },
+ "executed": "2026-11-21T10:50:23Z"
+}

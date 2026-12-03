@@ -1,0 +1,28 @@
+# Chapter 06 Terraform checks with the real CLI, 2026-11-10 06:14 IST
+# Terraform v1.17.1; + provider registry.terraform.io/hashicorp/google v7.46.2
+
+## terraform init -backend=false
+OK
+## terraform validate
+Success! The configuration is valid.
+
+## terraform plan (sandbox credentials, placeholder ids from plan.auto.tfvars; NOT applied)
+  # google_iam_workload_identity_pool.ci will be created
+  # google_iam_workload_identity_pool.onprem_prod will be created
+  # google_iam_workload_identity_pool_provider.github will be created
+  # google_iam_workload_identity_pool_provider.onprem_x509 will be created
+  # google_org_policy_policy.no_sa_key_creation will be created
+  # google_org_policy_policy.no_sa_key_upload will be created
+  # google_project_iam_member.agent["closure-ai"] will be created
+  # google_project_iam_member.agent["comms-ai"] will be created
+  # google_project_iam_member.agent["drafting-ai"] will be created
+  # google_project_iam_member.agent["extraction-ai"] will be created
+  # google_project_iam_member.agent["intake-ai"] will be created
+  # google_project_iam_member.agent["risk-ai"] will be created
+  # google_project_iam_member.agent["screening-ai"] will be created
+  # google_pubsub_topic_iam_member.adapter_publish will be created
+  # google_service_account.deployer will be created
+  # google_service_account_iam_member.ci_impersonates_deployer will be created
+Plan: 16 to add, 0 to change, 0 to destroy.
+
+Not applied: the sandbox project has no organization, so there is no access policy, org policy or organization trust domain to apply to.

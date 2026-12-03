@@ -1,0 +1,82 @@
+{
+  "run": "ch18_adk_confirmation_gemini",
+  "executed_utc": "2026-11-14T08:53:25+00:00",
+  "model": "gemini-3.1-flash-lite",
+  "model_platform": "Vertex AI (Gemini Enterprise Agent Platform), location global",
+  "python": "3.13.5",
+  "status": "executed",
+  "runs": [
+    {
+      "case_id": "HAL-NOC-0044",
+      "paused_for_confirmation": true,
+      "seconds_to_pause": 8.72,
+      "sent_before_answer": 0,
+      "confirmation_hint": "Please approve or reject the tool call send_notice_letter() by responding with a FunctionResponse with an expected ToolConfirmation payload.",
+      "reviewer_answer": "rejected",
+      "sent_total": 0,
+      "trace": [
+        "s12_sender: call get_case_summary",
+        "s12_sender: response get_case_summary {'case_id': 'HAL-NOC-0044', 'noc_type': 'lock', 'confidence': 'high', 'letter_ref': 'L-004",
+        "s12_sender: call send_notice_letter",
+        "s12_sender: call adk_request_confirmation",
+        "s12_sender: response send_notice_letter {'error': 'This tool call requires confirmation, please approve or reject.'}",
+        "s12_sender: response send_notice_letter {'error': 'This tool call is rejected.'}",
+        "s12_sender: text The letter for case HAL-NOC-0044 was held for review."
+      ],
+      "seconds_total": 9.61
+    },
+    {
+      "case_id": "HAL-NOC-0044",
+      "paused_for_confirmation": true,
+      "seconds_to_pause": 7.63,
+      "sent_before_answer": 0,
+      "confirmation_hint": "Please approve or reject the tool call send_notice_letter() by responding with a FunctionResponse with an expected ToolConfirmation payload.",
+      "reviewer_answer": "confirmed",
+      "sent_total": 1,
+      "trace": [
+        "s12_sender: call get_case_summary",
+        "s12_sender: response get_case_summary {'case_id': 'HAL-NOC-0044', 'noc_type': 'lock', 'confidence': 'high', 'letter_ref': 'L-004",
+        "s12_sender: call send_notice_letter",
+        "s12_sender: call adk_request_confirmation",
+        "s12_sender: response send_notice_letter {'error': 'This tool call requires confirmation, please approve or reject.'}",
+        "s12_sender: response send_notice_letter {'status': 'sent', 'case_id': 'HAL-NOC-0044', 'letter_ref': 'L-0044-v1'}",
+        "s12_sender: text The notice-of-correction letter (L-0044-v1) for case HAL-NOC-0044 has been successfully sent."
+      ],
+      "seconds_total": 8.47
+    },
+    {
+      "case_id": "HAL-NOC-0012",
+      "paused_for_confirmation": false,
+      "seconds_to_pause": null,
+      "sent_before_answer": 1,
+      "sent_total": 1,
+      "trace": [
+        "s12_sender: call get_case_summary",
+        "s12_sender: response get_case_summary {'case_id': 'HAL-NOC-0012', 'noc_type': 'dispute', 'confidence': 'high', 'letter_ref': 'L-",
+        "s12_sender: call send_notice_letter",
+        "s12_sender: response send_notice_letter {'status': 'sent', 'case_id': 'HAL-NOC-0012', 'letter_ref': 'L-0012-v1'}",
+        "s12_sender: text The notice-of-correction letter (L-0012-v1) for case HAL-NOC-0012 has been successfully sent."
+      ],
+      "seconds_total": 6.74
+    },
+    {
+      "case_id": "HAL-NOC-0049",
+      "paused_for_confirmation": true,
+      "seconds_to_pause": 1.78,
+      "sent_before_answer": 0,
+      "confirmation_hint": "Please approve or reject the tool call send_notice_letter() by responding with a FunctionResponse with an expected ToolConfirmation payload.",
+      "reviewer_answer": "rejected",
+      "sent_total": 0,
+      "trace": [
+        "s12_sender: call get_case_summary",
+        "s12_sender: response get_case_summary {'case_id': 'HAL-NOC-0049', 'noc_type': 'password', 'confidence': 'low', 'letter_ref': 'L-",
+        "s12_sender: call send_notice_letter",
+        "s12_sender: call adk_request_confirmation",
+        "s12_sender: response send_notice_letter {'error': 'This tool call requires confirmation, please approve or reject.'}",
+        "s12_sender: response send_notice_letter {'error': 'This tool call is rejected.'}",
+        "s12_sender: text The letter for case HAL-NOC-0049 was held for review."
+      ],
+      "seconds_total": 2.63
+    }
+  ]
+}

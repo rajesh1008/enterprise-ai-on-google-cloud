@@ -1,0 +1,135 @@
+{
+  "run": "ch09_token_probe_gemini",
+  "executed_utc": "2026-11-10T01:53:55+00:00",
+  "model": "gemini-3.1-flash-lite",
+  "model_platform": "Vertex AI (Gemini Enterprise Agent Platform), location global",
+  "python": "3.13.5",
+  "status": "executed",
+  "model_call": {
+    "model": "gemini-3.1-flash-lite",
+    "endpoint": "global",
+    "platform": "Gemini Enterprise Agent Platform (Vertex AI API)"
+  },
+  "T1_runner_token": {
+    "credential_class": "google.oauth2.service_account.Credentials",
+    "key_file_credential": true,
+    "lifetime_s_at_mint": 3598,
+    "tokeninfo": {
+      "http": 200,
+      "scopes": [
+        "https://www.googleapis.com/auth/cloud-platform"
+      ],
+      "expires_in_s": 3599
+    }
+  },
+  "T2_read_only_scope": {
+    "scope_requested": "https://www.googleapis.com/auth/cloud-platform.read-only",
+    "tokeninfo_scopes": [
+      "https://www.googleapis.com/auth/cloud-platform.read-only"
+    ],
+    "gemini_call": {
+      "latency_s": 0.87,
+      "http": 200,
+      "ok": true,
+      "model_version": "gemini-3.1-flash-lite"
+    }
+  },
+  "T3_storage_read_only_scope": {
+    "scope_requested": "https://www.googleapis.com/auth/devstorage.read_only",
+    "tokeninfo_scopes": [
+      "https://www.googleapis.com/auth/devstorage.read_only"
+    ],
+    "gemini_call": {
+      "latency_s": 0.16,
+      "ok": false,
+      "http": 403,
+      "status": "PERMISSION_DENIED",
+      "reasons": [
+        "ACCESS_TOKEN_SCOPE_INSUFFICIENT"
+      ],
+      "message": "Request had insufficient authentication scopes."
+    }
+  },
+  "T4_cloud_platform_scope": {
+    "scope_requested": "https://www.googleapis.com/auth/cloud-platform",
+    "tokeninfo_scopes": [
+      "https://www.googleapis.com/auth/cloud-platform"
+    ],
+    "gemini_call": {
+      "latency_s": 0.81,
+      "http": 200,
+      "ok": true,
+      "model_version": "gemini-3.1-flash-lite"
+    }
+  },
+  "T5_sts_downscope": {
+    "http": 200,
+    "ok": true,
+    "expires_in_s": 3596,
+    "issued_token_type": "urn:ietf:params:oauth:token-type:access_token"
+  },
+  "T5b_downscoped_token_calls_gemini": {
+    "latency_s": 0.19,
+    "ok": false,
+    "http": 403,
+    "status": "PERMISSION_DENIED",
+    "reasons": [
+      "IAM_PERMISSION_DENIED"
+    ],
+    "message": "Permission 'aiplatform.endpoints.predict' denied on resource '//aiplatform.googleapis.com/projects/[sandbox-project]/locations/global/publishers/google/models/gemini-3.1-flash-lite' (or it may n"
+  },
+  "T5c_downscoped_token_lists_named_bucket": {
+    "http": 404,
+    "status": null,
+    "reasons": [],
+    "message": "The specified bucket does not exist."
+  },
+  "T6_secret_access": {
+    "http": 403,
+    "status": "PERMISSION_DENIED",
+    "reasons": [
+      "SERVICE_DISABLED"
+    ],
+    "message": "Secret Manager API has not been used in project [sandbox-project] before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/secretmanager.googleapis.com/over"
+  },
+  "T6b_regional_secret_access": {
+    "http": 403,
+    "status": "PERMISSION_DENIED",
+    "reasons": [
+      "SERVICE_DISABLED"
+    ],
+    "message": "Secret Manager API has not been used in project [sandbox-project] before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/secretmanager.googleapis.com/over"
+  },
+  "T7_revoke": {
+    "call_before": {
+      "latency_s": 0.74,
+      "http": 200,
+      "ok": true,
+      "model_version": "gemini-3.1-flash-lite"
+    },
+    "revoke": {
+      "http": 400,
+      "error": "invalid_token",
+      "description": ""
+    },
+    "call_after_5s": {
+      "latency_s": 0.8,
+      "http": 200,
+      "ok": true,
+      "model_version": "gemini-3.1-flash-lite"
+    },
+    "call_after_35s": {
+      "latency_s": 0.85,
+      "http": 200,
+      "ok": true,
+      "model_version": "gemini-3.1-flash-lite"
+    },
+    "tokeninfo_after": {
+      "http": 200,
+      "scopes": [
+        "https://www.googleapis.com/auth/cloud-platform"
+      ],
+      "expires_in_s": 3561
+    }
+  }
+}

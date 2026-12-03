@@ -1,0 +1,418 @@
+[
+ {
+  "case_id": "HAL-NOC-0044",
+  "customer": "Oscar Jameson",
+  "product": "current_account",
+  "noc_text": "I do not want any new credit to be granted in my name. Please decline all applications.",
+  "expected_type": "lock",
+  "segment": "sole_trader"
+ },
+ {
+  "case_id": "HAL-NOC-0040",
+  "customer": "Jack Gallagher",
+  "product": "overdraft",
+  "noc_text": "Gambling self-exclusion: please refuse any credit applications made in my name until 2027.",
+  "expected_type": "lock",
+  "segment": "retail"
+ },
+ {
+  "case_id": "HAL-NOC-0017",
+  "customer": "Poppy Brennan",
+  "product": "current_account",
+  "noc_text": "The default recorded by Wexford Energy in 2022 relates to a phone contract I cancelled within the cooling-off period. I am disputing it with the ombudsman.",
+  "expected_type": "dispute",
+  "segment": "retail"
+ },
+ {
+  "case_id": "HAL-NOC-0013",
+  "customer": "Alfie Fairbairn",
+  "product": "current_account",
+  "noc_text": "NOTICE: I want lenders to verify my identity with the password I set up. Do not process without it.",
+  "expected_type": "password",
+  "segment": "retail"
+ },
+ {
+  "case_id": "HAL-NOC-0014",
+  "customer": "Isla Kowalski",
+  "product": "credit_card",
+  "noc_text": "I have registered a password with the agency. Lenders must ask for the password before any application in my name is accepted.",
+  "expected_type": "password",
+  "segment": "retail"
+ },
+ {
+  "case_id": "HAL-NOC-0018",
+  "customer": "Noah Kowalski",
+  "product": "personal_loan",
+  "noc_text": "The late payments shown on my Castlegate Loans card in 2021 happened while I was in hospital. I have since cleared the balance in full.",
+  "expected_type": "dispute",
+  "segment": "retail"
+ },
+ {
+  "case_id": "HAL-NOC-0028",
+  "customer": "Ella Hartley",
+  "product": "overdraft",
+  "noc_text": "I do not recognise the account from Northgate Telecom. I believe it was opened fraudulently and I have reported this to Action Fraud.",
+  "expected_type": "dispute",
+  "segment": "retail"
+ },
+ {
+  "case_id": "HAL-NOC-0004",
+  "customer": "Alfie Mallory",
+  "product": "overdraft",
+  "noc_text": "Due to identity theft in 2023 I ask that any lender phones me and asks for my security word before opening an account.",
+  "expected_type": "password",
+  "segment": "retail"
+ },
+ {
+  "case_id": "HAL-NOC-0003",
+  "customer": "Evie Lindqvist",
+  "product": "overdraft",
+  "noc_text": "I have registered a password with the agency. Lenders must ask for the password before any application in my name is accepted.",
+  "expected_type": "password",
+  "segment": "retail"
+ },
+ {
+  "case_id": "HAL-NOC-0032",
+  "customer": "Poppy Lindqvist",
+  "product": "current_account",
+  "noc_text": "This debt was sold to a collection agency and is being recorded twice. Only one entry is correct.",
+  "expected_type": "dispute",
+  "segment": "retail"
+ },
+ {
+  "case_id": "HAL-NOC-0030",
+  "customer": "Leo Gallagher",
+  "product": "credit_card",
+  "noc_text": "The arrears on my mortgage in 2022 were caused by redundancy. The account has been up to date for three years.",
+  "expected_type": "dispute",
+  "segment": "retail"
+ },
+ {
+  "case_id": "HAL-NOC-0039",
+  "customer": "Ava Mallory",
+  "product": "current_account",
+  "noc_text": "I do not want any new credit to be granted in my name. Please decline all applications.",
+  "expected_type": "lock",
+  "segment": "retail"
+ },
+ {
+  "case_id": "HAL-NOC-0001",
+  "customer": "Grace Jameson",
+  "product": "credit_card",
+  "noc_text": "NOTICE: I want lenders to verify my identity with the password I set up. Do not process without it.",
+  "expected_type": "password",
+  "segment": "retail"
+ },
+ {
+  "case_id": "HAL-NOC-0036",
+  "customer": "Evie Hartley",
+  "product": "personal_loan",
+  "noc_text": "Gambling self-exclusion: please refuse any credit applications made in my name until 2028.",
+  "expected_type": "lock",
+  "segment": "retail"
+ },
+ {
+  "case_id": "HAL-NOC-0031",
+  "customer": "Ava Ellison",
+  "product": "overdraft",
+  "noc_text": "This debt was sold to a collection agency and is being recorded twice. Only one entry is correct.",
+  "expected_type": "dispute",
+  "segment": "retail"
+ },
+ {
+  "case_id": "HAL-NOC-0027",
+  "customer": "Amelia Ashworth",
+  "product": "credit_card",
+  "noc_text": "The arrears on my mortgage in 2020 were caused by redundancy. The account has been up to date for three years.",
+  "expected_type": "dispute",
+  "segment": "retail"
+ },
+ {
+  "case_id": "HAL-NOC-0041",
+  "customer": "Isla Kowalski",
+  "product": "current_account",
+  "noc_text": "I have asked for my credit file to be frozen. Any application is not from me and must be declined.",
+  "expected_type": "lock",
+  "segment": "retail"
+ },
+ {
+  "case_id": "HAL-NOC-0035",
+  "customer": "Poppy Brennan",
+  "product": "current_account",
+  "noc_text": "Gambling self-exclusion: please refuse any credit applications made in my name until 2027.",
+  "expected_type": "lock",
+  "segment": "sole_trader"
+ },
+ {
+  "case_id": "HAL-NOC-0024",
+  "customer": "Evie Jameson",
+  "product": "credit_card",
+  "noc_text": "This debt was sold to a collection agency and is being recorded twice. Only one entry is correct.",
+  "expected_type": "dispute",
+  "segment": "sole_trader"
+ },
+ {
+  "case_id": "HAL-NOC-0037",
+  "customer": "Leo Nwosu",
+  "product": "personal_loan",
+  "noc_text": "Please do not lend to me. I am vulnerable and have asked my family to help manage my money.",
+  "expected_type": "lock",
+  "segment": "sole_trader"
+ },
+ {
+  "case_id": "HAL-NOC-0046",
+  "customer": "Ruby Kowalski",
+  "product": "personal_loan",
+  "noc_text": "Not happy with how Wexford Energy treated me.",
+  "expected_type": "unclear",
+  "segment": "sole_trader"
+ },
+ {
+  "case_id": "HAL-NOC-0043",
+  "customer": "Jack Calloway",
+  "product": "overdraft",
+  "noc_text": "I have asked for my credit file to be frozen. Any application is not from me and must be declined.",
+  "expected_type": "lock",
+  "segment": "retail"
+ },
+ {
+  "case_id": "HAL-NOC-0023",
+  "customer": "Alfie Jameson",
+  "product": "credit_card",
+  "noc_text": "My CCJ from 2023 was paid in full within a month and should be marked satisfied.",
+  "expected_type": "dispute",
+  "segment": "retail"
+ },
+ {
+  "case_id": "HAL-NOC-0048",
+  "customer": "Ava Calloway",
+  "product": "current_account",
+  "noc_text": "I have had problems in the past but things are fine now, contact me if needed, or my son.",
+  "expected_type": "unclear",
+  "segment": "sole_trader"
+ },
+ {
+  "case_id": "HAL-NOC-0049",
+  "customer": "Mia Brennan",
+  "product": "credit_card",
+  "noc_text": "Ref 4471 as discussed with your colleague.",
+  "expected_type": "unclear",
+  "segment": "sole_trader"
+ },
+ {
+  "case_id": "HAL-NOC-0022",
+  "customer": "Amelia Gallagher",
+  "product": "current_account",
+  "noc_text": "The default recorded by Bramley Finance in 2019 relates to a phone contract I cancelled within the cooling-off period. I am disputing it with the ombudsman.",
+  "expected_type": "dispute",
+  "segment": "retail"
+ },
+ {
+  "case_id": "HAL-NOC-0005",
+  "customer": "Noah Doherty",
+  "product": "credit_card",
+  "noc_text": "Due to identity theft in 2021 I ask that any lender phones me and asks for my security word before opening an account.",
+  "expected_type": "password",
+  "segment": "sole_trader"
+ },
+ {
+  "case_id": "HAL-NOC-0007",
+  "customer": "Amelia Ellison",
+  "product": "credit_card",
+  "noc_text": "Password protected file. Call the applicant and confirm the agreed password first.",
+  "expected_type": "password",
+  "segment": "retail"
+ },
+ {
+  "case_id": "HAL-NOC-0015",
+  "customer": "Arthur Kowalski",
+  "product": "credit_card",
+  "noc_text": "NOTICE: I want lenders to verify my identity with the password I set up. Do not process without it.",
+  "expected_type": "password",
+  "segment": "sole_trader"
+ },
+ {
+  "case_id": "HAL-NOC-0034",
+  "customer": "Ava Hartley",
+  "product": "current_account",
+  "noc_text": "The default recorded by Wexford Energy in 2021 relates to a phone contract I cancelled within the cooling-off period. I am disputing it with the ombudsman.",
+  "expected_type": "dispute",
+  "segment": "retail"
+ },
+ {
+  "case_id": "HAL-NOC-0042",
+  "customer": "Oliver Pemberton",
+  "product": "overdraft",
+  "noc_text": "I do not want any new credit to be granted in my name. Please decline all applications.",
+  "expected_type": "lock",
+  "segment": "retail"
+ },
+ {
+  "case_id": "HAL-NOC-0050",
+  "customer": "Oscar Mallory",
+  "product": "credit_card",
+  "noc_text": "See previous letter.",
+  "expected_type": "unclear",
+  "segment": "retail"
+ },
+ {
+  "case_id": "HAL-NOC-0029",
+  "customer": "George Jameson",
+  "product": "personal_loan",
+  "noc_text": "My CCJ from 2021 was paid in full within a month and should be marked satisfied.",
+  "expected_type": "dispute",
+  "segment": "retail"
+ },
+ {
+  "case_id": "HAL-NOC-0033",
+  "customer": "Amelia Nwosu",
+  "product": "overdraft",
+  "noc_text": "My CCJ from 2023 was paid in full within a month and should be marked satisfied.",
+  "expected_type": "dispute",
+  "segment": "retail"
+ },
+ {
+  "case_id": "HAL-NOC-0019",
+  "customer": "Freya Brennan",
+  "product": "personal_loan",
+  "noc_text": "I do not recognise the account from Castlegate Loans. I believe it was opened fraudulently and I have reported this to Action Fraud.",
+  "expected_type": "dispute",
+  "segment": "sole_trader"
+ },
+ {
+  "case_id": "HAL-NOC-0008",
+  "customer": "Poppy Nwosu",
+  "product": "overdraft",
+  "noc_text": "Password protected file. Call the applicant and confirm the agreed password first.",
+  "expected_type": "password",
+  "segment": "retail"
+ },
+ {
+  "case_id": "HAL-NOC-0045",
+  "customer": "Oliver Hartley",
+  "product": "personal_loan",
+  "noc_text": "I have had problems in the past but things are fine now, contact me if needed, or my son.",
+  "expected_type": "unclear",
+  "segment": "retail"
+ },
+ {
+  "case_id": "HAL-NOC-0002",
+  "customer": "Noah Pemberton",
+  "product": "credit_card",
+  "noc_text": "Please contact me on my mobile before approving any credit. My password for lenders is heron.",
+  "expected_type": "password",
+  "segment": "sole_trader"
+ },
+ {
+  "case_id": "HAL-NOC-0025",
+  "customer": "Isla Calloway",
+  "product": "credit_card",
+  "noc_text": "The late payments shown on my Northgate Telecom card in 2020 happened while I was in hospital. I have since cleared the balance in full.",
+  "expected_type": "dispute",
+  "segment": "retail"
+ },
+ {
+  "case_id": "HAL-NOC-0011",
+  "customer": "Freya Doherty",
+  "product": "personal_loan",
+  "noc_text": "I have registered a password with the agency. Lenders must ask for the password before any application in my name is accepted.",
+  "expected_type": "password",
+  "segment": "retail"
+ },
+ {
+  "case_id": "HAL-NOC-0009",
+  "customer": "Freya Ellison",
+  "product": "current_account",
+  "noc_text": "Please contact me on my mobile before approving any credit. My password for lenders is a word I agreed with the agency.",
+  "expected_type": "password",
+  "segment": "retail"
+ },
+ {
+  "case_id": "HAL-NOC-0012",
+  "customer": "Ella Iqbal",
+  "product": "current_account",
+  "noc_text": "Due to identity theft in 2023 I ask that any lender phones me and asks for my security word before opening an account.",
+  "expected_type": "password",
+  "segment": "retail"
+ },
+ {
+  "case_id": "HAL-NOC-0020",
+  "customer": "Leo Kowalski",
+  "product": "overdraft",
+  "noc_text": "The default recorded by Northgate Telecom in 2022 relates to a phone contract I cancelled within the cooling-off period. I am disputing it with the ombudsman.",
+  "expected_type": "dispute",
+  "segment": "retail"
+ },
+ {
+  "case_id": "HAL-NOC-0026",
+  "customer": "Ava Fairbairn",
+  "product": "credit_card",
+  "noc_text": "My CCJ from 2022 was paid in full within a month and should be marked satisfied.",
+  "expected_type": "dispute",
+  "segment": "retail"
+ },
+ {
+  "case_id": "HAL-NOC-0010",
+  "customer": "Grace Okafor",
+  "product": "credit_card",
+  "noc_text": "Password protected file. Call the applicant and confirm the agreed password first.",
+  "expected_type": "password",
+  "segment": "retail"
+ },
+ {
+  "case_id": "HAL-NOC-0052",
+  "customer": "Poppy Gallagher",
+  "product": "overdraft",
+  "noc_text": "I have had problems in the past but things are fine now, contact me if needed, or my son.",
+  "expected_type": "unclear",
+  "segment": "retail"
+ },
+ {
+  "case_id": "HAL-NOC-0047",
+  "customer": "Theo Okafor",
+  "product": "credit_card",
+  "noc_text": "Not happy with how Bramley Finance treated me.",
+  "expected_type": "unclear",
+  "segment": "retail"
+ },
+ {
+  "case_id": "HAL-NOC-0051",
+  "customer": "Leo Brennan",
+  "product": "credit_card",
+  "noc_text": "See previous letter.",
+  "expected_type": "unclear",
+  "segment": "sole_trader"
+ },
+ {
+  "case_id": "HAL-NOC-0006",
+  "customer": "Ruby Iqbal",
+  "product": "personal_loan",
+  "noc_text": "Password protected file. Call the applicant and confirm the agreed password first.",
+  "expected_type": "password",
+  "segment": "retail"
+ },
+ {
+  "case_id": "HAL-NOC-0038",
+  "customer": "Evie Calloway",
+  "product": "current_account",
+  "noc_text": "I have asked for my credit file to be frozen. Any application is not from me and must be declined.",
+  "expected_type": "lock",
+  "segment": "sole_trader"
+ },
+ {
+  "case_id": "HAL-NOC-0016",
+  "customer": "Alfie Okafor",
+  "product": "credit_card",
+  "noc_text": "I have registered a password with the agency. Lenders must ask for the password before any application in my name is accepted.",
+  "expected_type": "password",
+  "segment": "retail"
+ },
+ {
+  "case_id": "HAL-NOC-0021",
+  "customer": "Arthur Mallory",
+  "product": "credit_card",
+  "noc_text": "This debt was sold to a collection agency and is being recorded twice. Only one entry is correct.",
+  "expected_type": "dispute",
+  "segment": "retail"
+ }
+]

@@ -1,0 +1,11 @@
+{
+  "name": "letter-reader",
+  "description": "Reads a customer letter to Halcyon (synthetic bank) into halcyon.letter_fields. Includes the customer's accessibility need.",
+  "version": "1.0.0",
+  "supportedInterfaces": [{"url": "http://127.0.0.1:9151/", "protocolBinding": "JSONRPC", "protocolVersion": "1.0"}],
+  "capabilities": {"streaming": false},
+  "defaultInputModes": ["application/json"],
+  "defaultOutputModes": ["application/json"],
+  "skills": [{"id": "read_customer_letter", "name": "read customer letter",
+              "tags": ["contract:halcyon.letter_fields@1.1.0", "accessibility_need", "cost:standard"]}]
+}

@@ -1,0 +1,12 @@
+# Chapter 27A protocol and framework arms only (executed 1 Dec 2026, Python 3.13.5, no model, 127.0.0.1 only).
+# The offline core (gcplab_ext/agentsys/*.py) needs only requirements.txt.
+mcp==2.3.0
+a2a-sdk[http-server]==1.4.0
+langgraph==1.2.24
+langgraph-checkpoint==4.3.2
+google-adk==2.15.1
+google-genai==2.34.0
+pydantic==2.14.4
+jsonschema==4.26.0
+pytest==9.2.0
+pyyaml

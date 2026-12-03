@@ -1,0 +1,10 @@
+Estate inventory for Halcyon Bank (synthetic) against the catalog of 2026-11-10: 29 needs
+  BLOCK 1  DEFER 6  VERIFY 3  CONDITION 1  EXCEPTION 1  OK 17
+  BLOCK     3 screening    Grounding with Google Search (adverse-media search on customer
+                           names): outside the data location commitments in the service terms
+  DEFER     5 NOC drafting Agent Search (the customer's own case documents): customer data,
+                           no home-region location (only eu)
+  DEFER     staff app      Agent Gateway for Gemini Enterprise app egress: customer data,
+                           no home-region location (only eu)
+  ...
+exit=1

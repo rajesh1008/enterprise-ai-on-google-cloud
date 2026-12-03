@@ -1,0 +1,14 @@
+$ terraform validate
+Success! The configuration is valid.
+$ terraform plan -var org_id=000000000000 -var billing_account=000000-000000-000000 \
+                 -var access_policy_id=000000000000
+  # google_access_context_manager_service_perimeter.main will be created
+  # google_billing_budget.dev will be created
+  # google_folder.halcyon_ai will be created
+  # google_org_policy_policy.locations will be created
+  # google_org_policy_policy.no_sa_keys will be created
+  # google_project.p["hal-agents-dev"] will be created
+  # google_project.p["hal-data-dev"] will be created
+  # google_project.p["hal-evidence-dev"] will be created
+  # google_project.p["hal-gateway-dev"] will be created
+Plan: 9 to add, 0 to change, 0 to destroy.

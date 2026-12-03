@@ -1,0 +1,13 @@
+{
+  "fixture_version": 1,
+  "cases": [
+    {"id":"normal","expected":"COMMITTED","effects":1},
+    {"id":"before","expected":"UNKNOWN","effects":0},
+    {"id":"after","expected":"COMMITTED","effects":1},
+    {"id":"group_revocation","expected":"DENIED","effects":0},
+    {"id":"destination_revocation","expected":"DENIED","effects":0},
+    {"id":"actor_substitution","expected":"DENIED","effects":0},
+    {"id":"approval_revocation","expected":"DENIED","effects":0},
+    {"id":"tampered_citation","expected":"DENIED","effects":0}
+  ]
+}

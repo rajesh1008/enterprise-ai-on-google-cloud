@@ -1,0 +1,11 @@
+rule allow-case-tools-for-intake
+  principals: principal://agents.global.org-[organization-id]/.../reasoningEngines/intake
+  effect: ALLOW
+  condition: destination.agent_registry.mcp_server.name == ".../mcpServers/case-record"
+          && destination.agent_registry.mcp_server.tool.name in ["read_case", "append_event"]
+
+rule deny-destructive-case-tools
+  principals: all agent identities in the agents project
+  effect: DENY
+  condition: destination.agent_registry.mcp_server.name == ".../mcpServers/case-record"
+          && destination.agent_registry.mcp_server.tool.annotations.destructive_hint == true

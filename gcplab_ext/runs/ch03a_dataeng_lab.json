@@ -1,0 +1,1215 @@
+{
+  "lab": "ch03a-dataeng",
+  "seed": 3101,
+  "apache_beam": "2.78.0",
+  "python": "3.13.5",
+  "accounts": 2400,
+  "changes": 7200,
+  "contracts": {
+    "schema_errors": {
+      "3.0.0": 0,
+      "3.1.0": 0,
+      "4.0.0": 0
+    },
+    "3.0.0->3.1.0": {
+      "from": "3.0.0",
+      "to": "3.1.0",
+      "changes": [
+        {
+          "kind": "additive",
+          "change": "property added: email_opt_in (optional)"
+        }
+      ],
+      "required_bump": "minor",
+      "actual_bump": "minor",
+      "bump_sufficient": true,
+      "header_changed_for_breaking": true,
+      "allowed": true
+    },
+    "3.0.0->4.0.0": {
+      "from": "3.0.0",
+      "to": "4.0.0",
+      "changes": [
+        {
+          "kind": "additive-notify",
+          "change": "enum value added: status_code=M"
+        },
+        {
+          "kind": "breaking",
+          "change": "enum value removed: status_code=B"
+        },
+        {
+          "kind": "breaking",
+          "change": "semantic redefinition: status_code=D was 'dormant', now 'deceased'"
+        },
+        {
+          "kind": "notice",
+          "change": "source header CUSTREC-03 -> CUSTREC-04"
+        }
+      ],
+      "required_bump": "major",
+      "actual_bump": "major",
+      "bump_sufficient": true,
+      "header_changed_for_breaking": true,
+      "allowed": true
+    },
+    "3.0.0->3.0.1 as shipped": {
+      "from": "3.0.0",
+      "to": "3.0.1",
+      "changes": [
+        {
+          "kind": "additive-notify",
+          "change": "enum value added: status_code=M"
+        },
+        {
+          "kind": "breaking",
+          "change": "enum value removed: status_code=B"
+        },
+        {
+          "kind": "breaking",
+          "change": "semantic redefinition: status_code=D was 'dormant', now 'deceased'"
+        }
+      ],
+      "required_bump": "major",
+      "actual_bump": "patch",
+      "bump_sufficient": false,
+      "header_changed_for_breaking": false,
+      "allowed": false
+    }
+  },
+  "scenarios": {
+    "S1_clean_governed": {
+      "arrivals": 9606,
+      "silver_rows": 2412,
+      "dead_letters_open": 0,
+      "dead_letters_resolved_by_replay": 0,
+      "dead_letter_reasons": [],
+      "duplicates_dropped": 0,
+      "sequence_gaps": 0,
+      "canary_checks": 24,
+      "canary_mismatches": 0,
+      "quarantine_from_seq": null,
+      "quarantined_rows": 0,
+      "reconciliation": {
+        "overall": "MATCH",
+        "by_product": {
+          "personal_loan": {
+            "source_accounts": 952,
+            "target_accounts": 952,
+            "diff_accounts": 0,
+            "source_balance_pence": -1200504070,
+            "target_balance_pence": -1200504070,
+            "diff_balance_pence": 0,
+            "dead_letter_accounts": 0,
+            "status": "MATCH"
+          },
+          "card": {
+            "source_accounts": 846,
+            "target_accounts": 846,
+            "diff_accounts": 0,
+            "source_balance_pence": -256427622,
+            "target_balance_pence": -256427622,
+            "diff_balance_pence": 0,
+            "dead_letter_accounts": 0,
+            "status": "MATCH"
+          },
+          "overdraft": {
+            "source_accounts": 614,
+            "target_accounts": 614,
+            "diff_accounts": 0,
+            "source_balance_pence": 42387389,
+            "target_balance_pence": 42387389,
+            "diff_balance_pence": 0,
+            "dead_letter_accounts": 0,
+            "status": "MATCH"
+          }
+        },
+        "open_items": {
+          "dead_letters": 0,
+          "quarantined": 0,
+          "sequence_gaps": 0
+        }
+      },
+      "against_synthetic_truth": {
+        "rows_misread": 0,
+        "accounts_missing": 0,
+        "accounts_extra": 0,
+        "status_wrong": 0,
+        "balance_wrong": 0,
+        "deceased_shown_as_not_deceased": 0,
+        "dormant_shown_as_active": 0
+      },
+      "quality": {
+        "rows": 2412,
+        "rules": {
+          "account_ref_not_null": {
+            "dimension": "completeness",
+            "column": "account_ref",
+            "knowledge_catalog_rule": "nonNullExpectation",
+            "pass_ratio": 1.0,
+            "threshold": 1.0,
+            "passed": true
+          },
+          "account_ref_unique": {
+            "dimension": "uniqueness",
+            "column": "account_ref",
+            "knowledge_catalog_rule": "uniquenessExpectation",
+            "pass_ratio": 1.0,
+            "threshold": 1.0,
+            "passed": true
+          },
+          "account_ref_pattern": {
+            "dimension": "conformity",
+            "column": "account_ref",
+            "knowledge_catalog_rule": "regexExpectation",
+            "pass_ratio": 1.0,
+            "threshold": 1.0,
+            "passed": true
+          },
+          "status_in_set": {
+            "dimension": "conformity",
+            "column": "status",
+            "knowledge_catalog_rule": "setExpectation",
+            "pass_ratio": 1.0,
+            "threshold": 1.0,
+            "passed": true
+          },
+          "balance_range": {
+            "dimension": "accuracy",
+            "column": "balance_pence",
+            "knowledge_catalog_rule": "rangeExpectation",
+            "pass_ratio": 1.0,
+            "threshold": 1.0,
+            "passed": true
+          },
+          "last_updated_not_future": {
+            "dimension": "accuracy",
+            "column": "last_updated",
+            "knowledge_catalog_rule": "rowConditionExpectation",
+            "pass_ratio": 1.0,
+            "threshold": 1.0,
+            "passed": true
+          },
+          "deceased_not_in_arrears_collections": {
+            "dimension": "consistency",
+            "column": "status",
+            "knowledge_catalog_rule": "rowConditionExpectation",
+            "pass_ratio": 0.9689,
+            "threshold": 0.95,
+            "passed": true
+          }
+        },
+        "all_passed": true
+      }
+    },
+    "S2_faults_naive": {
+      "arrivals": 9919,
+      "silver_rows": 2412,
+      "dead_letters_open": 6,
+      "dead_letters_resolved_by_replay": 0,
+      "dead_letter_reasons": [
+        "structural: BAL overpunch sign invalid: \u2026",
+        "structural: LAST_UPD day out of range: \u2026"
+      ],
+      "duplicates_dropped": 315,
+      "sequence_gaps": 3,
+      "canary_checks": 25,
+      "canary_mismatches": 0,
+      "quarantine_from_seq": null,
+      "quarantined_rows": 0,
+      "reconciliation": {
+        "overall": "BREAK_EXPLAINED",
+        "by_product": {
+          "personal_loan": {
+            "source_accounts": 952,
+            "target_accounts": 952,
+            "diff_accounts": 0,
+            "source_balance_pence": -1200504070,
+            "target_balance_pence": -1200533028,
+            "diff_balance_pence": -28958,
+            "dead_letter_accounts": 1,
+            "status": "BREAK_EXPLAINED"
+          },
+          "card": {
+            "source_accounts": 846,
+            "target_accounts": 846,
+            "diff_accounts": 0,
+            "source_balance_pence": -256427622,
+            "target_balance_pence": -256477556,
+            "diff_balance_pence": -49934,
+            "dead_letter_accounts": 5,
+            "status": "BREAK_EXPLAINED"
+          },
+          "overdraft": {
+            "source_accounts": 614,
+            "target_accounts": 614,
+            "diff_accounts": 0,
+            "source_balance_pence": 42387389,
+            "target_balance_pence": 42305888,
+            "diff_balance_pence": -81501,
+            "dead_letter_accounts": 0,
+            "status": "BREAK_EXPLAINED"
+          }
+        },
+        "open_items": {
+          "dead_letters": 6,
+          "quarantined": 0,
+          "sequence_gaps": 3
+        }
+      },
+      "against_synthetic_truth": {
+        "rows_misread": 0,
+        "accounts_missing": 0,
+        "accounts_extra": 0,
+        "status_wrong": 0,
+        "balance_wrong": 7,
+        "deceased_shown_as_not_deceased": 0,
+        "dormant_shown_as_active": 0
+      },
+      "quality": {
+        "rows": 2412,
+        "rules": {
+          "account_ref_not_null": {
+            "dimension": "completeness",
+            "column": "account_ref",
+            "knowledge_catalog_rule": "nonNullExpectation",
+            "pass_ratio": 1.0,
+            "threshold": 1.0,
+            "passed": true
+          },
+          "account_ref_unique": {
+            "dimension": "uniqueness",
+            "column": "account_ref",
+            "knowledge_catalog_rule": "uniquenessExpectation",
+            "pass_ratio": 1.0,
+            "threshold": 1.0,
+            "passed": true
+          },
+          "account_ref_pattern": {
+            "dimension": "conformity",
+            "column": "account_ref",
+            "knowledge_catalog_rule": "regexExpectation",
+            "pass_ratio": 1.0,
+            "threshold": 1.0,
+            "passed": true
+          },
+          "status_in_set": {
+            "dimension": "conformity",
+            "column": "status",
+            "knowledge_catalog_rule": "setExpectation",
+            "pass_ratio": 1.0,
+            "threshold": 1.0,
+            "passed": true
+          },
+          "balance_range": {
+            "dimension": "accuracy",
+            "column": "balance_pence",
+            "knowledge_catalog_rule": "rangeExpectation",
+            "pass_ratio": 1.0,
+            "threshold": 1.0,
+            "passed": true
+          },
+          "last_updated_not_future": {
+            "dimension": "accuracy",
+            "column": "last_updated",
+            "knowledge_catalog_rule": "rowConditionExpectation",
+            "pass_ratio": 1.0,
+            "threshold": 1.0,
+            "passed": true
+          },
+          "deceased_not_in_arrears_collections": {
+            "dimension": "consistency",
+            "column": "status",
+            "knowledge_catalog_rule": "rowConditionExpectation",
+            "pass_ratio": 0.9689,
+            "threshold": 0.95,
+            "passed": true
+          }
+        },
+        "all_passed": true
+      }
+    },
+    "S2_faults_governed_run1": {
+      "arrivals": 9919,
+      "silver_rows": 2412,
+      "dead_letters_open": 6,
+      "dead_letters_resolved_by_replay": 0,
+      "dead_letter_reasons": [
+        "structural: BAL overpunch sign invalid: \u2026",
+        "structural: LAST_UPD day out of range: \u2026"
+      ],
+      "duplicates_dropped": 315,
+      "sequence_gaps": 3,
+      "canary_checks": 25,
+      "canary_mismatches": 0,
+      "quarantine_from_seq": null,
+      "quarantined_rows": 0,
+      "reconciliation": {
+        "overall": "BREAK_EXPLAINED",
+        "by_product": {
+          "personal_loan": {
+            "source_accounts": 952,
+            "target_accounts": 952,
+            "diff_accounts": 0,
+            "source_balance_pence": -1200504070,
+            "target_balance_pence": -1200504070,
+            "diff_balance_pence": 0,
+            "dead_letter_accounts": 1,
+            "status": "MATCH"
+          },
+          "card": {
+            "source_accounts": 846,
+            "target_accounts": 846,
+            "diff_accounts": 0,
+            "source_balance_pence": -256427622,
+            "target_balance_pence": -256427622,
+            "diff_balance_pence": 0,
+            "dead_letter_accounts": 5,
+            "status": "MATCH"
+          },
+          "overdraft": {
+            "source_accounts": 614,
+            "target_accounts": 614,
+            "diff_accounts": 0,
+            "source_balance_pence": 42387389,
+            "target_balance_pence": 42352150,
+            "diff_balance_pence": -35239,
+            "dead_letter_accounts": 0,
+            "status": "BREAK_EXPLAINED"
+          }
+        },
+        "open_items": {
+          "dead_letters": 6,
+          "quarantined": 0,
+          "sequence_gaps": 3
+        }
+      },
+      "against_synthetic_truth": {
+        "rows_misread": 0,
+        "accounts_missing": 0,
+        "accounts_extra": 0,
+        "status_wrong": 0,
+        "balance_wrong": 1,
+        "deceased_shown_as_not_deceased": 0,
+        "dormant_shown_as_active": 0
+      },
+      "quality": {
+        "rows": 2412,
+        "rules": {
+          "account_ref_not_null": {
+            "dimension": "completeness",
+            "column": "account_ref",
+            "knowledge_catalog_rule": "nonNullExpectation",
+            "pass_ratio": 1.0,
+            "threshold": 1.0,
+            "passed": true
+          },
+          "account_ref_unique": {
+            "dimension": "uniqueness",
+            "column": "account_ref",
+            "knowledge_catalog_rule": "uniquenessExpectation",
+            "pass_ratio": 1.0,
+            "threshold": 1.0,
+            "passed": true
+          },
+          "account_ref_pattern": {
+            "dimension": "conformity",
+            "column": "account_ref",
+            "knowledge_catalog_rule": "regexExpectation",
+            "pass_ratio": 1.0,
+            "threshold": 1.0,
+            "passed": true
+          },
+          "status_in_set": {
+            "dimension": "conformity",
+            "column": "status",
+            "knowledge_catalog_rule": "setExpectation",
+            "pass_ratio": 1.0,
+            "threshold": 1.0,
+            "passed": true
+          },
+          "balance_range": {
+            "dimension": "accuracy",
+            "column": "balance_pence",
+            "knowledge_catalog_rule": "rangeExpectation",
+            "pass_ratio": 1.0,
+            "threshold": 1.0,
+            "passed": true
+          },
+          "last_updated_not_future": {
+            "dimension": "accuracy",
+            "column": "last_updated",
+            "knowledge_catalog_rule": "rowConditionExpectation",
+            "pass_ratio": 1.0,
+            "threshold": 1.0,
+            "passed": true
+          },
+          "deceased_not_in_arrears_collections": {
+            "dimension": "consistency",
+            "column": "status",
+            "knowledge_catalog_rule": "rowConditionExpectation",
+            "pass_ratio": 0.9689,
+            "threshold": 0.95,
+            "passed": true
+          }
+        },
+        "all_passed": true
+      }
+    },
+    "S2_faults_governed_after_replay": {
+      "arrivals": 9928,
+      "silver_rows": 2412,
+      "dead_letters_open": 0,
+      "dead_letters_resolved_by_replay": 6,
+      "dead_letter_reasons": [],
+      "duplicates_dropped": 315,
+      "sequence_gaps": 0,
+      "canary_checks": 25,
+      "canary_mismatches": 0,
+      "quarantine_from_seq": null,
+      "quarantined_rows": 0,
+      "reconciliation": {
+        "overall": "MATCH",
+        "by_product": {
+          "personal_loan": {
+            "source_accounts": 952,
+            "target_accounts": 952,
+            "diff_accounts": 0,
+            "source_balance_pence": -1200504070,
+            "target_balance_pence": -1200504070,
+            "diff_balance_pence": 0,
+            "dead_letter_accounts": 0,
+            "status": "MATCH"
+          },
+          "card": {
+            "source_accounts": 846,
+            "target_accounts": 846,
+            "diff_accounts": 0,
+            "source_balance_pence": -256427622,
+            "target_balance_pence": -256427622,
+            "diff_balance_pence": 0,
+            "dead_letter_accounts": 0,
+            "status": "MATCH"
+          },
+          "overdraft": {
+            "source_accounts": 614,
+            "target_accounts": 614,
+            "diff_accounts": 0,
+            "source_balance_pence": 42387389,
+            "target_balance_pence": 42387389,
+            "diff_balance_pence": 0,
+            "dead_letter_accounts": 0,
+            "status": "MATCH"
+          }
+        },
+        "open_items": {
+          "dead_letters": 0,
+          "quarantined": 0,
+          "sequence_gaps": 0
+        }
+      },
+      "against_synthetic_truth": {
+        "rows_misread": 0,
+        "accounts_missing": 0,
+        "accounts_extra": 0,
+        "status_wrong": 0,
+        "balance_wrong": 0,
+        "deceased_shown_as_not_deceased": 0,
+        "dormant_shown_as_active": 0
+      },
+      "quality": {
+        "rows": 2412,
+        "rules": {
+          "account_ref_not_null": {
+            "dimension": "completeness",
+            "column": "account_ref",
+            "knowledge_catalog_rule": "nonNullExpectation",
+            "pass_ratio": 1.0,
+            "threshold": 1.0,
+            "passed": true
+          },
+          "account_ref_unique": {
+            "dimension": "uniqueness",
+            "column": "account_ref",
+            "knowledge_catalog_rule": "uniquenessExpectation",
+            "pass_ratio": 1.0,
+            "threshold": 1.0,
+            "passed": true
+          },
+          "account_ref_pattern": {
+            "dimension": "conformity",
+            "column": "account_ref",
+            "knowledge_catalog_rule": "regexExpectation",
+            "pass_ratio": 1.0,
+            "threshold": 1.0,
+            "passed": true
+          },
+          "status_in_set": {
+            "dimension": "conformity",
+            "column": "status",
+            "knowledge_catalog_rule": "setExpectation",
+            "pass_ratio": 1.0,
+            "threshold": 1.0,
+            "passed": true
+          },
+          "balance_range": {
+            "dimension": "accuracy",
+            "column": "balance_pence",
+            "knowledge_catalog_rule": "rangeExpectation",
+            "pass_ratio": 1.0,
+            "threshold": 1.0,
+            "passed": true
+          },
+          "last_updated_not_future": {
+            "dimension": "accuracy",
+            "column": "last_updated",
+            "knowledge_catalog_rule": "rowConditionExpectation",
+            "pass_ratio": 1.0,
+            "threshold": 1.0,
+            "passed": true
+          },
+          "deceased_not_in_arrears_collections": {
+            "dimension": "consistency",
+            "column": "status",
+            "knowledge_catalog_rule": "rowConditionExpectation",
+            "pass_ratio": 0.9689,
+            "threshold": 0.95,
+            "passed": true
+          }
+        },
+        "all_passed": true
+      }
+    },
+    "S3_v4_unannounced_naive": {
+      "arrivals": 9606,
+      "silver_rows": 2412,
+      "dead_letters_open": 0,
+      "dead_letters_resolved_by_replay": 0,
+      "dead_letter_reasons": [],
+      "duplicates_dropped": 0,
+      "sequence_gaps": 0,
+      "canary_checks": 24,
+      "canary_mismatches": 6,
+      "quarantine_from_seq": null,
+      "quarantined_rows": 0,
+      "reconciliation": {
+        "overall": "MATCH",
+        "by_product": {
+          "personal_loan": {
+            "source_accounts": 952,
+            "target_accounts": 952,
+            "diff_accounts": 0,
+            "source_balance_pence": -1200504070,
+            "target_balance_pence": -1200504070,
+            "diff_balance_pence": 0,
+            "dead_letter_accounts": 0,
+            "status": "MATCH"
+          },
+          "card": {
+            "source_accounts": 846,
+            "target_accounts": 846,
+            "diff_accounts": 0,
+            "source_balance_pence": -256427622,
+            "target_balance_pence": -256427622,
+            "diff_balance_pence": 0,
+            "dead_letter_accounts": 0,
+            "status": "MATCH"
+          },
+          "overdraft": {
+            "source_accounts": 614,
+            "target_accounts": 614,
+            "diff_accounts": 0,
+            "source_balance_pence": 42387389,
+            "target_balance_pence": 42387389,
+            "diff_balance_pence": 0,
+            "dead_letter_accounts": 0,
+            "status": "MATCH"
+          }
+        },
+        "open_items": {
+          "dead_letters": 0,
+          "quarantined": 0,
+          "sequence_gaps": 0
+        }
+      },
+      "against_synthetic_truth": {
+        "rows_misread": 350,
+        "accounts_missing": 0,
+        "accounts_extra": 0,
+        "status_wrong": 350,
+        "balance_wrong": 0,
+        "deceased_shown_as_not_deceased": 152,
+        "dormant_shown_as_active": 198
+      },
+      "quality": {
+        "rows": 2412,
+        "rules": {
+          "account_ref_not_null": {
+            "dimension": "completeness",
+            "column": "account_ref",
+            "knowledge_catalog_rule": "nonNullExpectation",
+            "pass_ratio": 1.0,
+            "threshold": 1.0,
+            "passed": true
+          },
+          "account_ref_unique": {
+            "dimension": "uniqueness",
+            "column": "account_ref",
+            "knowledge_catalog_rule": "uniquenessExpectation",
+            "pass_ratio": 1.0,
+            "threshold": 1.0,
+            "passed": true
+          },
+          "account_ref_pattern": {
+            "dimension": "conformity",
+            "column": "account_ref",
+            "knowledge_catalog_rule": "regexExpectation",
+            "pass_ratio": 1.0,
+            "threshold": 1.0,
+            "passed": true
+          },
+          "status_in_set": {
+            "dimension": "conformity",
+            "column": "status",
+            "knowledge_catalog_rule": "setExpectation",
+            "pass_ratio": 1.0,
+            "threshold": 1.0,
+            "passed": true
+          },
+          "balance_range": {
+            "dimension": "accuracy",
+            "column": "balance_pence",
+            "knowledge_catalog_rule": "rangeExpectation",
+            "pass_ratio": 1.0,
+            "threshold": 1.0,
+            "passed": true
+          },
+          "last_updated_not_future": {
+            "dimension": "accuracy",
+            "column": "last_updated",
+            "knowledge_catalog_rule": "rowConditionExpectation",
+            "pass_ratio": 1.0,
+            "threshold": 1.0,
+            "passed": true
+          },
+          "deceased_not_in_arrears_collections": {
+            "dimension": "consistency",
+            "column": "status",
+            "knowledge_catalog_rule": "rowConditionExpectation",
+            "pass_ratio": 0.9959,
+            "threshold": 0.95,
+            "passed": true
+          }
+        },
+        "all_passed": true
+      }
+    },
+    "S3_v4_unannounced_governed": {
+      "arrivals": 9606,
+      "silver_rows": 2404,
+      "dead_letters_open": 382,
+      "dead_letters_resolved_by_replay": 0,
+      "dead_letter_reasons": [
+        "contract: status_code \u2026 not in contract 3.0.0"
+      ],
+      "duplicates_dropped": 0,
+      "sequence_gaps": 0,
+      "canary_checks": 24,
+      "canary_mismatches": 6,
+      "quarantine_from_seq": 4008,
+      "quarantined_rows": 5207,
+      "reconciliation": {
+        "overall": "BREAK_EXPLAINED",
+        "by_product": {
+          "personal_loan": {
+            "source_accounts": 952,
+            "target_accounts": 946,
+            "diff_accounts": -6,
+            "source_balance_pence": -1200504070,
+            "target_balance_pence": -1197733426,
+            "diff_balance_pence": 2770644,
+            "dead_letter_accounts": 77,
+            "status": "BREAK_EXPLAINED"
+          },
+          "card": {
+            "source_accounts": 846,
+            "target_accounts": 852,
+            "diff_accounts": 6,
+            "source_balance_pence": -256427622,
+            "target_balance_pence": -258588950,
+            "diff_balance_pence": -2161328,
+            "dead_letter_accounts": 67,
+            "status": "BREAK_EXPLAINED"
+          },
+          "overdraft": {
+            "source_accounts": 614,
+            "target_accounts": 606,
+            "diff_accounts": -8,
+            "source_balance_pence": 42387389,
+            "target_balance_pence": 42652026,
+            "diff_balance_pence": 264637,
+            "dead_letter_accounts": 61,
+            "status": "BREAK_EXPLAINED"
+          }
+        },
+        "open_items": {
+          "dead_letters": 379,
+          "quarantined": 5207,
+          "sequence_gaps": 0
+        }
+      },
+      "against_synthetic_truth": {
+        "rows_misread": 0,
+        "accounts_missing": 33,
+        "accounts_extra": 25,
+        "status_wrong": 167,
+        "balance_wrong": 2059,
+        "deceased_shown_as_not_deceased": 62,
+        "dormant_shown_as_active": 31
+      },
+      "quality": {
+        "rows": 2404,
+        "rules": {
+          "account_ref_not_null": {
+            "dimension": "completeness",
+            "column": "account_ref",
+            "knowledge_catalog_rule": "nonNullExpectation",
+            "pass_ratio": 1.0,
+            "threshold": 1.0,
+            "passed": true
+          },
+          "account_ref_unique": {
+            "dimension": "uniqueness",
+            "column": "account_ref",
+            "knowledge_catalog_rule": "uniquenessExpectation",
+            "pass_ratio": 1.0,
+            "threshold": 1.0,
+            "passed": true
+          },
+          "account_ref_pattern": {
+            "dimension": "conformity",
+            "column": "account_ref",
+            "knowledge_catalog_rule": "regexExpectation",
+            "pass_ratio": 1.0,
+            "threshold": 1.0,
+            "passed": true
+          },
+          "status_in_set": {
+            "dimension": "conformity",
+            "column": "status",
+            "knowledge_catalog_rule": "setExpectation",
+            "pass_ratio": 1.0,
+            "threshold": 1.0,
+            "passed": true
+          },
+          "balance_range": {
+            "dimension": "accuracy",
+            "column": "balance_pence",
+            "knowledge_catalog_rule": "rangeExpectation",
+            "pass_ratio": 1.0,
+            "threshold": 1.0,
+            "passed": true
+          },
+          "last_updated_not_future": {
+            "dimension": "accuracy",
+            "column": "last_updated",
+            "knowledge_catalog_rule": "rowConditionExpectation",
+            "pass_ratio": 1.0,
+            "threshold": 1.0,
+            "passed": true
+          },
+          "deceased_not_in_arrears_collections": {
+            "dimension": "consistency",
+            "column": "status",
+            "knowledge_catalog_rule": "rowConditionExpectation",
+            "pass_ratio": 0.9846,
+            "threshold": 0.95,
+            "passed": true
+          }
+        },
+        "all_passed": true
+      }
+    },
+    "S3_v4_announced_governed_v3_and_v4_contracts": {
+      "arrivals": 9606,
+      "silver_rows": 2412,
+      "dead_letters_open": 0,
+      "dead_letters_resolved_by_replay": 0,
+      "dead_letter_reasons": [],
+      "duplicates_dropped": 0,
+      "sequence_gaps": 0,
+      "canary_checks": 24,
+      "canary_mismatches": 0,
+      "quarantine_from_seq": null,
+      "quarantined_rows": 0,
+      "reconciliation": {
+        "overall": "MATCH",
+        "by_product": {
+          "personal_loan": {
+            "source_accounts": 952,
+            "target_accounts": 952,
+            "diff_accounts": 0,
+            "source_balance_pence": -1200504070,
+            "target_balance_pence": -1200504070,
+            "diff_balance_pence": 0,
+            "dead_letter_accounts": 0,
+            "status": "MATCH"
+          },
+          "card": {
+            "source_accounts": 846,
+            "target_accounts": 846,
+            "diff_accounts": 0,
+            "source_balance_pence": -256427622,
+            "target_balance_pence": -256427622,
+            "diff_balance_pence": 0,
+            "dead_letter_accounts": 0,
+            "status": "MATCH"
+          },
+          "overdraft": {
+            "source_accounts": 614,
+            "target_accounts": 614,
+            "diff_accounts": 0,
+            "source_balance_pence": 42387389,
+            "target_balance_pence": 42387389,
+            "diff_balance_pence": 0,
+            "dead_letter_accounts": 0,
+            "status": "MATCH"
+          }
+        },
+        "open_items": {
+          "dead_letters": 0,
+          "quarantined": 0,
+          "sequence_gaps": 0
+        }
+      },
+      "against_synthetic_truth": {
+        "rows_misread": 0,
+        "accounts_missing": 0,
+        "accounts_extra": 0,
+        "status_wrong": 0,
+        "balance_wrong": 0,
+        "deceased_shown_as_not_deceased": 0,
+        "dormant_shown_as_active": 0
+      },
+      "quality": {
+        "rows": 2412,
+        "rules": {
+          "account_ref_not_null": {
+            "dimension": "completeness",
+            "column": "account_ref",
+            "knowledge_catalog_rule": "nonNullExpectation",
+            "pass_ratio": 1.0,
+            "threshold": 1.0,
+            "passed": true
+          },
+          "account_ref_unique": {
+            "dimension": "uniqueness",
+            "column": "account_ref",
+            "knowledge_catalog_rule": "uniquenessExpectation",
+            "pass_ratio": 1.0,
+            "threshold": 1.0,
+            "passed": true
+          },
+          "account_ref_pattern": {
+            "dimension": "conformity",
+            "column": "account_ref",
+            "knowledge_catalog_rule": "regexExpectation",
+            "pass_ratio": 1.0,
+            "threshold": 1.0,
+            "passed": true
+          },
+          "status_in_set": {
+            "dimension": "conformity",
+            "column": "status",
+            "knowledge_catalog_rule": "setExpectation",
+            "pass_ratio": 1.0,
+            "threshold": 1.0,
+            "passed": true
+          },
+          "balance_range": {
+            "dimension": "accuracy",
+            "column": "balance_pence",
+            "knowledge_catalog_rule": "rangeExpectation",
+            "pass_ratio": 1.0,
+            "threshold": 1.0,
+            "passed": true
+          },
+          "last_updated_not_future": {
+            "dimension": "accuracy",
+            "column": "last_updated",
+            "knowledge_catalog_rule": "rowConditionExpectation",
+            "pass_ratio": 1.0,
+            "threshold": 1.0,
+            "passed": true
+          },
+          "deceased_not_in_arrears_collections": {
+            "dimension": "consistency",
+            "column": "status",
+            "knowledge_catalog_rule": "rowConditionExpectation",
+            "pass_ratio": 0.9689,
+            "threshold": 0.95,
+            "passed": true
+          }
+        },
+        "all_passed": true
+      }
+    }
+  },
+  "beam_matches_reference": {
+    "S1": true,
+    "S2_naive": true,
+    "S2_run1": true,
+    "S2_replay": true,
+    "S3_naive": true,
+    "S3_governed": true,
+    "S3_announced": true
+  },
+  "events_emitted": 9606,
+  "access_governance": {
+    "credit_risk_analyst": {
+      "columns_visible": [
+        "account_ref",
+        "balance_pence",
+        "commit_seq",
+        "customer_id",
+        "event_id",
+        "in_arrears",
+        "last_updated",
+        "status",
+        "status_code",
+        "surname"
+      ],
+      "violations": []
+    },
+    "collections_agent_tool": {
+      "columns_visible": [
+        "account_ref",
+        "balance_pence",
+        "commit_seq",
+        "customer_id",
+        "event_id",
+        "in_arrears",
+        "last_updated",
+        "status",
+        "status_code",
+        "surname",
+        "vulnerable"
+      ],
+      "violations": []
+    },
+    "bi_dashboard": {
+      "columns_visible": [
+        "balance_pence",
+        "commit_seq",
+        "event_id",
+        "in_arrears",
+        "last_updated",
+        "status",
+        "status_code"
+      ],
+      "violations": []
+    },
+    "all_clear": true
+  },
+  "delivery_faults": {
+    "duplicates_injected": 316,
+    "malformed_injected": 6,
+    "held_back": 3,
+    "shuffle_window_events": 60
+  },
+  "release_cutover_seq": 5763,
+  "lineage": {
+    "events": 10,
+    "schema_errors": 0,
+    "note": "OpenLineage 2-0-2 RunEvents with schema and column-lineage facets; kept in Halcyon's own store because the Data Lineage API retains lineage for 30 days and gives no column-level lineage for custom events."
+  },
+  "beam_runner": [
+    "PrismRunner (selected by DirectRunner)"
+  ],
+  "features": {
+    "applications": 6000,
+    "statements": 216823,
+    "spec_version": "credit-features-1.0",
+    "spec_hash": "0482a57fce6544f7",
+    "pit_vs_5A_table": {
+      "rows_compared": 6000,
+      "rows_differing": 0,
+      "by_feature": {}
+    },
+    "online_vs_offline_pit": {
+      "rows_compared": 6000,
+      "rows_differing": 0,
+      "by_feature": {}
+    },
+    "online_statement_window_vs_offline_pit": {
+      "rows_compared": 6000,
+      "rows_differing": 137,
+      "by_feature": {
+        "missed_payments_12m": 137
+      }
+    },
+    "latest_snapshot_vs_pit": {
+      "rows_compared": 6000,
+      "rows_differing": 6000,
+      "by_feature": {
+        "revolving_utilisation": 5999,
+        "missed_payments_12m": 3242
+      }
+    },
+    "leakage_simulation": {
+      "point_in_time": {
+        "validation_auc_as_reported": 0.8204,
+        "auc_on_serving_features": 0.8204,
+        "coef_missed_payments_12m": 0.3575
+      },
+      "latest_snapshot": {
+        "validation_auc_as_reported": 0.9921,
+        "auc_on_serving_features": 0.752,
+        "coef_missed_payments_12m": 1.9755
+      },
+      "train_rows": 4303,
+      "test_rows": 534
+    }
+  },
+  "corpus": {
+    "documents": 48,
+    "chunks_v1": 196,
+    "held_v1": [],
+    "reconcile_v1": {
+      "chunks": 196,
+      "missing_provenance": 0,
+      "orphans": 0,
+      "withdrawn_still_indexed": 0,
+      "stale_version": 0,
+      "acl_mismatch": 0,
+      "documents_incomplete": 0,
+      "clean": true
+    },
+    "day_two": {
+      "upsert": 6,
+      "delete": 6,
+      "metadata_only": 10,
+      "unchanged": 180,
+      "held": [
+        {
+          "doc_id": "OPE-05",
+          "reason": "four-eyes: approver is the author",
+          "kept_version": 1
+        }
+      ],
+      "upsert_docs": [
+        "MOR-03",
+        "PAY-09"
+      ],
+      "delete_docs": [
+        "MOR-03",
+        "PAY-02"
+      ],
+      "metadata_docs": [
+        "FIN-05",
+        "LEN-04",
+        "MOR-03"
+      ]
+    },
+    "chunks_v2": 196,
+    "reconcile_v2": {
+      "chunks": 196,
+      "missing_provenance": 0,
+      "orphans": 0,
+      "withdrawn_still_indexed": 0,
+      "stale_version": 0,
+      "acl_mismatch": 0,
+      "documents_incomplete": 0,
+      "clean": true
+    },
+    "naive_append_only": {
+      "chunks": 213,
+      "missing_provenance": 0,
+      "orphans": 0,
+      "withdrawn_still_indexed": 5,
+      "stale_version": 12,
+      "acl_mismatch": 3,
+      "documents_incomplete": 0,
+      "clean": false
+    },
+    "manual_upload_injected": {
+      "chunks": 197,
+      "missing_provenance": 1,
+      "orphans": 1,
+      "withdrawn_still_indexed": 0,
+      "stale_version": 0,
+      "acl_mismatch": 0,
+      "documents_incomplete": 0,
+      "clean": false
+    },
+    "query": "What is the CHAPS cut-off time for same-day settlement?",
+    "governed_top3": [
+      {
+        "doc_id": "PAY-09",
+        "doc_version": 1,
+        "chunk_index": 0,
+        "content_hash": "a2feaaeac015b857",
+        "source_uri": "dms://policies/PAY-09/v1",
+        "score": 10,
+        "excerpt": "Payment Execution: The Clearing House Automated Payment System (CHAPS) is reserved for high-value or time-critical payme"
+      },
+      {
+        "doc_id": "PAY-09",
+        "doc_version": 1,
+        "chunk_index": 1,
+        "content_hash": "72e0a0aeaa347294",
+        "source_uri": "dms://policies/PAY-09/v1",
+        "score": 5,
+        "excerpt": "required to settle these transactions through the Bank of England\u2019s Real-Time Gross Settlement system. Verification Duti"
+      },
+      {
+        "doc_id": "PAY-09",
+        "doc_version": 1,
+        "chunk_index": 2,
+        "content_hash": "9e208dc35848f8fe",
+        "source_uri": "dms://policies/PAY-09/v1",
+        "score": 5,
+        "excerpt": "payments originating from newly opened accounts to prevent money laundering. Administrative Requirements: Each CHAPS tra"
+      }
+    ],
+    "naive_top3": [
+      {
+        "doc_id": "PAY-02",
+        "doc_version": 1,
+        "chunk_index": 0,
+        "content_hash": "629438727dd2d7a3",
+        "source_uri": "dms://policies/PAY-02/v1",
+        "score": 10,
+        "excerpt": "Payment Execution: The Clearing House Automated Payment System (CHAPS) is reserved for high-value or time-critical payme"
+      },
+      {
+        "doc_id": "PAY-09",
+        "doc_version": 1,
+        "chunk_index": 0,
+        "content_hash": "a2feaaeac015b857",
+        "source_uri": "dms://policies/PAY-09/v1",
+        "score": 10,
+        "excerpt": "Payment Execution: The Clearing House Automated Payment System (CHAPS) is reserved for high-value or time-critical payme"
+      },
+      {
+        "doc_id": "PAY-02",
+        "doc_version": 1,
+        "chunk_index": 1,
+        "content_hash": "72e0a0aeaa347294",
+        "source_uri": "dms://policies/PAY-02/v1",
+        "score": 5,
+        "excerpt": "required to settle these transactions through the Bank of England\u2019s Real-Time Gross Settlement system. Verification Duti"
+      }
+    ],
+    "cut_off_times_cited": {
+      "governed": [
+        "3:30 PM"
+      ],
+      "naive": [
+        "3:30 PM",
+        "4:00 PM"
+      ]
+    },
+    "embeddings_avoided_by_content_keys": 190
+  }
+}

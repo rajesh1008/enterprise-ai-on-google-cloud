@@ -1,0 +1,625 @@
+[
+ {
+  "id": "LEN-01",
+  "segment": "lending",
+  "title": "Personal Loan Origination Standards",
+  "text": "Personal Loan Eligibility: Applicants must be at least 18 years of age, hold a valid UK residency permit, and have been employed for a minimum of 12 consecutive months. Loans are capped at \u00a325,000 for new customers, with a maximum term length of 60 months. Underwriting Review: Loan officers must verify all income documents within 48 hours of application submission. Failure to provide pay stubs or bank statements within this window results in automatic file closure. Loan Approval Hierarchy: Senior underwriters maintain sole authority for loans exceeding \u00a315,000. Junior analysts may approve requests up to \u00a35,000, while amounts between \u00a35,000 and \u00a315,000 require dual-signoff from a team lead and a credit manager. Policy Exceptions: Exceptions regarding employment gaps may be granted only if the applicant provides a letter of explanation and proof of savings covering three months of repayments. All exceptions must be documented in the central risk log by the Head of Lending. Halcyon Bank strictly prohibits the approval of loans for applicants with active County Court Judgments exceeding \u00a3500. Staff members found bypassing these verification tiers face disciplinary action up to and including termination.",
+  "facts": [
+   "Applicants must be at least 18 years of age, hold a valid UK residency permit, and have been employed for a minimum of 12 consecutive months.",
+   "Loans are capped at \u00a325,000 for new customers, with a maximum term length of 60 months.",
+   "Loan officers must verify all income documents within 48 hours of application submission.",
+   "Senior underwriters maintain sole authority for loans exceeding \u00a315,000.",
+   "Halcyon Bank strictly prohibits the approval of loans for applicants with active County Court Judgments exceeding \u00a3500."
+  ]
+ },
+ {
+  "id": "LEN-02",
+  "segment": "lending",
+  "title": "Overdraft Management and Authorization",
+  "text": "Overdraft Limit Assignment: All personal current account holders are subject to an initial overdraft limit of \u00a3250 after 90 days of account activity. Limit increases require a manual review by the retail banking team based on the customer\u2019s average monthly credit balance. Monitoring Procedures: The automated system monitors account activity daily. If an account remains in an unarranged overdraft status for more than 72 hours, the system must trigger an immediate notification to the customer via the mobile app and email. Escalation Protocols: Accounts remaining in an unarranged overdraft for 14 consecutive days are referred to the Collections Department for manual intervention. The Collections Officer has 24 hours to attempt contact with the account holder to discuss repayment strategies. Hardship Exceptions: Customers experiencing financial distress may request a temporary freeze on overdraft interest charges for a period of 30 days. This request must be approved by the Branch Manager and requires documented evidence of income loss or emergency expenditure. Any account holder who exceeds their arranged limit by more than 20% for three consecutive months will have their overdraft facility revoked automatically. Staff must strictly adhere to the Fair Treatment of Customers guidelines when discussing these unauthorized charges with clients.",
+  "facts": [
+   "All personal current account holders are subject to an initial overdraft limit of \u00a3250 after 90 days of account activity.",
+   "If an account remains in an unarranged overdraft status for more than 72 hours, the system must trigger an immediate notification to the customer via the mobile app and email.",
+   "Accounts remaining in an unarranged overdraft for 14 consecutive days are referred to the Collections Department for manual intervention.",
+   "Customers experiencing financial distress may request a temporary freeze on overdraft interest charges for a period of 30 days.",
+   "Any account holder who exceeds their arranged limit by more than 20% for three consecutive months will have their overdraft facility revoked automatically."
+  ]
+ },
+ {
+  "id": "LEN-03",
+  "segment": "lending",
+  "title": "Credit Card Issuance and Credit Limits",
+  "text": "Credit Scoring Thresholds: To qualify for a Halcyon Bank credit card, an applicant must achieve a minimum internal credit score of 650. Applications falling between 600 and 649 are automatically routed to the underwriting team for secondary assessment. Initial Credit Limits: New cardholders receive a starting credit limit between \u00a3500 and \u00a32,000 based on verified annual income. Increases to this limit are prohibited during the first six months of account ownership. Review Cycles: Credit limits are subject to a mandatory review every 12 months. If a customer fails to make at least the minimum payment for three consecutive months, the risk department must reduce the credit limit by 50% or suspend the card entirely. Operational Roles: The Credit Card Operations Team is responsible for processing limit increases. Requests for limits exceeding \u00a35,000 must be reviewed by the Credit Committee, which meets every Wednesday. Exceptions: An exception to the six-month wait period for limit increases may be granted if the customer demonstrates a significant increase in verified annual income. All such exceptions require the digital signature of the Regional Risk Director. Failure to follow these issuance protocols will result in an immediate audit of the cardholder's file by the Internal Compliance Department.",
+  "facts": [
+   "To qualify for a Halcyon Bank credit card, an applicant must achieve a minimum internal credit score of 650.",
+   "New cardholders receive a starting credit limit between \u00a3500 and \u00a32,000 based on verified annual income.",
+   "Increases to this limit are prohibited during the first six months of account ownership.",
+   "If a customer fails to make at least the minimum payment for three consecutive months, the risk department must reduce the credit limit by 50% or suspend the card entirely.",
+   "Requests for limits exceeding \u00a35,000 must be reviewed by the Credit Committee, which meets every Wednesday."
+  ]
+ },
+ {
+  "id": "LEN-04",
+  "segment": "lending",
+  "title": "Affordability Assessment Framework",
+  "text": "Income Verification Rules: All lending products require a detailed affordability assessment. For salaried applicants, the bank must collect the three most recent monthly pay slips. Self-employed applicants must provide two years of certified tax returns or accountant-verified profit and loss statements. Expenditure Analysis: Analysts must calculate the Debt-to-Income (DTI) ratio for every applicant. The DTI ratio must not exceed 40% for personal loans or 35% for credit cards. Analysts are required to use the Office for National Statistics (ONS) living cost benchmarks to estimate non-essential expenditures during the underwriting process. Decision Deadlines: Affordability calculations must be completed within 24 hours of receiving all necessary financial documentation. If the documentation is incomplete, the analyst has 48 hours to request the missing information from the applicant. Roles and Responsibilities: The Lending Analyst performs the initial calculation, while the Quality Assurance Officer conducts a spot check on 10% of all files weekly. Exceptions: Exceptions to the DTI limit may be granted for high-net-worth individuals if they provide a liquid asset statement showing at least six months of debt coverage. Such exceptions must be countersigned by the Head of Credit Risk. Any analyst who consistently ignores the ONS living cost benchmarks in their calculations will be subject to a performance improvement plan.",
+  "facts": [
+   "For salaried applicants, the bank must collect the three most recent monthly pay slips.",
+   "The DTI ratio must not exceed 40% for personal loans or 35% for credit cards.",
+   "Affordability calculations must be completed within 24 hours of receiving all necessary financial documentation.",
+   "The Lending Analyst performs the initial calculation, while the Quality Assurance Officer conducts a spot check on 10% of all files weekly.",
+   "Exceptions to the DTI limit may be granted for high-net-worth individuals if they provide a liquid asset statement showing at least six months of debt coverage."
+  ]
+ },
+ {
+  "id": "LEN-05",
+  "segment": "lending",
+  "title": "Underwriting Referral Procedures",
+  "text": "Referral Criteria: All lending applications flagged by the automated decision engine due to negative credit history, irregular income patterns, or high indebtedness must be referred to a human underwriter. Automated systems must provide a clear reason code for every referral generated. Referral Workflow: Once a referral is initiated, the case is placed in the 'Pending Manual Review' queue. The Underwriting Department has a Service Level Agreement (SLA) of 72 hours to reach a final decision on all referred cases. If a decision is not reached within this timeframe, the case must be escalated to the Department Manager. Required Documentation: Underwriters are authorized to request additional proof of address, bank statements from other institutions, or a written explanation regarding specific credit file entries. Applicants have 5 business days to respond to these requests; failure to do so results in the automatic rejection of the application. Roles: The Underwriter holds the primary decision-making power, while the Compliance Officer reviews the referral logs monthly to ensure fairness and consistency in decision-making. Exceptions: Exceptions to the referral criteria are not permitted. If an application meets the threshold for an automatic referral, it cannot be bypassed by any staff member, regardless of seniority. Any attempt to circumvent the referral queue will be treated as a major breach of internal policy and will result in an immediate investigation by the Audit Department.",
+  "facts": [
+   "All lending applications flagged by the automated decision engine due to negative credit history, irregular income patterns, or high indebtedness must be referred to a human underwriter.",
+   "The Underwriting Department has a Service Level Agreement (SLA) of 72 hours to reach a final decision on all referred cases.",
+   "Applicants have 5 business days to respond to these requests; failure to do so results in the automatic rejection of the application.",
+   "The Underwriter holds the primary decision-making power, while the Compliance Officer reviews the referral logs monthly to ensure fairness and consistency in decision-making.",
+   "If an application meets the threshold for an automatic referral, it cannot be bypassed by any staff member, regardless of seniority."
+  ]
+ },
+ {
+  "id": "LEN-06",
+  "segment": "lending",
+  "title": "Debt Collection and Arrears Management",
+  "text": "Arrears Classification: An account is classified as 'in arrears' the moment a scheduled payment remains unpaid for more than 48 hours past the due date. The system must trigger an automated SMS reminder to the customer immediately upon the 48-hour threshold breach. Collection Procedures: The Collections Team must initiate contact by phone within 5 business days of the account entering arrears. If the customer is unreachable, the team must send a formal letter of demand via post by the 10th day of delinquency. Repayment Plans: Customers may enter a temporary repayment plan to settle arrears. These plans must be reviewed and approved by a Senior Collections Specialist. The duration of any repayment plan cannot exceed 12 months without further review. Roles: The Collections Manager oversees the strategy for recovering debt, while the Customer Support Team acts as the primary point of contact for borrowers expressing financial difficulty. Exceptions: A hardship waiver on late fees may be granted for up to 60 days if the customer provides medical documentation or proof of redundancy. This exception must be authorized by the Branch Manager. Staff are strictly prohibited from using aggressive or intimidating tactics during the collection process. Any staff member reported for unprofessional conduct will be suspended pending a formal review by the Human Resources Department.",
+  "facts": [
+   "An account is classified as 'in arrears' the moment a scheduled payment remains unpaid for more than 48 hours past the due date.",
+   "The Collections Team must initiate contact by phone within 5 business days of the account entering arrears.",
+   "The duration of any repayment plan cannot exceed 12 months without further review.",
+   "A hardship waiver on late fees may be granted for up to 60 days if the customer provides medical documentation or proof of redundancy.",
+   "Staff are strictly prohibited from using aggressive or intimidating tactics during the collection process."
+  ]
+ },
+ {
+  "id": "LEN-07",
+  "segment": "lending",
+  "title": "Anti-Money Laundering Lending Checks",
+  "text": "Source of Funds Verification: For all personal loans exceeding \u00a310,000, the Lending Department must perform a mandatory Source of Funds (SoF) check. This involves verifying the origin of any large cash deposits made within the last 90 days. Risk Profiling: Every applicant must undergo a PEP (Politically Exposed Person) and sanctions screening before a loan agreement is issued. If a match is found, the application must be referred to the Financial Crime Unit for an enhanced due diligence review. Reporting Deadlines: If a loan application is suspected of being linked to money laundering, the Lending Officer must file a Suspicious Activity Report (SAR) with the National Crime Agency within 24 hours of the discovery. Roles: The Lending Officer is responsible for data collection, while the Money Laundering Reporting Officer (MLRO) holds the ultimate authority to either approve or decline the application based on risk. Exceptions: No exceptions to the SoF verification process are allowed for loans over the \u00a310,000 threshold. Any attempt to bypass the AML screening process will result in immediate termination of the employee and a referral to the relevant regulatory authorities. The bank maintains a zero-tolerance policy regarding AML compliance failures. All staff must complete mandatory AML training on a quarterly basis to stay updated on the latest financial crime trends and regulatory requirements.",
+  "facts": [
+   "For all personal loans exceeding \u00a310,000, the Lending Department must perform a mandatory Source of Funds (SoF) check.",
+   "Every applicant must undergo a PEP (Politically Exposed Person) and sanctions screening before a loan agreement is issued.",
+   "If a loan application is suspected of being linked to money laundering, the Lending Officer must file a Suspicious Activity Report (SAR) with the National Crime Agency within 24 hours of the discovery.",
+   "The Lending Officer is responsible for data collection, while the Money Laundering Reporting Officer (MLRO) holds the ultimate authority to either approve or decline the application based on risk.",
+   "No exceptions to the SoF verification process are allowed for loans over the \u00a310,000 threshold."
+  ]
+ },
+ {
+  "id": "LEN-08",
+  "segment": "lending",
+  "title": "Loan Product Modification and Refinancing",
+  "text": "Modification Criteria: Existing personal loan customers may apply for a loan modification if they have maintained a perfect repayment history for at least 18 months. Modifications may include a change in the repayment date or a temporary extension of the loan term. Application Process: The customer must submit a formal request via the online portal. The Loan Modification Team has 10 business days to review the application and verify that no changes in the customer\u2019s financial status have occurred that would negatively impact their ability to repay. Refinancing Rules: Customers wishing to refinance their existing loan must undergo a new affordability assessment. Refinancing is only permitted if the new interest rate is lower or the total cost of credit is reduced. Roles: The Loan Modification Officer processes the paperwork, and the Head of Lending must approve all term extensions that exceed 12 months. Exceptions: An exception to the 18-month perfect payment history requirement may be granted if the customer can prove an involuntary change in circumstances, such as a major health event. This exception must be approved by the Regional Director. Failure to follow the refinancing guidelines will result in the immediate reversal of the modification and a review of the officer\u2019s performance by the Internal Audit team. All modifications must be clearly communicated to the customer in writing within 48 hours of approval.",
+  "facts": [
+   "Existing personal loan customers may apply for a loan modification if they have maintained a perfect repayment history for at least 18 months.",
+   "The Loan Modification Team has 10 business days to review the application and verify that no changes in the customer\u2019s financial status have occurred that would negatively impact their ability to repay.",
+   "Refinancing is only permitted if the new interest rate is lower or the total cost of credit is reduced.",
+   "The Loan Modification Officer processes the paperwork, and the Head of Lending must approve all term extensions that exceed 12 months.",
+   "All modifications must be clearly communicated to the customer in writing within 48 hours of approval."
+  ]
+ },
+ {
+  "id": "MOR-01",
+  "segment": "mortgages",
+  "title": "Mortgage Application Verification Policy",
+  "text": "Verification Standards: All mortgage applications must undergo a mandatory income and identity verification process before reaching underwriting. Loan officers are required to verify the last three months of bank statements and confirm employment status via formal letters. All documentation must be uploaded to the central portal within 48 hours of initial application receipt. Failure to provide documents will result in automatic file suspension after five business days.\n\nData Integrity: Verification officers must perform a credit bureau pull for every primary applicant and co-applicant. If the debt-to-income ratio exceeds 45%, the application is flagged for manual review by the Senior Credit Manager. This step ensures that Halcyon Bank maintains a consistent risk profile across all retail lending portfolios. All digital records must be timestamped and encrypted according to bank security protocols.\n\nExceptions and Escalation: Exceptions to the income verification rule are only permitted for self-employed applicants who provide two years of audited financial statements. The Branch Manager must sign off on any exceptions involving non-standard income sources. If an application is denied due to verification failures, the officer must issue a formal rejection letter within 72 hours. Appeals are handled by the Compliance Department and must be submitted within 10 business days of the initial decision date.",
+  "facts": [
+   "All mortgage applications must undergo a mandatory income and identity verification process before reaching underwriting.",
+   "All documentation must be uploaded to the central portal within 48 hours of initial application receipt.",
+   "Failure to provide documents will result in automatic file suspension after five business days.",
+   "If the debt-to-income ratio exceeds 45%, the application is flagged for manual review by the Senior Credit Manager.",
+   "The Branch Manager must sign off on any exceptions involving non-standard income sources."
+  ]
+ },
+ {
+  "id": "MOR-02",
+  "segment": "mortgages",
+  "title": "Mortgage Porting Procedures",
+  "text": "Porting Eligibility: Mortgage porting allows existing customers to transfer their current interest rate and product terms to a new property. Customers must have at least six months remaining on their current fixed-rate term to qualify for porting. The application for porting must be initiated at least 30 days prior to the completion date of the new property purchase. Porting is restricted to residential properties within the United Kingdom.\n\nAssessment Process: When a customer requests to port, the Mortgage Advisor must conduct a full affordability assessment on the new loan amount. If the new property value is lower than the original mortgage balance, the customer is required to pay down the difference within 14 days. If the new property is of higher value, the additional borrowing amount will be subject to current market interest rates. All existing insurance requirements remain in effect throughout the transfer period.\n\nRole and Compliance: The Mortgage Processing Team is responsible for updating the central registry once the porting is finalized. If the porting request is denied due to a change in the customer's credit score, the advisor must provide a written explanation within five business days. Exceptions for porting are only granted in instances of divorce or bereavement, subject to Legal Department approval. Any unauthorized porting attempts will result in immediate review of the customer's existing mortgage contract status.",
+  "facts": [
+   "Mortgage porting allows existing customers to transfer their current interest rate and product terms to a new property.",
+   "Customers must have at least six months remaining on their current fixed-rate term to qualify for porting.",
+   "The application for porting must be initiated at least 30 days prior to the completion date of the new property purchase.",
+   "If the new property value is lower than the original mortgage balance, the customer is required to pay down the difference within 14 days.",
+   "Exceptions for porting are only granted in instances of divorce or bereavement, subject to Legal Department approval."
+  ]
+ },
+ {
+  "id": "MOR-03",
+  "segment": "mortgages",
+  "title": "Remortgage Processing Guidelines",
+  "text": "Application Criteria: Customers seeking to remortgage with Halcyon Bank must have maintained a clean payment record for the preceding 24 months. The remortgage application must be submitted 60 days before the current product expiry date to ensure a smooth transition. Applicants are required to provide a current mortgage statement from their existing lender. Processing officers must verify that the property has not undergone unauthorized structural changes.\n\nValuation and Fees: A new property valuation is mandatory for all remortgages unless the property was valued within the last six months. The bank covers up to 500 pounds in legal fees for standard remortgages. If the valuation indicates a drop in equity below 10%, the applicant must provide a larger deposit or face a higher interest rate tier. All valuation reports must be reviewed by the Valuation Department within 10 business days.\n\nOperational Limits: The Remortgage Coordinator is responsible for ensuring all legal charges are registered with the Land Registry within 30 days of completion. If a remortgage application is withdrawn by the customer, a cancellation fee of 150 pounds will be charged. No exceptions to the 24-month payment record requirement are permitted without explicit authorization from the Head of Lending. All files must be archived for seven years following the completion of the remortgage transaction.",
+  "facts": [
+   "Customers seeking to remortgage with Halcyon Bank must have maintained a clean payment record for the preceding 24 months.",
+   "The remortgage application must be submitted 60 days before the current product expiry date to ensure a smooth transition.",
+   "A new property valuation is mandatory for all remortgages unless the property was valued within the last six months.",
+   "The bank covers up to 500 pounds in legal fees for standard remortgages.",
+   "If a remortgage application is withdrawn by the customer, a cancellation fee of 150 pounds will be charged."
+  ]
+ },
+ {
+  "id": "MOR-04",
+  "segment": "mortgages",
+  "title": "Property Valuation Standards",
+  "text": "Valuation Requirements: Every mortgage application requires a professional property valuation to assess collateral risk. Valuations must be conducted by a Royal Institution of Chartered Surveyors (RICS) accredited surveyor approved by Halcyon Bank. The bank requires a full structural survey for properties older than 50 years or those of non-standard construction. Valuation reports are valid for 90 days from the date of the inspection.\n\nReview Procedures: The Valuation Assessment Team must review every report to ensure the valuation aligns with current market data for the specific postcode. If the surveyor identifies significant defects, the mortgage offer will be withheld until the customer provides evidence of necessary repairs. The bank reserves the right to request a secondary valuation if the initial report appears inconsistent with comparable sales data. All review decisions must be finalized within seven business days.\n\nRoles and Restrictions: The Chief Surveyor is responsible for maintaining the approved panel of valuation firms. Loan officers are strictly prohibited from recommending specific surveyors to applicants to avoid conflicts of interest. Exceptions regarding valuation timelines are only granted for new-build properties where a certificate of structural warranty is present. If the valuation falls short of the purchase price, the applicant has 10 business days to request a formal appeal of the survey findings.",
+  "facts": [
+   "Every mortgage application requires a professional property valuation to assess collateral risk.",
+   "Valuations must be conducted by a Royal Institution of Chartered Surveyors (RICS) accredited surveyor approved by Halcyon Bank.",
+   "Valuation reports are valid for 90 days from the date of the inspection.",
+   "The Chief Surveyor is responsible for maintaining the approved panel of valuation firms.",
+   "Loan officers are strictly prohibited from recommending specific surveyors to applicants to avoid conflicts of interest."
+  ]
+ },
+ {
+  "id": "MOR-05",
+  "segment": "mortgages",
+  "title": "Mortgage Arrears Management",
+  "text": "Initial Detection: The Arrears Monitoring System triggers an automated alert when a mortgage payment is five days overdue. Within seven days of a missed payment, the Collections Department must send a formal arrears notification letter to the customer. This letter must outline the total amount outstanding and the potential risks of continued non-payment. Customers are encouraged to contact the bank immediately to discuss their financial situation.\n\nAction Plan: If the account remains in arrears for 30 days, a dedicated Arrears Advisor is assigned to the case. The advisor must attempt to contact the customer via phone and email at least three times within a 14-day window. If contact is established, the advisor must conduct a comprehensive income and expenditure review to determine the underlying cause of the arrears. Failure to respond to communication attempts within 45 days of the first missed payment will lead to a formal warning of legal action.\n\nCompliance and Exceptions: All collection activities must comply with the Financial Conduct Authority guidelines regarding fair treatment of customers. Arrears Advisors are permitted to grant a temporary payment holiday of up to three months if the customer provides proof of involuntary job loss. Any permanent modification to the mortgage terms requires approval from the Risk Committee. Records of all interactions must be kept in the account file for a minimum of five years post-resolution.",
+  "facts": [
+   "The Arrears Monitoring System triggers an automated alert when a mortgage payment is five days overdue.",
+   "Within seven days of a missed payment, the Collections Department must send a formal arrears notification letter to the customer.",
+   "If the account remains in arrears for 30 days, a dedicated Arrears Advisor is assigned to the case.",
+   "Failure to respond to communication attempts within 45 days of the first missed payment will lead to a formal warning of legal action.",
+   "Arrears Advisors are permitted to grant a temporary payment holiday of up to three months if the customer provides proof of involuntary job loss."
+  ]
+ },
+ {
+  "id": "MOR-06",
+  "segment": "mortgages",
+  "title": "Forbearance and Repayment Plans",
+  "text": "Forbearance Eligibility: Forbearance is a temporary measure designed to assist customers facing short-term financial hardship. To qualify, customers must demonstrate that their inability to pay is due to circumstances beyond their control, such as illness or redundancy. The Forbearance Officer must review the customer's financial statement before approving any plan. Forbearance plans are limited to a maximum duration of six months.\n\nRepayment Strategies: Approved repayment plans may include interest-only periods, term extensions, or the capitalization of arrears. The bank requires the customer to sign a binding agreement detailing the revised payment schedule within 10 business days of approval. During the forbearance period, the bank will suspend all late payment fees and collection calls. If the customer fails to meet the terms of the revised plan, the account reverts to standard collections protocols immediately.\n\nRoles and Oversight: The Head of Retail Credit oversees the forbearance program to ensure consistency across all branches. Forbearance officers must document the specific reason for the plan and track progress on a monthly basis. No exceptions to the six-month forbearance limit are permitted unless the case is referred to the Senior Management Team. All forbearance agreements must be reviewed by the Internal Audit Department every quarter to confirm compliance with regulatory standards. Customers have a right to appeal any denied forbearance request within 15 business days.",
+  "facts": [
+   "Forbearance is a temporary measure designed to assist customers facing short-term financial hardship.",
+   "Forbearance plans are limited to a maximum duration of six months.",
+   "The bank requires the customer to sign a binding agreement detailing the revised payment schedule within 10 business days of approval.",
+   "During the forbearance period, the bank will suspend all late payment fees and collection calls.",
+   "The Head of Retail Credit oversees the forbearance program to ensure consistency across all branches."
+  ]
+ },
+ {
+  "id": "MOR-07",
+  "segment": "mortgages",
+  "title": "Mortgage Underwriting Governance",
+  "text": "Underwriting Standards: The Underwriting Department is responsible for evaluating the creditworthiness of all mortgage applicants. Underwriters must ensure that the loan-to-value ratio does not exceed 95% for first-time buyers. All applications must be assessed using the bank's proprietary risk-scoring model. The underwriter must ensure that all supporting evidence, including tax returns and employment contracts, is authentic and matches the application data.\n\nDecision Authority: Senior Underwriters have the authority to approve loans up to 500,000 pounds, while loans exceeding this amount require secondary approval from the Credit Committee. The underwriting process must be completed within 15 business days of receiving all necessary documentation. If an application is declined, the underwriter must provide a detailed justification for the decision in the loan file. This ensures transparency and provides a basis for potential customer appeals.\n\nExceptions and Audits: Exceptions to the standard underwriting policy, such as accepting alternative proof of income, require written approval from the Chief Risk Officer. Any approved exception must be documented in the audit log for future review. The Quality Assurance team performs monthly spot checks on 10% of all underwritten files to maintain high standards. If an underwriter consistently fails to follow established guidelines, they will be subject to a performance review. All underwriting decisions must be archived for a period of ten years.",
+  "facts": [
+   "The Underwriting Department is responsible for evaluating the creditworthiness of all mortgage applicants.",
+   "Underwriters must ensure that the loan-to-value ratio does not exceed 95% for first-time buyers.",
+   "Senior Underwriters have the authority to approve loans up to 500,000 pounds, while loans exceeding this amount require secondary approval from the Credit Committee.",
+   "The underwriting process must be completed within 15 business days of receiving all necessary documentation.",
+   "Exceptions to the standard underwriting policy, such as accepting alternative proof of income, require written approval from the Chief Risk Officer."
+  ]
+ },
+ {
+  "id": "MOR-08",
+  "segment": "mortgages",
+  "title": "Mortgage Product Disclosure Policy",
+  "text": "Disclosure Requirements: Halcyon Bank must provide all mortgage applicants with a clear and concise Key Facts Illustration (KFI) document before the application is signed. The KFI must explicitly state the interest rate, total cost of credit, and any applicable early repayment charges. Advisors are required to explain these terms in plain language during the initial consultation. This disclosure ensures that customers fully understand their financial commitments and risks.\n\nCommunication Standards: All marketing materials and product brochures must be updated quarterly to reflect current interest rates and bank policy changes. The Compliance Officer must review and sign off on all product disclosures to ensure they meet regulatory requirements. If a customer identifies an error in their KFI, the bank must issue a corrected document within three business days. Failure to provide accurate disclosures may result in disciplinary action against the responsible advisor.\n\nRoles and Oversight: The Product Development Manager is responsible for the accuracy of the information provided in the KFI. Advisors must document that the customer has received and understood the disclosure document by obtaining a signed confirmation. No exceptions are made for digital-only applications, which require a digital signature to confirm receipt of the disclosure. All signed disclosure records must be retained in the customer's electronic file for the duration of the mortgage term. Annual training on disclosure requirements is mandatory for all mortgage staff.",
+  "facts": [
+   "Halcyon Bank must provide all mortgage applicants with a clear and concise Key Facts Illustration (KFI) document before the application is signed.",
+   "The KFI must explicitly state the interest rate, total cost of credit, and any applicable early repayment charges.",
+   "If a customer identifies an error in their KFI, the bank must issue a corrected document within three business days.",
+   "The Product Development Manager is responsible for the accuracy of the information provided in the KFI.",
+   "No exceptions are made for digital-only applications, which require a digital signature to confirm receipt of the disclosure."
+  ]
+ },
+ {
+  "id": "FIN-01",
+  "segment": "fincrime",
+  "title": "Internal Fraud Referral Policy",
+  "text": "Reporting: All staff members must immediately report suspected fraudulent activity to the Financial Crime Unit (FCU) via the internal 'Fraud Alert' portal. Reports must be submitted within two hours of identifying a suspicious transaction or behavioral pattern. Failure to report promptly may result in disciplinary action against the employee. Investigation: Upon receipt, the FCU Lead Analyst will review the transaction history and escalate to the Head of Financial Crime if the loss exposure exceeds $5,000. Investigations must be concluded within 48 business hours, during which the relevant account may be placed in a temporary 'Review Status' to prevent fund dissipation. Documentation: Every referral must include the date, time, customer account number, and a detailed justification for the suspicion. The FCU must maintain a digital log of all referrals for a minimum of seven years to comply with regulatory auditing requirements. Exceptions: Minor discrepancies below $50 involving automated billing errors are exempt from formal fraud reporting and should instead be routed to the Customer Resolution Department for standard reconciliation. This policy applies to all permanent and contract staff at Halcyon Bank.",
+  "facts": [
+   "All staff members must immediately report suspected fraudulent activity to the Financial Crime Unit (FCU) via the internal 'Fraud Alert' portal.",
+   "Reports must be submitted within two hours of identifying a suspicious transaction or behavioral pattern.",
+   "Investigations must be concluded within 48 business hours, during which the relevant account may be placed in a temporary 'Review Status' to prevent fund dissipation.",
+   "The FCU must maintain a digital log of all referrals for a minimum of seven years to comply with regulatory auditing requirements.",
+   "Minor discrepancies below $50 involving automated billing errors are exempt from formal fraud reporting and should instead be routed to the Customer Resolution Department for standard reconciliation."
+  ]
+ },
+ {
+  "id": "FIN-02",
+  "segment": "fincrime",
+  "title": "Suspicious Activity Report (SAR) Filing Procedure",
+  "text": "Identification: Employees must flag any transaction that appears inconsistent with a customer's known financial profile or lacks a clear economic purpose. Once identified, the employee must complete a Suspicious Activity Report (SAR) form. Filing: The Compliance Officer is responsible for reviewing all submitted SARs and determining whether to file a report with the National Crime Agency (NCA) within the statutory timeframe of five working days. The Compliance Officer must maintain absolute confidentiality during the filing process to avoid the offense of 'tipping off' the customer. Oversight: The Bank\u2019s MLRO (Money Laundering Reporting Officer) must conduct a quarterly audit of all filed SARs to ensure accuracy and adherence to legal standards. This audit report must be presented to the Board of Directors annually to confirm the effectiveness of our current detection systems. Exceptions: Situations involving clear clerical errors, such as duplicate payments or miskeyed amounts, do not require a SAR filing provided the error is rectified within 24 hours. Any deviation from the filing timeline due to system failure must be logged in the Compliance Incident Register immediately.",
+  "facts": [
+   "Employees must flag any transaction that appears inconsistent with a customer's known financial profile or lacks a clear economic purpose.",
+   "The Compliance Officer is responsible for reviewing all submitted SARs and determining whether to file a report with the National Crime Agency (NCA) within the statutory timeframe of five working days.",
+   "The Compliance Officer must maintain absolute confidentiality during the filing process to avoid the offense of 'tipping off' the customer.",
+   "The Bank\u2019s MLRO (Money Laundering Reporting Officer) must conduct a quarterly audit of all filed SARs to ensure accuracy and adherence to legal standards.",
+   "Situations involving clear clerical errors, such as duplicate payments or miskeyed amounts, do not require a SAR filing provided the error is rectified within 24 hours."
+  ]
+ },
+ {
+  "id": "FIN-03",
+  "segment": "fincrime",
+  "title": "Sanctions Screening and Enforcement Protocol",
+  "text": "Screening: Halcyon Bank utilizes automated software to screen all incoming and outgoing international wire transfers against the current HM Treasury consolidated list of financial sanctions targets. This screening occurs in real-time, and any potential 'match' triggers an immediate block on the transaction. Verification: The Sanctions Screening Team must verify potential matches within four hours. If a match is confirmed, the funds must be frozen, and the account holder must be notified in writing within one business day, citing the relevant regulatory prohibition. Reporting: The Head of Sanctions must report all frozen assets to the Office of Financial Sanctions Implementation (OFSI) within three working days of the initial freeze. Failure to freeze assets or report matches constitutes a severe breach of banking license conditions. Exceptions: Payments involving humanitarian aid to sanctioned regions may be processed only with an explicit 'License to Operate' granted by the government and verified by the Legal Department. Staff are strictly prohibited from manually overriding screening alerts without secondary authorization from the Sanctions Manager.",
+  "facts": [
+   "Halcyon Bank utilizes automated software to screen all incoming and outgoing international wire transfers against the current HM Treasury consolidated list of financial sanctions targets.",
+   "The Sanctions Screening Team must verify potential matches within four hours.",
+   "The Head of Sanctions must report all frozen assets to the Office of Financial Sanctions Implementation (OFSI) within three working days of the initial freeze.",
+   "Failure to freeze assets or report matches constitutes a severe breach of banking license conditions.",
+   "Payments involving humanitarian aid to sanctioned regions may be processed only with an explicit 'License to Operate' granted by the government and verified by the Legal Department."
+  ]
+ },
+ {
+  "id": "FIN-04",
+  "segment": "fincrime",
+  "title": "Notice of Correction Policy for Credit Reporting",
+  "text": "Request Handling: When a customer disputes information on their credit file, they are entitled to submit a 'Notice of Correction' (NOC). Staff must provide the customer with the official NOC request form within one business day of the initial request. Processing: Once received, the Credit Operations Department must review the customer's evidence and append the notice to the relevant credit file within ten working days. The notice must be clearly displayed to any credit reference agency accessing the account data. Communication: The bank must send a formal letter to the customer confirming the addition of the NOC to their credit report. If the bank declines the request, it must provide a written explanation detailing the right to appeal to the Financial Ombudsman Service. Exceptions: The bank is not required to process an NOC if the request is deemed 'frivolous' or 'vexatious' as defined by the Data Protection Act. Such determinations require approval from the Legal Department before the request is formally denied. All records regarding the decision process must be retained for at least five years to ensure transparency and accountability.",
+  "facts": [
+   "When a customer disputes information on their credit file, they are entitled to submit a 'Notice of Correction' (NOC).",
+   "Staff must provide the customer with the official NOC request form within one business day of the initial request.",
+   "Once received, the Credit Operations Department must review the customer's evidence and append the notice to the relevant credit file within ten working days.",
+   "The bank must send a formal letter to the customer confirming the addition of the NOC to their credit report.",
+   "The bank is not required to process an NOC if the request is deemed 'frivolous' or 'vexatious' as defined by the Data Protection Act."
+  ]
+ },
+ {
+  "id": "FIN-05",
+  "segment": "fincrime",
+  "title": "Identity Verification and KYC Procedures",
+  "text": "Verification Standard: All prospective customers must undergo a rigorous Know Your Customer (KYC) process before an account can be opened. This includes the collection of one government-issued photo ID and one proof of address dated within the last three months. Digital Checks: The Onboarding Team must perform an electronic identity verification check using a third-party provider to confirm the authenticity of the documents. If the digital check fails, the applicant must undergo a manual verification process with a senior supervisor. Record Retention: All KYC documentation must be digitized and stored in the secure customer vault for the duration of the account lifespan plus six years after the account is closed. This data must be accessible to the Financial Crime Unit upon request. Exceptions: In cases of extreme duress or humanitarian crisis, the Head of Retail Banking may authorize a 'Restricted Account' with limited functionality for up to 30 days while full documentation is being gathered. Under no circumstances may a full-access account be opened without complete KYC verification. Staff members found bypassing these checks will face immediate termination.",
+  "facts": [
+   "All prospective customers must undergo a rigorous Know Your Customer (KYC) process before an account can be opened.",
+   "The Onboarding Team must perform an electronic identity verification check using a third-party provider to confirm the authenticity of the documents.",
+   "All KYC documentation must be digitized and stored in the secure customer vault for the duration of the account lifespan plus six years after the account is closed.",
+   "In cases of extreme duress or humanitarian crisis, the Head of Retail Banking may authorize a 'Restricted Account' with limited functionality for up to 30 days while full documentation is being gathered.",
+   "Under no circumstances may a full-access account be opened without complete KYC verification."
+  ]
+ },
+ {
+  "id": "FIN-06",
+  "segment": "fincrime",
+  "title": "Adverse Media and PEP Screening Protocol",
+  "text": "Screening Scope: All high-net-worth applicants must be screened against global databases for Politically Exposed Persons (PEP) status and negative media reports. This screening is performed at the point of application and repeated annually for existing high-risk accounts. Escalation: If a potential match for a PEP is found, the file must be escalated to the Enhanced Due Diligence (EDD) team within 24 hours. The EDD team must assess the source of wealth and source of funds before approving the account opening. Reporting: Any identified high-risk customer must be monitored for transactional anomalies for the life of the account. Reports on high-risk relationships must be reviewed by the Head of Financial Crime every six months to determine if the relationship should be terminated. Exceptions: The screening process may be simplified for low-risk retail customers with a deposit threshold below $10,000, provided they are not identified as PEPs. However, if a customer is later identified as a PEP, they must be immediately migrated to the high-risk monitoring queue. Staff must document every screening outcome in the customer\u2019s electronic profile.",
+  "facts": [
+   "All high-net-worth applicants must be screened against global databases for Politically Exposed Persons (PEP) status and negative media reports.",
+   "If a potential match for a PEP is found, the file must be escalated to the Enhanced Due Diligence (EDD) team within 24 hours.",
+   "Any identified high-risk customer must be monitored for transactional anomalies for the life of the account.",
+   "The screening process may be simplified for low-risk retail customers with a deposit threshold below $10,000, provided they are not identified as PEPs.",
+   "However, if a customer is later identified as a PEP, they must be immediately migrated to the high-risk monitoring queue."
+  ]
+ },
+ {
+  "id": "FIN-07",
+  "segment": "fincrime",
+  "title": "Transaction Monitoring and Threshold Alerts",
+  "text": "Monitoring System: Halcyon Bank employs a real-time transaction monitoring system that flags any single cash deposit exceeding $10,000 or cumulative activity exceeding $25,000 within a 30-day rolling window. These thresholds are set to detect potential money laundering risks. Alert Review: The Transaction Monitoring Team must review all triggered alerts within 24 hours. If the activity cannot be justified through the customer's stated occupation or business profile, the account must be locked, and an internal investigation must commence. Regulatory Reporting: Any transaction deemed suspicious after investigation must be reported to the appropriate authorities within the mandatory reporting cycle. The bank must maintain a record of all reviewed alerts, including the rationale for clearing or escalating each event. Exceptions: Transactions originating from verified institutional partners or government agencies are exempt from the standard $10,000 threshold alert trigger. Any manual override of an alert requires a dual-authorization sign-off by two senior managers. Employees are prohibited from sharing the specific thresholds with customers to prevent them from structuring their transactions to avoid detection.",
+  "facts": [
+   "Halcyon Bank employs a real-time transaction monitoring system that flags any single cash deposit exceeding $10,000 or cumulative activity exceeding $25,000 within a 30-day rolling window.",
+   "The Transaction Monitoring Team must review all triggered alerts within 24 hours.",
+   "Any transaction deemed suspicious after investigation must be reported to the appropriate authorities within the mandatory reporting cycle.",
+   "Transactions originating from verified institutional partners or government agencies are exempt from the standard $10,000 threshold alert trigger.",
+   "Any manual override of an alert requires a dual-authorization sign-off by two senior managers."
+  ]
+ },
+ {
+  "id": "FIN-08",
+  "segment": "fincrime",
+  "title": "Internal Whistleblowing for Financial Misconduct",
+  "text": "Reporting Channel: Employees who observe financial misconduct, including internal fraud or regulatory breaches, must report their concerns via the anonymous 'Ethical Line' managed by the Internal Audit Department. Reports can be submitted 24/7 via the secure web portal. Protection: Halcyon Bank guarantees that any employee reporting in good faith will be protected from retaliation. The Whistleblowing Officer is responsible for investigating the claim within seven business days and maintaining the reporter's anonymity throughout the process. Escalation: If the misconduct involves senior management, the report must be directed immediately to the Chair of the Audit Committee. The bank will provide an update to the reporter within 30 days, provided they have supplied contact details. Exceptions: This policy does not apply to routine performance management complaints or interpersonal workplace conflicts, which should be directed to the Human Resources department. Any employee found to have knowingly submitted a false report with malicious intent will face disciplinary action, up to and including termination of employment. All whistleblowing logs are subject to annual review by external auditors to ensure compliance with integrity standards.",
+  "facts": [
+   "Employees who observe financial misconduct, including internal fraud or regulatory breaches, must report their concerns via the anonymous 'Ethical Line' managed by the Internal Audit Department.",
+   "Halcyon Bank guarantees that any employee reporting in good faith will be protected from retaliation.",
+   "The Whistleblowing Officer is responsible for investigating the claim within seven business days and maintaining the reporter's anonymity throughout the process.",
+   "If the misconduct involves senior management, the report must be directed immediately to the Chair of the Audit Committee.",
+   "This policy does not apply to routine performance management complaints or interpersonal workplace conflicts, which should be directed to the Human Resources department."
+  ]
+ },
+ {
+  "id": "PAY-01",
+  "segment": "payments",
+  "title": "Faster Payments Operational Standards",
+  "text": "Faster Payments: Halcyon Bank processes all Faster Payments (FPS) in real-time, 24 hours a day, 365 days a year. All outbound transactions must be cleared within 30 seconds of submission. Customers are permitted to send up to \u00a325,000 per individual transaction via the mobile application or online banking portal. Any transaction exceeding this limit requires secondary approval from a senior payments clerk. Operational Protocols: Our core banking system automatically validates account details against the Confirmation of Payee service to minimize errors. If a payment is flagged as high-risk, the system will hold the funds for a mandatory 2-hour review period by the Fraud Prevention Team. Staff must ensure all transaction metadata is transmitted in the ISO 20022 format to maintain interoperability with external clearing houses. Exception Handling: Exceptions are granted only for corporate accounts with pre-negotiated limits exceeding \u00a3100,000, provided the customer has completed a biometric identity check. If a payment fails due to technical downtime, the IT Department must restore services within 15 minutes. Employees are prohibited from manually overriding payment blocks without documented authorization from the Head of Payments. All failed transactions must be logged in the internal audit database by 5:00 PM daily. Failure to comply with these logging procedures will result in disciplinary action. The Bank reserves the right to suspend FPS access for accounts showing unusual velocity patterns to protect customer assets. Staff must verify the recipient's identity if the transaction involves an international currency conversion or a cross-border transfer request.",
+  "facts": [
+   "Halcyon Bank processes all Faster Payments (FPS) in real-time, 24 hours a day, 365 days a year.",
+   "All outbound transactions must be cleared within 30 seconds of submission.",
+   "Customers are permitted to send up to \u00a325,000 per individual transaction via the mobile application or online banking portal.",
+   "If a payment is flagged as high-risk, the system will hold the funds for a mandatory 2-hour review period by the Fraud Prevention Team.",
+   "If a payment fails due to technical downtime, the IT Department must restore services within 15 minutes."
+  ]
+ },
+ {
+  "id": "PAY-02",
+  "segment": "payments",
+  "title": "CHAPS Settlement Procedures",
+  "text": "Payment Execution: The Clearing House Automated Payment System (CHAPS) is reserved for high-value or time-critical payments exceeding \u00a3250,000. All CHAPS instructions must be received by the bank before the 4:00 PM daily cut-off time to ensure same-day settlement. Payments submitted after this deadline will be processed on the following business day. The Treasury Department is responsible for managing the liquidity required to settle these transactions through the Bank of England\u2019s Real-Time Gross Settlement system. Verification Duties: Staff must conduct a manual verification call for any CHAPS request exceeding \u00a31,000,000. This call must be logged in the customer relationship management system with the name of the verified contact and the time of the call. The Compliance Officer must approve all CHAPS payments originating from newly opened accounts to prevent money laundering. Administrative Requirements: Each CHAPS transaction incurs a flat fee of \u00a325, which is automatically deducted from the customer's primary current account at the time of processing. Exceptions to this fee structure are only permitted for Platinum-tier clients who have a written waiver on file. In the event of a system failure, the Payments Manager must manually trigger the contingency settlement protocol within 60 minutes. All CHAPS records must be archived for a period of seven years to comply with regulatory record-keeping requirements. Any discrepancies in settlement figures must be reported to the Treasury Lead immediately upon discovery. Staff members are strictly forbidden from initiating CHAPS transfers for third parties without a signed indemnity form from the account holder. Failure to adhere to these verification steps will lead to a formal review of the employee's security clearance.",
+  "facts": [
+   "The Clearing House Automated Payment System (CHAPS) is reserved for high-value or time-critical payments exceeding \u00a3250,000.",
+   "All CHAPS instructions must be received by the bank before the 4:00 PM daily cut-off time to ensure same-day settlement.",
+   "Staff must conduct a manual verification call for any CHAPS request exceeding \u00a31,000,000.",
+   "Each CHAPS transaction incurs a flat fee of \u00a325, which is automatically deducted from the customer's primary current account at the time of processing.",
+   "All CHAPS records must be archived for a period of seven years to comply with regulatory record-keeping requirements."
+  ]
+ },
+ {
+  "id": "PAY-03",
+  "segment": "payments",
+  "title": "Direct Debit Management Policy",
+  "text": "Direct Debit Setup: Halcyon Bank adheres to the Direct Debit Guarantee, ensuring customers are fully protected against unauthorized or incorrect debits. Customers may set up new mandates via the mobile app or by submitting a signed paper form to their local branch. The processing time for new mandates is strictly 3 business days. Once a mandate is active, the bank will automatically process collection requests from authorized merchants. Dispute Resolution: If a customer disputes a Direct Debit, they must submit a claim through the online portal within 120 days of the transaction date. Upon receipt of a valid claim, the bank will issue a full refund within 24 hours while an investigation is conducted. The merchant has 10 business days to provide evidence of the mandate; if they fail to do so, the refund becomes permanent. Operational Controls: The Customer Service Department must review all mass-cancellation requests if a customer attempts to cancel more than five active mandates within a single hour. This is to ensure the customer is not being coerced by a third party. Employees are prohibited from manually altering the amount or date of a Direct Debit instruction without explicit written consent from the account holder. Exceptions: The only exception to the 3-day processing rule is for emergency utility payments, which can be prioritized upon request. If a system outage prevents the processing of Direct Debits, the Payments Team must clear the backlog within 48 hours of service restoration. All staff must complete the mandatory Direct Debit training module annually to maintain their processing authority. Unauthorized access to the mandate database will result in immediate termination.",
+  "facts": [
+   "Halcyon Bank adheres to the Direct Debit Guarantee, ensuring customers are fully protected against unauthorized or incorrect debits.",
+   "The processing time for new mandates is strictly 3 business days.",
+   "If a customer disputes a Direct Debit, they must submit a claim through the online portal within 120 days of the transaction date.",
+   "Upon receipt of a valid claim, the bank will issue a full refund within 24 hours while an investigation is conducted.",
+   "The Customer Service Department must review all mass-cancellation requests if a customer attempts to cancel more than five active mandates within a single hour."
+  ]
+ },
+ {
+  "id": "PAY-04",
+  "segment": "payments",
+  "title": "Payment Limit Governance",
+  "text": "Setting Thresholds: Halcyon Bank enforces strict payment limits to mitigate financial risk and prevent fraud. The default daily limit for online transfers is \u00a310,000, while ATM withdrawals are capped at \u00a3500 per day. Customers may request a temporary increase in their limits via a secure video call with a bank representative. These temporary increases are valid for a maximum of 48 hours. Risk Assessment: The Risk Management Committee reviews these thresholds on a quarterly basis to ensure they align with current market volatility and fraud trends. Any adjustment to the default limits must be approved by the Chief Risk Officer. If an account shows signs of suspicious activity, the system will automatically lower the daily limit to \u00a3100 until the customer completes a re-verification of their identity. Administrative Rules: Employees are required to check the customer\u2019s risk profile before processing any limit increase. If a request involves an amount greater than \u00a350,000, the employee must escalate the request to the Fraud Operations Manager. Exceptions: High-net-worth clients may negotiate bespoke limits, which must be reviewed annually by their dedicated relationship manager. If a customer is traveling abroad, they may request a limit increase for the duration of their trip, provided they submit their travel itinerary to the bank at least 24 hours in advance. Staff must never bypass the system-enforced limits for personal acquaintances or family members. Any attempt to circumvent these controls will be treated as a severe breach of bank policy. All limit changes must be documented in the customer\u2019s digital file with a clear rationale provided by the authorizing officer.",
+  "facts": [
+   "Halcyon Bank enforces strict payment limits to mitigate financial risk and prevent fraud.",
+   "The default daily limit for online transfers is \u00a310,000, while ATM withdrawals are capped at \u00a3500 per day.",
+   "These temporary increases are valid for a maximum of 48 hours.",
+   "If an account shows signs of suspicious activity, the system will automatically lower the daily limit to \u00a3100 until the customer completes a re-verification of their identity.",
+   "If a request involves an amount greater than \u00a350,000, the employee must escalate the request to the Fraud Operations Manager."
+  ]
+ },
+ {
+  "id": "PAY-05",
+  "segment": "payments",
+  "title": "Authorised Push Payment (APP) Scams",
+  "text": "Defining APP Scams: An Authorised Push Payment (APP) scam occurs when a customer is manipulated into transferring funds to a fraudster under false pretenses. Halcyon Bank maintains a zero-tolerance approach toward these criminal activities. Employees must identify potential scams during the transaction process by asking customers if they are making the payment under duress or as a result of an unsolicited request. Reporting Procedures: Customers must report suspected APP scams to the Fraud Hotline immediately. Once reported, the bank has 4 hours to contact the receiving institution to request a freeze on the transferred funds. The Fraud Investigation Team must open a case file within 1 business day of receiving the report. All communication regarding the scam must be encrypted and stored in the secure investigation portal. Investigation Protocols: The investigator assigned to the case must review the transaction history, call logs, and any provided evidence within 5 business days. If the investigation confirms a scam, the case must be escalated to the reimbursement panel. Exceptions: The bank is not required to reimburse funds if the customer ignored explicit scam warnings provided by the bank\u2019s mobile application during the payment flow. However, if the bank failed to display the necessary warnings, the bank assumes full liability for the loss. Employees are strictly prohibited from promising a refund to a customer before the investigation is concluded. All staff must report any suspicious patterns they observe, such as multiple customers sending funds to the same mule account. Failure to report a known scam risk will result in immediate disciplinary action and potential legal referral. The bank aims to resolve all APP scam cases within 30 days.",
+  "facts": [
+   "An Authorised Push Payment (APP) scam occurs when a customer is manipulated into transferring funds to a fraudster under false pretenses.",
+   "Once reported, the bank has 4 hours to contact the receiving institution to request a freeze on the transferred funds.",
+   "The Fraud Investigation Team must open a case file within 1 business day of receiving the report.",
+   "The investigator assigned to the case must review the transaction history, call logs, and any provided evidence within 5 business days.",
+   "The bank aims to resolve all APP scam cases within 30 days."
+  ]
+ },
+ {
+  "id": "PAY-06",
+  "segment": "payments",
+  "title": "Customer Reimbursement Policy",
+  "text": "Reimbursement Eligibility: Halcyon Bank will provide full reimbursement to customers who have been victims of APP fraud, provided they have acted with reasonable care. To be eligible, the customer must report the incident within 13 months of the transaction. The Reimbursement Committee meets every Tuesday to review outstanding claims and determine the final payout amount. Assessment Criteria: The committee evaluates whether the customer followed the bank\u2019s security advice, such as not sharing one-time passcodes or ignoring fraud alerts. If a customer is found to be grossly negligent, the reimbursement may be reduced or denied entirely. A decision on reimbursement must be communicated to the customer in writing within 15 business days of the final determination. Payment Processing: Once a reimbursement is approved, the funds must be credited to the customer\u2019s account within 48 hours. The Treasury Department handles these payments from the bank\u2019s dedicated fraud loss fund. Exceptions: Vulnerable customers, including those with documented mental health conditions or cognitive impairments, are exempt from the negligence assessment and will receive full reimbursement regardless of the circumstances. If the bank discovers evidence of customer collusion with the fraudster, the reimbursement claim will be denied, and the account will be closed. Staff are responsible for documenting all evidence used in the reimbursement decision to ensure compliance with financial ombudsman standards. Any employee found to be mishandling reimbursement funds will face immediate termination and potential criminal prosecution. The bank reserves the right to claw back reimbursed funds if new evidence emerges proving the customer was involved in the fraudulent transaction. All records regarding reimbursements must be kept in the secure compliance vault.",
+  "facts": [
+   "Halcyon Bank will provide full reimbursement to customers who have been victims of APP fraud, provided they have acted with reasonable care.",
+   "To be eligible, the customer must report the incident within 13 months of the transaction.",
+   "The Reimbursement Committee meets every Tuesday to review outstanding claims and determine the final payout amount.",
+   "Once a reimbursement is approved, the funds must be credited to the customer\u2019s account within 48 hours.",
+   "Vulnerable customers, including those with documented mental health conditions or cognitive impairments, are exempt from the negligence assessment and will receive full reimbursement regardless of the circumstances."
+  ]
+ },
+ {
+  "id": "PAY-07",
+  "segment": "payments",
+  "title": "International Wire Transfer Policy",
+  "text": "Transfer Execution: International wire transfers at Halcyon Bank are processed via the SWIFT network. Customers must provide the beneficiary's IBAN and the correct BIC/SWIFT code to avoid delays. Transfers initiated before 12:00 PM are processed the same day; those submitted after are processed the following business day. The bank charges a standard fee of \u00a330 per international transaction to cover intermediary bank costs. Compliance Checks: Every international transfer exceeding \u00a310,000 must undergo a manual Sanctions Screening by the Compliance Department. This check ensures the recipient is not on any global watchlists or restricted entity lists. If a match is found, the payment is blocked, and the transaction is referred to the Financial Intelligence Unit for further investigation. This process can take up to 3 business days. Administrative Duties: Staff must ensure that the purpose of the payment is clearly stated in the transaction notes. Incomplete or vague descriptions will result in the payment being held for clarification. Exceptions: Transfers to designated humanitarian organizations are exempt from the standard \u00a330 fee, provided the customer presents official documentation. If a customer needs to send an urgent payment outside of standard hours, they may request an emergency override from the Branch Manager. Staff are prohibited from advising customers on how to bypass international tax regulations or reporting requirements. All international transfers must be reconciled against the daily SWIFT report by the Accounting Department. Failure to correctly reconcile these accounts will result in a mandatory audit of the responsible branch. Employees must keep the customer informed of the status of their international transfer via the secure messaging portal.",
+  "facts": [
+   "International wire transfers at Halcyon Bank are processed via the SWIFT network.",
+   "Transfers initiated before 12:00 PM are processed the same day; those submitted after are processed the following business day.",
+   "Every international transfer exceeding \u00a310,000 must undergo a manual Sanctions Screening by the Compliance Department.",
+   "If a match is found, the payment is blocked, and the transaction is referred to the Financial Intelligence Unit for further investigation.",
+   "Transfers to designated humanitarian organizations are exempt from the standard \u00a330 fee, provided the customer presents official documentation."
+  ]
+ },
+ {
+  "id": "PAY-08",
+  "segment": "payments",
+  "title": "Standing Order Administration",
+  "text": "Setup and Modification: A Standing Order is an instruction from a customer to the bank to pay a fixed amount to a recipient at regular intervals. Customers can set up, edit, or cancel Standing Orders through the mobile application or by visiting a branch. Modifications to existing Standing Orders must be made at least 3 business days before the next scheduled payment date to ensure the system updates successfully. Payment Processing: Payments are processed automatically on the specified date. If the payment date falls on a weekend or bank holiday, the payment will be processed on the next business day. The bank verifies that the account has sufficient funds 24 hours prior to the execution. If funds are insufficient, the bank will attempt the payment three times before notifying the customer of the failure. Administrative Controls: Staff are authorized to cancel a Standing Order on behalf of a customer only upon receiving a signed written request or a verified request via the secure mobile portal. Employees are forbidden from creating standing orders for customers without their explicit instruction. Exceptions: In cases of severe financial hardship, a customer may request a temporary suspension of their Standing Orders for up to 3 months. This request must be approved by a Senior Advisor after reviewing the customer\u2019s financial statement. If a Standing Order fails due to a system error, the Payments Team must correct the error and process the payment within 24 hours. All Standing Order activity is logged in the customer\u2019s monthly statement for transparency. Staff must ensure that all standing order data is protected in accordance with the bank\u2019s data privacy policy. Failure to follow these procedures will result in a formal audit.",
+  "facts": [
+   "A Standing Order is an instruction from a customer to the bank to pay a fixed amount to a recipient at regular intervals.",
+   "Modifications to existing Standing Orders must be made at least 3 business days before the next scheduled payment date to ensure the system updates successfully.",
+   "The bank verifies that the account has sufficient funds 24 hours prior to the execution.",
+   "If funds are insufficient, the bank will attempt the payment three times before notifying the customer of the failure.",
+   "In cases of severe financial hardship, a customer may request a temporary suspension of their Standing Orders for up to 3 months."
+  ]
+ },
+ {
+  "id": "SER-01",
+  "segment": "service",
+  "title": "Customer Complaints Handling Procedure",
+  "text": "Formal Resolution: Halcyon Bank defines a complaint as any expression of dissatisfaction requiring a resolution. Staff must acknowledge all complaints within 24 business hours of receipt. The assigned Complaint Officer must provide a final response letter within 15 business days. If an investigation requires more time, the officer must issue an interim update every 7 business days until resolution. Regulatory Compliance: All complaints must be logged in the centralized CRM system under the specific category codes provided in the Compliance Manual. Failure to log a complaint is a disciplinary offense. Staff must provide the customer with information regarding the Financial Ombudsman Service if the issue remains unresolved after 8 weeks. Customer Rights: Customers have the right to escalate any complaint to the Senior Management Team if they believe the initial response was insufficient. The bank reserves the right to reject complaints that are clearly malicious or fraudulent, provided that the Legal Department signs off on the rejection. Record Keeping: Every complaint file must be retained for a minimum of 6 years following the date of final resolution to ensure audit readiness. Staff must ensure all personal data handling follows GDPR standards strictly. Any breach of this protocol must be reported to the Data Protection Officer within 4 hours of discovery.",
+  "facts": [
+   "Halcyon Bank defines a complaint as any expression of dissatisfaction requiring a resolution.",
+   "Staff must acknowledge all complaints within 24 business hours of receipt.",
+   "The assigned Complaint Officer must provide a final response letter within 15 business days.",
+   "Every complaint file must be retained for a minimum of 6 years following the date of final resolution to ensure audit readiness.",
+   "Staff must ensure all personal data handling follows GDPR standards strictly."
+  ]
+ },
+ {
+  "id": "SER-02",
+  "segment": "service",
+  "title": "Vulnerable Customer Support Policy",
+  "text": "Identification Protocols: Frontline staff are required to complete the Vulnerability Awareness Training module within 30 days of employment. Employees must identify signs of vulnerability, such as cognitive impairment, life events, or financial distress, during every customer interaction. When a customer is identified as vulnerable, the staff member must record the specific nature of the vulnerability in the internal database under the 'Support Needs' field. Support Measures: Upon identifying a vulnerable customer, staff must offer simplified product explanations and extended timeframes for decision-making. The bank allows for the appointment of a third-party representative for customers who struggle with account management due to health conditions. A dedicated Vulnerable Customer Liaison Officer must review all such accounts every 90 days to ensure that the support provided remains appropriate for the customer\u2019s changing circumstances. Escalation and Exceptions: Staff must escalate cases involving potential financial abuse to the Fraud Department immediately. If a customer is unable to verify their identity via standard digital channels, the Branch Manager may authorize an exception, allowing for an in-person, non-digital verification process. The bank reserves the right to restrict account features if the customer\u2019s vulnerability places them at risk of significant financial loss, provided that a full justification is documented in the account notes. Oversight: The Chief Customer Officer is responsible for auditing a random sample of 5% of vulnerable customer files monthly to ensure adherence to these guidelines and to identify areas for policy improvement.",
+  "facts": [
+   "Frontline staff are required to complete the Vulnerability Awareness Training module within 30 days of employment.",
+   "Employees must identify signs of vulnerability, such as cognitive impairment, life events, or financial distress, during every customer interaction.",
+   "A dedicated Vulnerable Customer Liaison Officer must review all such accounts every 90 days to ensure that the support provided remains appropriate for the customer\u2019s changing circumstances.",
+   "Staff must escalate cases involving potential financial abuse to the Fraud Department immediately.",
+   "The Chief Customer Officer is responsible for auditing a random sample of 5% of vulnerable customer files monthly to ensure adherence to these guidelines and to identify areas for policy improvement."
+  ]
+ },
+ {
+  "id": "SER-03",
+  "segment": "service",
+  "title": "Bereavement Support Procedure",
+  "text": "Notification Process: Upon receiving notice of a customer\u2019s death, staff must immediately place a 'Bereavement Flag' on the account to freeze non-essential debit transactions. The Bereavement Support Team must contact the executor or personal representative within 48 hours to offer guidance and request the original death certificate. Staff must treat all bereaved callers with extreme sensitivity and ensure that no automated marketing materials are sent to the deceased individual\u2019s address. Account Management: The bank allows for the immediate release of funds up to \u00a35,000 for funeral expenses upon receipt of the death certificate and a valid invoice from the funeral director. For larger balances, funds remain held until the Grant of Probate or Letters of Administration are presented. The Bereavement Support Team must provide a written summary of the account status to the executor every 30 days until the account is closed. Exceptions and Roles: The Branch Manager has the authority to waive late fees or interest charges on the deceased\u2019s credit accounts during the settlement period. If the account is held jointly, the surviving account holder may request a transition to a sole account, subject to a new identity verification process. This procedure does not apply to accounts held in trust, which are governed by specific trust deed requirements. All bereavement documentation must be destroyed in accordance with the bank\u2019s secure disposal policy exactly 12 months after the final account closure. This ensures that sensitive documents are not stored longer than necessary while maintaining a clear audit trail for regulators.",
+  "facts": [
+   "Upon receiving notice of a customer\u2019s death, staff must immediately place a 'Bereavement Flag' on the account to freeze non-essential debit transactions.",
+   "Staff must treat all bereaved callers with extreme sensitivity and ensure that no automated marketing materials are sent to the deceased individual\u2019s address.",
+   "The bank allows for the immediate release of funds up to \u00a35,000 for funeral expenses upon receipt of the death certificate and a valid invoice from the funeral director.",
+   "The Bereavement Support Team must provide a written summary of the account status to the executor every 30 days until the account is closed.",
+   "The Branch Manager has the authority to waive late fees or interest charges on the deceased\u2019s credit accounts during the settlement period."
+  ]
+ },
+ {
+  "id": "SER-04",
+  "segment": "service",
+  "title": "Accessibility and Inclusive Service Policy",
+  "text": "Physical and Digital Access: Halcyon Bank is committed to ensuring that all branches and digital platforms are accessible to customers with disabilities. All branches must undergo an annual accessibility audit conducted by an independent third party to ensure compliance with building standards. Digital platforms must meet WCAG 2.1 Level AA standards at all times. If a digital service outage occurs that affects accessibility, the IT team must deploy a workaround or alternative service method within 6 hours. Communication Adjustments: Customers may request communications in alternative formats, including Braille, large print, or audio files. Requests for alternative formats must be fulfilled within 10 business days. Staff must proactively ask customers if they require any adjustments, such as sign language interpretation, when scheduling in-branch appointments. The bank maintains a list of approved sign language agencies to facilitate these meetings upon 48 hours' notice. Roles and Exceptions: The Head of Inclusion is responsible for overseeing the implementation of these standards across all departments. Exceptions to digital accessibility standards may only be granted by the Chief Technology Officer for temporary legacy system maintenance, but these exceptions must be time-bound and reviewed quarterly. Staff are prohibited from denying service based on an inability to use standard interfaces. If a customer cannot use a standard interface, the employee must facilitate an alternative, such as a paper-based form or telephone assistance, without charging any additional administrative fees. Compliance with this policy is mandatory for all employees, contractors, and third-party service providers working on behalf of the bank.",
+  "facts": [
+   "All branches must undergo an annual accessibility audit conducted by an independent third party to ensure compliance with building standards.",
+   "Digital platforms must meet WCAG 2.1 Level AA standards at all times.",
+   "Requests for alternative formats must be fulfilled within 10 business days.",
+   "The Head of Inclusion is responsible for overseeing the implementation of these standards across all departments.",
+   "Staff are prohibited from denying service based on an inability to use standard interfaces."
+  ]
+ },
+ {
+  "id": "SER-05",
+  "segment": "service",
+  "title": "Customer Contact Preferences Policy",
+  "text": "Preference Management: Customers have the right to select their preferred communication channels, including email, SMS, post, or telephone. Staff must record these preferences in the Customer Profile at the time of account opening. Customers may update their preferences at any time via the mobile app, online banking portal, or by visiting a branch. Updates made via digital channels must reflect in the system within 1 hour. If a customer opts out of marketing, the marketing database must be updated within 24 hours to reflect this change. Mandatory Notifications: Regardless of marketing preferences, the bank reserves the right to contact customers via any available channel regarding essential account information, such as fraud alerts, security updates, or regulatory changes. These essential communications are not considered marketing. Staff must ensure that all contact attempts are documented in the interaction log. Contact Frequency: The bank limits promotional contact to a maximum of 3 times per month for any individual customer to prevent communication fatigue. Any department wishing to exceed this limit must obtain written approval from the Marketing Director. Roles and Responsibilities: The Customer Data Manager is responsible for ensuring that the suppression lists are accurate and synchronized across all bank systems. Any employee found using customer data for communication after a customer has explicitly opted out will face immediate disciplinary action. Exceptions to these rules, such as urgent operational notices, must be reviewed by the Compliance Department to ensure they do not violate the spirit of the customer's stated preferences or current data protection regulations.",
+  "facts": [
+   "Customers have the right to select their preferred communication channels, including email, SMS, post, or telephone.",
+   "Updates made via digital channels must reflect in the system within 1 hour.",
+   "The bank limits promotional contact to a maximum of 3 times per month for any individual customer to prevent communication fatigue.",
+   "The Customer Data Manager is responsible for ensuring that the suppression lists are accurate and synchronized across all bank systems.",
+   "Any employee found using customer data for communication after a customer has explicitly opted out will face immediate disciplinary action."
+  ]
+ },
+ {
+  "id": "SER-06",
+  "segment": "service",
+  "title": "Welsh-Language Service Procedure",
+  "text": "Service Commitment: Halcyon Bank acknowledges the Welsh Language Standards and provides services in Welsh for customers residing in Wales. Customers can request to receive all correspondence in Welsh, and the bank must accommodate this request within 5 business days for standard documents. The bank ensures that all key public-facing documents, including account terms and conditions, are available in both English and Welsh. Staffing and Resources: The bank maintains a dedicated Welsh-speaking customer service line available Monday through Friday, 9:00 AM to 5:00 PM. If a Welsh-speaking agent is unavailable, the customer must be offered a callback from a qualified speaker within 24 hours. All staff based in Welsh branches must complete basic Welsh language awareness training within 60 days of their start date. Digital Integration: The mobile application and online banking portal must offer a 'Language Toggle' feature, allowing users to switch between English and Welsh instantly. Any new digital feature must be tested for Welsh language support before its public release. If a technical error prevents the display of Welsh content, the IT department must resolve the issue within 48 hours. Roles and Oversight: The Welsh Language Coordinator is responsible for monitoring compliance and reporting to the Welsh Language Commissioner annually. Exceptions to providing documents in Welsh are limited to highly specialized technical manuals that lack a direct translation, provided that a summary in Welsh is available upon request. All internal signage in Welsh branches must be bilingual, with the Welsh text appearing before or with equal prominence to the English text to uphold the bank\u2019s commitment to linguistic equality.",
+  "facts": [
+   "Halcyon Bank acknowledges the Welsh Language Standards and provides services in Welsh for customers residing in Wales.",
+   "Customers can request to receive all correspondence in Welsh, and the bank must accommodate this request within 5 business days for standard documents.",
+   "The bank maintains a dedicated Welsh-speaking customer service line available Monday through Friday, 9:00 AM to 5:00 PM.",
+   "All staff based in Welsh branches must complete basic Welsh language awareness training within 60 days of their start date.",
+   "The Welsh Language Coordinator is responsible for monitoring compliance and reporting to the Welsh Language Commissioner annually."
+  ]
+ },
+ {
+  "id": "SER-07",
+  "segment": "service",
+  "title": "Staff Training and Conduct Policy",
+  "text": "Training Requirements: Every employee at Halcyon Bank is required to complete mandatory service modules annually, covering ethics, customer data privacy, and conflict resolution. New hires must complete the 'Foundations of Service' course within their first 14 days of employment. Managers are responsible for tracking the completion of these modules for their respective teams. Failure to complete training by the designated deadline results in the suspension of system access until the requirement is met. Professional Conduct: Employees must maintain a professional demeanor in all customer interactions, regardless of the complexity of the issue. Staff must use clear, non-jargon language when explaining banking products. The use of offensive language, discrimination, or aggressive behavior toward customers is strictly prohibited and constitutes grounds for immediate dismissal. Roles and Reporting: Department heads must conduct monthly reviews of customer interaction recordings to ensure staff adherence to service standards. If a staff member is found to be consistently failing to meet these standards, they must be placed on a Performance Improvement Plan (PIP) lasting 30 days. Exceptions: Exceptions to training deadlines may be granted in cases of extended medical leave, provided that the employee completes the missed modules within 10 business days of returning to work. The Human Resources Department is the sole authority for approving these extensions. All staff must sign an annual attestation confirming they have read and understood the bank\u2019s internal policies and procedures, ensuring that the culture of the bank remains centered on customer-focused excellence and regulatory integrity throughout every branch and department.",
+  "facts": [
+   "Every employee at Halcyon Bank is required to complete mandatory service modules annually, covering ethics, customer data privacy, and conflict resolution.",
+   "New hires must complete the 'Foundations of Service' course within their first 14 days of employment.",
+   "Failure to complete training by the designated deadline results in the suspension of system access until the requirement is met.",
+   "Department heads must conduct monthly reviews of customer interaction recordings to ensure staff adherence to service standards."
+  ]
+ },
+ {
+  "id": "SER-08",
+  "segment": "service",
+  "title": "Third-Party Banking Authorization Policy",
+  "text": "Authorization Framework: Customers may authorize a third party to manage their accounts via a Power of Attorney (POA) or a formal Letter of Authority (LOA). All legal documents must be submitted to the Legal Department for verification within 3 business days of receipt. The bank will not accept incomplete or unsigned documents. Once verified, the third party will be granted access to the account according to the specific permissions outlined in the legal instrument. Access Limitations: The bank restricts third-party access to the specific accounts designated by the customer. Third parties are prohibited from changing account security details or closing accounts unless explicitly permitted by the legal document. Staff must record the third party's identity and authority level in the CRM system to prevent unauthorized access. The bank reserves the right to contact the primary account holder to verify any significant transactions initiated by a third party. Roles and Exceptions: The Branch Manager must verify the identity of the third party in person before granting account access, unless the document is a registered Enduring Power of Attorney. Exceptions to the in-person verification rule may be made for elderly or housebound customers, provided that a secure video call is conducted with the account holder to confirm the authorization. The Compliance Officer must review all POA files every 12 months to ensure the authorization remains valid and has not been revoked by the account holder or a court of law. Any attempt by a third party to exceed their authorized limits must be reported to the bank\u2019s Security Team within 2 hours of detection.",
+  "facts": [
+   "All legal documents must be submitted to the Legal Department for verification within 3 business days of receipt.",
+   "Once verified, the third party will be granted access to the account according to the specific permissions outlined in the legal instrument.",
+   "Third parties are prohibited from changing account security details or closing accounts unless explicitly permitted by the legal document.",
+   "The Compliance Officer must review all POA files every 12 months to ensure the authorization remains valid and has not been revoked by the account holder or a court of law.",
+   "Any attempt by a third party to exceed their authorized limits must be reported to the bank\u2019s Security Team within 2 hours of detection."
+  ]
+ },
+ {
+  "id": "OPE-01",
+  "segment": "operations",
+  "title": "Record Retention Policy",
+  "text": "Purpose: This policy establishes the mandatory duration for preserving physical and digital banking records to ensure regulatory compliance and operational transparency. Scope: All departments must adhere to these timelines for customer correspondence, transaction logs, and account opening documentation. Retention Rules: All primary customer account records must be retained for a minimum of 7 years following the date of account closure. Transactional logs, including wire transfers and ATM slips, require a 5-year retention period from the date of generation. Digital snapshots of customer communications must be archived for 10 years to support potential litigation or audit requests. Responsibilities: The Head of Operations is responsible for the oversight of the centralized archive facility. Department managers must conduct quarterly reviews to ensure data is purged or archived according to the schedule. Exceptions: Any legal hold notification issued by the Legal Department supersedes these retention rules immediately. Records subject to a legal hold must not be destroyed until a formal release is provided by the General Counsel in writing.",
+  "facts": [
+   "This policy establishes the mandatory duration for preserving physical and digital banking records to ensure regulatory compliance and operational transparency.",
+   "All primary customer account records must be retained for a minimum of 7 years following the date of account closure.",
+   "Digital snapshots of customer communications must be archived for 10 years to support potential litigation or audit requests.",
+   "The Head of Operations is responsible for the oversight of the centralized archive facility.",
+   "Any legal hold notification issued by the Legal Department supersedes these retention rules immediately."
+  ]
+ },
+ {
+  "id": "OPE-02",
+  "segment": "operations",
+  "title": "Quality Sampling Procedure",
+  "text": "Objective: To maintain high service standards, Halcyon Bank conducts regular quality sampling of customer interactions and processed applications. This procedure outlines the methodology for evaluating operational performance. Sampling Requirements: The Quality Assurance team must select a random sample of 5% of all daily processed transactions for review. Each reviewer must complete their evaluation within 48 hours of the transaction date. Scoring criteria focus on accuracy, adherence to regulatory scripts, and data entry precision. Reporting: Findings must be logged in the centralized quality management system by Friday at 5:00 PM each week. Managers are required to review low-scoring interactions with the respective employees during bi-weekly one-on-one meetings to provide coaching. Exceptions: Transactions involving high-net-worth accounts or complex corporate structures are subject to a mandatory 100% review rather than the standard 5% sample. If a system failure occurs during the sampling window, the Quality Assurance manager may grant a 24-hour extension for the submission of reports. All manual overrides must be documented with a clear justification.",
+  "facts": [
+   "To maintain high service standards, Halcyon Bank conducts regular quality sampling of customer interactions and processed applications.",
+   "The Quality Assurance team must select a random sample of 5% of all daily processed transactions for review.",
+   "Each reviewer must complete their evaluation within 48 hours of the transaction date.",
+   "Findings must be logged in the centralized quality management system by Friday at 5:00 PM each week.",
+   "Transactions involving high-net-worth accounts or complex corporate structures are subject to a mandatory 100% review rather than the standard 5% sample."
+  ]
+ },
+ {
+  "id": "OPE-03",
+  "segment": "operations",
+  "title": "Four-Eyes Principle Procedure",
+  "text": "Definition: The four-eyes principle requires that all high-risk financial transactions or administrative changes be verified by a second authorized person to prevent fraud and errors. Application: This protocol applies to all wire transfers exceeding \u00a310,000, updates to customer contact information, and changes to internal security access levels. Process Steps: The initiator submits the request, and the designated verifier must review the supporting documentation before approving the transaction in the system. The verifier must be an individual with equal or higher authorization levels than the initiator. Deadline: All verifications must be completed within 4 hours of the initial request submission to ensure timely processing for the client. If a verification is not completed within this timeframe, the request is automatically flagged for manager review. Responsibilities: The initiator is responsible for providing all necessary evidence, while the verifier is accountable for the accuracy of the final approval. Exceptions: In emergency situations where the primary verifier is unavailable, the Head of Branch may appoint a temporary surrogate with written authorization. This exception must be logged in the audit trail within 24 hours of the action being taken.",
+  "facts": [
+   "The four-eyes principle requires that all high-risk financial transactions or administrative changes be verified by a second authorized person to prevent fraud and errors.",
+   "This protocol applies to all wire transfers exceeding \u00a310,000, updates to customer contact information, and changes to internal security access levels.",
+   "The verifier must be an individual with equal or higher authorization levels than the initiator.",
+   "All verifications must be completed within 4 hours of the initial request submission to ensure timely processing for the client.",
+   "In emergency situations where the primary verifier is unavailable, the Head of Branch may appoint a temporary surrogate with written authorization."
+  ]
+ },
+ {
+  "id": "OPE-04",
+  "segment": "operations",
+  "title": "Branch Cash Handling Policy",
+  "text": "Overview: This policy governs the physical handling, storage, and reconciliation of cash within all Halcyon Bank branches to minimize theft and operational loss. Security Rules: Cash drawers must be balanced at the beginning and end of every shift by the assigned teller. Any discrepancy exceeding \u00a350 must be reported to the Branch Manager immediately. Dual control is mandatory for all access to the main vault, requiring two staff members to be present at all times. Storage Requirements: All cash must be stored in the primary vault during non-business hours. The vault combination must be updated every 90 days or whenever a staff member with access leaves the branch. Responsibilities: Branch Managers are responsible for conducting surprise cash counts at least twice per month. Tellers are responsible for the physical security of their assigned drawer throughout the business day. Exceptions: In the event of a technical malfunction with the cash dispensing machine, the branch may operate using manual cash drawers for a maximum of 4 hours. During this period, the branch must increase security surveillance and ensure a manager is stationed in the teller area to oversee all cash transactions.",
+  "facts": [
+   "This policy governs the physical handling, storage, and reconciliation of cash within all Halcyon Bank branches to minimize theft and operational loss.",
+   "Cash drawers must be balanced at the beginning and end of every shift by the assigned teller.",
+   "Any discrepancy exceeding \u00a350 must be reported to the Branch Manager immediately.",
+   "Branch Managers are responsible for conducting surprise cash counts at least twice per month.",
+   "In the event of a technical malfunction with the cash dispensing machine, the branch may operate using manual cash drawers for a maximum of 4 hours."
+  ]
+ },
+ {
+  "id": "OPE-05",
+  "segment": "operations",
+  "title": "System Outage Response Protocol",
+  "text": "Purpose: This protocol outlines the steps required to manage and communicate during a critical system outage to maintain operational continuity and customer trust. Identification: Any staff member who identifies a system failure must report it to the IT Service Desk immediately. The IT team will determine the severity level within 15 minutes of the initial report. Communication Steps: If an outage lasts longer than 30 minutes, the Communications Department must issue a status update to affected customers via the website and mobile app. Branch staff must manually log all customer transactions during the downtime. Resolution and Recovery: Once systems are restored, all manual logs must be input into the core banking system within 24 hours. The Operations lead must verify that all pending transactions are processed in the correct chronological order to prevent overdraft errors. Responsibilities: The IT Director is responsible for the technical recovery, while the Branch Manager is responsible for manual record-keeping. Exceptions: If the system outage persists for more than 4 hours, the Bank Executive Committee may authorize the activation of the secondary disaster recovery site. This decision must be documented in the incident report filed at the end of the business day.",
+  "facts": [
+   "This protocol outlines the steps required to manage and communicate during a critical system outage to maintain operational continuity and customer trust.",
+   "Any staff member who identifies a system failure must report it to the IT Service Desk immediately.",
+   "The IT team will determine the severity level within 15 minutes of the initial report.",
+   "Once systems are restored, all manual logs must be input into the core banking system within 24 hours.",
+   "If the system outage persists for more than 4 hours, the Bank Executive Committee may authorize the activation of the secondary disaster recovery site."
+  ]
+ },
+ {
+  "id": "OPE-06",
+  "segment": "operations",
+  "title": "Customer Data Privacy Procedure",
+  "text": "Policy Statement: Halcyon Bank is committed to the protection of customer information through strict access controls and encryption standards. Data Handling: Employees are permitted to access customer data only when it is strictly necessary to perform their assigned job functions. All sensitive data must be encrypted when stored on portable devices or transmitted over the network. Access Protocols: Access levels are reviewed on a monthly basis to ensure that staff have the minimum necessary permissions. Any attempt to access data outside of these permissions must be reported as a security incident within 1 hour. Responsibilities: The Data Protection Officer is responsible for monitoring compliance with this procedure and conducting annual training for all staff. Every employee must sign a confidentiality agreement upon hiring. Exceptions: Law enforcement agencies requesting access to customer data must provide a valid court order or statutory request. These requests must be routed directly to the Legal Department for validation before any information is released. No data may be shared with third-party vendors without a signed data processing agreement approved by the compliance team.",
+  "facts": [
+   "Halcyon Bank is committed to the protection of customer information through strict access controls and encryption standards.",
+   "Employees are permitted to access customer data only when it is strictly necessary to perform their assigned job functions.",
+   "Access levels are reviewed on a monthly basis to ensure that staff have the minimum necessary permissions.",
+   "The Data Protection Officer is responsible for monitoring compliance with this procedure and conducting annual training for all staff.",
+   "Law enforcement agencies requesting access to customer data must provide a valid court order or statutory request."
+  ]
+ },
+ {
+  "id": "OPE-07",
+  "segment": "operations",
+  "title": "Vendor Management Policy",
+  "text": "Purpose: To manage operational risks associated with third-party service providers, Halcyon Bank maintains a rigorous vendor oversight program. Selection and Onboarding: All potential vendors must undergo a comprehensive security and financial stability assessment before a contract is signed. The procurement team must verify that the vendor complies with all UK banking regulations. Performance Monitoring: Each vendor is subject to an annual performance review to evaluate service quality and adherence to service level agreements. If a vendor fails to meet performance targets for two consecutive quarters, the contract will be subject to immediate termination. Documentation: All vendor contracts must be stored in the central procurement database and reviewed by the Legal Department every 12 months. Responsibilities: The Procurement Manager is responsible for maintaining the vendor registry and ensuring all due diligence is current. Exceptions: Short-term emergency vendors may be hired for a period not exceeding 30 days without a full assessment, provided they are under the direct supervision of a senior executive. After 30 days, the vendor must either undergo a full assessment or the contract must be terminated. All emergency hire decisions must be reported to the Board of Directors.",
+  "facts": [
+   "To manage operational risks associated with third-party service providers, Halcyon Bank maintains a rigorous vendor oversight program.",
+   "All potential vendors must undergo a comprehensive security and financial stability assessment before a contract is signed.",
+   "Each vendor is subject to an annual performance review to evaluate service quality and adherence to service level agreements.",
+   "All vendor contracts must be stored in the central procurement database and reviewed by the Legal Department every 12 months.",
+   "Short-term emergency vendors may be hired for a period not exceeding 30 days without a full assessment, provided they are under the direct supervision of a senior executive."
+  ]
+ },
+ {
+  "id": "OPE-08",
+  "segment": "operations",
+  "title": "Staff Training and Certification Policy",
+  "text": "Objective: To ensure all employees maintain the required knowledge and skills to perform their roles safely and effectively, Halcyon Bank mandates ongoing training. Training Requirements: Every employee must complete mandatory compliance training, including anti-money laundering and data privacy, within 30 days of their start date. Annual refresher courses are required to remain in good standing. Certification Procedures: Employees in specialized roles, such as financial advisory or treasury management, must hold industry-recognized certifications. These certifications must be renewed according to the issuing body's schedule. Management Oversight: Department heads are responsible for tracking the training progress of their teams. Employees who fail to complete required training by the deadline will have their system access suspended until the training is completed. Responsibilities: The Human Resources department is responsible for managing the training platform and reporting non-compliance to the executive leadership team. Exceptions: If an employee is on an extended leave of absence, the training deadline may be extended by up to 60 days upon their return. This extension must be approved by the Head of HR in writing. New hires with verified equivalent external training may be exempted from specific modules with the consent of the compliance officer.",
+  "facts": [
+   "To ensure all employees maintain the required knowledge and skills to perform their roles safely and effectively, Halcyon Bank mandates ongoing training.",
+   "Every employee must complete mandatory compliance training, including anti-money laundering and data privacy, within 30 days of their start date.",
+   "Employees in specialized roles, such as financial advisory or treasury management, must hold industry-recognized certifications.",
+   "Employees who fail to complete required training by the deadline will have their system access suspended until the training is completed.",
+   "If an employee is on an extended leave of absence, the training deadline may be extended by up to 60 days upon their return."
+  ]
+ }
+]

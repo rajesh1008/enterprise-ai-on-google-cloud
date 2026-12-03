@@ -1,0 +1,70 @@
+{
+  "run": "ch11_evidence_probe",
+  "executed_utc": "2026-11-14T05:06:24Z",
+  "model": "none",
+  "model_platform": "none (Cloud Logging, Resource Manager and Access Approval APIs; no model call)",
+  "status": "executed",
+  "purpose": "Chapter 11: what audit evidence the lab principal can read",
+  "rows": [
+    {
+      "check": "Read Data Access audit entries",
+      "status": 403,
+      "reason": "PERMISSION_DENIED",
+      "message": "Permission denied for all log views",
+      "extra": null,
+      "latency_s": 0.18
+    },
+    {
+      "check": "Read Admin Activity audit entries",
+      "status": 403,
+      "reason": "PERMISSION_DENIED",
+      "message": "Permission denied for all log views",
+      "extra": null,
+      "latency_s": 0.16
+    },
+    {
+      "check": "List log buckets",
+      "status": 403,
+      "reason": "IAM_PERMISSION_DENIED",
+      "message": "Permission 'logging.buckets.list' denied on resource '//logging.googleapis.com/projects/ge",
+      "extra": null,
+      "latency_s": 0.24
+    },
+    {
+      "check": "List log sinks",
+      "status": 403,
+      "reason": "IAM_PERMISSION_DENIED",
+      "message": "Permission 'logging.sinks.list' denied on resource '//logging.googleapis.com/projects/gemi",
+      "extra": null,
+      "latency_s": 0.29
+    },
+    {
+      "check": "Read project IAM policy (auditConfigs)",
+      "status": 403,
+      "reason": "IAM_PERMISSION_DENIED",
+      "message": "Permission 'resourcemanager.projects.getIamPolicy' denied on resource '//cloudresourcemana",
+      "extra": null,
+      "latency_s": 0.29
+    },
+    {
+      "check": "Read Access Approval settings",
+      "status": 403,
+      "reason": "SERVICE_DISABLED",
+      "message": "Access Approval API has not been used in project 757887226953 before or it is disabled. En",
+      "extra": null,
+      "latency_s": 0.1
+    },
+    {
+      "check": "Read project ancestry (organization?)",
+      "status": 200,
+      "reason": null,
+      "message": "",
+      "extra": {
+        "ancestor_types": [
+          "project"
+        ]
+      },
+      "latency_s": 0.2
+    }
+  ]
+}

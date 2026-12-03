@@ -1,0 +1,2 @@
+PYTHONPATH=. python -m gcplab_ext.analytics.cfo
+PYTHONPATH=. pytest -q tests/test_cfo_analytics.py

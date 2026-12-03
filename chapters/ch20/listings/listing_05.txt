@@ -1,0 +1,2 @@
+PYTHONPATH=. python -m gcplab_ext.platform.run_lab
+PYTHONPATH=. python -m pytest -q tests/test_platform_fabric.py

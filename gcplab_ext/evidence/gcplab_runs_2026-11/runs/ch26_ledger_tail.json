@@ -1,0 +1,32 @@
+{
+  "run": "ch26_ledger_tail",
+  "executed_utc": "2026-11-14T16:50:46+00:00",
+  "model": "none",
+  "model_platform": "none (deterministic, no model called)",
+  "python": "3.13.5",
+  "status": "executed",
+  "description": "40 records, seal every 16: 32 sealed, 8 in the unsealed tail. Deleting newest records before and after the final seal.",
+  "rows": [
+    {
+      "deleted_newest": 1,
+      "sealed_records": 32,
+      "detected_before_final_seal": false,
+      "detected_after_final_seal": true,
+      "after_problem": "sealed records missing (truncated)"
+    },
+    {
+      "deleted_newest": 3,
+      "sealed_records": 32,
+      "detected_before_final_seal": false,
+      "detected_after_final_seal": true,
+      "after_problem": "sealed records missing (truncated)"
+    },
+    {
+      "deleted_newest": 8,
+      "sealed_records": 32,
+      "detected_before_final_seal": false,
+      "detected_after_final_seal": true,
+      "after_problem": "sealed records missing (truncated)"
+    }
+  ]
+}

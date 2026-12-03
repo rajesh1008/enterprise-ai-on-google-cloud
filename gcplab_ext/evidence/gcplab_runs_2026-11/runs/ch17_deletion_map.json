@@ -1,0 +1,81 @@
+{
+  "run": "ch17_deletion_map",
+  "executed_utc": "2026-11-14T07:52:01+00:00",
+  "model": "none",
+  "model_platform": "none (deterministic, no model called)",
+  "python": "3.13.5",
+  "status": "executed",
+  "stores": [
+    "key_map",
+    "case_state",
+    "sessions",
+    "memory",
+    "evidence"
+  ],
+  "erasure_full": {
+    "customer_key_hash": "aed7f0c9a394",
+    "steps": {
+      "sessions": {
+        "found": 1,
+        "deleted": 1,
+        "remaining": 0
+      },
+      "memory": {
+        "found": 1,
+        "deleted": 1,
+        "remaining": 0
+      },
+      "case_state": {
+        "found": 1,
+        "deleted": 1,
+        "remaining": 0
+      },
+      "evidence": {
+        "found": 1,
+        "deleted": 0,
+        "remaining": 1,
+        "retained_because": "legal obligation: records of the decision kept 7 years (Chapter 11); pseudonymous key only"
+      },
+      "key_map": {
+        "deleted": 1,
+        "remaining": 0
+      }
+    },
+    "proved": true,
+    "completed_utc": "2026-11-14T07:52:01+00:00"
+  },
+  "erasure_with_stray_key": {
+    "customer_key_hash": "1f8267dbbbef",
+    "steps": {
+      "sessions": {
+        "found": 1,
+        "deleted": 1,
+        "remaining": 0
+      },
+      "memory": {
+        "found": 1,
+        "deleted": 1,
+        "remaining": 0
+      },
+      "case_state": {
+        "found": 1,
+        "deleted": 1,
+        "remaining": 0
+      },
+      "evidence": {
+        "found": 1,
+        "deleted": 0,
+        "remaining": 1,
+        "retained_because": "legal obligation: records of the decision kept 7 years (Chapter 11); pseudonymous key only"
+      },
+      "key_map": {
+        "deleted": 1,
+        "remaining": 0
+      }
+    },
+    "proved": true,
+    "completed_utc": "2026-11-14T07:52:01+00:00"
+  },
+  "stray_memory_left_after_erasure": 1,
+  "lesson": "an erasure keyed on customer_key cannot find a record written under any other key; the pre-write guard and the reconciler exist for this"
+}

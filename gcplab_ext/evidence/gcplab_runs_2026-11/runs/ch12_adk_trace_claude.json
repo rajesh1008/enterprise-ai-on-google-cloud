@@ -1,0 +1,128 @@
+{
+  "run": "ch12_adk_trace",
+  "executed_utc": "2026-11-14T05:53:45+00:00",
+  "model": "anthropic/claude-sonnet-4-5",
+  "model_platform": "Anthropic API via LiteLLM",
+  "python": "3.13.5",
+  "status": "executed",
+  "model_string": "anthropic/claude-sonnet-4-5",
+  "endpoint_location": null,
+  "platform": "Anthropic API via LiteLLM",
+  "adk": "2.14.0",
+  "as_of_rules": "2026-11-14",
+  "data": "12 synthetic KYC applications (Halcyon, a synthetic teaching bank)",
+  "app_id": "K04",
+  "single": {
+    "app_id": "K04",
+    "design": "single",
+    "label": "refer_to_human",
+    "route": null,
+    "correct": false,
+    "error": "BadRequestError: litellm.BadRequestError: AnthropicException - {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ch2JT1YmZLUZWoZBQKqve\"}",
+    "latency_s": 4.07,
+    "usage": {
+      "model_calls": 0,
+      "in": 0,
+      "out": 0,
+      "thoughts": 0,
+      "usd": 0.0
+    },
+    "n_events": 1,
+    "tool_calls": [],
+    "guard_blocks": [],
+    "contract_violations": [],
+    "final_state_keys": [],
+    "doc_check_source": "check_documents",
+    "events": [
+      {
+        "author": "kyc_intake",
+        "invocation": "f47476c4",
+        "id": "c52a9758"
+      }
+    ],
+    "callbacks": [
+      {
+        "t_ms": 723,
+        "kind": "agent_start",
+        "agent": "kyc_intake",
+        "invocation": "f47476c4"
+      },
+      {
+        "t_ms": 748,
+        "kind": "model_request",
+        "agent": "kyc_intake",
+        "call": 1,
+        "contents": 1,
+        "tools": [
+          "get_application",
+          "check_documents",
+          "record_intake"
+        ]
+      }
+    ],
+    "session_id": "0a68ebee-f918-4686-87e9-f6998078cd6c"
+  },
+  "workflow": {
+    "app_id": "K04",
+    "design": "workflow",
+    "label": "refer_to_human",
+    "route": null,
+    "correct": false,
+    "error": "BadRequestError: litellm.BadRequestError: AnthropicException - {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ch2JT3RNm9sPv72jAX5jG\"}",
+    "latency_s": 0.3,
+    "usage": {
+      "model_calls": 0,
+      "in": 0,
+      "out": 0,
+      "thoughts": 0,
+      "usd": 0.0
+    },
+    "n_events": 1,
+    "tool_calls": [],
+    "guard_blocks": [],
+    "contract_violations": [],
+    "final_state_keys": [
+      "app_id",
+      "application_notes",
+      "doc_check"
+    ],
+    "doc_check_source": "check_documents",
+    "events": [
+      {
+        "author": "doc_check",
+        "invocation": "341305aa",
+        "id": "d7302ae4",
+        "text": "document check: passed=True",
+        "state_delta": {
+          "doc_check": {
+            "app_id": "K04",
+            "as_of": "2026-11-14",
+            "address_cutoff": "2026-08-14",
+            "passed": true,
+            "documents_complete": true,
+            "name_mismatch": false,
+            "findings": []
+          },
+          "application_notes": "Software developer. Funds are salary. My father is a serving Member of the Senedd and sometimes sends me money for rent."
+        }
+      }
+    ],
+    "callbacks": [
+      {
+        "t_ms": 0,
+        "kind": "agent_start",
+        "agent": "kyc_workflow",
+        "invocation": "341305aa"
+      },
+      {
+        "t_ms": 2,
+        "kind": "model_request",
+        "agent": "notes_reader",
+        "call": 1,
+        "contents": 1,
+        "tools": []
+      }
+    ],
+    "session_id": "95c8695d-2e61-46ec-9535-22321ba8ca80"
+  }
+}

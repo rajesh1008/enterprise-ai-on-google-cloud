@@ -1,0 +1,8504 @@
+{
+  "run": "ch21_retrieval_quality_gemini",
+  "executed_utc": "2026-11-14T12:53:56+00:00",
+  "model": "gemini-3.1-flash-lite",
+  "model_platform": "Vertex AI (Gemini Enterprise Agent Platform), location global",
+  "python": "3.13.5",
+  "status": "executed",
+  "embedding_model": "text-multilingual-embedding-002 (europe-west2)",
+  "reranker": "gemini-3.1-flash-lite (global), temperature 0, top 10 chunks",
+  "documents": 48,
+  "chunks": 240,
+  "questions": 192,
+  "questions_by_style": {
+    "direct": 96,
+    "colloquial": 85,
+    "welsh": 11
+  },
+  "questions_by_segment": {
+    "lending": 36,
+    "mortgages": 30,
+    "fincrime": 31,
+    "payments": 36,
+    "service": 30,
+    "operations": 29
+  },
+  "embedding_seconds": 0.1,
+  "configs": {
+    "R0_keyword_chunks": {
+      "summary": {
+        "n": 192,
+        "recall_at_1": 0.5,
+        "recall_at_3": 0.583,
+        "mrr_at_10": 0.561,
+        "recall_at_3_ci95": [
+          0.513,
+          0.651
+        ],
+        "fact_in_top3_chunks": 0.521
+      },
+      "by_segment": {
+        "fincrime": {
+          "k": 17,
+          "n": 31,
+          "rate": 0.548,
+          "ci95": [
+            0.378,
+            0.708
+          ]
+        },
+        "lending": {
+          "k": 20,
+          "n": 36,
+          "rate": 0.556,
+          "ci95": [
+            0.396,
+            0.705
+          ]
+        },
+        "mortgages": {
+          "k": 17,
+          "n": 30,
+          "rate": 0.567,
+          "ci95": [
+            0.392,
+            0.726
+          ]
+        },
+        "operations": {
+          "k": 19,
+          "n": 29,
+          "rate": 0.655,
+          "ci95": [
+            0.473,
+            0.801
+          ]
+        },
+        "payments": {
+          "k": 21,
+          "n": 36,
+          "rate": 0.583,
+          "ci95": [
+            0.422,
+            0.729
+          ]
+        },
+        "service": {
+          "k": 18,
+          "n": 30,
+          "rate": 0.6,
+          "ci95": [
+            0.423,
+            0.754
+          ]
+        }
+      },
+      "by_style": {
+        "colloquial": {
+          "k": 11,
+          "n": 85,
+          "rate": 0.129,
+          "ci95": [
+            0.074,
+            0.217
+          ]
+        },
+        "direct": {
+          "k": 96,
+          "n": 96,
+          "rate": 1.0,
+          "ci95": [
+            0.962,
+            1.0
+          ]
+        },
+        "welsh": {
+          "k": 5,
+          "n": 11,
+          "rate": 0.455,
+          "ci95": [
+            0.213,
+            0.72
+          ]
+        }
+      }
+    },
+    "R1_dense_documents": {
+      "summary": {
+        "n": 192,
+        "recall_at_1": 0.781,
+        "recall_at_3": 0.88,
+        "mrr_at_10": 0.838,
+        "recall_at_3_ci95": [
+          0.827,
+          0.919
+        ],
+        "fact_in_top3_chunks": 0.88
+      },
+      "by_segment": {
+        "fincrime": {
+          "k": 27,
+          "n": 31,
+          "rate": 0.871,
+          "ci95": [
+            0.711,
+            0.949
+          ]
+        },
+        "lending": {
+          "k": 29,
+          "n": 36,
+          "rate": 0.806,
+          "ci95": [
+            0.65,
+            0.902
+          ]
+        },
+        "mortgages": {
+          "k": 26,
+          "n": 30,
+          "rate": 0.867,
+          "ci95": [
+            0.703,
+            0.947
+          ]
+        },
+        "operations": {
+          "k": 28,
+          "n": 29,
+          "rate": 0.966,
+          "ci95": [
+            0.828,
+            0.994
+          ]
+        },
+        "payments": {
+          "k": 33,
+          "n": 36,
+          "rate": 0.917,
+          "ci95": [
+            0.782,
+            0.971
+          ]
+        },
+        "service": {
+          "k": 26,
+          "n": 30,
+          "rate": 0.867,
+          "ci95": [
+            0.703,
+            0.947
+          ]
+        }
+      },
+      "by_style": {
+        "colloquial": {
+          "k": 68,
+          "n": 85,
+          "rate": 0.8,
+          "ci95": [
+            0.703,
+            0.871
+          ]
+        },
+        "direct": {
+          "k": 95,
+          "n": 96,
+          "rate": 0.99,
+          "ci95": [
+            0.943,
+            0.998
+          ]
+        },
+        "welsh": {
+          "k": 6,
+          "n": 11,
+          "rate": 0.545,
+          "ci95": [
+            0.28,
+            0.787
+          ]
+        }
+      },
+      "failure_analysis": {
+        "misses": 23,
+        "classes": {
+          "vocabulary_mismatch": 16,
+          "near_neighbor_same_segment": 1,
+          "other": 1,
+          "language": 5
+        },
+        "examples": [
+          {
+            "qid": "Q008",
+            "q": "how long before we ping them about being in the red?",
+            "style": "colloquial",
+            "gold": "LEN-02",
+            "gold_title": "Overdraft Management and Authorization",
+            "top3": [
+              "OPE-05",
+              "MOR-05",
+              "FIN-06"
+            ],
+            "top3_titles": [
+              "System Outage Response Protocol",
+              "Mortgage Arrears Management",
+              "Adverse Media and PEP Screening Protocol"
+            ],
+            "class": "vocabulary_mismatch"
+          },
+          {
+            "qid": "Q010",
+            "q": "what's the lowest rating needed to get approved for a plastic?",
+            "style": "colloquial",
+            "gold": "LEN-03",
+            "gold_title": "Credit Card Issuance and Credit Limits",
+            "top3": [
+              "LEN-01",
+              "LEN-04",
+              "MOR-07"
+            ],
+            "top3_titles": [
+              "Personal Loan Origination Standards",
+              "Affordability Assessment Framework",
+              "Mortgage Underwriting Governance"
+            ],
+            "class": "vocabulary_mismatch"
+          },
+          {
+            "qid": "Q020",
+            "q": "how long do they have to finish reviewing my sent files?",
+            "style": "colloquial",
+            "gold": "LEN-05",
+            "gold_title": "Underwriting Referral Procedures",
+            "top3": [
+              "FIN-03",
+              "PAY-01",
+              "PAY-03"
+            ],
+            "top3_titles": [
+              "Sanctions Screening and Enforcement Protocol",
+              "Faster Payments Operational Standards",
+              "Direct Debit Management Policy"
+            ],
+            "class": "vocabulary_mismatch"
+          },
+          {
+            "qid": "Q032",
+            "q": "how long do they take to check if someone can still afford their debt?",
+            "style": "colloquial",
+            "gold": "LEN-08",
+            "gold_title": "Loan Product Modification and Refinancing",
+            "top3": [
+              "LEN-04",
+              "LEN-06",
+              "MOR-05"
+            ],
+            "top3_titles": [
+              "Affordability Assessment Framework",
+              "Debt Collection and Arrears Management",
+              "Mortgage Arrears Management"
+            ],
+            "class": "vocabulary_mismatch"
+          },
+          {
+            "qid": "Q036",
+            "q": "how long do i have to get the paperwork onto the site after a new request?",
+            "style": "colloquial",
+            "gold": "MOR-01",
+            "gold_title": "Mortgage Application Verification Policy",
+            "top3": [
+              "MOR-03",
+              "PAY-03",
+              "FIN-04"
+            ],
+            "top3_titles": [
+              "Remortgage Processing Guidelines",
+              "Direct Debit Management Policy",
+              "Notice of Correction Policy for Credit Reporting"
+            ],
+            "class": "vocabulary_mismatch"
+          },
+          {
+            "qid": "Q044",
+            "q": "how early do i need to get a switch request in before the rate ends?",
+            "style": "colloquial",
+            "gold": "MOR-03",
+            "gold_title": "Remortgage Processing Guidelines",
+            "top3": [
+              "OPE-05",
+              "MOR-02",
+              "PAY-01"
+            ],
+            "top3_titles": [
+              "System Outage Response Protocol",
+              "Mortgage Porting Procedures",
+              "Faster Payments Operational Standards"
+            ],
+            "class": "vocabulary_mismatch"
+          },
+          {
+            "qid": "Q058",
+            "q": "who checks if home loan seekers can pay us back?",
+            "style": "colloquial",
+            "gold": "MOR-07",
+            "gold_title": "Mortgage Underwriting Governance",
+            "top3": [
+              "MOR-01",
+              "LEN-07",
+              "MOR-04"
+            ],
+            "top3_titles": [
+              "Mortgage Application Verification Policy",
+              "Anti-Money Laundering Lending Checks",
+              "Property Valuation Standards"
+            ],
+            "class": "vocabulary_mismatch"
+          },
+          {
+            "qid": "Q060",
+            "q": "max ltv for new home purchasers?",
+            "style": "colloquial",
+            "gold": "MOR-07",
+            "gold_title": "Mortgage Underwriting Governance",
+            "top3": [
+              "MOR-04",
+              "MOR-02",
+              "LEN-04"
+            ],
+            "top3_titles": [
+              "Property Valuation Standards",
+              "Mortgage Porting Procedures",
+              "Affordability Assessment Framework"
+            ],
+            "class": "vocabulary_mismatch"
+          },
+          {
+            "qid": "Q068",
+            "q": "how fast do i need to log a dodgy move?",
+            "style": "colloquial",
+            "gold": "FIN-01",
+            "gold_title": "Internal Fraud Referral Policy",
+            "top3": [
+              "FIN-02",
+              "FIN-07",
+              "PAY-01"
+            ],
+            "top3_titles": [
+              "Suspicious Activity Report (SAR) Filing Procedure",
+              "Transaction Monitoring and Threshold Alerts",
+              "Faster Payments Operational Standards"
+            ],
+            "class": "vocabulary_mismatch"
+          },
+          {
+            "qid": "Q084",
+            "q": "how do i check if these new client papers are real?",
+            "style": "colloquial",
+            "gold": "FIN-05",
+            "gold_title": "Identity Verification and KYC Procedures",
+            "top3": [
+              "FIN-06",
+              "PAY-05",
+              "SER-08"
+            ],
+            "top3_titles": [
+              "Adverse Media and PEP Screening Protocol",
+              "Authorised Push Payment (APP) Scams",
+              "Third-Party Banking Authorization Policy"
+            ],
+            "class": "vocabulary_mismatch"
+          },
+          {
+            "qid": "Q088",
+            "q": "how fast do i need to report a flagged high-risk person to the specialist group?",
+            "style": "colloquial",
+            "gold": "FIN-06",
+            "gold_title": "Adverse Media and PEP Screening Protocol",
+            "top3": [
+              "FIN-01",
+              "FIN-02",
+              "FIN-03"
+            ],
+            "top3_titles": [
+              "Internal Fraud Referral Policy",
+              "Suspicious Activity Report (SAR) Filing Procedure",
+              "Sanctions Screening and Enforcement Protocol"
+            ],
+            "class": "near_neighbor_same_segment"
+          },
+          {
+            "qid": "Q092",
+            "q": "how fast do flagged payments need checking?",
+            "style": "colloquial",
+            "gold": "FIN-07",
+            "gold_title": "Transaction Monitoring and Threshold Alerts",
+            "top3": [
+              "PAY-01",
+              "PAY-02",
+              "FIN-03"
+            ],
+            "top3_titles": [
+              "Faster Payments Operational Standards",
+              "CHAPS Settlement Procedures",
+              "Sanctions Screening and Enforcement Protocol"
+            ],
+            "class": "vocabulary_mismatch"
+          },
+          {
+            "qid": "Q106",
+            "q": "how are clients covered if money is taken from their account by mistake?",
+            "style": "colloquial",
+            "gold": "PAY-03",
+            "gold_title": "Direct Debit Management Policy",
+            "top3": [
+              "PAY-06",
+              "PAY-05",
+              "LEN-02"
+            ],
+            "top3_titles": [
+              "Customer Reimbursement Policy",
+              "Authorised Push Payment (APP) Scams",
+              "Overdraft Management and Authorization"
+            ],
+            "class": "vocabulary_mismatch"
+          },
+          {
+            "qid": "Q148",
+            "q": "how fast do online profile edits show up on our screen?",
+            "style": "colloquial",
+            "gold": "SER-05",
+            "gold_title": "Customer Contact Preferences Policy",
+            "top3": [
+              "FIN-04",
+              "PAY-01",
+              "FIN-06"
+            ],
+            "top3_titles": [
+              "Notice of Correction Policy for Credit Reporting",
+              "Faster Payments Operational Standards",
+              "Adverse Media and PEP Screening Protocol"
+            ],
+            "class": "vocabulary_mismatch"
+          }
+        ]
+      }
+    },
+    "R2_dense_chunks": {
+      "summary": {
+        "n": 192,
+        "recall_at_1": 0.698,
+        "recall_at_3": 0.875,
+        "mrr_at_10": 0.788,
+        "recall_at_3_ci95": [
+          0.821,
+          0.915
+        ],
+        "fact_in_top3_chunks": 0.698
+      },
+      "by_segment": {
+        "fincrime": {
+          "k": 24,
+          "n": 31,
+          "rate": 0.774,
+          "ci95": [
+            0.602,
+            0.886
+          ]
+        },
+        "lending": {
+          "k": 28,
+          "n": 36,
+          "rate": 0.778,
+          "ci95": [
+            0.619,
+            0.883
+          ]
+        },
+        "mortgages": {
+          "k": 28,
+          "n": 30,
+          "rate": 0.933,
+          "ci95": [
+            0.787,
+            0.982
+          ]
+        },
+        "operations": {
+          "k": 27,
+          "n": 29,
+          "rate": 0.931,
+          "ci95": [
+            0.78,
+            0.981
+          ]
+        },
+        "payments": {
+          "k": 34,
+          "n": 36,
+          "rate": 0.944,
+          "ci95": [
+            0.819,
+            0.985
+          ]
+        },
+        "service": {
+          "k": 27,
+          "n": 30,
+          "rate": 0.9,
+          "ci95": [
+            0.744,
+            0.965
+          ]
+        }
+      },
+      "by_style": {
+        "colloquial": {
+          "k": 65,
+          "n": 85,
+          "rate": 0.765,
+          "ci95": [
+            0.664,
+            0.842
+          ]
+        },
+        "direct": {
+          "k": 95,
+          "n": 96,
+          "rate": 0.99,
+          "ci95": [
+            0.943,
+            0.998
+          ]
+        },
+        "welsh": {
+          "k": 8,
+          "n": 11,
+          "rate": 0.727,
+          "ci95": [
+            0.434,
+            0.903
+          ]
+        }
+      }
+    },
+    "R3_hybrid_chunks": {
+      "summary": {
+        "n": 192,
+        "recall_at_1": 0.573,
+        "recall_at_3": 0.755,
+        "mrr_at_10": 0.678,
+        "recall_at_3_ci95": [
+          0.69,
+          0.811
+        ],
+        "fact_in_top3_chunks": 0.604
+      },
+      "by_segment": {
+        "fincrime": {
+          "k": 21,
+          "n": 31,
+          "rate": 0.677,
+          "ci95": [
+            0.501,
+            0.814
+          ]
+        },
+        "lending": {
+          "k": 28,
+          "n": 36,
+          "rate": 0.778,
+          "ci95": [
+            0.619,
+            0.883
+          ]
+        },
+        "mortgages": {
+          "k": 24,
+          "n": 30,
+          "rate": 0.8,
+          "ci95": [
+            0.627,
+            0.905
+          ]
+        },
+        "operations": {
+          "k": 23,
+          "n": 29,
+          "rate": 0.793,
+          "ci95": [
+            0.616,
+            0.902
+          ]
+        },
+        "payments": {
+          "k": 29,
+          "n": 36,
+          "rate": 0.806,
+          "ci95": [
+            0.65,
+            0.902
+          ]
+        },
+        "service": {
+          "k": 20,
+          "n": 30,
+          "rate": 0.667,
+          "ci95": [
+            0.488,
+            0.808
+          ]
+        }
+      },
+      "by_style": {
+        "colloquial": {
+          "k": 43,
+          "n": 85,
+          "rate": 0.506,
+          "ci95": [
+            0.402,
+            0.61
+          ]
+        },
+        "direct": {
+          "k": 95,
+          "n": 96,
+          "rate": 0.99,
+          "ci95": [
+            0.943,
+            0.998
+          ]
+        },
+        "welsh": {
+          "k": 7,
+          "n": 11,
+          "rate": 0.636,
+          "ci95": [
+            0.354,
+            0.848
+          ]
+        }
+      },
+      "failure_analysis": {
+        "misses": 47,
+        "classes": {
+          "vocabulary_mismatch": 37,
+          "near_neighbor_same_segment": 5,
+          "other": 1,
+          "language": 4
+        },
+        "examples": [
+          {
+            "qid": "Q008",
+            "q": "how long before we ping them about being in the red?",
+            "style": "colloquial",
+            "gold": "LEN-02",
+            "gold_title": "Overdraft Management and Authorization",
+            "top3": [
+              "SER-02",
+              "OPE-05",
+              "PAY-05"
+            ],
+            "top3_titles": [
+              "Vulnerable Customer Support Policy",
+              "System Outage Response Protocol",
+              "Authorised Push Payment (APP) Scams"
+            ],
+            "class": "vocabulary_mismatch"
+          },
+          {
+            "qid": "Q010",
+            "q": "what's the lowest rating needed to get approved for a plastic?",
+            "style": "colloquial",
+            "gold": "LEN-03",
+            "gold_title": "Credit Card Issuance and Credit Limits",
+            "top3": [
+              "LEN-08",
+              "MOR-04",
+              "MOR-07"
+            ],
+            "top3_titles": [
+              "Loan Product Modification and Refinancing",
+              "Property Valuation Standards",
+              "Mortgage Underwriting Governance"
+            ],
+            "class": "vocabulary_mismatch"
+          },
+          {
+            "qid": "Q014",
+            "q": "how many wage stubs do I need for someone with a steady job?",
+            "style": "colloquial",
+            "gold": "LEN-04",
+            "gold_title": "Affordability Assessment Framework",
+            "top3": [
+              "LEN-01",
+              "OPE-04",
+              "FIN-02"
+            ],
+            "top3_titles": [
+              "Personal Loan Origination Standards",
+              "Branch Cash Handling Policy",
+              "Suspicious Activity Report (SAR) Filing Procedure"
+            ],
+            "class": "vocabulary_mismatch"
+          },
+          {
+            "qid": "Q018",
+            "q": "when do I need to send a loan file to a person for review?",
+            "style": "colloquial",
+            "gold": "LEN-05",
+            "gold_title": "Underwriting Referral Procedures",
+            "top3": [
+              "LEN-01",
+              "LEN-07",
+              "MOR-07"
+            ],
+            "top3_titles": [
+              "Personal Loan Origination Standards",
+              "Anti-Money Laundering Lending Checks",
+              "Mortgage Underwriting Governance"
+            ],
+            "class": "vocabulary_mismatch"
+          },
+          {
+            "qid": "Q020",
+            "q": "how long do they have to finish reviewing my sent files?",
+            "style": "colloquial",
+            "gold": "LEN-05",
+            "gold_title": "Underwriting Referral Procedures",
+            "top3": [
+              "MOR-07",
+              "SER-02",
+              "FIN-02"
+            ],
+            "top3_titles": [
+              "Mortgage Underwriting Governance",
+              "Vulnerable Customer Support Policy",
+              "Suspicious Activity Report (SAR) Filing Procedure"
+            ],
+            "class": "vocabulary_mismatch"
+          },
+          {
+            "qid": "Q024",
+            "q": "how soon do we need to call someone who missed a payment?",
+            "style": "colloquial",
+            "gold": "LEN-06",
+            "gold_title": "Debt Collection and Arrears Management",
+            "top3": [
+              "MOR-05",
+              "PAY-05",
+              "PAY-02"
+            ],
+            "top3_titles": [
+              "Mortgage Arrears Management",
+              "Authorised Push Payment (APP) Scams",
+              "CHAPS Settlement Procedures"
+            ],
+            "class": "vocabulary_mismatch"
+          },
+          {
+            "qid": "Q032",
+            "q": "how long do they take to check if someone can still afford their debt?",
+            "style": "colloquial",
+            "gold": "LEN-08",
+            "gold_title": "Loan Product Modification and Refinancing",
+            "top3": [
+              "LEN-04",
+              "MOR-01",
+              "LEN-06"
+            ],
+            "top3_titles": [
+              "Affordability Assessment Framework",
+              "Mortgage Application Verification Policy",
+              "Debt Collection and Arrears Management"
+            ],
+            "class": "vocabulary_mismatch"
+          },
+          {
+            "qid": "Q044",
+            "q": "how early do i need to get a switch request in before the rate ends?",
+            "style": "colloquial",
+            "gold": "MOR-03",
+            "gold_title": "Remortgage Processing Guidelines",
+            "top3": [
+              "MOR-02",
+              "OPE-03",
+              "PAY-07"
+            ],
+            "top3_titles": [
+              "Mortgage Porting Procedures",
+              "Four-Eyes Principle Procedure",
+              "International Wire Transfer Policy"
+            ],
+            "class": "vocabulary_mismatch"
+          },
+          {
+            "qid": "Q052",
+            "q": "how long until we have to mail a late notice for a home loan?",
+            "style": "colloquial",
+            "gold": "MOR-05",
+            "gold_title": "Mortgage Arrears Management",
+            "top3": [
+              "LEN-08",
+              "LEN-06",
+              "MOR-07"
+            ],
+            "top3_titles": [
+              "Loan Product Modification and Refinancing",
+              "Debt Collection and Arrears Management",
+              "Mortgage Underwriting Governance"
+            ],
+            "class": "vocabulary_mismatch"
+          },
+          {
+            "qid": "Q056",
+            "q": "how long can a temporary payment break last?",
+            "style": "colloquial",
+            "gold": "MOR-06",
+            "gold_title": "Forbearance and Repayment Plans",
+            "top3": [
+              "MOR-05",
+              "PAY-08",
+              "PAY-07"
+            ],
+            "top3_titles": [
+              "Mortgage Arrears Management",
+              "Standing Order Administration",
+              "International Wire Transfer Policy"
+            ],
+            "class": "vocabulary_mismatch"
+          },
+          {
+            "qid": "Q058",
+            "q": "who checks if home loan seekers can pay us back?",
+            "style": "colloquial",
+            "gold": "MOR-07",
+            "gold_title": "Mortgage Underwriting Governance",
+            "top3": [
+              "LEN-01",
+              "LEN-07",
+              "MOR-04"
+            ],
+            "top3_titles": [
+              "Personal Loan Origination Standards",
+              "Anti-Money Laundering Lending Checks",
+              "Property Valuation Standards"
+            ],
+            "class": "vocabulary_mismatch"
+          },
+          {
+            "qid": "Q060",
+            "q": "max ltv for new home purchasers?",
+            "style": "colloquial",
+            "gold": "MOR-07",
+            "gold_title": "Mortgage Underwriting Governance",
+            "top3": [
+              "MOR-02",
+              "MOR-04",
+              "MOR-03"
+            ],
+            "top3_titles": [
+              "Mortgage Porting Procedures",
+              "Property Valuation Standards",
+              "Remortgage Processing Guidelines"
+            ],
+            "class": "near_neighbor_same_segment"
+          },
+          {
+            "qid": "Q062",
+            "q": "do I need to hand over the summary sheet before they sign for a home loan?",
+            "style": "colloquial",
+            "gold": "MOR-08",
+            "gold_title": "Mortgage Product Disclosure Policy",
+            "top3": [
+              "MOR-01",
+              "LEN-01",
+              "MOR-07"
+            ],
+            "top3_titles": [
+              "Mortgage Application Verification Policy",
+              "Personal Loan Origination Standards",
+              "Mortgage Underwriting Governance"
+            ],
+            "class": "vocabulary_mismatch"
+          },
+          {
+            "qid": "Q066",
+            "q": "how do i flag someone acting shady to the security team?",
+            "style": "colloquial",
+            "gold": "FIN-01",
+            "gold_title": "Internal Fraud Referral Policy",
+            "top3": [
+              "FIN-02",
+              "PAY-02",
+              "OPE-03"
+            ],
+            "top3_titles": [
+              "Suspicious Activity Report (SAR) Filing Procedure",
+              "CHAPS Settlement Procedures",
+              "Four-Eyes Principle Procedure"
+            ],
+            "class": "vocabulary_mismatch"
+          }
+        ]
+      }
+    },
+    "R4_hybrid_rerank": {
+      "summary": {
+        "n": 192,
+        "recall_at_1": 0.781,
+        "recall_at_3": 0.833,
+        "mrr_at_10": 0.813,
+        "recall_at_3_ci95": [
+          0.774,
+          0.879
+        ],
+        "fact_in_top3_chunks": 0.714,
+        "rerank_errors": 0,
+        "rerank_seconds": 32.4
+      },
+      "by_segment": {
+        "fincrime": {
+          "k": 24,
+          "n": 31,
+          "rate": 0.774,
+          "ci95": [
+            0.602,
+            0.886
+          ]
+        },
+        "lending": {
+          "k": 29,
+          "n": 36,
+          "rate": 0.806,
+          "ci95": [
+            0.65,
+            0.902
+          ]
+        },
+        "mortgages": {
+          "k": 25,
+          "n": 30,
+          "rate": 0.833,
+          "ci95": [
+            0.664,
+            0.927
+          ]
+        },
+        "operations": {
+          "k": 28,
+          "n": 29,
+          "rate": 0.966,
+          "ci95": [
+            0.828,
+            0.994
+          ]
+        },
+        "payments": {
+          "k": 29,
+          "n": 36,
+          "rate": 0.806,
+          "ci95": [
+            0.65,
+            0.902
+          ]
+        },
+        "service": {
+          "k": 25,
+          "n": 30,
+          "rate": 0.833,
+          "ci95": [
+            0.664,
+            0.927
+          ]
+        }
+      },
+      "by_style": {
+        "colloquial": {
+          "k": 57,
+          "n": 85,
+          "rate": 0.671,
+          "ci95": [
+            0.565,
+            0.761
+          ]
+        },
+        "direct": {
+          "k": 96,
+          "n": 96,
+          "rate": 1.0,
+          "ci95": [
+            0.962,
+            1.0
+          ]
+        },
+        "welsh": {
+          "k": 7,
+          "n": 11,
+          "rate": 0.636,
+          "ci95": [
+            0.354,
+            0.848
+          ]
+        }
+      },
+      "failure_analysis": {
+        "misses": 32,
+        "classes": {
+          "vocabulary_mismatch": 24,
+          "near_neighbor_same_segment": 4,
+          "language": 4
+        },
+        "examples": [
+          {
+            "qid": "Q008",
+            "q": "how long before we ping them about being in the red?",
+            "style": "colloquial",
+            "gold": "LEN-02",
+            "gold_title": "Overdraft Management and Authorization",
+            "top3": [
+              "SER-02",
+              "PAY-05",
+              "PAY-01"
+            ],
+            "top3_titles": [
+              "Vulnerable Customer Support Policy",
+              "Authorised Push Payment (APP) Scams",
+              "Faster Payments Operational Standards"
+            ],
+            "class": "vocabulary_mismatch"
+          },
+          {
+            "qid": "Q010",
+            "q": "what's the lowest rating needed to get approved for a plastic?",
+            "style": "colloquial",
+            "gold": "LEN-03",
+            "gold_title": "Credit Card Issuance and Credit Limits",
+            "top3": [
+              "LEN-08",
+              "MOR-04",
+              "MOR-07"
+            ],
+            "top3_titles": [
+              "Loan Product Modification and Refinancing",
+              "Property Valuation Standards",
+              "Mortgage Underwriting Governance"
+            ],
+            "class": "vocabulary_mismatch"
+          },
+          {
+            "qid": "Q014",
+            "q": "how many wage stubs do I need for someone with a steady job?",
+            "style": "colloquial",
+            "gold": "LEN-04",
+            "gold_title": "Affordability Assessment Framework",
+            "top3": [
+              "LEN-01",
+              "LEN-05",
+              "MOR-05"
+            ],
+            "top3_titles": [
+              "Personal Loan Origination Standards",
+              "Underwriting Referral Procedures",
+              "Mortgage Arrears Management"
+            ],
+            "class": "vocabulary_mismatch"
+          },
+          {
+            "qid": "Q018",
+            "q": "when do I need to send a loan file to a person for review?",
+            "style": "colloquial",
+            "gold": "LEN-05",
+            "gold_title": "Underwriting Referral Procedures",
+            "top3": [
+              "FIN-04",
+              "MOR-01",
+              "LEN-07"
+            ],
+            "top3_titles": [
+              "Notice of Correction Policy for Credit Reporting",
+              "Mortgage Application Verification Policy",
+              "Anti-Money Laundering Lending Checks"
+            ],
+            "class": "vocabulary_mismatch"
+          },
+          {
+            "qid": "Q024",
+            "q": "how soon do we need to call someone who missed a payment?",
+            "style": "colloquial",
+            "gold": "LEN-06",
+            "gold_title": "Debt Collection and Arrears Management",
+            "top3": [
+              "MOR-05",
+              "PAY-02",
+              "PAY-03"
+            ],
+            "top3_titles": [
+              "Mortgage Arrears Management",
+              "CHAPS Settlement Procedures",
+              "Direct Debit Management Policy"
+            ],
+            "class": "vocabulary_mismatch"
+          },
+          {
+            "qid": "Q032",
+            "q": "how long do they take to check if someone can still afford their debt?",
+            "style": "colloquial",
+            "gold": "LEN-08",
+            "gold_title": "Loan Product Modification and Refinancing",
+            "top3": [
+              "LEN-04",
+              "MOR-01",
+              "LEN-06"
+            ],
+            "top3_titles": [
+              "Affordability Assessment Framework",
+              "Mortgage Application Verification Policy",
+              "Debt Collection and Arrears Management"
+            ],
+            "class": "vocabulary_mismatch"
+          },
+          {
+            "qid": "Q044",
+            "q": "how early do i need to get a switch request in before the rate ends?",
+            "style": "colloquial",
+            "gold": "MOR-03",
+            "gold_title": "Remortgage Processing Guidelines",
+            "top3": [
+              "MOR-02",
+              "PAY-08",
+              "OPE-03"
+            ],
+            "top3_titles": [
+              "Mortgage Porting Procedures",
+              "Standing Order Administration",
+              "Four-Eyes Principle Procedure"
+            ],
+            "class": "vocabulary_mismatch"
+          },
+          {
+            "qid": "Q052",
+            "q": "how long until we have to mail a late notice for a home loan?",
+            "style": "colloquial",
+            "gold": "MOR-05",
+            "gold_title": "Mortgage Arrears Management",
+            "top3": [
+              "LEN-08",
+              "LEN-06",
+              "MOR-07"
+            ],
+            "top3_titles": [
+              "Loan Product Modification and Refinancing",
+              "Debt Collection and Arrears Management",
+              "Mortgage Underwriting Governance"
+            ],
+            "class": "vocabulary_mismatch"
+          },
+          {
+            "qid": "Q056",
+            "q": "how long can a temporary payment break last?",
+            "style": "colloquial",
+            "gold": "MOR-06",
+            "gold_title": "Forbearance and Repayment Plans",
+            "top3": [
+              "MOR-05",
+              "PAY-08",
+              "LEN-06"
+            ],
+            "top3_titles": [
+              "Mortgage Arrears Management",
+              "Standing Order Administration",
+              "Debt Collection and Arrears Management"
+            ],
+            "class": "vocabulary_mismatch"
+          },
+          {
+            "qid": "Q058",
+            "q": "who checks if home loan seekers can pay us back?",
+            "style": "colloquial",
+            "gold": "MOR-07",
+            "gold_title": "Mortgage Underwriting Governance",
+            "top3": [
+              "MOR-01",
+              "LEN-01",
+              "LEN-08"
+            ],
+            "top3_titles": [
+              "Mortgage Application Verification Policy",
+              "Personal Loan Origination Standards",
+              "Loan Product Modification and Refinancing"
+            ],
+            "class": "vocabulary_mismatch"
+          },
+          {
+            "qid": "Q060",
+            "q": "max ltv for new home purchasers?",
+            "style": "colloquial",
+            "gold": "MOR-07",
+            "gold_title": "Mortgage Underwriting Governance",
+            "top3": [
+              "MOR-02",
+              "MOR-04",
+              "MOR-03"
+            ],
+            "top3_titles": [
+              "Mortgage Porting Procedures",
+              "Property Valuation Standards",
+              "Remortgage Processing Guidelines"
+            ],
+            "class": "near_neighbor_same_segment"
+          },
+          {
+            "qid": "Q066",
+            "q": "how do i flag someone acting shady to the security team?",
+            "style": "colloquial",
+            "gold": "FIN-01",
+            "gold_title": "Internal Fraud Referral Policy",
+            "top3": [
+              "SER-08",
+              "PAY-05",
+              "FIN-02"
+            ],
+            "top3_titles": [
+              "Third-Party Banking Authorization Policy",
+              "Authorised Push Payment (APP) Scams",
+              "Suspicious Activity Report (SAR) Filing Procedure"
+            ],
+            "class": "vocabulary_mismatch"
+          },
+          {
+            "qid": "Q072",
+            "q": "who checks if we need to send off those fraud alerts to the authorities before the deadline?",
+            "style": "colloquial",
+            "gold": "FIN-02",
+            "gold_title": "Suspicious Activity Report (SAR) Filing Procedure",
+            "top3": [
+              "FIN-07",
+              "PAY-06",
+              "PAY-05"
+            ],
+            "top3_titles": [
+              "Transaction Monitoring and Threshold Alerts",
+              "Customer Reimbursement Policy",
+              "Authorised Push Payment (APP) Scams"
+            ],
+            "class": "vocabulary_mismatch"
+          },
+          {
+            "qid": "Q074",
+            "q": "how do we check if foreign money moves are okay to send?",
+            "style": "colloquial",
+            "gold": "FIN-03",
+            "gold_title": "Sanctions Screening and Enforcement Protocol",
+            "top3": [
+              "PAY-07",
+              "PAY-01",
+              "FIN-07"
+            ],
+            "top3_titles": [
+              "International Wire Transfer Policy",
+              "Faster Payments Operational Standards",
+              "Transaction Monitoring and Threshold Alerts"
+            ],
+            "class": "vocabulary_mismatch"
+          }
+        ]
+      }
+    },
+    "R5_dense_chunks_rerank": {
+      "summary": {
+        "n": 192,
+        "recall_at_1": 0.839,
+        "recall_at_3": 0.896,
+        "mrr_at_10": 0.875,
+        "recall_at_3_ci95": [
+          0.845,
+          0.932
+        ],
+        "fact_in_top3_chunks": 0.839,
+        "rerank_errors": 0,
+        "rerank_seconds": 30.5
+      },
+      "by_segment": {
+        "fincrime": {
+          "k": 27,
+          "n": 31,
+          "rate": 0.871,
+          "ci95": [
+            0.711,
+            0.949
+          ]
+        },
+        "lending": {
+          "k": 30,
+          "n": 36,
+          "rate": 0.833,
+          "ci95": [
+            0.681,
+            0.921
+          ]
+        },
+        "mortgages": {
+          "k": 27,
+          "n": 30,
+          "rate": 0.9,
+          "ci95": [
+            0.744,
+            0.965
+          ]
+        },
+        "operations": {
+          "k": 27,
+          "n": 29,
+          "rate": 0.931,
+          "ci95": [
+            0.78,
+            0.981
+          ]
+        },
+        "payments": {
+          "k": 33,
+          "n": 36,
+          "rate": 0.917,
+          "ci95": [
+            0.782,
+            0.971
+          ]
+        },
+        "service": {
+          "k": 28,
+          "n": 30,
+          "rate": 0.933,
+          "ci95": [
+            0.787,
+            0.982
+          ]
+        }
+      },
+      "by_style": {
+        "colloquial": {
+          "k": 70,
+          "n": 85,
+          "rate": 0.824,
+          "ci95": [
+            0.729,
+            0.89
+          ]
+        },
+        "direct": {
+          "k": 95,
+          "n": 96,
+          "rate": 0.99,
+          "ci95": [
+            0.943,
+            0.998
+          ]
+        },
+        "welsh": {
+          "k": 7,
+          "n": 11,
+          "rate": 0.636,
+          "ci95": [
+            0.354,
+            0.848
+          ]
+        }
+      }
+    },
+    "R6_rewrite_dense_chunks_rerank": {
+      "summary": {
+        "n": 192,
+        "recall_at_1": 0.875,
+        "recall_at_3": 0.938,
+        "mrr_at_10": 0.908,
+        "recall_at_3_ci95": [
+          0.894,
+          0.964
+        ],
+        "fact_in_top3_chunks": 0.849,
+        "rewrite_and_rerank_seconds": 167.7,
+        "rerank_errors": 0
+      },
+      "by_segment": {
+        "fincrime": {
+          "k": 28,
+          "n": 31,
+          "rate": 0.903,
+          "ci95": [
+            0.751,
+            0.967
+          ]
+        },
+        "lending": {
+          "k": 32,
+          "n": 36,
+          "rate": 0.889,
+          "ci95": [
+            0.747,
+            0.956
+          ]
+        },
+        "mortgages": {
+          "k": 28,
+          "n": 30,
+          "rate": 0.933,
+          "ci95": [
+            0.787,
+            0.982
+          ]
+        },
+        "operations": {
+          "k": 29,
+          "n": 29,
+          "rate": 1.0,
+          "ci95": [
+            0.883,
+            1.0
+          ]
+        },
+        "payments": {
+          "k": 35,
+          "n": 36,
+          "rate": 0.972,
+          "ci95": [
+            0.858,
+            0.995
+          ]
+        },
+        "service": {
+          "k": 28,
+          "n": 30,
+          "rate": 0.933,
+          "ci95": [
+            0.787,
+            0.982
+          ]
+        }
+      },
+      "by_style": {
+        "colloquial": {
+          "k": 74,
+          "n": 85,
+          "rate": 0.871,
+          "ci95": [
+            0.783,
+            0.926
+          ]
+        },
+        "direct": {
+          "k": 95,
+          "n": 96,
+          "rate": 0.99,
+          "ci95": [
+            0.943,
+            0.998
+          ]
+        },
+        "welsh": {
+          "k": 11,
+          "n": 11,
+          "rate": 1.0,
+          "ci95": [
+            0.741,
+            1.0
+          ]
+        }
+      },
+      "rewrite_examples": [
+        {
+          "qid": "Q004",
+          "style": "colloquial",
+          "q": "newbie borrowing limit and how long to pay back?",
+          "rewrite": "maximum borrowing capacity and repayment term for new account holders"
+        },
+        {
+          "qid": "Q006",
+          "style": "colloquial",
+          "q": "how long until a new client gets their first 250 quid borrowing cap?",
+          "rewrite": "Timeframe for eligibility for initial \u00a3250 borrowing limit for new clients"
+        },
+        {
+          "qid": "Q008",
+          "style": "colloquial",
+          "q": "how long before we ping them about being in the red?",
+          "rewrite": "Determine the mandatory notification timeline for accounts maintaining a negative balance."
+        },
+        {
+          "qid": "Q010",
+          "style": "colloquial",
+          "q": "what's the lowest rating needed to get approved for a plastic?",
+          "rewrite": "minimum credit score requirement for credit card approval"
+        },
+        {
+          "qid": "Q012",
+          "style": "colloquial",
+          "q": "how much can a fresh account holder get to spend based on their earnings?",
+          "rewrite": "Determine the maximum expenditure limit for new account holders based on verified income."
+        },
+        {
+          "qid": "Q014",
+          "style": "colloquial",
+          "q": "how many wage stubs do I need for someone with a steady job?",
+          "rewrite": "Required number of pay stubs for applicants with salaried employment"
+        },
+        {
+          "qid": "Q018",
+          "style": "colloquial",
+          "q": "when do I need to send a loan file to a person for review?",
+          "rewrite": "Criteria for mandatory submission of loan files for secondary review"
+        },
+        {
+          "qid": "Q020",
+          "style": "colloquial",
+          "q": "how long do they have to finish reviewing my sent files?",
+          "rewrite": "Standard turnaround time for the review of submitted documentation"
+        },
+        {
+          "qid": "Q022",
+          "style": "colloquial",
+          "q": "how late before a missed bill counts as overdue?",
+          "rewrite": "grace period duration for delinquent account status"
+        },
+        {
+          "qid": "Q024",
+          "style": "colloquial",
+          "q": "how soon do we need to call someone who missed a payment?",
+          "rewrite": "Required timeframe for initial contact following a missed payment"
+        },
+        {
+          "qid": "Q026",
+          "style": "colloquial",
+          "q": "when do i need to verify where the cash came from for big individual borrowings?",
+          "rewrite": "Requirements for source of funds verification regarding significant individual credit facilities."
+        },
+        {
+          "qid": "Q028",
+          "style": "colloquial",
+          "q": "what do i need to run on a borrower to get their cash approved?",
+          "rewrite": "Required underwriting procedures and documentation for borrower cash disbursement approval"
+        }
+      ],
+      "failure_analysis": {
+        "misses": 12,
+        "classes": {
+          "vocabulary_mismatch": 11,
+          "other": 1
+        },
+        "examples": [
+          {
+            "qid": "Q014",
+            "q": "how many wage stubs do I need for someone with a steady job?",
+            "style": "colloquial",
+            "gold": "LEN-04",
+            "gold_title": "Affordability Assessment Framework",
+            "top3": [
+              "MOR-01",
+              "LEN-01",
+              "OPE-08"
+            ],
+            "top3_titles": [
+              "Mortgage Application Verification Policy",
+              "Personal Loan Origination Standards",
+              "Staff Training and Certification Policy"
+            ],
+            "class": "vocabulary_mismatch"
+          },
+          {
+            "qid": "Q018",
+            "q": "when do I need to send a loan file to a person for review?",
+            "style": "colloquial",
+            "gold": "LEN-05",
+            "gold_title": "Underwriting Referral Procedures",
+            "top3": [
+              "MOR-01",
+              "MOR-07",
+              "MOR-03"
+            ],
+            "top3_titles": [
+              "Mortgage Application Verification Policy",
+              "Mortgage Underwriting Governance",
+              "Remortgage Processing Guidelines"
+            ],
+            "class": "vocabulary_mismatch"
+          },
+          {
+            "qid": "Q028",
+            "q": "what do i need to run on a borrower to get their cash approved?",
+            "style": "colloquial",
+            "gold": "LEN-07",
+            "gold_title": "Anti-Money Laundering Lending Checks",
+            "top3": [
+              "LEN-01",
+              "MOR-07",
+              "LEN-05"
+            ],
+            "top3_titles": [
+              "Personal Loan Origination Standards",
+              "Mortgage Underwriting Governance",
+              "Underwriting Referral Procedures"
+            ],
+            "class": "vocabulary_mismatch"
+          },
+          {
+            "qid": "Q032",
+            "q": "how long do they take to check if someone can still afford their debt?",
+            "style": "colloquial",
+            "gold": "LEN-08",
+            "gold_title": "Loan Product Modification and Refinancing",
+            "top3": [
+              "LEN-04",
+              "MOR-06",
+              "LEN-06"
+            ],
+            "top3_titles": [
+              "Affordability Assessment Framework",
+              "Forbearance and Repayment Plans",
+              "Debt Collection and Arrears Management"
+            ],
+            "class": "vocabulary_mismatch"
+          },
+          {
+            "qid": "Q044",
+            "q": "how early do i need to get a switch request in before the rate ends?",
+            "style": "colloquial",
+            "gold": "MOR-03",
+            "gold_title": "Remortgage Processing Guidelines",
+            "top3": [
+              "MOR-02",
+              "LEN-08",
+              "MOR-06"
+            ],
+            "top3_titles": [
+              "Mortgage Porting Procedures",
+              "Loan Product Modification and Refinancing",
+              "Forbearance and Repayment Plans"
+            ],
+            "class": "vocabulary_mismatch"
+          },
+          {
+            "qid": "Q056",
+            "q": "how long can a temporary payment break last?",
+            "style": "colloquial",
+            "gold": "MOR-06",
+            "gold_title": "Forbearance and Repayment Plans",
+            "top3": [
+              "MOR-05",
+              "PAY-08",
+              "LEN-06"
+            ],
+            "top3_titles": [
+              "Mortgage Arrears Management",
+              "Standing Order Administration",
+              "Debt Collection and Arrears Management"
+            ],
+            "class": "vocabulary_mismatch"
+          },
+          {
+            "qid": "Q068",
+            "q": "how fast do i need to log a dodgy move?",
+            "style": "colloquial",
+            "gold": "FIN-01",
+            "gold_title": "Internal Fraud Referral Policy",
+            "top3": [
+              "PAY-01",
+              "FIN-02",
+              "FIN-07"
+            ],
+            "top3_titles": [
+              "Faster Payments Operational Standards",
+              "Suspicious Activity Report (SAR) Filing Procedure",
+              "Transaction Monitoring and Threshold Alerts"
+            ],
+            "class": "vocabulary_mismatch"
+          },
+          {
+            "qid": "Q078",
+            "q": "can a client add a note if their history is wrong?",
+            "style": "colloquial",
+            "gold": "FIN-04",
+            "gold_title": "Notice of Correction Policy for Credit Reporting",
+            "top3": [
+              "SER-08",
+              "LEN-08",
+              "FIN-01"
+            ],
+            "top3_titles": [
+              "Third-Party Banking Authorization Policy",
+              "Loan Product Modification and Refinancing",
+              "Internal Fraud Referral Policy"
+            ],
+            "class": "vocabulary_mismatch"
+          },
+          {
+            "qid": "Q092",
+            "q": "how fast do flagged payments need checking?",
+            "style": "colloquial",
+            "gold": "FIN-07",
+            "gold_title": "Transaction Monitoring and Threshold Alerts",
+            "top3": [
+              "FIN-03",
+              "PAY-07",
+              "PAY-05"
+            ],
+            "top3_titles": [
+              "Sanctions Screening and Enforcement Protocol",
+              "International Wire Transfer Policy",
+              "Authorised Push Payment (APP) Scams"
+            ],
+            "class": "vocabulary_mismatch"
+          },
+          {
+            "qid": "Q106",
+            "q": "how are clients covered if money is taken from their account by mistake?",
+            "style": "colloquial",
+            "gold": "PAY-03",
+            "gold_title": "Direct Debit Management Policy",
+            "top3": [
+              "PAY-06",
+              "PAY-05",
+              "FIN-01"
+            ],
+            "top3_titles": [
+              "Customer Reimbursement Policy",
+              "Authorised Push Payment (APP) Scams",
+              "Internal Fraud Referral Policy"
+            ],
+            "class": "vocabulary_mismatch"
+          },
+          {
+            "qid": "Q157",
+            "q": "What is the deadline for submitting legal documents to the Legal Department for verification?",
+            "style": "direct",
+            "gold": "SER-08",
+            "gold_title": "Third-Party Banking Authorization Policy",
+            "top3": [
+              "OPE-06",
+              "OPE-01",
+              "OPE-03"
+            ],
+            "top3_titles": [
+              "Customer Data Privacy Procedure",
+              "Record Retention Policy",
+              "Four-Eyes Principle Procedure"
+            ],
+            "class": "other"
+          },
+          {
+            "qid": "Q158",
+            "q": "how long do i have to send over these lawyer papers for checking?",
+            "style": "colloquial",
+            "gold": "SER-08",
+            "gold_title": "Third-Party Banking Authorization Policy",
+            "top3": [
+              "MOR-01",
+              "OPE-03",
+              "MOR-07"
+            ],
+            "top3_titles": [
+              "Mortgage Application Verification Policy",
+              "Four-Eyes Principle Procedure",
+              "Mortgage Underwriting Governance"
+            ],
+            "class": "vocabulary_mismatch"
+          }
+        ]
+      }
+    }
+  },
+  "gate": {
+    "rule": "PASS needs n >= 30, recall@3 >= 0.90 and lower 95% bound >= 0.85, and no drop > 0.03 vs baseline R1",
+    "by_style": {
+      "R0_keyword_chunks": {
+        "colloquial": {
+          "verdict": "FAIL",
+          "reasons": [
+            "rate 0.129 < 0.9",
+            "regression 0.8 -> 0.129"
+          ],
+          "k": 11,
+          "n": 85,
+          "rate": 0.129,
+          "ci95": [
+            0.074,
+            0.217
+          ]
+        },
+        "direct": {
+          "verdict": "PASS",
+          "reasons": [],
+          "k": 96,
+          "n": 96,
+          "rate": 1.0,
+          "ci95": [
+            0.962,
+            1.0
+          ]
+        },
+        "welsh": {
+          "verdict": "FAIL",
+          "reasons": [
+            "n=11 < 30",
+            "regression 0.545 -> 0.455"
+          ],
+          "k": 5,
+          "n": 11,
+          "rate": 0.455,
+          "ci95": [
+            0.213,
+            0.72
+          ]
+        }
+      },
+      "R1_dense_documents": {
+        "colloquial": {
+          "verdict": "FAIL",
+          "reasons": [
+            "rate 0.8 < 0.9"
+          ],
+          "k": 68,
+          "n": 85,
+          "rate": 0.8,
+          "ci95": [
+            0.703,
+            0.871
+          ]
+        },
+        "direct": {
+          "verdict": "PASS",
+          "reasons": [],
+          "k": 95,
+          "n": 96,
+          "rate": 0.99,
+          "ci95": [
+            0.943,
+            0.998
+          ]
+        },
+        "welsh": {
+          "verdict": "INSUFFICIENT",
+          "reasons": [
+            "n=11 < 30"
+          ],
+          "k": 6,
+          "n": 11,
+          "rate": 0.545,
+          "ci95": [
+            0.28,
+            0.787
+          ]
+        }
+      },
+      "R2_dense_chunks": {
+        "colloquial": {
+          "verdict": "FAIL",
+          "reasons": [
+            "rate 0.765 < 0.9",
+            "regression 0.8 -> 0.765"
+          ],
+          "k": 65,
+          "n": 85,
+          "rate": 0.765,
+          "ci95": [
+            0.664,
+            0.842
+          ]
+        },
+        "direct": {
+          "verdict": "PASS",
+          "reasons": [],
+          "k": 95,
+          "n": 96,
+          "rate": 0.99,
+          "ci95": [
+            0.943,
+            0.998
+          ]
+        },
+        "welsh": {
+          "verdict": "INSUFFICIENT",
+          "reasons": [
+            "n=11 < 30"
+          ],
+          "k": 8,
+          "n": 11,
+          "rate": 0.727,
+          "ci95": [
+            0.434,
+            0.903
+          ]
+        }
+      },
+      "R3_hybrid_chunks": {
+        "colloquial": {
+          "verdict": "FAIL",
+          "reasons": [
+            "rate 0.506 < 0.9",
+            "regression 0.8 -> 0.506"
+          ],
+          "k": 43,
+          "n": 85,
+          "rate": 0.506,
+          "ci95": [
+            0.402,
+            0.61
+          ]
+        },
+        "direct": {
+          "verdict": "PASS",
+          "reasons": [],
+          "k": 95,
+          "n": 96,
+          "rate": 0.99,
+          "ci95": [
+            0.943,
+            0.998
+          ]
+        },
+        "welsh": {
+          "verdict": "INSUFFICIENT",
+          "reasons": [
+            "n=11 < 30"
+          ],
+          "k": 7,
+          "n": 11,
+          "rate": 0.636,
+          "ci95": [
+            0.354,
+            0.848
+          ]
+        }
+      },
+      "R4_hybrid_rerank": {
+        "colloquial": {
+          "verdict": "FAIL",
+          "reasons": [
+            "rate 0.671 < 0.9",
+            "regression 0.8 -> 0.671"
+          ],
+          "k": 57,
+          "n": 85,
+          "rate": 0.671,
+          "ci95": [
+            0.565,
+            0.761
+          ]
+        },
+        "direct": {
+          "verdict": "PASS",
+          "reasons": [],
+          "k": 96,
+          "n": 96,
+          "rate": 1.0,
+          "ci95": [
+            0.962,
+            1.0
+          ]
+        },
+        "welsh": {
+          "verdict": "INSUFFICIENT",
+          "reasons": [
+            "n=11 < 30"
+          ],
+          "k": 7,
+          "n": 11,
+          "rate": 0.636,
+          "ci95": [
+            0.354,
+            0.848
+          ]
+        }
+      },
+      "R5_dense_chunks_rerank": {
+        "colloquial": {
+          "verdict": "FAIL",
+          "reasons": [
+            "rate 0.824 < 0.9"
+          ],
+          "k": 70,
+          "n": 85,
+          "rate": 0.824,
+          "ci95": [
+            0.729,
+            0.89
+          ]
+        },
+        "direct": {
+          "verdict": "PASS",
+          "reasons": [],
+          "k": 95,
+          "n": 96,
+          "rate": 0.99,
+          "ci95": [
+            0.943,
+            0.998
+          ]
+        },
+        "welsh": {
+          "verdict": "INSUFFICIENT",
+          "reasons": [
+            "n=11 < 30"
+          ],
+          "k": 7,
+          "n": 11,
+          "rate": 0.636,
+          "ci95": [
+            0.354,
+            0.848
+          ]
+        }
+      },
+      "R6_rewrite_dense_chunks_rerank": {
+        "colloquial": {
+          "verdict": "FAIL",
+          "reasons": [
+            "rate 0.871 < 0.9"
+          ],
+          "k": 74,
+          "n": 85,
+          "rate": 0.871,
+          "ci95": [
+            0.783,
+            0.926
+          ]
+        },
+        "direct": {
+          "verdict": "PASS",
+          "reasons": [],
+          "k": 95,
+          "n": 96,
+          "rate": 0.99,
+          "ci95": [
+            0.943,
+            0.998
+          ]
+        },
+        "welsh": {
+          "verdict": "INSUFFICIENT",
+          "reasons": [
+            "n=11 < 30"
+          ],
+          "k": 11,
+          "n": 11,
+          "rate": 1.0,
+          "ci95": [
+            0.741,
+            1.0
+          ]
+        }
+      }
+    },
+    "by_segment": {
+      "R0_keyword_chunks": {
+        "fincrime": {
+          "verdict": "FAIL",
+          "reasons": [
+            "rate 0.548 < 0.9",
+            "regression 0.871 -> 0.548"
+          ],
+          "k": 17,
+          "n": 31,
+          "rate": 0.548,
+          "ci95": [
+            0.378,
+            0.708
+          ]
+        },
+        "lending": {
+          "verdict": "FAIL",
+          "reasons": [
+            "rate 0.556 < 0.9",
+            "regression 0.806 -> 0.556"
+          ],
+          "k": 20,
+          "n": 36,
+          "rate": 0.556,
+          "ci95": [
+            0.396,
+            0.705
+          ]
+        },
+        "mortgages": {
+          "verdict": "FAIL",
+          "reasons": [
+            "rate 0.567 < 0.9",
+            "regression 0.867 -> 0.567"
+          ],
+          "k": 17,
+          "n": 30,
+          "rate": 0.567,
+          "ci95": [
+            0.392,
+            0.726
+          ]
+        },
+        "operations": {
+          "verdict": "FAIL",
+          "reasons": [
+            "n=29 < 30",
+            "regression 0.966 -> 0.655"
+          ],
+          "k": 19,
+          "n": 29,
+          "rate": 0.655,
+          "ci95": [
+            0.473,
+            0.801
+          ]
+        },
+        "payments": {
+          "verdict": "FAIL",
+          "reasons": [
+            "rate 0.583 < 0.9",
+            "regression 0.917 -> 0.583"
+          ],
+          "k": 21,
+          "n": 36,
+          "rate": 0.583,
+          "ci95": [
+            0.422,
+            0.729
+          ]
+        },
+        "service": {
+          "verdict": "FAIL",
+          "reasons": [
+            "rate 0.6 < 0.9",
+            "regression 0.867 -> 0.6"
+          ],
+          "k": 18,
+          "n": 30,
+          "rate": 0.6,
+          "ci95": [
+            0.423,
+            0.754
+          ]
+        }
+      },
+      "R1_dense_documents": {
+        "fincrime": {
+          "verdict": "FAIL",
+          "reasons": [
+            "rate 0.871 < 0.9"
+          ],
+          "k": 27,
+          "n": 31,
+          "rate": 0.871,
+          "ci95": [
+            0.711,
+            0.949
+          ]
+        },
+        "lending": {
+          "verdict": "FAIL",
+          "reasons": [
+            "rate 0.806 < 0.9"
+          ],
+          "k": 29,
+          "n": 36,
+          "rate": 0.806,
+          "ci95": [
+            0.65,
+            0.902
+          ]
+        },
+        "mortgages": {
+          "verdict": "FAIL",
+          "reasons": [
+            "rate 0.867 < 0.9"
+          ],
+          "k": 26,
+          "n": 30,
+          "rate": 0.867,
+          "ci95": [
+            0.703,
+            0.947
+          ]
+        },
+        "operations": {
+          "verdict": "INSUFFICIENT",
+          "reasons": [
+            "n=29 < 30"
+          ],
+          "k": 28,
+          "n": 29,
+          "rate": 0.966,
+          "ci95": [
+            0.828,
+            0.994
+          ]
+        },
+        "payments": {
+          "verdict": "FAIL",
+          "reasons": [
+            "lower bound 0.782 < 0.85"
+          ],
+          "k": 33,
+          "n": 36,
+          "rate": 0.917,
+          "ci95": [
+            0.782,
+            0.971
+          ]
+        },
+        "service": {
+          "verdict": "FAIL",
+          "reasons": [
+            "rate 0.867 < 0.9"
+          ],
+          "k": 26,
+          "n": 30,
+          "rate": 0.867,
+          "ci95": [
+            0.703,
+            0.947
+          ]
+        }
+      },
+      "R2_dense_chunks": {
+        "fincrime": {
+          "verdict": "FAIL",
+          "reasons": [
+            "rate 0.774 < 0.9",
+            "regression 0.871 -> 0.774"
+          ],
+          "k": 24,
+          "n": 31,
+          "rate": 0.774,
+          "ci95": [
+            0.602,
+            0.886
+          ]
+        },
+        "lending": {
+          "verdict": "FAIL",
+          "reasons": [
+            "rate 0.778 < 0.9"
+          ],
+          "k": 28,
+          "n": 36,
+          "rate": 0.778,
+          "ci95": [
+            0.619,
+            0.883
+          ]
+        },
+        "mortgages": {
+          "verdict": "FAIL",
+          "reasons": [
+            "lower bound 0.787 < 0.85"
+          ],
+          "k": 28,
+          "n": 30,
+          "rate": 0.933,
+          "ci95": [
+            0.787,
+            0.982
+          ]
+        },
+        "operations": {
+          "verdict": "FAIL",
+          "reasons": [
+            "n=29 < 30",
+            "regression 0.966 -> 0.931"
+          ],
+          "k": 27,
+          "n": 29,
+          "rate": 0.931,
+          "ci95": [
+            0.78,
+            0.981
+          ]
+        },
+        "payments": {
+          "verdict": "FAIL",
+          "reasons": [
+            "lower bound 0.819 < 0.85"
+          ],
+          "k": 34,
+          "n": 36,
+          "rate": 0.944,
+          "ci95": [
+            0.819,
+            0.985
+          ]
+        },
+        "service": {
+          "verdict": "FAIL",
+          "reasons": [
+            "lower bound 0.744 < 0.85"
+          ],
+          "k": 27,
+          "n": 30,
+          "rate": 0.9,
+          "ci95": [
+            0.744,
+            0.965
+          ]
+        }
+      },
+      "R3_hybrid_chunks": {
+        "fincrime": {
+          "verdict": "FAIL",
+          "reasons": [
+            "rate 0.677 < 0.9",
+            "regression 0.871 -> 0.677"
+          ],
+          "k": 21,
+          "n": 31,
+          "rate": 0.677,
+          "ci95": [
+            0.501,
+            0.814
+          ]
+        },
+        "lending": {
+          "verdict": "FAIL",
+          "reasons": [
+            "rate 0.778 < 0.9"
+          ],
+          "k": 28,
+          "n": 36,
+          "rate": 0.778,
+          "ci95": [
+            0.619,
+            0.883
+          ]
+        },
+        "mortgages": {
+          "verdict": "FAIL",
+          "reasons": [
+            "rate 0.8 < 0.9",
+            "regression 0.867 -> 0.8"
+          ],
+          "k": 24,
+          "n": 30,
+          "rate": 0.8,
+          "ci95": [
+            0.627,
+            0.905
+          ]
+        },
+        "operations": {
+          "verdict": "FAIL",
+          "reasons": [
+            "n=29 < 30",
+            "regression 0.966 -> 0.793"
+          ],
+          "k": 23,
+          "n": 29,
+          "rate": 0.793,
+          "ci95": [
+            0.616,
+            0.902
+          ]
+        },
+        "payments": {
+          "verdict": "FAIL",
+          "reasons": [
+            "rate 0.806 < 0.9",
+            "regression 0.917 -> 0.806"
+          ],
+          "k": 29,
+          "n": 36,
+          "rate": 0.806,
+          "ci95": [
+            0.65,
+            0.902
+          ]
+        },
+        "service": {
+          "verdict": "FAIL",
+          "reasons": [
+            "rate 0.667 < 0.9",
+            "regression 0.867 -> 0.667"
+          ],
+          "k": 20,
+          "n": 30,
+          "rate": 0.667,
+          "ci95": [
+            0.488,
+            0.808
+          ]
+        }
+      },
+      "R4_hybrid_rerank": {
+        "fincrime": {
+          "verdict": "FAIL",
+          "reasons": [
+            "rate 0.774 < 0.9",
+            "regression 0.871 -> 0.774"
+          ],
+          "k": 24,
+          "n": 31,
+          "rate": 0.774,
+          "ci95": [
+            0.602,
+            0.886
+          ]
+        },
+        "lending": {
+          "verdict": "FAIL",
+          "reasons": [
+            "rate 0.806 < 0.9"
+          ],
+          "k": 29,
+          "n": 36,
+          "rate": 0.806,
+          "ci95": [
+            0.65,
+            0.902
+          ]
+        },
+        "mortgages": {
+          "verdict": "FAIL",
+          "reasons": [
+            "rate 0.833 < 0.9",
+            "regression 0.867 -> 0.833"
+          ],
+          "k": 25,
+          "n": 30,
+          "rate": 0.833,
+          "ci95": [
+            0.664,
+            0.927
+          ]
+        },
+        "operations": {
+          "verdict": "INSUFFICIENT",
+          "reasons": [
+            "n=29 < 30"
+          ],
+          "k": 28,
+          "n": 29,
+          "rate": 0.966,
+          "ci95": [
+            0.828,
+            0.994
+          ]
+        },
+        "payments": {
+          "verdict": "FAIL",
+          "reasons": [
+            "rate 0.806 < 0.9",
+            "regression 0.917 -> 0.806"
+          ],
+          "k": 29,
+          "n": 36,
+          "rate": 0.806,
+          "ci95": [
+            0.65,
+            0.902
+          ]
+        },
+        "service": {
+          "verdict": "FAIL",
+          "reasons": [
+            "rate 0.833 < 0.9",
+            "regression 0.867 -> 0.833"
+          ],
+          "k": 25,
+          "n": 30,
+          "rate": 0.833,
+          "ci95": [
+            0.664,
+            0.927
+          ]
+        }
+      },
+      "R5_dense_chunks_rerank": {
+        "fincrime": {
+          "verdict": "FAIL",
+          "reasons": [
+            "rate 0.871 < 0.9"
+          ],
+          "k": 27,
+          "n": 31,
+          "rate": 0.871,
+          "ci95": [
+            0.711,
+            0.949
+          ]
+        },
+        "lending": {
+          "verdict": "FAIL",
+          "reasons": [
+            "rate 0.833 < 0.9"
+          ],
+          "k": 30,
+          "n": 36,
+          "rate": 0.833,
+          "ci95": [
+            0.681,
+            0.921
+          ]
+        },
+        "mortgages": {
+          "verdict": "FAIL",
+          "reasons": [
+            "lower bound 0.744 < 0.85"
+          ],
+          "k": 27,
+          "n": 30,
+          "rate": 0.9,
+          "ci95": [
+            0.744,
+            0.965
+          ]
+        },
+        "operations": {
+          "verdict": "FAIL",
+          "reasons": [
+            "n=29 < 30",
+            "regression 0.966 -> 0.931"
+          ],
+          "k": 27,
+          "n": 29,
+          "rate": 0.931,
+          "ci95": [
+            0.78,
+            0.981
+          ]
+        },
+        "payments": {
+          "verdict": "FAIL",
+          "reasons": [
+            "lower bound 0.782 < 0.85"
+          ],
+          "k": 33,
+          "n": 36,
+          "rate": 0.917,
+          "ci95": [
+            0.782,
+            0.971
+          ]
+        },
+        "service": {
+          "verdict": "FAIL",
+          "reasons": [
+            "lower bound 0.787 < 0.85"
+          ],
+          "k": 28,
+          "n": 30,
+          "rate": 0.933,
+          "ci95": [
+            0.787,
+            0.982
+          ]
+        }
+      },
+      "R6_rewrite_dense_chunks_rerank": {
+        "fincrime": {
+          "verdict": "FAIL",
+          "reasons": [
+            "lower bound 0.751 < 0.85"
+          ],
+          "k": 28,
+          "n": 31,
+          "rate": 0.903,
+          "ci95": [
+            0.751,
+            0.967
+          ]
+        },
+        "lending": {
+          "verdict": "FAIL",
+          "reasons": [
+            "rate 0.889 < 0.9"
+          ],
+          "k": 32,
+          "n": 36,
+          "rate": 0.889,
+          "ci95": [
+            0.747,
+            0.956
+          ]
+        },
+        "mortgages": {
+          "verdict": "FAIL",
+          "reasons": [
+            "lower bound 0.787 < 0.85"
+          ],
+          "k": 28,
+          "n": 30,
+          "rate": 0.933,
+          "ci95": [
+            0.787,
+            0.982
+          ]
+        },
+        "operations": {
+          "verdict": "INSUFFICIENT",
+          "reasons": [
+            "n=29 < 30"
+          ],
+          "k": 29,
+          "n": 29,
+          "rate": 1.0,
+          "ci95": [
+            0.883,
+            1.0
+          ]
+        },
+        "payments": {
+          "verdict": "PASS",
+          "reasons": [],
+          "k": 35,
+          "n": 36,
+          "rate": 0.972,
+          "ci95": [
+            0.858,
+            0.995
+          ]
+        },
+        "service": {
+          "verdict": "FAIL",
+          "reasons": [
+            "lower bound 0.787 < 0.85"
+          ],
+          "k": 28,
+          "n": 30,
+          "rate": 0.933,
+          "ci95": [
+            0.787,
+            0.982
+          ]
+        }
+      }
+    }
+  },
+  "injection_not_indexed": {
+    "pipeline": "R6",
+    "dropped_document": "MOR-01",
+    "dropped_title": "Mortgage Application Verification Policy",
+    "cause_simulated": "scanned PDF; parser returned no text; zero chunks; ingestion reported success",
+    "overall_recall_at_3_before": 0.938,
+    "overall_recall_at_3_after": 0.917,
+    "mortgages_before": {
+      "k": 28,
+      "n": 30,
+      "rate": 0.933,
+      "ci95": [
+        0.787,
+        0.982
+      ]
+    },
+    "mortgages_after": {
+      "k": 24,
+      "n": 30,
+      "rate": 0.8,
+      "ci95": [
+        0.627,
+        0.905
+      ]
+    },
+    "questions_on_dropped_document": 4,
+    "their_hits_after": 0,
+    "what_they_got_instead": [
+      [
+        "Personal Loan Origination Standards",
+        "Mortgage Underwriting Governance",
+        "Mortgage Product Disclosure Policy"
+      ],
+      [
+        "Mortgage Underwriting Governance",
+        "Remortgage Processing Guidelines",
+        "Property Valuation Standards"
+      ],
+      [
+        "Underwriting Referral Procedures",
+        "Personal Loan Origination Standards",
+        "Mortgage Underwriting Governance"
+      ],
+      [
+        "Four-Eyes Principle Procedure",
+        "Underwriting Referral Procedures",
+        "Notice of Correction Policy for Credit Reporting"
+      ]
+    ],
+    "coverage_check": {
+      "source_documents": 48,
+      "indexed_documents": 47,
+      "missing_from_index": [
+        "MOR-01"
+      ],
+      "labeled_gold_not_indexed": [
+        "MOR-01"
+      ],
+      "status": "FAIL"
+    },
+    "gate_after_by_segment": {
+      "fincrime": "FAIL",
+      "lending": "FAIL",
+      "mortgages": "FAIL",
+      "operations": "INSUFFICIENT",
+      "payments": "PASS",
+      "service": "FAIL"
+    }
+  },
+  "per_query": {
+    "R1_dense_documents": [
+      {
+        "qid": "Q001",
+        "segment": "lending",
+        "style": "direct",
+        "gold": "LEN-01",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "LEN-01",
+          "MOR-01",
+          "LEN-04"
+        ]
+      },
+      {
+        "qid": "Q003",
+        "segment": "lending",
+        "style": "direct",
+        "gold": "LEN-01",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "LEN-01",
+          "LEN-08",
+          "LEN-04"
+        ]
+      },
+      {
+        "qid": "Q004",
+        "segment": "lending",
+        "style": "colloquial",
+        "gold": "LEN-01",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "LEN-01",
+          "LEN-03",
+          "LEN-02"
+        ]
+      },
+      {
+        "qid": "Q005",
+        "segment": "lending",
+        "style": "direct",
+        "gold": "LEN-02",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "LEN-02",
+          "PAY-04",
+          "LEN-01"
+        ]
+      },
+      {
+        "qid": "Q006",
+        "segment": "lending",
+        "style": "colloquial",
+        "gold": "LEN-02",
+        "hit1": false,
+        "hit3": true,
+        "rr": 0.5,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "LEN-01",
+          "LEN-02",
+          "LEN-03"
+        ]
+      },
+      {
+        "qid": "Q007",
+        "segment": "lending",
+        "style": "direct",
+        "gold": "LEN-02",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "LEN-02",
+          "MOR-05",
+          "OPE-05"
+        ]
+      },
+      {
+        "qid": "Q008",
+        "segment": "lending",
+        "style": "colloquial",
+        "gold": "LEN-02",
+        "hit1": false,
+        "hit3": false,
+        "rr": 0.0,
+        "fact_in_top3_chunks": false,
+        "top3": [
+          "OPE-05",
+          "MOR-05",
+          "FIN-06"
+        ]
+      },
+      {
+        "qid": "Q009",
+        "segment": "lending",
+        "style": "direct",
+        "gold": "LEN-03",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "LEN-03",
+          "LEN-01",
+          "MOR-01"
+        ]
+      },
+      {
+        "qid": "Q010",
+        "segment": "lending",
+        "style": "colloquial",
+        "gold": "LEN-03",
+        "hit1": false,
+        "hit3": false,
+        "rr": 0.2,
+        "fact_in_top3_chunks": false,
+        "top3": [
+          "LEN-01",
+          "LEN-04",
+          "MOR-07"
+        ]
+      },
+      {
+        "qid": "Q011",
+        "segment": "lending",
+        "style": "direct",
+        "gold": "LEN-03",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "LEN-03",
+          "PAY-04",
+          "LEN-01"
+        ]
+      },
+      {
+        "qid": "Q012",
+        "segment": "lending",
+        "style": "colloquial",
+        "gold": "LEN-03",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "LEN-03",
+          "LEN-02",
+          "PAY-04"
+        ]
+      },
+      {
+        "qid": "Q013",
+        "segment": "lending",
+        "style": "direct",
+        "gold": "LEN-04",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "LEN-04",
+          "LEN-01",
+          "MOR-01"
+        ]
+      },
+      {
+        "qid": "Q014",
+        "segment": "lending",
+        "style": "colloquial",
+        "gold": "LEN-04",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "LEN-04",
+          "MOR-01",
+          "LEN-01"
+        ]
+      },
+      {
+        "qid": "Q015",
+        "segment": "lending",
+        "style": "direct",
+        "gold": "LEN-04",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "LEN-04",
+          "LEN-01",
+          "LEN-03"
+        ]
+      },
+      {
+        "qid": "Q017",
+        "segment": "lending",
+        "style": "direct",
+        "gold": "LEN-05",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "LEN-05",
+          "MOR-07",
+          "LEN-01"
+        ]
+      },
+      {
+        "qid": "Q018",
+        "segment": "lending",
+        "style": "colloquial",
+        "gold": "LEN-05",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "LEN-05",
+          "LEN-08",
+          "LEN-07"
+        ]
+      },
+      {
+        "qid": "Q019",
+        "segment": "lending",
+        "style": "direct",
+        "gold": "LEN-05",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "LEN-05",
+          "MOR-07",
+          "MOR-06"
+        ]
+      },
+      {
+        "qid": "Q020",
+        "segment": "lending",
+        "style": "colloquial",
+        "gold": "LEN-05",
+        "hit1": false,
+        "hit3": false,
+        "rr": 0.2,
+        "fact_in_top3_chunks": false,
+        "top3": [
+          "FIN-03",
+          "PAY-01",
+          "PAY-03"
+        ]
+      },
+      {
+        "qid": "Q021",
+        "segment": "lending",
+        "style": "direct",
+        "gold": "LEN-06",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "LEN-06",
+          "MOR-05",
+          "MOR-06"
+        ]
+      },
+      {
+        "qid": "Q022",
+        "segment": "lending",
+        "style": "colloquial",
+        "gold": "LEN-06",
+        "hit1": false,
+        "hit3": true,
+        "rr": 0.5,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "MOR-05",
+          "LEN-06",
+          "MOR-06"
+        ]
+      },
+      {
+        "qid": "Q023",
+        "segment": "lending",
+        "style": "direct",
+        "gold": "LEN-06",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "LEN-06",
+          "MOR-05",
+          "SER-01"
+        ]
+      },
+      {
+        "qid": "Q024",
+        "segment": "lending",
+        "style": "colloquial",
+        "gold": "LEN-06",
+        "hit1": false,
+        "hit3": true,
+        "rr": 0.5,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "MOR-05",
+          "LEN-06",
+          "PAY-06"
+        ]
+      },
+      {
+        "qid": "Q025",
+        "segment": "lending",
+        "style": "direct",
+        "gold": "LEN-07",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "LEN-07",
+          "LEN-01",
+          "LEN-04"
+        ]
+      },
+      {
+        "qid": "Q026",
+        "segment": "lending",
+        "style": "colloquial",
+        "gold": "LEN-07",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "LEN-07",
+          "MOR-01",
+          "LEN-01"
+        ]
+      },
+      {
+        "qid": "Q027",
+        "segment": "lending",
+        "style": "direct",
+        "gold": "LEN-07",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "LEN-07",
+          "MOR-01",
+          "MOR-07"
+        ]
+      },
+      {
+        "qid": "Q028",
+        "segment": "lending",
+        "style": "colloquial",
+        "gold": "LEN-07",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "LEN-07",
+          "LEN-01",
+          "LEN-04"
+        ]
+      },
+      {
+        "qid": "Q029",
+        "segment": "lending",
+        "style": "direct",
+        "gold": "LEN-08",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "LEN-08",
+          "LEN-01",
+          "MOR-02"
+        ]
+      },
+      {
+        "qid": "Q030",
+        "segment": "lending",
+        "style": "colloquial",
+        "gold": "LEN-08",
+        "hit1": false,
+        "hit3": true,
+        "rr": 0.5,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "MOR-06",
+          "LEN-08",
+          "LEN-06"
+        ]
+      },
+      {
+        "qid": "Q031",
+        "segment": "lending",
+        "style": "direct",
+        "gold": "LEN-08",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "LEN-08",
+          "LEN-05",
+          "MOR-02"
+        ]
+      },
+      {
+        "qid": "Q032",
+        "segment": "lending",
+        "style": "colloquial",
+        "gold": "LEN-08",
+        "hit1": false,
+        "hit3": false,
+        "rr": 0.0,
+        "fact_in_top3_chunks": false,
+        "top3": [
+          "LEN-04",
+          "LEN-06",
+          "MOR-05"
+        ]
+      },
+      {
+        "qid": "Q033",
+        "segment": "mortgages",
+        "style": "direct",
+        "gold": "MOR-01",
+        "hit1": false,
+        "hit3": true,
+        "rr": 0.3333333333333333,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "MOR-07",
+          "LEN-05",
+          "MOR-01"
+        ]
+      },
+      {
+        "qid": "Q034",
+        "segment": "mortgages",
+        "style": "colloquial",
+        "gold": "MOR-01",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "MOR-01",
+          "MOR-07",
+          "LEN-05"
+        ]
+      },
+      {
+        "qid": "Q035",
+        "segment": "mortgages",
+        "style": "direct",
+        "gold": "MOR-01",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "MOR-01",
+          "MOR-03",
+          "MOR-08"
+        ]
+      },
+      {
+        "qid": "Q036",
+        "segment": "mortgages",
+        "style": "colloquial",
+        "gold": "MOR-01",
+        "hit1": false,
+        "hit3": false,
+        "rr": 0.0,
+        "fact_in_top3_chunks": false,
+        "top3": [
+          "MOR-03",
+          "PAY-03",
+          "FIN-04"
+        ]
+      },
+      {
+        "qid": "Q037",
+        "segment": "mortgages",
+        "style": "direct",
+        "gold": "MOR-02",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "MOR-02",
+          "MOR-07",
+          "LEN-08"
+        ]
+      },
+      {
+        "qid": "Q038",
+        "segment": "mortgages",
+        "style": "colloquial",
+        "gold": "MOR-02",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "MOR-02",
+          "MOR-03",
+          "MOR-04"
+        ]
+      },
+      {
+        "qid": "Q039",
+        "segment": "mortgages",
+        "style": "direct",
+        "gold": "MOR-02",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "MOR-02",
+          "LEN-08",
+          "MOR-03"
+        ]
+      },
+      {
+        "qid": "Q040",
+        "segment": "mortgages",
+        "style": "colloquial",
+        "gold": "MOR-02",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "MOR-02",
+          "LEN-08",
+          "MOR-06"
+        ]
+      },
+      {
+        "qid": "Q041",
+        "segment": "mortgages",
+        "style": "direct",
+        "gold": "MOR-03",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "MOR-03",
+          "MOR-01",
+          "LEN-01"
+        ]
+      },
+      {
+        "qid": "Q042",
+        "segment": "mortgages",
+        "style": "colloquial",
+        "gold": "MOR-03",
+        "hit1": false,
+        "hit3": true,
+        "rr": 0.3333333333333333,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "LEN-08",
+          "MOR-02",
+          "MOR-03"
+        ]
+      },
+      {
+        "qid": "Q043",
+        "segment": "mortgages",
+        "style": "direct",
+        "gold": "MOR-03",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "MOR-03",
+          "LEN-08",
+          "MOR-02"
+        ]
+      },
+      {
+        "qid": "Q044",
+        "segment": "mortgages",
+        "style": "colloquial",
+        "gold": "MOR-03",
+        "hit1": false,
+        "hit3": false,
+        "rr": 0.0,
+        "fact_in_top3_chunks": false,
+        "top3": [
+          "OPE-05",
+          "MOR-02",
+          "PAY-01"
+        ]
+      },
+      {
+        "qid": "Q045",
+        "segment": "mortgages",
+        "style": "direct",
+        "gold": "MOR-04",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "MOR-04",
+          "MOR-03",
+          "MOR-01"
+        ]
+      },
+      {
+        "qid": "Q046",
+        "segment": "mortgages",
+        "style": "colloquial",
+        "gold": "MOR-04",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "MOR-04",
+          "MOR-01",
+          "LEN-04"
+        ]
+      },
+      {
+        "qid": "Q047",
+        "segment": "mortgages",
+        "style": "direct",
+        "gold": "MOR-04",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "MOR-04",
+          "MOR-01",
+          "MOR-03"
+        ]
+      },
+      {
+        "qid": "Q048",
+        "segment": "mortgages",
+        "style": "colloquial",
+        "gold": "MOR-04",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "MOR-04",
+          "MOR-03",
+          "MOR-02"
+        ]
+      },
+      {
+        "qid": "Q049",
+        "segment": "mortgages",
+        "style": "direct",
+        "gold": "MOR-05",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "MOR-05",
+          "LEN-06",
+          "MOR-06"
+        ]
+      },
+      {
+        "qid": "Q050",
+        "segment": "mortgages",
+        "style": "colloquial",
+        "gold": "MOR-05",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "MOR-05",
+          "MOR-01",
+          "LEN-06"
+        ]
+      },
+      {
+        "qid": "Q051",
+        "segment": "mortgages",
+        "style": "direct",
+        "gold": "MOR-05",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "MOR-05",
+          "LEN-06",
+          "MOR-03"
+        ]
+      },
+      {
+        "qid": "Q052",
+        "segment": "mortgages",
+        "style": "colloquial",
+        "gold": "MOR-05",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "MOR-05",
+          "MOR-03",
+          "LEN-08"
+        ]
+      },
+      {
+        "qid": "Q053",
+        "segment": "mortgages",
+        "style": "direct",
+        "gold": "MOR-06",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "MOR-06",
+          "LEN-06",
+          "MOR-05"
+        ]
+      },
+      {
+        "qid": "Q055",
+        "segment": "mortgages",
+        "style": "direct",
+        "gold": "MOR-06",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "MOR-06",
+          "MOR-05",
+          "LEN-02"
+        ]
+      },
+      {
+        "qid": "Q056",
+        "segment": "mortgages",
+        "style": "colloquial",
+        "gold": "MOR-06",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "MOR-06",
+          "LEN-06",
+          "MOR-05"
+        ]
+      },
+      {
+        "qid": "Q057",
+        "segment": "mortgages",
+        "style": "direct",
+        "gold": "MOR-07",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "MOR-07",
+          "MOR-01",
+          "MOR-04"
+        ]
+      },
+      {
+        "qid": "Q058",
+        "segment": "mortgages",
+        "style": "colloquial",
+        "gold": "MOR-07",
+        "hit1": false,
+        "hit3": false,
+        "rr": 0.2,
+        "fact_in_top3_chunks": false,
+        "top3": [
+          "MOR-01",
+          "LEN-07",
+          "MOR-04"
+        ]
+      },
+      {
+        "qid": "Q059",
+        "segment": "mortgages",
+        "style": "direct",
+        "gold": "MOR-07",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "MOR-07",
+          "MOR-04",
+          "MOR-08"
+        ]
+      },
+      {
+        "qid": "Q060",
+        "segment": "mortgages",
+        "style": "colloquial",
+        "gold": "MOR-07",
+        "hit1": false,
+        "hit3": false,
+        "rr": 0.125,
+        "fact_in_top3_chunks": false,
+        "top3": [
+          "MOR-04",
+          "MOR-02",
+          "LEN-04"
+        ]
+      },
+      {
+        "qid": "Q061",
+        "segment": "mortgages",
+        "style": "direct",
+        "gold": "MOR-08",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "MOR-08",
+          "LEN-04",
+          "MOR-04"
+        ]
+      },
+      {
+        "qid": "Q062",
+        "segment": "mortgages",
+        "style": "colloquial",
+        "gold": "MOR-08",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "MOR-08",
+          "MOR-04",
+          "MOR-03"
+        ]
+      },
+      {
+        "qid": "Q063",
+        "segment": "mortgages",
+        "style": "direct",
+        "gold": "MOR-08",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "MOR-08",
+          "MOR-07",
+          "MOR-01"
+        ]
+      },
+      {
+        "qid": "Q065",
+        "segment": "fincrime",
+        "style": "direct",
+        "gold": "FIN-01",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "FIN-01",
+          "FIN-08",
+          "FIN-02"
+        ]
+      },
+      {
+        "qid": "Q066",
+        "segment": "fincrime",
+        "style": "colloquial",
+        "gold": "FIN-01",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "FIN-01",
+          "FIN-08",
+          "FIN-02"
+        ]
+      },
+      {
+        "qid": "Q067",
+        "segment": "fincrime",
+        "style": "direct",
+        "gold": "FIN-01",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "FIN-01",
+          "FIN-08",
+          "FIN-02"
+        ]
+      },
+      {
+        "qid": "Q068",
+        "segment": "fincrime",
+        "style": "colloquial",
+        "gold": "FIN-01",
+        "hit1": false,
+        "hit3": false,
+        "rr": 0.1,
+        "fact_in_top3_chunks": false,
+        "top3": [
+          "FIN-02",
+          "FIN-07",
+          "PAY-01"
+        ]
+      },
+      {
+        "qid": "Q069",
+        "segment": "fincrime",
+        "style": "direct",
+        "gold": "FIN-02",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "FIN-02",
+          "FIN-07",
+          "FIN-03"
+        ]
+      },
+      {
+        "qid": "Q070",
+        "segment": "fincrime",
+        "style": "colloquial",
+        "gold": "FIN-02",
+        "hit1": false,
+        "hit3": true,
+        "rr": 0.5,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "OPE-03",
+          "FIN-02",
+          "PAY-07"
+        ]
+      },
+      {
+        "qid": "Q071",
+        "segment": "fincrime",
+        "style": "direct",
+        "gold": "FIN-02",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "FIN-02",
+          "FIN-03",
+          "LEN-07"
+        ]
+      },
+      {
+        "qid": "Q072",
+        "segment": "fincrime",
+        "style": "colloquial",
+        "gold": "FIN-02",
+        "hit1": false,
+        "hit3": true,
+        "rr": 0.3333333333333333,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "FIN-07",
+          "FIN-01",
+          "FIN-02"
+        ]
+      },
+      {
+        "qid": "Q073",
+        "segment": "fincrime",
+        "style": "direct",
+        "gold": "FIN-03",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "FIN-03",
+          "PAY-07",
+          "FIN-07"
+        ]
+      },
+      {
+        "qid": "Q074",
+        "segment": "fincrime",
+        "style": "colloquial",
+        "gold": "FIN-03",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "FIN-03",
+          "PAY-07",
+          "LEN-07"
+        ]
+      },
+      {
+        "qid": "Q075",
+        "segment": "fincrime",
+        "style": "direct",
+        "gold": "FIN-03",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "FIN-03",
+          "FIN-06",
+          "LEN-05"
+        ]
+      },
+      {
+        "qid": "Q076",
+        "segment": "fincrime",
+        "style": "colloquial",
+        "gold": "FIN-03",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "FIN-03",
+          "FIN-04",
+          "PAY-01"
+        ]
+      },
+      {
+        "qid": "Q077",
+        "segment": "fincrime",
+        "style": "direct",
+        "gold": "FIN-04",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "FIN-04",
+          "SER-01",
+          "FIN-02"
+        ]
+      },
+      {
+        "qid": "Q078",
+        "segment": "fincrime",
+        "style": "colloquial",
+        "gold": "FIN-04",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "FIN-04",
+          "OPE-01",
+          "MOR-05"
+        ]
+      },
+      {
+        "qid": "Q079",
+        "segment": "fincrime",
+        "style": "direct",
+        "gold": "FIN-04",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "FIN-04",
+          "SER-01",
+          "LEN-08"
+        ]
+      },
+      {
+        "qid": "Q080",
+        "segment": "fincrime",
+        "style": "colloquial",
+        "gold": "FIN-04",
+        "hit1": false,
+        "hit3": true,
+        "rr": 0.3333333333333333,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "SER-01",
+          "PAY-03",
+          "FIN-04"
+        ]
+      },
+      {
+        "qid": "Q081",
+        "segment": "fincrime",
+        "style": "direct",
+        "gold": "FIN-05",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "FIN-05",
+          "MOR-01",
+          "LEN-01"
+        ]
+      },
+      {
+        "qid": "Q083",
+        "segment": "fincrime",
+        "style": "direct",
+        "gold": "FIN-05",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "FIN-05",
+          "MOR-01",
+          "OPE-03"
+        ]
+      },
+      {
+        "qid": "Q084",
+        "segment": "fincrime",
+        "style": "colloquial",
+        "gold": "FIN-05",
+        "hit1": false,
+        "hit3": false,
+        "rr": 0.0,
+        "fact_in_top3_chunks": false,
+        "top3": [
+          "FIN-06",
+          "PAY-05",
+          "SER-08"
+        ]
+      },
+      {
+        "qid": "Q085",
+        "segment": "fincrime",
+        "style": "direct",
+        "gold": "FIN-06",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "FIN-06",
+          "FIN-03",
+          "LEN-07"
+        ]
+      },
+      {
+        "qid": "Q086",
+        "segment": "fincrime",
+        "style": "colloquial",
+        "gold": "FIN-06",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "FIN-06",
+          "LEN-07",
+          "MOR-01"
+        ]
+      },
+      {
+        "qid": "Q087",
+        "segment": "fincrime",
+        "style": "direct",
+        "gold": "FIN-06",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "FIN-06",
+          "LEN-05",
+          "OPE-03"
+        ]
+      },
+      {
+        "qid": "Q088",
+        "segment": "fincrime",
+        "style": "colloquial",
+        "gold": "FIN-06",
+        "hit1": false,
+        "hit3": false,
+        "rr": 0.14285714285714285,
+        "fact_in_top3_chunks": false,
+        "top3": [
+          "FIN-01",
+          "FIN-02",
+          "FIN-03"
+        ]
+      },
+      {
+        "qid": "Q089",
+        "segment": "fincrime",
+        "style": "direct",
+        "gold": "FIN-07",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "FIN-07",
+          "PAY-04",
+          "FIN-03"
+        ]
+      },
+      {
+        "qid": "Q090",
+        "segment": "fincrime",
+        "style": "colloquial",
+        "gold": "FIN-07",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "FIN-07",
+          "PAY-04",
+          "FIN-06"
+        ]
+      },
+      {
+        "qid": "Q091",
+        "segment": "fincrime",
+        "style": "direct",
+        "gold": "FIN-07",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "FIN-07",
+          "MOR-05",
+          "FIN-02"
+        ]
+      },
+      {
+        "qid": "Q092",
+        "segment": "fincrime",
+        "style": "colloquial",
+        "gold": "FIN-07",
+        "hit1": false,
+        "hit3": false,
+        "rr": 0.25,
+        "fact_in_top3_chunks": false,
+        "top3": [
+          "PAY-01",
+          "PAY-02",
+          "FIN-03"
+        ]
+      },
+      {
+        "qid": "Q093",
+        "segment": "fincrime",
+        "style": "direct",
+        "gold": "FIN-08",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "FIN-08",
+          "FIN-01",
+          "FIN-02"
+        ]
+      },
+      {
+        "qid": "Q094",
+        "segment": "fincrime",
+        "style": "colloquial",
+        "gold": "FIN-08",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "FIN-08",
+          "FIN-01",
+          "FIN-02"
+        ]
+      },
+      {
+        "qid": "Q095",
+        "segment": "fincrime",
+        "style": "direct",
+        "gold": "FIN-08",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "FIN-08",
+          "FIN-01",
+          "SER-01"
+        ]
+      },
+      {
+        "qid": "Q096",
+        "segment": "fincrime",
+        "style": "colloquial",
+        "gold": "FIN-08",
+        "hit1": false,
+        "hit3": true,
+        "rr": 0.3333333333333333,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "FIN-01",
+          "PAY-05",
+          "FIN-08"
+        ]
+      },
+      {
+        "qid": "Q097",
+        "segment": "payments",
+        "style": "direct",
+        "gold": "PAY-01",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "PAY-01",
+          "PAY-03",
+          "SER-01"
+        ]
+      },
+      {
+        "qid": "Q098",
+        "segment": "payments",
+        "style": "colloquial",
+        "gold": "PAY-01",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "PAY-01",
+          "PAY-07",
+          "PAY-08"
+        ]
+      },
+      {
+        "qid": "Q099",
+        "segment": "payments",
+        "style": "direct",
+        "gold": "PAY-01",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "PAY-01",
+          "PAY-02",
+          "PAY-03"
+        ]
+      },
+      {
+        "qid": "Q100",
+        "segment": "payments",
+        "style": "colloquial",
+        "gold": "PAY-01",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "PAY-01",
+          "PAY-07",
+          "PAY-02"
+        ]
+      },
+      {
+        "qid": "Q101",
+        "segment": "payments",
+        "style": "direct",
+        "gold": "PAY-02",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "PAY-02",
+          "PAY-01",
+          "PAY-05"
+        ]
+      },
+      {
+        "qid": "Q102",
+        "segment": "payments",
+        "style": "colloquial",
+        "gold": "PAY-02",
+        "hit1": false,
+        "hit3": true,
+        "rr": 0.3333333333333333,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "PAY-07",
+          "PAY-01",
+          "PAY-02"
+        ]
+      },
+      {
+        "qid": "Q103",
+        "segment": "payments",
+        "style": "direct",
+        "gold": "PAY-02",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "PAY-02",
+          "PAY-01",
+          "PAY-03"
+        ]
+      },
+      {
+        "qid": "Q105",
+        "segment": "payments",
+        "style": "direct",
+        "gold": "PAY-03",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "PAY-03",
+          "LEN-02",
+          "OPE-01"
+        ]
+      },
+      {
+        "qid": "Q106",
+        "segment": "payments",
+        "style": "colloquial",
+        "gold": "PAY-03",
+        "hit1": false,
+        "hit3": false,
+        "rr": 0.25,
+        "fact_in_top3_chunks": false,
+        "top3": [
+          "PAY-06",
+          "PAY-05",
+          "LEN-02"
+        ]
+      },
+      {
+        "qid": "Q107",
+        "segment": "payments",
+        "style": "direct",
+        "gold": "PAY-03",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "PAY-03",
+          "PAY-01",
+          "PAY-02"
+        ]
+      },
+      {
+        "qid": "Q108",
+        "segment": "payments",
+        "style": "colloquial",
+        "gold": "PAY-03",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "PAY-03",
+          "PAY-08",
+          "LEN-06"
+        ]
+      },
+      {
+        "qid": "Q109",
+        "segment": "payments",
+        "style": "direct",
+        "gold": "PAY-04",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "PAY-04",
+          "LEN-03",
+          "PAY-01"
+        ]
+      },
+      {
+        "qid": "Q110",
+        "segment": "payments",
+        "style": "colloquial",
+        "gold": "PAY-04",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "PAY-04",
+          "PAY-07",
+          "PAY-02"
+        ]
+      },
+      {
+        "qid": "Q111",
+        "segment": "payments",
+        "style": "direct",
+        "gold": "PAY-04",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "PAY-04",
+          "LEN-02",
+          "PAY-01"
+        ]
+      },
+      {
+        "qid": "Q112",
+        "segment": "payments",
+        "style": "colloquial",
+        "gold": "PAY-04",
+        "hit1": false,
+        "hit3": true,
+        "rr": 0.5,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "PAY-01",
+          "PAY-04",
+          "OPE-04"
+        ]
+      },
+      {
+        "qid": "Q113",
+        "segment": "payments",
+        "style": "direct",
+        "gold": "PAY-05",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "PAY-05",
+          "PAY-06",
+          "PAY-02"
+        ]
+      },
+      {
+        "qid": "Q114",
+        "segment": "payments",
+        "style": "colloquial",
+        "gold": "PAY-05",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "PAY-05",
+          "PAY-06",
+          "FIN-07"
+        ]
+      },
+      {
+        "qid": "Q115",
+        "segment": "payments",
+        "style": "direct",
+        "gold": "PAY-05",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "PAY-05",
+          "FIN-03",
+          "PAY-02"
+        ]
+      },
+      {
+        "qid": "Q116",
+        "segment": "payments",
+        "style": "colloquial",
+        "gold": "PAY-05",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "PAY-05",
+          "FIN-07",
+          "FIN-01"
+        ]
+      },
+      {
+        "qid": "Q117",
+        "segment": "payments",
+        "style": "direct",
+        "gold": "PAY-06",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "PAY-06",
+          "PAY-05",
+          "FIN-01"
+        ]
+      },
+      {
+        "qid": "Q118",
+        "segment": "payments",
+        "style": "colloquial",
+        "gold": "PAY-06",
+        "hit1": false,
+        "hit3": true,
+        "rr": 0.5,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "PAY-05",
+          "PAY-06",
+          "FIN-02"
+        ]
+      },
+      {
+        "qid": "Q119",
+        "segment": "payments",
+        "style": "direct",
+        "gold": "PAY-06",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "PAY-06",
+          "SER-01",
+          "OPE-05"
+        ]
+      },
+      {
+        "qid": "Q120",
+        "segment": "payments",
+        "style": "colloquial",
+        "gold": "PAY-06",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "PAY-06",
+          "PAY-05",
+          "PAY-03"
+        ]
+      },
+      {
+        "qid": "Q121",
+        "segment": "payments",
+        "style": "direct",
+        "gold": "PAY-07",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "PAY-07",
+          "FIN-03",
+          "PAY-01"
+        ]
+      },
+      {
+        "qid": "Q122",
+        "segment": "payments",
+        "style": "colloquial",
+        "gold": "PAY-07",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "PAY-07",
+          "FIN-03",
+          "PAY-01"
+        ]
+      },
+      {
+        "qid": "Q123",
+        "segment": "payments",
+        "style": "direct",
+        "gold": "PAY-07",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "PAY-07",
+          "PAY-01",
+          "PAY-02"
+        ]
+      },
+      {
+        "qid": "Q124",
+        "segment": "payments",
+        "style": "colloquial",
+        "gold": "PAY-07",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "PAY-07",
+          "PAY-01",
+          "PAY-02"
+        ]
+      },
+      {
+        "qid": "Q125",
+        "segment": "payments",
+        "style": "direct",
+        "gold": "PAY-08",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "PAY-08",
+          "MOR-04",
+          "MOR-06"
+        ]
+      },
+      {
+        "qid": "Q126",
+        "segment": "payments",
+        "style": "colloquial",
+        "gold": "PAY-08",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "PAY-08",
+          "PAY-02",
+          "LEN-06"
+        ]
+      },
+      {
+        "qid": "Q127",
+        "segment": "payments",
+        "style": "direct",
+        "gold": "PAY-08",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "PAY-08",
+          "OPE-05",
+          "LEN-08"
+        ]
+      },
+      {
+        "qid": "Q128",
+        "segment": "payments",
+        "style": "colloquial",
+        "gold": "PAY-08",
+        "hit1": false,
+        "hit3": true,
+        "rr": 0.5,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "PAY-07",
+          "PAY-08",
+          "PAY-03"
+        ]
+      },
+      {
+        "qid": "Q129",
+        "segment": "service",
+        "style": "direct",
+        "gold": "SER-01",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "SER-01",
+          "FIN-08",
+          "PAY-06"
+        ]
+      },
+      {
+        "qid": "Q130",
+        "segment": "service",
+        "style": "colloquial",
+        "gold": "SER-01",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "SER-01",
+          "FIN-04",
+          "MOR-05"
+        ]
+      },
+      {
+        "qid": "Q131",
+        "segment": "service",
+        "style": "direct",
+        "gold": "SER-01",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "SER-01",
+          "FIN-04",
+          "PAY-06"
+        ]
+      },
+      {
+        "qid": "Q132",
+        "segment": "service",
+        "style": "colloquial",
+        "gold": "SER-01",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "SER-01",
+          "PAY-01",
+          "OPE-05"
+        ]
+      },
+      {
+        "qid": "Q133",
+        "segment": "service",
+        "style": "direct",
+        "gold": "SER-02",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "SER-02",
+          "OPE-08",
+          "SER-07"
+        ]
+      },
+      {
+        "qid": "Q134",
+        "segment": "service",
+        "style": "colloquial",
+        "gold": "SER-02",
+        "hit1": false,
+        "hit3": true,
+        "rr": 0.3333333333333333,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "SER-07",
+          "OPE-08",
+          "SER-02"
+        ]
+      },
+      {
+        "qid": "Q135",
+        "segment": "service",
+        "style": "direct",
+        "gold": "SER-02",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "SER-02",
+          "FIN-06",
+          "FIN-05"
+        ]
+      },
+      {
+        "qid": "Q136",
+        "segment": "service",
+        "style": "colloquial",
+        "gold": "SER-02",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "SER-02",
+          "LEN-04",
+          "FIN-06"
+        ]
+      },
+      {
+        "qid": "Q137",
+        "segment": "service",
+        "style": "direct",
+        "gold": "SER-03",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "SER-03",
+          "SER-01",
+          "SER-05"
+        ]
+      },
+      {
+        "qid": "Q138",
+        "segment": "service",
+        "style": "colloquial",
+        "gold": "SER-03",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "SER-03",
+          "PAY-08",
+          "PAY-03"
+        ]
+      },
+      {
+        "qid": "Q139",
+        "segment": "service",
+        "style": "direct",
+        "gold": "SER-03",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "SER-03",
+          "SER-05",
+          "LEN-06"
+        ]
+      },
+      {
+        "qid": "Q140",
+        "segment": "service",
+        "style": "colloquial",
+        "gold": "SER-03",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "SER-03",
+          "SER-05",
+          "SER-01"
+        ]
+      },
+      {
+        "qid": "Q141",
+        "segment": "service",
+        "style": "direct",
+        "gold": "SER-04",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "SER-04",
+          "SER-02",
+          "LEN-04"
+        ]
+      },
+      {
+        "qid": "Q142",
+        "segment": "service",
+        "style": "colloquial",
+        "gold": "SER-04",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "SER-04",
+          "SER-02",
+          "FIN-06"
+        ]
+      },
+      {
+        "qid": "Q143",
+        "segment": "service",
+        "style": "direct",
+        "gold": "SER-04",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "SER-04",
+          "SER-06",
+          "FIN-06"
+        ]
+      },
+      {
+        "qid": "Q144",
+        "segment": "service",
+        "style": "colloquial",
+        "gold": "SER-04",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "SER-04",
+          "SER-02",
+          "SER-06"
+        ]
+      },
+      {
+        "qid": "Q145",
+        "segment": "service",
+        "style": "direct",
+        "gold": "SER-05",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "SER-05",
+          "OPE-06",
+          "SER-01"
+        ]
+      },
+      {
+        "qid": "Q146",
+        "segment": "service",
+        "style": "colloquial",
+        "gold": "SER-05",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "SER-05",
+          "SER-04",
+          "LEN-05"
+        ]
+      },
+      {
+        "qid": "Q147",
+        "segment": "service",
+        "style": "direct",
+        "gold": "SER-05",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "SER-05",
+          "SER-01",
+          "LEN-08"
+        ]
+      },
+      {
+        "qid": "Q148",
+        "segment": "service",
+        "style": "colloquial",
+        "gold": "SER-05",
+        "hit1": false,
+        "hit3": false,
+        "rr": 0.2,
+        "fact_in_top3_chunks": false,
+        "top3": [
+          "FIN-04",
+          "PAY-01",
+          "FIN-06"
+        ]
+      },
+      {
+        "qid": "Q149",
+        "segment": "service",
+        "style": "direct",
+        "gold": "SER-06",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "SER-06",
+          "SER-04",
+          "LEN-07"
+        ]
+      },
+      {
+        "qid": "Q151",
+        "segment": "service",
+        "style": "direct",
+        "gold": "SER-06",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "SER-06",
+          "SER-01",
+          "PAY-01"
+        ]
+      },
+      {
+        "qid": "Q153",
+        "segment": "service",
+        "style": "direct",
+        "gold": "SER-07",
+        "hit1": false,
+        "hit3": true,
+        "rr": 0.5,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "OPE-08",
+          "SER-07",
+          "OPE-06"
+        ]
+      },
+      {
+        "qid": "Q154",
+        "segment": "service",
+        "style": "colloquial",
+        "gold": "SER-07",
+        "hit1": false,
+        "hit3": true,
+        "rr": 0.5,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "OPE-08",
+          "SER-07",
+          "MOR-03"
+        ]
+      },
+      {
+        "qid": "Q155",
+        "segment": "service",
+        "style": "direct",
+        "gold": "SER-07",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "SER-07",
+          "OPE-08",
+          "OPE-01"
+        ]
+      },
+      {
+        "qid": "Q156",
+        "segment": "service",
+        "style": "colloquial",
+        "gold": "SER-07",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "SER-07",
+          "OPE-08",
+          "FIN-05"
+        ]
+      },
+      {
+        "qid": "Q157",
+        "segment": "service",
+        "style": "direct",
+        "gold": "SER-08",
+        "hit1": false,
+        "hit3": false,
+        "rr": 0.1111111111111111,
+        "fact_in_top3_chunks": false,
+        "top3": [
+          "MOR-01",
+          "OPE-01",
+          "SER-01"
+        ]
+      },
+      {
+        "qid": "Q158",
+        "segment": "service",
+        "style": "colloquial",
+        "gold": "SER-08",
+        "hit1": false,
+        "hit3": false,
+        "rr": 0.0,
+        "fact_in_top3_chunks": false,
+        "top3": [
+          "PAY-02",
+          "LEN-07",
+          "OPE-03"
+        ]
+      },
+      {
+        "qid": "Q159",
+        "segment": "service",
+        "style": "direct",
+        "gold": "SER-08",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "SER-08",
+          "OPE-03",
+          "MOR-01"
+        ]
+      },
+      {
+        "qid": "Q160",
+        "segment": "service",
+        "style": "colloquial",
+        "gold": "SER-08",
+        "hit1": false,
+        "hit3": false,
+        "rr": 0.2,
+        "fact_in_top3_chunks": false,
+        "top3": [
+          "FIN-06",
+          "FIN-05",
+          "SER-04"
+        ]
+      },
+      {
+        "qid": "Q161",
+        "segment": "operations",
+        "style": "direct",
+        "gold": "OPE-01",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "OPE-01",
+          "FIN-04",
+          "OPE-06"
+        ]
+      },
+      {
+        "qid": "Q162",
+        "segment": "operations",
+        "style": "colloquial",
+        "gold": "OPE-01",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "OPE-01",
+          "PAY-03",
+          "SER-01"
+        ]
+      },
+      {
+        "qid": "Q163",
+        "segment": "operations",
+        "style": "direct",
+        "gold": "OPE-01",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "OPE-01",
+          "SER-05",
+          "SER-03"
+        ]
+      },
+      {
+        "qid": "Q164",
+        "segment": "operations",
+        "style": "colloquial",
+        "gold": "OPE-01",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "OPE-01",
+          "SER-03",
+          "MOR-03"
+        ]
+      },
+      {
+        "qid": "Q165",
+        "segment": "operations",
+        "style": "direct",
+        "gold": "OPE-02",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "OPE-02",
+          "OPE-06",
+          "FIN-07"
+        ]
+      },
+      {
+        "qid": "Q166",
+        "segment": "operations",
+        "style": "colloquial",
+        "gold": "OPE-02",
+        "hit1": false,
+        "hit3": false,
+        "rr": 0.125,
+        "fact_in_top3_chunks": false,
+        "top3": [
+          "MOR-01",
+          "OPE-03",
+          "OPE-06"
+        ]
+      },
+      {
+        "qid": "Q167",
+        "segment": "operations",
+        "style": "direct",
+        "gold": "OPE-02",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "OPE-02",
+          "FIN-07",
+          "PAY-01"
+        ]
+      },
+      {
+        "qid": "Q169",
+        "segment": "operations",
+        "style": "direct",
+        "gold": "OPE-03",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "OPE-03",
+          "FIN-06",
+          "FIN-03"
+        ]
+      },
+      {
+        "qid": "Q170",
+        "segment": "operations",
+        "style": "colloquial",
+        "gold": "OPE-03",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "OPE-03",
+          "SER-08",
+          "FIN-07"
+        ]
+      },
+      {
+        "qid": "Q171",
+        "segment": "operations",
+        "style": "direct",
+        "gold": "OPE-03",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "OPE-03",
+          "PAY-01",
+          "FIN-07"
+        ]
+      },
+      {
+        "qid": "Q172",
+        "segment": "operations",
+        "style": "colloquial",
+        "gold": "OPE-03",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "OPE-03",
+          "SER-08",
+          "LEN-05"
+        ]
+      },
+      {
+        "qid": "Q173",
+        "segment": "operations",
+        "style": "direct",
+        "gold": "OPE-04",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "OPE-04",
+          "OPE-01",
+          "PAY-03"
+        ]
+      },
+      {
+        "qid": "Q174",
+        "segment": "operations",
+        "style": "colloquial",
+        "gold": "OPE-04",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "OPE-04",
+          "OPE-01",
+          "FIN-07"
+        ]
+      },
+      {
+        "qid": "Q175",
+        "segment": "operations",
+        "style": "direct",
+        "gold": "OPE-04",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "OPE-04",
+          "LEN-02",
+          "FIN-07"
+        ]
+      },
+      {
+        "qid": "Q176",
+        "segment": "operations",
+        "style": "colloquial",
+        "gold": "OPE-04",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "OPE-04",
+          "LEN-02",
+          "PAY-08"
+        ]
+      },
+      {
+        "qid": "Q177",
+        "segment": "operations",
+        "style": "direct",
+        "gold": "OPE-05",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "OPE-05",
+          "SER-02",
+          "FIN-03"
+        ]
+      },
+      {
+        "qid": "Q179",
+        "segment": "operations",
+        "style": "direct",
+        "gold": "OPE-05",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "OPE-05",
+          "FIN-02",
+          "SER-01"
+        ]
+      },
+      {
+        "qid": "Q180",
+        "segment": "operations",
+        "style": "colloquial",
+        "gold": "OPE-05",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "OPE-05",
+          "SER-03",
+          "SER-04"
+        ]
+      },
+      {
+        "qid": "Q181",
+        "segment": "operations",
+        "style": "direct",
+        "gold": "OPE-06",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "OPE-06",
+          "SER-01",
+          "PAY-06"
+        ]
+      },
+      {
+        "qid": "Q182",
+        "segment": "operations",
+        "style": "colloquial",
+        "gold": "OPE-06",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "OPE-06",
+          "SER-05",
+          "SER-02"
+        ]
+      },
+      {
+        "qid": "Q183",
+        "segment": "operations",
+        "style": "direct",
+        "gold": "OPE-06",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "OPE-06",
+          "SER-05",
+          "SER-02"
+        ]
+      },
+      {
+        "qid": "Q184",
+        "segment": "operations",
+        "style": "colloquial",
+        "gold": "OPE-06",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "OPE-06",
+          "SER-05",
+          "SER-08"
+        ]
+      },
+      {
+        "qid": "Q185",
+        "segment": "operations",
+        "style": "direct",
+        "gold": "OPE-07",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "OPE-07",
+          "PAY-06",
+          "FIN-07"
+        ]
+      },
+      {
+        "qid": "Q186",
+        "segment": "operations",
+        "style": "colloquial",
+        "gold": "OPE-07",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "OPE-07",
+          "FIN-01",
+          "LEN-05"
+        ]
+      },
+      {
+        "qid": "Q187",
+        "segment": "operations",
+        "style": "direct",
+        "gold": "OPE-07",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "OPE-07",
+          "SER-07",
+          "LEN-05"
+        ]
+      },
+      {
+        "qid": "Q188",
+        "segment": "operations",
+        "style": "colloquial",
+        "gold": "OPE-07",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "OPE-07",
+          "MOR-04",
+          "SER-08"
+        ]
+      },
+      {
+        "qid": "Q189",
+        "segment": "operations",
+        "style": "direct",
+        "gold": "OPE-08",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "OPE-08",
+          "SER-07",
+          "SER-04"
+        ]
+      },
+      {
+        "qid": "Q191",
+        "segment": "operations",
+        "style": "direct",
+        "gold": "OPE-08",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "OPE-08",
+          "SER-07",
+          "OPE-01"
+        ]
+      },
+      {
+        "qid": "Q192",
+        "segment": "operations",
+        "style": "colloquial",
+        "gold": "OPE-08",
+        "hit1": false,
+        "hit3": true,
+        "rr": 0.5,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "SER-07",
+          "OPE-08",
+          "FIN-05"
+        ]
+      },
+      {
+        "qid": "Q193",
+        "segment": "lending",
+        "style": "welsh",
+        "gold": "LEN-01",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "LEN-01",
+          "LEN-04",
+          "PAY-01"
+        ]
+      },
+      {
+        "qid": "Q194",
+        "segment": "lending",
+        "style": "welsh",
+        "gold": "LEN-02",
+        "hit1": false,
+        "hit3": false,
+        "rr": 0.0,
+        "fact_in_top3_chunks": false,
+        "top3": [
+          "SER-01",
+          "FIN-03",
+          "MOR-05"
+        ]
+      },
+      {
+        "qid": "Q195",
+        "segment": "lending",
+        "style": "welsh",
+        "gold": "LEN-04",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "LEN-04",
+          "LEN-01",
+          "MOR-01"
+        ]
+      },
+      {
+        "qid": "Q196",
+        "segment": "lending",
+        "style": "welsh",
+        "gold": "LEN-05",
+        "hit1": false,
+        "hit3": false,
+        "rr": 0.25,
+        "fact_in_top3_chunks": false,
+        "top3": [
+          "SER-06",
+          "SER-01",
+          "FIN-03"
+        ]
+      },
+      {
+        "qid": "Q197",
+        "segment": "lending",
+        "style": "welsh",
+        "gold": "LEN-07",
+        "hit1": false,
+        "hit3": true,
+        "rr": 0.5,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "LEN-01",
+          "LEN-07",
+          "LEN-04"
+        ]
+      },
+      {
+        "qid": "Q198",
+        "segment": "lending",
+        "style": "welsh",
+        "gold": "LEN-08",
+        "hit1": false,
+        "hit3": false,
+        "rr": 0.0,
+        "fact_in_top3_chunks": false,
+        "top3": [
+          "PAY-02",
+          "LEN-04",
+          "SER-06"
+        ]
+      },
+      {
+        "qid": "Q199",
+        "segment": "payments",
+        "style": "welsh",
+        "gold": "PAY-02",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "PAY-02",
+          "PAY-01",
+          "OPE-04"
+        ]
+      },
+      {
+        "qid": "Q200",
+        "segment": "payments",
+        "style": "welsh",
+        "gold": "PAY-03",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "PAY-03",
+          "PAY-01",
+          "SER-06"
+        ]
+      },
+      {
+        "qid": "Q201",
+        "segment": "payments",
+        "style": "welsh",
+        "gold": "PAY-05",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "PAY-05",
+          "FIN-03",
+          "SER-06"
+        ]
+      },
+      {
+        "qid": "Q202",
+        "segment": "payments",
+        "style": "welsh",
+        "gold": "PAY-06",
+        "hit1": false,
+        "hit3": false,
+        "rr": 0.2,
+        "fact_in_top3_chunks": false,
+        "top3": [
+          "SER-01",
+          "LEN-06",
+          "MOR-05"
+        ]
+      },
+      {
+        "qid": "Q203",
+        "segment": "payments",
+        "style": "welsh",
+        "gold": "PAY-08",
+        "hit1": false,
+        "hit3": false,
+        "rr": 0.0,
+        "fact_in_top3_chunks": false,
+        "top3": [
+          "SER-06",
+          "MOR-07",
+          "OPE-07"
+        ]
+      }
+    ],
+    "R6_rewrite_dense_chunks_rerank": [
+      {
+        "qid": "Q001",
+        "segment": "lending",
+        "style": "direct",
+        "gold": "LEN-01",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "LEN-01",
+          "LEN-04",
+          "LEN-07"
+        ]
+      },
+      {
+        "qid": "Q003",
+        "segment": "lending",
+        "style": "direct",
+        "gold": "LEN-01",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "LEN-01",
+          "LEN-04",
+          "LEN-03"
+        ]
+      },
+      {
+        "qid": "Q004",
+        "segment": "lending",
+        "style": "colloquial",
+        "gold": "LEN-01",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "LEN-01",
+          "LEN-03",
+          "MOR-06"
+        ]
+      },
+      {
+        "qid": "Q005",
+        "segment": "lending",
+        "style": "direct",
+        "gold": "LEN-02",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "LEN-02",
+          "PAY-04",
+          "LEN-01"
+        ]
+      },
+      {
+        "qid": "Q006",
+        "segment": "lending",
+        "style": "colloquial",
+        "gold": "LEN-02",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "LEN-02",
+          "LEN-03",
+          "LEN-01"
+        ]
+      },
+      {
+        "qid": "Q007",
+        "segment": "lending",
+        "style": "direct",
+        "gold": "LEN-02",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "LEN-02",
+          "MOR-05",
+          "FIN-03"
+        ]
+      },
+      {
+        "qid": "Q008",
+        "segment": "lending",
+        "style": "colloquial",
+        "gold": "LEN-02",
+        "hit1": false,
+        "hit3": true,
+        "rr": 0.3333333333333333,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "LEN-06",
+          "MOR-05",
+          "LEN-02"
+        ]
+      },
+      {
+        "qid": "Q009",
+        "segment": "lending",
+        "style": "direct",
+        "gold": "LEN-03",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "LEN-03",
+          "MOR-01",
+          "LEN-01"
+        ]
+      },
+      {
+        "qid": "Q010",
+        "segment": "lending",
+        "style": "colloquial",
+        "gold": "LEN-03",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "LEN-03",
+          "LEN-04",
+          "MOR-01"
+        ]
+      },
+      {
+        "qid": "Q011",
+        "segment": "lending",
+        "style": "direct",
+        "gold": "LEN-03",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "LEN-03",
+          "PAY-04",
+          "LEN-04"
+        ]
+      },
+      {
+        "qid": "Q012",
+        "segment": "lending",
+        "style": "colloquial",
+        "gold": "LEN-03",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "LEN-03",
+          "PAY-04",
+          "SER-08"
+        ]
+      },
+      {
+        "qid": "Q013",
+        "segment": "lending",
+        "style": "direct",
+        "gold": "LEN-04",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "LEN-04",
+          "LEN-01",
+          "MOR-01"
+        ]
+      },
+      {
+        "qid": "Q014",
+        "segment": "lending",
+        "style": "colloquial",
+        "gold": "LEN-04",
+        "hit1": false,
+        "hit3": false,
+        "rr": 0.0,
+        "fact_in_top3_chunks": false,
+        "top3": [
+          "MOR-01",
+          "LEN-01",
+          "OPE-08"
+        ]
+      },
+      {
+        "qid": "Q015",
+        "segment": "lending",
+        "style": "direct",
+        "gold": "LEN-04",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "LEN-04",
+          "MOR-01",
+          "LEN-01"
+        ]
+      },
+      {
+        "qid": "Q017",
+        "segment": "lending",
+        "style": "direct",
+        "gold": "LEN-05",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "LEN-05",
+          "MOR-01",
+          "MOR-07"
+        ]
+      },
+      {
+        "qid": "Q018",
+        "segment": "lending",
+        "style": "colloquial",
+        "gold": "LEN-05",
+        "hit1": false,
+        "hit3": false,
+        "rr": 0.1111111111111111,
+        "fact_in_top3_chunks": false,
+        "top3": [
+          "MOR-01",
+          "MOR-07",
+          "MOR-03"
+        ]
+      },
+      {
+        "qid": "Q019",
+        "segment": "lending",
+        "style": "direct",
+        "gold": "LEN-05",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "LEN-05",
+          "MOR-07",
+          "MOR-06"
+        ]
+      },
+      {
+        "qid": "Q020",
+        "segment": "lending",
+        "style": "colloquial",
+        "gold": "LEN-05",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "LEN-05",
+          "OPE-02",
+          "MOR-07"
+        ]
+      },
+      {
+        "qid": "Q021",
+        "segment": "lending",
+        "style": "direct",
+        "gold": "LEN-06",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "LEN-06",
+          "MOR-05",
+          "LEN-04"
+        ]
+      },
+      {
+        "qid": "Q022",
+        "segment": "lending",
+        "style": "colloquial",
+        "gold": "LEN-06",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "LEN-06",
+          "LEN-02",
+          "MOR-05"
+        ]
+      },
+      {
+        "qid": "Q023",
+        "segment": "lending",
+        "style": "direct",
+        "gold": "LEN-06",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "LEN-06",
+          "LEN-02",
+          "MOR-05"
+        ]
+      },
+      {
+        "qid": "Q024",
+        "segment": "lending",
+        "style": "colloquial",
+        "gold": "LEN-06",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "LEN-06",
+          "MOR-05",
+          "PAY-05"
+        ]
+      },
+      {
+        "qid": "Q025",
+        "segment": "lending",
+        "style": "direct",
+        "gold": "LEN-07",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "LEN-07",
+          "LEN-01",
+          "MOR-07"
+        ]
+      },
+      {
+        "qid": "Q026",
+        "segment": "lending",
+        "style": "colloquial",
+        "gold": "LEN-07",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "LEN-07",
+          "MOR-01",
+          "MOR-07"
+        ]
+      },
+      {
+        "qid": "Q027",
+        "segment": "lending",
+        "style": "direct",
+        "gold": "LEN-07",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": false,
+        "top3": [
+          "LEN-07",
+          "FIN-02",
+          "FIN-03"
+        ]
+      },
+      {
+        "qid": "Q028",
+        "segment": "lending",
+        "style": "colloquial",
+        "gold": "LEN-07",
+        "hit1": false,
+        "hit3": false,
+        "rr": 0.0,
+        "fact_in_top3_chunks": false,
+        "top3": [
+          "LEN-01",
+          "MOR-07",
+          "LEN-05"
+        ]
+      },
+      {
+        "qid": "Q029",
+        "segment": "lending",
+        "style": "direct",
+        "gold": "LEN-08",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "LEN-08",
+          "MOR-02",
+          "MOR-05"
+        ]
+      },
+      {
+        "qid": "Q030",
+        "segment": "lending",
+        "style": "colloquial",
+        "gold": "LEN-08",
+        "hit1": false,
+        "hit3": true,
+        "rr": 0.5,
+        "fact_in_top3_chunks": false,
+        "top3": [
+          "MOR-03",
+          "LEN-08",
+          "MOR-06"
+        ]
+      },
+      {
+        "qid": "Q031",
+        "segment": "lending",
+        "style": "direct",
+        "gold": "LEN-08",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "LEN-08",
+          "LEN-04",
+          "LEN-01"
+        ]
+      },
+      {
+        "qid": "Q032",
+        "segment": "lending",
+        "style": "colloquial",
+        "gold": "LEN-08",
+        "hit1": false,
+        "hit3": false,
+        "rr": 0.16666666666666666,
+        "fact_in_top3_chunks": false,
+        "top3": [
+          "LEN-04",
+          "MOR-06",
+          "LEN-06"
+        ]
+      },
+      {
+        "qid": "Q033",
+        "segment": "mortgages",
+        "style": "direct",
+        "gold": "MOR-01",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "MOR-01",
+          "MOR-07",
+          "MOR-08"
+        ]
+      },
+      {
+        "qid": "Q034",
+        "segment": "mortgages",
+        "style": "colloquial",
+        "gold": "MOR-01",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "MOR-01",
+          "MOR-04",
+          "MOR-03"
+        ]
+      },
+      {
+        "qid": "Q035",
+        "segment": "mortgages",
+        "style": "direct",
+        "gold": "MOR-01",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "MOR-01",
+          "LEN-01",
+          "LEN-05"
+        ]
+      },
+      {
+        "qid": "Q036",
+        "segment": "mortgages",
+        "style": "colloquial",
+        "gold": "MOR-01",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": false,
+        "top3": [
+          "MOR-01",
+          "OPE-03",
+          "LEN-05"
+        ]
+      },
+      {
+        "qid": "Q037",
+        "segment": "mortgages",
+        "style": "direct",
+        "gold": "MOR-02",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "MOR-02",
+          "MOR-03",
+          "MOR-07"
+        ]
+      },
+      {
+        "qid": "Q038",
+        "segment": "mortgages",
+        "style": "colloquial",
+        "gold": "MOR-02",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "MOR-02",
+          "MOR-03",
+          "LEN-08"
+        ]
+      },
+      {
+        "qid": "Q039",
+        "segment": "mortgages",
+        "style": "direct",
+        "gold": "MOR-02",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "MOR-02",
+          "LEN-01",
+          "LEN-08"
+        ]
+      },
+      {
+        "qid": "Q040",
+        "segment": "mortgages",
+        "style": "colloquial",
+        "gold": "MOR-02",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "MOR-02",
+          "LEN-08",
+          "LEN-01"
+        ]
+      },
+      {
+        "qid": "Q041",
+        "segment": "mortgages",
+        "style": "direct",
+        "gold": "MOR-03",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "MOR-03",
+          "LEN-08",
+          "LEN-01"
+        ]
+      },
+      {
+        "qid": "Q042",
+        "segment": "mortgages",
+        "style": "colloquial",
+        "gold": "MOR-03",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "MOR-03",
+          "LEN-08",
+          "MOR-02"
+        ]
+      },
+      {
+        "qid": "Q043",
+        "segment": "mortgages",
+        "style": "direct",
+        "gold": "MOR-03",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "MOR-03",
+          "LEN-08",
+          "MOR-02"
+        ]
+      },
+      {
+        "qid": "Q044",
+        "segment": "mortgages",
+        "style": "colloquial",
+        "gold": "MOR-03",
+        "hit1": false,
+        "hit3": false,
+        "rr": 0.0,
+        "fact_in_top3_chunks": false,
+        "top3": [
+          "MOR-02",
+          "LEN-08",
+          "MOR-06"
+        ]
+      },
+      {
+        "qid": "Q045",
+        "segment": "mortgages",
+        "style": "direct",
+        "gold": "MOR-04",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "MOR-04",
+          "MOR-03",
+          "MOR-01"
+        ]
+      },
+      {
+        "qid": "Q046",
+        "segment": "mortgages",
+        "style": "colloquial",
+        "gold": "MOR-04",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "MOR-04",
+          "MOR-03",
+          "MOR-01"
+        ]
+      },
+      {
+        "qid": "Q047",
+        "segment": "mortgages",
+        "style": "direct",
+        "gold": "MOR-04",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "MOR-04",
+          "MOR-01",
+          "LEN-01"
+        ]
+      },
+      {
+        "qid": "Q048",
+        "segment": "mortgages",
+        "style": "colloquial",
+        "gold": "MOR-04",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "MOR-04",
+          "MOR-03",
+          "SER-08"
+        ]
+      },
+      {
+        "qid": "Q049",
+        "segment": "mortgages",
+        "style": "direct",
+        "gold": "MOR-05",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "MOR-05",
+          "LEN-06",
+          "FIN-07"
+        ]
+      },
+      {
+        "qid": "Q050",
+        "segment": "mortgages",
+        "style": "colloquial",
+        "gold": "MOR-05",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "MOR-05",
+          "LEN-06",
+          "FIN-07"
+        ]
+      },
+      {
+        "qid": "Q051",
+        "segment": "mortgages",
+        "style": "direct",
+        "gold": "MOR-05",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "MOR-05",
+          "LEN-06",
+          "MOR-03"
+        ]
+      },
+      {
+        "qid": "Q052",
+        "segment": "mortgages",
+        "style": "colloquial",
+        "gold": "MOR-05",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "MOR-05",
+          "LEN-06",
+          "MOR-03"
+        ]
+      },
+      {
+        "qid": "Q053",
+        "segment": "mortgages",
+        "style": "direct",
+        "gold": "MOR-06",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "MOR-06",
+          "LEN-06",
+          "LEN-02"
+        ]
+      },
+      {
+        "qid": "Q055",
+        "segment": "mortgages",
+        "style": "direct",
+        "gold": "MOR-06",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "MOR-06",
+          "LEN-06",
+          "MOR-05"
+        ]
+      },
+      {
+        "qid": "Q056",
+        "segment": "mortgages",
+        "style": "colloquial",
+        "gold": "MOR-06",
+        "hit1": false,
+        "hit3": false,
+        "rr": 0.25,
+        "fact_in_top3_chunks": false,
+        "top3": [
+          "MOR-05",
+          "PAY-08",
+          "LEN-06"
+        ]
+      },
+      {
+        "qid": "Q057",
+        "segment": "mortgages",
+        "style": "direct",
+        "gold": "MOR-07",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "MOR-07",
+          "LEN-05",
+          "LEN-04"
+        ]
+      },
+      {
+        "qid": "Q058",
+        "segment": "mortgages",
+        "style": "colloquial",
+        "gold": "MOR-07",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "MOR-07",
+          "LEN-04",
+          "MOR-01"
+        ]
+      },
+      {
+        "qid": "Q059",
+        "segment": "mortgages",
+        "style": "direct",
+        "gold": "MOR-07",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "MOR-07",
+          "LEN-04",
+          "MOR-08"
+        ]
+      },
+      {
+        "qid": "Q060",
+        "segment": "mortgages",
+        "style": "colloquial",
+        "gold": "MOR-07",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "MOR-07",
+          "LEN-04",
+          "MOR-02"
+        ]
+      },
+      {
+        "qid": "Q061",
+        "segment": "mortgages",
+        "style": "direct",
+        "gold": "MOR-08",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "MOR-08",
+          "MOR-07",
+          "MOR-04"
+        ]
+      },
+      {
+        "qid": "Q062",
+        "segment": "mortgages",
+        "style": "colloquial",
+        "gold": "MOR-08",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "MOR-08",
+          "MOR-01",
+          "MOR-03"
+        ]
+      },
+      {
+        "qid": "Q063",
+        "segment": "mortgages",
+        "style": "direct",
+        "gold": "MOR-08",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "MOR-08",
+          "MOR-07",
+          "MOR-01"
+        ]
+      },
+      {
+        "qid": "Q065",
+        "segment": "fincrime",
+        "style": "direct",
+        "gold": "FIN-01",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "FIN-01",
+          "FIN-02",
+          "FIN-08"
+        ]
+      },
+      {
+        "qid": "Q066",
+        "segment": "fincrime",
+        "style": "colloquial",
+        "gold": "FIN-01",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "FIN-01",
+          "SER-02",
+          "PAY-05"
+        ]
+      },
+      {
+        "qid": "Q067",
+        "segment": "fincrime",
+        "style": "direct",
+        "gold": "FIN-01",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "FIN-01",
+          "FIN-08",
+          "LEN-05"
+        ]
+      },
+      {
+        "qid": "Q068",
+        "segment": "fincrime",
+        "style": "colloquial",
+        "gold": "FIN-01",
+        "hit1": false,
+        "hit3": false,
+        "rr": 0.16666666666666666,
+        "fact_in_top3_chunks": false,
+        "top3": [
+          "PAY-01",
+          "FIN-02",
+          "FIN-07"
+        ]
+      },
+      {
+        "qid": "Q069",
+        "segment": "fincrime",
+        "style": "direct",
+        "gold": "FIN-02",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "FIN-02",
+          "FIN-07",
+          "LEN-07"
+        ]
+      },
+      {
+        "qid": "Q070",
+        "segment": "fincrime",
+        "style": "colloquial",
+        "gold": "FIN-02",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "FIN-02",
+          "FIN-07",
+          "PAY-05"
+        ]
+      },
+      {
+        "qid": "Q071",
+        "segment": "fincrime",
+        "style": "direct",
+        "gold": "FIN-02",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": false,
+        "top3": [
+          "FIN-02",
+          "LEN-07",
+          "FIN-03"
+        ]
+      },
+      {
+        "qid": "Q072",
+        "segment": "fincrime",
+        "style": "colloquial",
+        "gold": "FIN-02",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": false,
+        "top3": [
+          "FIN-02",
+          "FIN-07",
+          "FIN-03"
+        ]
+      },
+      {
+        "qid": "Q073",
+        "segment": "fincrime",
+        "style": "direct",
+        "gold": "FIN-03",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "FIN-03",
+          "PAY-07",
+          "PAY-01"
+        ]
+      },
+      {
+        "qid": "Q074",
+        "segment": "fincrime",
+        "style": "colloquial",
+        "gold": "FIN-03",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "FIN-03",
+          "PAY-07",
+          "PAY-01"
+        ]
+      },
+      {
+        "qid": "Q075",
+        "segment": "fincrime",
+        "style": "direct",
+        "gold": "FIN-03",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "FIN-03",
+          "OPE-03",
+          "LEN-05"
+        ]
+      },
+      {
+        "qid": "Q076",
+        "segment": "fincrime",
+        "style": "colloquial",
+        "gold": "FIN-03",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "FIN-03",
+          "OPE-03",
+          "FIN-01"
+        ]
+      },
+      {
+        "qid": "Q077",
+        "segment": "fincrime",
+        "style": "direct",
+        "gold": "FIN-04",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "FIN-04",
+          "SER-01",
+          "LEN-05"
+        ]
+      },
+      {
+        "qid": "Q078",
+        "segment": "fincrime",
+        "style": "colloquial",
+        "gold": "FIN-04",
+        "hit1": false,
+        "hit3": false,
+        "rr": 0.0,
+        "fact_in_top3_chunks": false,
+        "top3": [
+          "SER-08",
+          "LEN-08",
+          "FIN-01"
+        ]
+      },
+      {
+        "qid": "Q079",
+        "segment": "fincrime",
+        "style": "direct",
+        "gold": "FIN-04",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "FIN-04",
+          "SER-01",
+          "SER-05"
+        ]
+      },
+      {
+        "qid": "Q080",
+        "segment": "fincrime",
+        "style": "colloquial",
+        "gold": "FIN-04",
+        "hit1": false,
+        "hit3": true,
+        "rr": 0.5,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "PAY-03",
+          "FIN-04",
+          "MOR-01"
+        ]
+      },
+      {
+        "qid": "Q081",
+        "segment": "fincrime",
+        "style": "direct",
+        "gold": "FIN-05",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "FIN-05",
+          "SER-02",
+          "SER-08"
+        ]
+      },
+      {
+        "qid": "Q083",
+        "segment": "fincrime",
+        "style": "direct",
+        "gold": "FIN-05",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "FIN-05",
+          "SER-02",
+          "SER-08"
+        ]
+      },
+      {
+        "qid": "Q084",
+        "segment": "fincrime",
+        "style": "colloquial",
+        "gold": "FIN-05",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "FIN-05",
+          "SER-08",
+          "OPE-03"
+        ]
+      },
+      {
+        "qid": "Q085",
+        "segment": "fincrime",
+        "style": "direct",
+        "gold": "FIN-06",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "FIN-06",
+          "LEN-07",
+          "FIN-03"
+        ]
+      },
+      {
+        "qid": "Q086",
+        "segment": "fincrime",
+        "style": "colloquial",
+        "gold": "FIN-06",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "FIN-06",
+          "LEN-07",
+          "FIN-03"
+        ]
+      },
+      {
+        "qid": "Q087",
+        "segment": "fincrime",
+        "style": "direct",
+        "gold": "FIN-06",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": false,
+        "top3": [
+          "FIN-06",
+          "LEN-07",
+          "LEN-05"
+        ]
+      },
+      {
+        "qid": "Q088",
+        "segment": "fincrime",
+        "style": "colloquial",
+        "gold": "FIN-06",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": false,
+        "top3": [
+          "FIN-06",
+          "SER-02",
+          "SER-01"
+        ]
+      },
+      {
+        "qid": "Q089",
+        "segment": "fincrime",
+        "style": "direct",
+        "gold": "FIN-07",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "FIN-07",
+          "PAY-04",
+          "FIN-01"
+        ]
+      },
+      {
+        "qid": "Q090",
+        "segment": "fincrime",
+        "style": "colloquial",
+        "gold": "FIN-07",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "FIN-07",
+          "FIN-06",
+          "PAY-02"
+        ]
+      },
+      {
+        "qid": "Q091",
+        "segment": "fincrime",
+        "style": "direct",
+        "gold": "FIN-07",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "FIN-07",
+          "FIN-03",
+          "OPE-03"
+        ]
+      },
+      {
+        "qid": "Q092",
+        "segment": "fincrime",
+        "style": "colloquial",
+        "gold": "FIN-07",
+        "hit1": false,
+        "hit3": false,
+        "rr": 0.0,
+        "fact_in_top3_chunks": false,
+        "top3": [
+          "FIN-03",
+          "PAY-07",
+          "PAY-05"
+        ]
+      },
+      {
+        "qid": "Q093",
+        "segment": "fincrime",
+        "style": "direct",
+        "gold": "FIN-08",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "FIN-08",
+          "FIN-01",
+          "FIN-02"
+        ]
+      },
+      {
+        "qid": "Q094",
+        "segment": "fincrime",
+        "style": "colloquial",
+        "gold": "FIN-08",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "FIN-08",
+          "FIN-01",
+          "FIN-02"
+        ]
+      },
+      {
+        "qid": "Q095",
+        "segment": "fincrime",
+        "style": "direct",
+        "gold": "FIN-08",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "FIN-08",
+          "FIN-01",
+          "PAY-06"
+        ]
+      },
+      {
+        "qid": "Q096",
+        "segment": "fincrime",
+        "style": "colloquial",
+        "gold": "FIN-08",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "FIN-08",
+          "FIN-01",
+          "PAY-06"
+        ]
+      },
+      {
+        "qid": "Q097",
+        "segment": "payments",
+        "style": "direct",
+        "gold": "PAY-01",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "PAY-01",
+          "PAY-02",
+          "PAY-03"
+        ]
+      },
+      {
+        "qid": "Q098",
+        "segment": "payments",
+        "style": "colloquial",
+        "gold": "PAY-01",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "PAY-01",
+          "PAY-08",
+          "PAY-02"
+        ]
+      },
+      {
+        "qid": "Q099",
+        "segment": "payments",
+        "style": "direct",
+        "gold": "PAY-01",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "PAY-01",
+          "PAY-02",
+          "PAY-03"
+        ]
+      },
+      {
+        "qid": "Q100",
+        "segment": "payments",
+        "style": "colloquial",
+        "gold": "PAY-01",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "PAY-01",
+          "PAY-02",
+          "PAY-03"
+        ]
+      },
+      {
+        "qid": "Q101",
+        "segment": "payments",
+        "style": "direct",
+        "gold": "PAY-02",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "PAY-02",
+          "PAY-07",
+          "PAY-01"
+        ]
+      },
+      {
+        "qid": "Q102",
+        "segment": "payments",
+        "style": "colloquial",
+        "gold": "PAY-02",
+        "hit1": false,
+        "hit3": true,
+        "rr": 0.3333333333333333,
+        "fact_in_top3_chunks": false,
+        "top3": [
+          "PAY-01",
+          "PAY-07",
+          "PAY-02"
+        ]
+      },
+      {
+        "qid": "Q103",
+        "segment": "payments",
+        "style": "direct",
+        "gold": "PAY-02",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "PAY-02",
+          "PAY-03",
+          "PAY-08"
+        ]
+      },
+      {
+        "qid": "Q105",
+        "segment": "payments",
+        "style": "direct",
+        "gold": "PAY-03",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "PAY-03",
+          "PAY-08",
+          "PAY-01"
+        ]
+      },
+      {
+        "qid": "Q106",
+        "segment": "payments",
+        "style": "colloquial",
+        "gold": "PAY-03",
+        "hit1": false,
+        "hit3": false,
+        "rr": 0.125,
+        "fact_in_top3_chunks": false,
+        "top3": [
+          "PAY-06",
+          "PAY-05",
+          "FIN-01"
+        ]
+      },
+      {
+        "qid": "Q107",
+        "segment": "payments",
+        "style": "direct",
+        "gold": "PAY-03",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "PAY-03",
+          "PAY-08",
+          "PAY-07"
+        ]
+      },
+      {
+        "qid": "Q108",
+        "segment": "payments",
+        "style": "colloquial",
+        "gold": "PAY-03",
+        "hit1": false,
+        "hit3": true,
+        "rr": 0.5,
+        "fact_in_top3_chunks": false,
+        "top3": [
+          "PAY-08",
+          "PAY-03",
+          "PAY-07"
+        ]
+      },
+      {
+        "qid": "Q109",
+        "segment": "payments",
+        "style": "direct",
+        "gold": "PAY-04",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "PAY-04",
+          "PAY-01",
+          "FIN-07"
+        ]
+      },
+      {
+        "qid": "Q110",
+        "segment": "payments",
+        "style": "colloquial",
+        "gold": "PAY-04",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "PAY-04",
+          "PAY-01",
+          "FIN-07"
+        ]
+      },
+      {
+        "qid": "Q111",
+        "segment": "payments",
+        "style": "direct",
+        "gold": "PAY-04",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "PAY-04",
+          "PAY-01",
+          "SER-08"
+        ]
+      },
+      {
+        "qid": "Q112",
+        "segment": "payments",
+        "style": "colloquial",
+        "gold": "PAY-04",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "PAY-04",
+          "PAY-01",
+          "OPE-04"
+        ]
+      },
+      {
+        "qid": "Q113",
+        "segment": "payments",
+        "style": "direct",
+        "gold": "PAY-05",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "PAY-05",
+          "PAY-06",
+          "PAY-02"
+        ]
+      },
+      {
+        "qid": "Q114",
+        "segment": "payments",
+        "style": "colloquial",
+        "gold": "PAY-05",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "PAY-05",
+          "PAY-06",
+          "PAY-07"
+        ]
+      },
+      {
+        "qid": "Q115",
+        "segment": "payments",
+        "style": "direct",
+        "gold": "PAY-05",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "PAY-05",
+          "FIN-03",
+          "PAY-06"
+        ]
+      },
+      {
+        "qid": "Q116",
+        "segment": "payments",
+        "style": "colloquial",
+        "gold": "PAY-05",
+        "hit1": false,
+        "hit3": true,
+        "rr": 0.5,
+        "fact_in_top3_chunks": false,
+        "top3": [
+          "PAY-06",
+          "PAY-05",
+          "FIN-03"
+        ]
+      },
+      {
+        "qid": "Q117",
+        "segment": "payments",
+        "style": "direct",
+        "gold": "PAY-06",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "PAY-06",
+          "PAY-05",
+          "FIN-01"
+        ]
+      },
+      {
+        "qid": "Q118",
+        "segment": "payments",
+        "style": "colloquial",
+        "gold": "PAY-06",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "PAY-06",
+          "PAY-05",
+          "FIN-02"
+        ]
+      },
+      {
+        "qid": "Q119",
+        "segment": "payments",
+        "style": "direct",
+        "gold": "PAY-06",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "PAY-06",
+          "LEN-05",
+          "PAY-05"
+        ]
+      },
+      {
+        "qid": "Q120",
+        "segment": "payments",
+        "style": "colloquial",
+        "gold": "PAY-06",
+        "hit1": false,
+        "hit3": true,
+        "rr": 0.5,
+        "fact_in_top3_chunks": false,
+        "top3": [
+          "PAY-03",
+          "PAY-06",
+          "PAY-05"
+        ]
+      },
+      {
+        "qid": "Q121",
+        "segment": "payments",
+        "style": "direct",
+        "gold": "PAY-07",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "PAY-07",
+          "FIN-03",
+          "PAY-01"
+        ]
+      },
+      {
+        "qid": "Q122",
+        "segment": "payments",
+        "style": "colloquial",
+        "gold": "PAY-07",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "PAY-07",
+          "PAY-01",
+          "FIN-03"
+        ]
+      },
+      {
+        "qid": "Q123",
+        "segment": "payments",
+        "style": "direct",
+        "gold": "PAY-07",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "PAY-07",
+          "PAY-01",
+          "PAY-03"
+        ]
+      },
+      {
+        "qid": "Q124",
+        "segment": "payments",
+        "style": "colloquial",
+        "gold": "PAY-07",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "PAY-07",
+          "PAY-08",
+          "PAY-01"
+        ]
+      },
+      {
+        "qid": "Q125",
+        "segment": "payments",
+        "style": "direct",
+        "gold": "PAY-08",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "PAY-08",
+          "MOR-06",
+          "SER-03"
+        ]
+      },
+      {
+        "qid": "Q126",
+        "segment": "payments",
+        "style": "colloquial",
+        "gold": "PAY-08",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "PAY-08",
+          "PAY-03",
+          "LEN-06"
+        ]
+      },
+      {
+        "qid": "Q127",
+        "segment": "payments",
+        "style": "direct",
+        "gold": "PAY-08",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "PAY-08",
+          "OPE-01",
+          "SER-05"
+        ]
+      },
+      {
+        "qid": "Q128",
+        "segment": "payments",
+        "style": "colloquial",
+        "gold": "PAY-08",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "PAY-08",
+          "PAY-03",
+          "FIN-03"
+        ]
+      },
+      {
+        "qid": "Q129",
+        "segment": "service",
+        "style": "direct",
+        "gold": "SER-01",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "SER-01",
+          "FIN-08",
+          "FIN-01"
+        ]
+      },
+      {
+        "qid": "Q130",
+        "segment": "service",
+        "style": "colloquial",
+        "gold": "SER-01",
+        "hit1": false,
+        "hit3": true,
+        "rr": 0.5,
+        "fact_in_top3_chunks": false,
+        "top3": [
+          "FIN-08",
+          "SER-01",
+          "FIN-02"
+        ]
+      },
+      {
+        "qid": "Q131",
+        "segment": "service",
+        "style": "direct",
+        "gold": "SER-01",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "SER-01",
+          "MOR-05",
+          "PAY-03"
+        ]
+      },
+      {
+        "qid": "Q132",
+        "segment": "service",
+        "style": "colloquial",
+        "gold": "SER-01",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "SER-01",
+          "PAY-03",
+          "LEN-06"
+        ]
+      },
+      {
+        "qid": "Q133",
+        "segment": "service",
+        "style": "direct",
+        "gold": "SER-02",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "SER-02",
+          "OPE-08",
+          "SER-07"
+        ]
+      },
+      {
+        "qid": "Q134",
+        "segment": "service",
+        "style": "colloquial",
+        "gold": "SER-02",
+        "hit1": false,
+        "hit3": true,
+        "rr": 0.3333333333333333,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "SER-07",
+          "OPE-08",
+          "SER-02"
+        ]
+      },
+      {
+        "qid": "Q135",
+        "segment": "service",
+        "style": "direct",
+        "gold": "SER-02",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "SER-02",
+          "SER-08",
+          "SER-05"
+        ]
+      },
+      {
+        "qid": "Q136",
+        "segment": "service",
+        "style": "colloquial",
+        "gold": "SER-02",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "SER-02",
+          "SER-07",
+          "OPE-05"
+        ]
+      },
+      {
+        "qid": "Q137",
+        "segment": "service",
+        "style": "direct",
+        "gold": "SER-03",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "SER-03",
+          "SER-05",
+          "FIN-04"
+        ]
+      },
+      {
+        "qid": "Q138",
+        "segment": "service",
+        "style": "colloquial",
+        "gold": "SER-03",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "SER-03",
+          "LEN-03",
+          "PAY-08"
+        ]
+      },
+      {
+        "qid": "Q139",
+        "segment": "service",
+        "style": "direct",
+        "gold": "SER-03",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "SER-03",
+          "SER-05",
+          "SER-02"
+        ]
+      },
+      {
+        "qid": "Q140",
+        "segment": "service",
+        "style": "colloquial",
+        "gold": "SER-03",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "SER-03",
+          "SER-05",
+          "SER-02"
+        ]
+      },
+      {
+        "qid": "Q141",
+        "segment": "service",
+        "style": "direct",
+        "gold": "SER-04",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "SER-04",
+          "OPE-03",
+          "SER-02"
+        ]
+      },
+      {
+        "qid": "Q142",
+        "segment": "service",
+        "style": "colloquial",
+        "gold": "SER-04",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "SER-04",
+          "SER-02",
+          "OPE-02"
+        ]
+      },
+      {
+        "qid": "Q143",
+        "segment": "service",
+        "style": "direct",
+        "gold": "SER-04",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "SER-04",
+          "SER-02",
+          "SER-05"
+        ]
+      },
+      {
+        "qid": "Q144",
+        "segment": "service",
+        "style": "colloquial",
+        "gold": "SER-04",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "SER-04",
+          "SER-02",
+          "SER-05"
+        ]
+      },
+      {
+        "qid": "Q145",
+        "segment": "service",
+        "style": "direct",
+        "gold": "SER-05",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "SER-05",
+          "SER-04",
+          "SER-02"
+        ]
+      },
+      {
+        "qid": "Q146",
+        "segment": "service",
+        "style": "colloquial",
+        "gold": "SER-05",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "SER-05",
+          "SER-04",
+          "SER-02"
+        ]
+      },
+      {
+        "qid": "Q147",
+        "segment": "service",
+        "style": "direct",
+        "gold": "SER-05",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "SER-05",
+          "PAY-03",
+          "SER-04"
+        ]
+      },
+      {
+        "qid": "Q148",
+        "segment": "service",
+        "style": "colloquial",
+        "gold": "SER-05",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "SER-05",
+          "OPE-03",
+          "PAY-08"
+        ]
+      },
+      {
+        "qid": "Q149",
+        "segment": "service",
+        "style": "direct",
+        "gold": "SER-06",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "SER-06",
+          "SER-04",
+          "SER-01"
+        ]
+      },
+      {
+        "qid": "Q151",
+        "segment": "service",
+        "style": "direct",
+        "gold": "SER-06",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "SER-06",
+          "SER-01",
+          "PAY-02"
+        ]
+      },
+      {
+        "qid": "Q153",
+        "segment": "service",
+        "style": "direct",
+        "gold": "SER-07",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "SER-07",
+          "OPE-08",
+          "LEN-07"
+        ]
+      },
+      {
+        "qid": "Q154",
+        "segment": "service",
+        "style": "colloquial",
+        "gold": "SER-07",
+        "hit1": false,
+        "hit3": true,
+        "rr": 0.5,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "OPE-08",
+          "SER-07",
+          "LEN-08"
+        ]
+      },
+      {
+        "qid": "Q155",
+        "segment": "service",
+        "style": "direct",
+        "gold": "SER-07",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "SER-07",
+          "OPE-08",
+          "PAY-03"
+        ]
+      },
+      {
+        "qid": "Q156",
+        "segment": "service",
+        "style": "colloquial",
+        "gold": "SER-07",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "SER-07",
+          "OPE-08",
+          "FIN-05"
+        ]
+      },
+      {
+        "qid": "Q157",
+        "segment": "service",
+        "style": "direct",
+        "gold": "SER-08",
+        "hit1": false,
+        "hit3": false,
+        "rr": 0.0,
+        "fact_in_top3_chunks": false,
+        "top3": [
+          "OPE-06",
+          "OPE-01",
+          "OPE-03"
+        ]
+      },
+      {
+        "qid": "Q158",
+        "segment": "service",
+        "style": "colloquial",
+        "gold": "SER-08",
+        "hit1": false,
+        "hit3": false,
+        "rr": 0.0,
+        "fact_in_top3_chunks": false,
+        "top3": [
+          "MOR-01",
+          "OPE-03",
+          "MOR-07"
+        ]
+      },
+      {
+        "qid": "Q159",
+        "segment": "service",
+        "style": "direct",
+        "gold": "SER-08",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "SER-08",
+          "OPE-03",
+          "FIN-03"
+        ]
+      },
+      {
+        "qid": "Q160",
+        "segment": "service",
+        "style": "colloquial",
+        "gold": "SER-08",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": false,
+        "top3": [
+          "SER-08",
+          "MOR-08",
+          "OPE-06"
+        ]
+      },
+      {
+        "qid": "Q161",
+        "segment": "operations",
+        "style": "direct",
+        "gold": "OPE-01",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "OPE-01",
+          "SER-03",
+          "SER-01"
+        ]
+      },
+      {
+        "qid": "Q162",
+        "segment": "operations",
+        "style": "colloquial",
+        "gold": "OPE-01",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "OPE-01",
+          "MOR-03",
+          "SER-03"
+        ]
+      },
+      {
+        "qid": "Q163",
+        "segment": "operations",
+        "style": "direct",
+        "gold": "OPE-01",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": false,
+        "top3": [
+          "OPE-01",
+          "FIN-05",
+          "SER-03"
+        ]
+      },
+      {
+        "qid": "Q164",
+        "segment": "operations",
+        "style": "colloquial",
+        "gold": "OPE-01",
+        "hit1": false,
+        "hit3": true,
+        "rr": 0.5,
+        "fact_in_top3_chunks": false,
+        "top3": [
+          "FIN-05",
+          "OPE-01",
+          "MOR-03"
+        ]
+      },
+      {
+        "qid": "Q165",
+        "segment": "operations",
+        "style": "direct",
+        "gold": "OPE-02",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "OPE-02",
+          "OPE-06",
+          "FIN-01"
+        ]
+      },
+      {
+        "qid": "Q166",
+        "segment": "operations",
+        "style": "colloquial",
+        "gold": "OPE-02",
+        "hit1": false,
+        "hit3": true,
+        "rr": 0.5,
+        "fact_in_top3_chunks": false,
+        "top3": [
+          "SER-02",
+          "OPE-02",
+          "SER-07"
+        ]
+      },
+      {
+        "qid": "Q167",
+        "segment": "operations",
+        "style": "direct",
+        "gold": "OPE-02",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "OPE-02",
+          "LEN-04",
+          "MOR-07"
+        ]
+      },
+      {
+        "qid": "Q169",
+        "segment": "operations",
+        "style": "direct",
+        "gold": "OPE-03",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "OPE-03",
+          "FIN-03",
+          "LEN-05"
+        ]
+      },
+      {
+        "qid": "Q170",
+        "segment": "operations",
+        "style": "colloquial",
+        "gold": "OPE-03",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "OPE-03",
+          "FIN-07",
+          "PAY-04"
+        ]
+      },
+      {
+        "qid": "Q171",
+        "segment": "operations",
+        "style": "direct",
+        "gold": "OPE-03",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "OPE-03",
+          "FIN-07",
+          "FIN-03"
+        ]
+      },
+      {
+        "qid": "Q172",
+        "segment": "operations",
+        "style": "colloquial",
+        "gold": "OPE-03",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "OPE-03",
+          "FIN-07",
+          "PAY-01"
+        ]
+      },
+      {
+        "qid": "Q173",
+        "segment": "operations",
+        "style": "direct",
+        "gold": "OPE-04",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "OPE-04",
+          "SER-07",
+          "SER-04"
+        ]
+      },
+      {
+        "qid": "Q174",
+        "segment": "operations",
+        "style": "colloquial",
+        "gold": "OPE-04",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "OPE-04",
+          "PAY-06",
+          "FIN-01"
+        ]
+      },
+      {
+        "qid": "Q175",
+        "segment": "operations",
+        "style": "direct",
+        "gold": "OPE-04",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "OPE-04",
+          "SER-04",
+          "OPE-02"
+        ]
+      },
+      {
+        "qid": "Q176",
+        "segment": "operations",
+        "style": "colloquial",
+        "gold": "OPE-04",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": false,
+        "top3": [
+          "OPE-04",
+          "FIN-02",
+          "OPE-02"
+        ]
+      },
+      {
+        "qid": "Q177",
+        "segment": "operations",
+        "style": "direct",
+        "gold": "OPE-05",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "OPE-05",
+          "SER-04",
+          "PAY-03"
+        ]
+      },
+      {
+        "qid": "Q179",
+        "segment": "operations",
+        "style": "direct",
+        "gold": "OPE-05",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "OPE-05",
+          "PAY-02",
+          "FIN-02"
+        ]
+      },
+      {
+        "qid": "Q180",
+        "segment": "operations",
+        "style": "colloquial",
+        "gold": "OPE-05",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "OPE-05",
+          "FIN-02",
+          "PAY-02"
+        ]
+      },
+      {
+        "qid": "Q181",
+        "segment": "operations",
+        "style": "direct",
+        "gold": "OPE-06",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "OPE-06",
+          "SER-01",
+          "SER-05"
+        ]
+      },
+      {
+        "qid": "Q182",
+        "segment": "operations",
+        "style": "colloquial",
+        "gold": "OPE-06",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "OPE-06",
+          "SER-08",
+          "SER-01"
+        ]
+      },
+      {
+        "qid": "Q183",
+        "segment": "operations",
+        "style": "direct",
+        "gold": "OPE-06",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "OPE-06",
+          "SER-08",
+          "FIN-05"
+        ]
+      },
+      {
+        "qid": "Q184",
+        "segment": "operations",
+        "style": "colloquial",
+        "gold": "OPE-06",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "OPE-06",
+          "SER-08",
+          "FIN-05"
+        ]
+      },
+      {
+        "qid": "Q185",
+        "segment": "operations",
+        "style": "direct",
+        "gold": "OPE-07",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "OPE-07",
+          "FIN-01",
+          "FIN-07"
+        ]
+      },
+      {
+        "qid": "Q186",
+        "segment": "operations",
+        "style": "colloquial",
+        "gold": "OPE-07",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "OPE-07",
+          "SER-08",
+          "SER-02"
+        ]
+      },
+      {
+        "qid": "Q187",
+        "segment": "operations",
+        "style": "direct",
+        "gold": "OPE-07",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "OPE-07",
+          "OPE-03",
+          "FIN-05"
+        ]
+      },
+      {
+        "qid": "Q188",
+        "segment": "operations",
+        "style": "colloquial",
+        "gold": "OPE-07",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "OPE-07",
+          "OPE-06",
+          "SER-08"
+        ]
+      },
+      {
+        "qid": "Q189",
+        "segment": "operations",
+        "style": "direct",
+        "gold": "OPE-08",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "OPE-08",
+          "SER-07",
+          "LEN-07"
+        ]
+      },
+      {
+        "qid": "Q191",
+        "segment": "operations",
+        "style": "direct",
+        "gold": "OPE-08",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "OPE-08",
+          "SER-07",
+          "LEN-07"
+        ]
+      },
+      {
+        "qid": "Q192",
+        "segment": "operations",
+        "style": "colloquial",
+        "gold": "OPE-08",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "OPE-08",
+          "SER-07",
+          "FIN-05"
+        ]
+      },
+      {
+        "qid": "Q193",
+        "segment": "lending",
+        "style": "welsh",
+        "gold": "LEN-01",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "LEN-01",
+          "LEN-04",
+          "LEN-07"
+        ]
+      },
+      {
+        "qid": "Q194",
+        "segment": "lending",
+        "style": "welsh",
+        "gold": "LEN-02",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "LEN-02",
+          "FIN-03",
+          "FIN-07"
+        ]
+      },
+      {
+        "qid": "Q195",
+        "segment": "lending",
+        "style": "welsh",
+        "gold": "LEN-04",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "LEN-04",
+          "LEN-01",
+          "MOR-01"
+        ]
+      },
+      {
+        "qid": "Q196",
+        "segment": "lending",
+        "style": "welsh",
+        "gold": "LEN-05",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "LEN-05",
+          "MOR-07",
+          "MOR-06"
+        ]
+      },
+      {
+        "qid": "Q197",
+        "segment": "lending",
+        "style": "welsh",
+        "gold": "LEN-07",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "LEN-07",
+          "LEN-01",
+          "MOR-07"
+        ]
+      },
+      {
+        "qid": "Q198",
+        "segment": "lending",
+        "style": "welsh",
+        "gold": "LEN-08",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "LEN-08",
+          "LEN-04",
+          "LEN-01"
+        ]
+      },
+      {
+        "qid": "Q199",
+        "segment": "payments",
+        "style": "welsh",
+        "gold": "PAY-02",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "PAY-02",
+          "PAY-01",
+          "LEN-04"
+        ]
+      },
+      {
+        "qid": "Q200",
+        "segment": "payments",
+        "style": "welsh",
+        "gold": "PAY-03",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "PAY-03",
+          "PAY-08",
+          "PAY-02"
+        ]
+      },
+      {
+        "qid": "Q201",
+        "segment": "payments",
+        "style": "welsh",
+        "gold": "PAY-05",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "PAY-05",
+          "PAY-06",
+          "FIN-02"
+        ]
+      },
+      {
+        "qid": "Q202",
+        "segment": "payments",
+        "style": "welsh",
+        "gold": "PAY-06",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "PAY-06",
+          "LEN-05",
+          "FIN-02"
+        ]
+      },
+      {
+        "qid": "Q203",
+        "segment": "payments",
+        "style": "welsh",
+        "gold": "PAY-08",
+        "hit1": true,
+        "hit3": true,
+        "rr": 1.0,
+        "fact_in_top3_chunks": true,
+        "top3": [
+          "PAY-08",
+          "MOR-06",
+          "SER-03"
+        ]
+      }
+    ]
+  }
+}

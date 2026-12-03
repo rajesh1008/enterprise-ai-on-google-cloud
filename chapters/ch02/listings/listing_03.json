@@ -1,0 +1,6 @@
+"policy": {
+  "home": ["europe-west2"],
+  "exception_allowed": ["eu", "europe-west1", "europe-west3", "europe-west4"],
+  "customer_data_requires_home": true,
+  "allowlisted": ["gemini_enterprise_app"]
+}

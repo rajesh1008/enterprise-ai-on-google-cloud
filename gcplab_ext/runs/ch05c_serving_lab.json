@@ -1,0 +1,1113 @@
+{
+ "batching": [
+  {
+   "assumptions": {
+    "step_model": {
+     "base_s": 0.02,
+     "per_seq_s": 0.0008,
+     "prefill_steps": 2
+    },
+    "workload": {
+     "arrival_rate_per_s": 0.5,
+     "n_requests": 400,
+     "out_tokens_median": 180,
+     "out_tokens_sigma": 0.8,
+     "seed": 7
+    }
+   },
+   "e2e_p95_s": 46.11,
+   "label": "SIMULATION with hypothetical step costs; not a measurement",
+   "max_batch": 16,
+   "output_tokens": 89140,
+   "policy": "static",
+   "requests": 400,
+   "slot_occupancy": 0.222,
+   "throughput_tokens_per_s": 106.6,
+   "ttft_p50_s": 11.285,
+   "ttft_p95_s": 34.795
+  },
+  {
+   "assumptions": {
+    "step_model": {
+     "base_s": 0.02,
+     "per_seq_s": 0.0008,
+     "prefill_steps": 2
+    },
+    "workload": {
+     "arrival_rate_per_s": 0.5,
+     "n_requests": 400,
+     "out_tokens_median": 180,
+     "out_tokens_sigma": 0.8,
+     "seed": 7
+    }
+   },
+   "e2e_p95_s": 14.31,
+   "label": "SIMULATION with hypothetical step costs; not a measurement",
+   "max_batch": 16,
+   "output_tokens": 89140,
+   "policy": "continuous",
+   "requests": 400,
+   "slot_occupancy": 0.171,
+   "throughput_tokens_per_s": 108.3,
+   "ttft_p50_s": 0.056,
+   "ttft_p95_s": 0.069
+  },
+  {
+   "assumptions": {
+    "step_model": {
+     "base_s": 0.02,
+     "per_seq_s": 0.0008,
+     "prefill_steps": 2
+    },
+    "workload": {
+     "arrival_rate_per_s": 1.0,
+     "n_requests": 400,
+     "out_tokens_median": 180,
+     "out_tokens_sigma": 0.8,
+     "seed": 7
+    }
+   },
+   "e2e_p95_s": 173.89,
+   "label": "SIMULATION with hypothetical step costs; not a measurement",
+   "max_batch": 16,
+   "output_tokens": 89140,
+   "policy": "static",
+   "requests": 400,
+   "slot_occupancy": 0.312,
+   "throughput_tokens_per_s": 150.9,
+   "ttft_p50_s": 49.986,
+   "ttft_p95_s": 165.567
+  },
+  {
+   "assumptions": {
+    "step_model": {
+     "base_s": 0.02,
+     "per_seq_s": 0.0008,
+     "prefill_steps": 2
+    },
+    "workload": {
+     "arrival_rate_per_s": 1.0,
+     "n_requests": 400,
+     "out_tokens_median": 180,
+     "out_tokens_sigma": 0.8,
+     "seed": 7
+    }
+   },
+   "e2e_p95_s": 15.81,
+   "label": "SIMULATION with hypothetical step costs; not a measurement",
+   "max_batch": 16,
+   "output_tokens": 89140,
+   "policy": "continuous",
+   "requests": 400,
+   "slot_occupancy": 0.333,
+   "throughput_tokens_per_s": 215.4,
+   "ttft_p50_s": 0.062,
+   "ttft_p95_s": 0.076
+  },
+  {
+   "assumptions": {
+    "step_model": {
+     "base_s": 0.02,
+     "per_seq_s": 0.0008,
+     "prefill_steps": 2
+    },
+    "workload": {
+     "arrival_rate_per_s": 1.5,
+     "n_requests": 400,
+     "out_tokens_median": 180,
+     "out_tokens_sigma": 0.8,
+     "seed": 7
+    }
+   },
+   "e2e_p95_s": 308.98,
+   "label": "SIMULATION with hypothetical step costs; not a measurement",
+   "max_batch": 16,
+   "output_tokens": 89140,
+   "policy": "static",
+   "requests": 400,
+   "slot_occupancy": 0.306,
+   "throughput_tokens_per_s": 147.8,
+   "ttft_p50_s": 120.603,
+   "ttft_p95_s": 304.252
+  },
+  {
+   "assumptions": {
+    "step_model": {
+     "base_s": 0.02,
+     "per_seq_s": 0.0008,
+     "prefill_steps": 2
+    },
+    "workload": {
+     "arrival_rate_per_s": 1.5,
+     "n_requests": 400,
+     "out_tokens_median": 180,
+     "out_tokens_sigma": 0.8,
+     "seed": 7
+    }
+   },
+   "e2e_p95_s": 18.04,
+   "label": "SIMULATION with hypothetical step costs; not a measurement",
+   "max_batch": 16,
+   "output_tokens": 89140,
+   "policy": "continuous",
+   "requests": 400,
+   "slot_occupancy": 0.539,
+   "throughput_tokens_per_s": 317.8,
+   "ttft_p50_s": 0.07,
+   "ttft_p95_s": 0.385
+  },
+  {
+   "assumptions": {
+    "step_model": {
+     "base_s": 0.02,
+     "per_seq_s": 0.0008,
+     "prefill_steps": 2
+    },
+    "workload": {
+     "arrival_rate_per_s": 2.0,
+     "n_requests": 400,
+     "out_tokens_median": 180,
+     "out_tokens_sigma": 0.8,
+     "seed": 7
+    }
+   },
+   "e2e_p95_s": 375.37,
+   "label": "SIMULATION with hypothetical step costs; not a measurement",
+   "max_batch": 16,
+   "output_tokens": 89140,
+   "policy": "static",
+   "requests": 400,
+   "slot_occupancy": 0.305,
+   "throughput_tokens_per_s": 147.3,
+   "ttft_p50_s": 158.888,
+   "ttft_p95_s": 365.412
+  },
+  {
+   "assumptions": {
+    "step_model": {
+     "base_s": 0.02,
+     "per_seq_s": 0.0008,
+     "prefill_steps": 2
+    },
+    "workload": {
+     "arrival_rate_per_s": 2.0,
+     "n_requests": 400,
+     "out_tokens_median": 180,
+     "out_tokens_sigma": 0.8,
+     "seed": 7
+    }
+   },
+   "e2e_p95_s": 20.38,
+   "label": "SIMULATION with hypothetical step costs; not a measurement",
+   "max_batch": 16,
+   "output_tokens": 89140,
+   "policy": "continuous",
+   "requests": 400,
+   "slot_occupancy": 0.771,
+   "throughput_tokens_per_s": 409.4,
+   "ttft_p50_s": 0.097,
+   "ttft_p95_s": 4.763
+  }
+ ],
+ "capacity": {
+  "break_even_utilisation": 0.54,
+  "by_units": [
+   {
+    "reserved": 0.0,
+    "reserved_utilisation": 0.0,
+    "spill_on_demand": 3277.8,
+    "total": 3277.8,
+    "units": 0
+   },
+   {
+    "reserved": 700.0,
+    "reserved_utilisation": 0.754,
+    "spill_on_demand": 2300.4,
+    "total": 3000.4,
+    "units": 1
+   },
+   {
+    "reserved": 1400.0,
+    "reserved_utilisation": 0.627,
+    "spill_on_demand": 1652.4,
+    "total": 3052.4,
+    "units": 2
+   },
+   {
+    "reserved": 2100.0,
+    "reserved_utilisation": 0.562,
+    "spill_on_demand": 1090.8,
+    "total": 3190.8,
+    "units": 3
+   },
+   {
+    "reserved": 2800.0,
+    "reserved_utilisation": 0.516,
+    "spill_on_demand": 604.8,
+    "total": 3404.8,
+    "units": 4
+   },
+   {
+    "reserved": 3500.0,
+    "reserved_utilisation": 0.476,
+    "spill_on_demand": 194.4,
+    "total": 3694.4,
+    "units": 5
+   },
+   {
+    "reserved": 4200.0,
+    "reserved_utilisation": 0.422,
+    "spill_on_demand": 0.0,
+    "total": 4200.0,
+    "units": 6
+   },
+   {
+    "reserved": 4900.0,
+    "reserved_utilisation": 0.361,
+    "spill_on_demand": 0.0,
+    "total": 4900.0,
+    "units": 7
+   }
+  ],
+  "cheapest_units": 1,
+  "hourly_curve": [
+   20,
+   15,
+   10,
+   10,
+   10,
+   15,
+   40,
+   120,
+   260,
+   300,
+   280,
+   240,
+   220,
+   260,
+   300,
+   280,
+   220,
+   150,
+   90,
+   60,
+   45,
+   35,
+   30,
+   25
+  ],
+  "label": "HYPOTHETICAL prices and demand; not a quotation",
+  "prices": {
+   "on_demand_per_1k_tokens": 0.01,
+   "reserved_unit_per_month": 700.0,
+   "reserved_unit_tokens_per_s": 50.0
+  },
+  "replicas_example": 3
+ },
+ "memory": {
+  "fits": [
+   {
+    "accelerator": "l4",
+    "context": 32768,
+    "decode_bound_tokens_per_s_per_seq": null,
+    "fits": false,
+    "kv_dtype": "bf16",
+    "kv_per_seq_GB": 3.52,
+    "london": true,
+    "max_sequences": 0,
+    "model": "gemma-4-31B-it",
+    "n_devices": 1,
+    "note": "utilisation=0.9, activation_reserve=0.05, share_k_v=False",
+    "usable_GB": 20.52,
+    "weight_dtype": "bf16",
+    "weights_GB": 61.4
+   },
+   {
+    "accelerator": "l4",
+    "context": 32768,
+    "decode_bound_tokens_per_s_per_seq": null,
+    "fits": false,
+    "kv_dtype": "bf16",
+    "kv_per_seq_GB": 3.52,
+    "london": true,
+    "max_sequences": 0,
+    "model": "gemma-4-31B-it",
+    "n_devices": 1,
+    "note": "utilisation=0.9, activation_reserve=0.05, share_k_v=False",
+    "usable_GB": 20.52,
+    "weight_dtype": "fp8",
+    "weights_GB": 30.7
+   },
+   {
+    "accelerator": "l4",
+    "context": 32768,
+    "decode_bound_tokens_per_s_per_seq": 18.5,
+    "fits": true,
+    "kv_dtype": "bf16",
+    "kv_per_seq_GB": 3.52,
+    "london": true,
+    "max_sequences": 5,
+    "model": "gemma-4-31B-it",
+    "n_devices": 4,
+    "note": "utilisation=0.9, activation_reserve=0.05, share_k_v=False",
+    "usable_GB": 82.08,
+    "weight_dtype": "bf16",
+    "weights_GB": 61.4
+   },
+   {
+    "accelerator": "l4",
+    "context": 32768,
+    "decode_bound_tokens_per_s_per_seq": 35.1,
+    "fits": true,
+    "kv_dtype": "bf16",
+    "kv_per_seq_GB": 3.52,
+    "london": true,
+    "max_sequences": 14,
+    "model": "gemma-4-31B-it",
+    "n_devices": 4,
+    "note": "utilisation=0.9, activation_reserve=0.05, share_k_v=False",
+    "usable_GB": 82.08,
+    "weight_dtype": "fp8",
+    "weights_GB": 30.7
+   },
+   {
+    "accelerator": "rtx-pro-6000",
+    "context": 32768,
+    "decode_bound_tokens_per_s_per_seq": 24.6,
+    "fits": true,
+    "kv_dtype": "bf16",
+    "kv_per_seq_GB": 3.52,
+    "london": true,
+    "max_sequences": 5,
+    "model": "gemma-4-31B-it",
+    "n_devices": 1,
+    "note": "utilisation=0.9, activation_reserve=0.05, share_k_v=False",
+    "usable_GB": 82.08,
+    "weight_dtype": "bf16",
+    "weights_GB": 61.4
+   },
+   {
+    "accelerator": "rtx-pro-6000",
+    "context": 32768,
+    "decode_bound_tokens_per_s_per_seq": 46.7,
+    "fits": true,
+    "kv_dtype": "bf16",
+    "kv_per_seq_GB": 3.52,
+    "london": true,
+    "max_sequences": 14,
+    "model": "gemma-4-31B-it",
+    "n_devices": 1,
+    "note": "utilisation=0.9, activation_reserve=0.05, share_k_v=False",
+    "usable_GB": 82.08,
+    "weight_dtype": "fp8",
+    "weights_GB": 30.7
+   },
+   {
+    "accelerator": "h100",
+    "context": 32768,
+    "decode_bound_tokens_per_s_per_seq": 51.6,
+    "fits": true,
+    "kv_dtype": "bf16",
+    "kv_per_seq_GB": 3.52,
+    "london": false,
+    "max_sequences": 1,
+    "model": "gemma-4-31B-it",
+    "n_devices": 1,
+    "note": "utilisation=0.9, activation_reserve=0.05, share_k_v=False",
+    "usable_GB": 68.4,
+    "weight_dtype": "bf16",
+    "weights_GB": 61.4
+   },
+   {
+    "accelerator": "h100",
+    "context": 32768,
+    "decode_bound_tokens_per_s_per_seq": 97.9,
+    "fits": true,
+    "kv_dtype": "bf16",
+    "kv_per_seq_GB": 3.52,
+    "london": false,
+    "max_sequences": 10,
+    "model": "gemma-4-31B-it",
+    "n_devices": 1,
+    "note": "utilisation=0.9, activation_reserve=0.05, share_k_v=False",
+    "usable_GB": 68.4,
+    "weight_dtype": "fp8",
+    "weights_GB": 30.7
+   },
+   {
+    "accelerator": "h200",
+    "context": 32768,
+    "decode_bound_tokens_per_s_per_seq": 73.9,
+    "fits": true,
+    "kv_dtype": "bf16",
+    "kv_per_seq_GB": 3.52,
+    "london": false,
+    "max_sequences": 16,
+    "model": "gemma-4-31B-it",
+    "n_devices": 1,
+    "note": "utilisation=0.9, activation_reserve=0.05, share_k_v=False",
+    "usable_GB": 120.56,
+    "weight_dtype": "bf16",
+    "weights_GB": 61.4
+   },
+   {
+    "accelerator": "h200",
+    "context": 32768,
+    "decode_bound_tokens_per_s_per_seq": 140.3,
+    "fits": true,
+    "kv_dtype": "bf16",
+    "kv_per_seq_GB": 3.52,
+    "london": false,
+    "max_sequences": 25,
+    "model": "gemma-4-31B-it",
+    "n_devices": 1,
+    "note": "utilisation=0.9, activation_reserve=0.05, share_k_v=False",
+    "usable_GB": 120.56,
+    "weight_dtype": "fp8",
+    "weights_GB": 30.7
+   },
+   {
+    "accelerator": "tpu-v6e",
+    "context": 32768,
+    "decode_bound_tokens_per_s_per_seq": 100.9,
+    "fits": true,
+    "kv_dtype": "bf16",
+    "kv_per_seq_GB": 3.52,
+    "london": false,
+    "max_sequences": 13,
+    "model": "gemma-4-31B-it",
+    "n_devices": 4,
+    "note": "utilisation=0.9, activation_reserve=0.05, share_k_v=False",
+    "usable_GB": 109.44,
+    "weight_dtype": "bf16",
+    "weights_GB": 61.4
+   },
+   {
+    "accelerator": "tpu-v6e",
+    "context": 32768,
+    "decode_bound_tokens_per_s_per_seq": 191.4,
+    "fits": true,
+    "kv_dtype": "bf16",
+    "kv_per_seq_GB": 3.52,
+    "london": false,
+    "max_sequences": 22,
+    "model": "gemma-4-31B-it",
+    "n_devices": 4,
+    "note": "utilisation=0.9, activation_reserve=0.05, share_k_v=False",
+    "usable_GB": 109.44,
+    "weight_dtype": "fp8",
+    "weights_GB": 30.7
+   },
+   {
+    "accelerator": "tpu-v6e",
+    "context": 32768,
+    "decode_bound_tokens_per_s_per_seq": 201.8,
+    "fits": true,
+    "kv_dtype": "bf16",
+    "kv_per_seq_GB": 3.52,
+    "london": false,
+    "max_sequences": 44,
+    "model": "gemma-4-31B-it",
+    "n_devices": 8,
+    "note": "utilisation=0.9, activation_reserve=0.05, share_k_v=False",
+    "usable_GB": 218.88,
+    "weight_dtype": "bf16",
+    "weights_GB": 61.4
+   },
+   {
+    "accelerator": "tpu-v6e",
+    "context": 32768,
+    "decode_bound_tokens_per_s_per_seq": 382.9,
+    "fits": true,
+    "kv_dtype": "bf16",
+    "kv_per_seq_GB": 3.52,
+    "london": false,
+    "max_sequences": 53,
+    "model": "gemma-4-31B-it",
+    "n_devices": 8,
+    "note": "utilisation=0.9, activation_reserve=0.05, share_k_v=False",
+    "usable_GB": 218.88,
+    "weight_dtype": "fp8",
+    "weights_GB": 30.7
+   },
+   {
+    "accelerator": "l4",
+    "context": 32768,
+    "decode_bound_tokens_per_s_per_seq": null,
+    "fits": false,
+    "kv_dtype": "bf16",
+    "kv_per_seq_GB": 0.88,
+    "london": true,
+    "max_sequences": 0,
+    "model": "gemma-4-26B-A4B-it",
+    "n_devices": 1,
+    "note": "utilisation=0.9, activation_reserve=0.05, share_k_v=False",
+    "usable_GB": 20.52,
+    "weight_dtype": "bf16",
+    "weights_GB": 50.4
+   },
+   {
+    "accelerator": "l4",
+    "context": 32768,
+    "decode_bound_tokens_per_s_per_seq": null,
+    "fits": false,
+    "kv_dtype": "bf16",
+    "kv_per_seq_GB": 0.88,
+    "london": true,
+    "max_sequences": 0,
+    "model": "gemma-4-26B-A4B-it",
+    "n_devices": 1,
+    "note": "utilisation=0.9, activation_reserve=0.05, share_k_v=False",
+    "usable_GB": 20.52,
+    "weight_dtype": "fp8",
+    "weights_GB": 25.2
+   },
+   {
+    "accelerator": "l4",
+    "context": 32768,
+    "decode_bound_tokens_per_s_per_seq": 141.5,
+    "fits": true,
+    "kv_dtype": "bf16",
+    "kv_per_seq_GB": 0.88,
+    "london": true,
+    "max_sequences": 35,
+    "model": "gemma-4-26B-A4B-it",
+    "n_devices": 4,
+    "note": "utilisation=0.9, activation_reserve=0.05, share_k_v=False",
+    "usable_GB": 82.08,
+    "weight_dtype": "bf16",
+    "weights_GB": 50.4
+   },
+   {
+    "accelerator": "l4",
+    "context": 32768,
+    "decode_bound_tokens_per_s_per_seq": 256.4,
+    "fits": true,
+    "kv_dtype": "bf16",
+    "kv_per_seq_GB": 0.88,
+    "london": true,
+    "max_sequences": 64,
+    "model": "gemma-4-26B-A4B-it",
+    "n_devices": 4,
+    "note": "utilisation=0.9, activation_reserve=0.05, share_k_v=False",
+    "usable_GB": 82.08,
+    "weight_dtype": "fp8",
+    "weights_GB": 25.2
+   },
+   {
+    "accelerator": "rtx-pro-6000",
+    "context": 32768,
+    "decode_bound_tokens_per_s_per_seq": 188.3,
+    "fits": true,
+    "kv_dtype": "bf16",
+    "kv_per_seq_GB": 0.88,
+    "london": true,
+    "max_sequences": 35,
+    "model": "gemma-4-26B-A4B-it",
+    "n_devices": 1,
+    "note": "utilisation=0.9, activation_reserve=0.05, share_k_v=False",
+    "usable_GB": 82.08,
+    "weight_dtype": "bf16",
+    "weights_GB": 50.4
+   },
+   {
+    "accelerator": "rtx-pro-6000",
+    "context": 32768,
+    "decode_bound_tokens_per_s_per_seq": 341.2,
+    "fits": true,
+    "kv_dtype": "bf16",
+    "kv_per_seq_GB": 0.88,
+    "london": true,
+    "max_sequences": 64,
+    "model": "gemma-4-26B-A4B-it",
+    "n_devices": 1,
+    "note": "utilisation=0.9, activation_reserve=0.05, share_k_v=False",
+    "usable_GB": 82.08,
+    "weight_dtype": "fp8",
+    "weights_GB": 25.2
+   },
+   {
+    "accelerator": "h100",
+    "context": 32768,
+    "decode_bound_tokens_per_s_per_seq": 395.0,
+    "fits": true,
+    "kv_dtype": "bf16",
+    "kv_per_seq_GB": 0.88,
+    "london": false,
+    "max_sequences": 20,
+    "model": "gemma-4-26B-A4B-it",
+    "n_devices": 1,
+    "note": "utilisation=0.9, activation_reserve=0.05, share_k_v=False",
+    "usable_GB": 68.4,
+    "weight_dtype": "bf16",
+    "weights_GB": 50.4
+   },
+   {
+    "accelerator": "h100",
+    "context": 32768,
+    "decode_bound_tokens_per_s_per_seq": 715.7,
+    "fits": true,
+    "kv_dtype": "bf16",
+    "kv_per_seq_GB": 0.88,
+    "london": false,
+    "max_sequences": 49,
+    "model": "gemma-4-26B-A4B-it",
+    "n_devices": 1,
+    "note": "utilisation=0.9, activation_reserve=0.05, share_k_v=False",
+    "usable_GB": 68.4,
+    "weight_dtype": "fp8",
+    "weights_GB": 25.2
+   },
+   {
+    "accelerator": "h200",
+    "context": 32768,
+    "decode_bound_tokens_per_s_per_seq": 566.0,
+    "fits": true,
+    "kv_dtype": "bf16",
+    "kv_per_seq_GB": 0.88,
+    "london": false,
+    "max_sequences": 79,
+    "model": "gemma-4-26B-A4B-it",
+    "n_devices": 1,
+    "note": "utilisation=0.9, activation_reserve=0.05, share_k_v=False",
+    "usable_GB": 120.56,
+    "weight_dtype": "bf16",
+    "weights_GB": 50.4
+   },
+   {
+    "accelerator": "h200",
+    "context": 32768,
+    "decode_bound_tokens_per_s_per_seq": 1025.5,
+    "fits": true,
+    "kv_dtype": "bf16",
+    "kv_per_seq_GB": 0.88,
+    "london": false,
+    "max_sequences": 108,
+    "model": "gemma-4-26B-A4B-it",
+    "n_devices": 1,
+    "note": "utilisation=0.9, activation_reserve=0.05, share_k_v=False",
+    "usable_GB": 120.56,
+    "weight_dtype": "fp8",
+    "weights_GB": 25.2
+   },
+   {
+    "accelerator": "tpu-v6e",
+    "context": 32768,
+    "decode_bound_tokens_per_s_per_seq": 772.6,
+    "fits": true,
+    "kv_dtype": "bf16",
+    "kv_per_seq_GB": 0.88,
+    "london": false,
+    "max_sequences": 67,
+    "model": "gemma-4-26B-A4B-it",
+    "n_devices": 4,
+    "note": "utilisation=0.9, activation_reserve=0.05, share_k_v=False",
+    "usable_GB": 109.44,
+    "weight_dtype": "bf16",
+    "weights_GB": 50.4
+   },
+   {
+    "accelerator": "tpu-v6e",
+    "context": 32768,
+    "decode_bound_tokens_per_s_per_seq": 1399.8,
+    "fits": true,
+    "kv_dtype": "bf16",
+    "kv_per_seq_GB": 0.88,
+    "london": false,
+    "max_sequences": 95,
+    "model": "gemma-4-26B-A4B-it",
+    "n_devices": 4,
+    "note": "utilisation=0.9, activation_reserve=0.05, share_k_v=False",
+    "usable_GB": 109.44,
+    "weight_dtype": "fp8",
+    "weights_GB": 25.2
+   },
+   {
+    "accelerator": "tpu-v6e",
+    "context": 32768,
+    "decode_bound_tokens_per_s_per_seq": 1545.1,
+    "fits": true,
+    "kv_dtype": "bf16",
+    "kv_per_seq_GB": 0.88,
+    "london": false,
+    "max_sequences": 191,
+    "model": "gemma-4-26B-A4B-it",
+    "n_devices": 8,
+    "note": "utilisation=0.9, activation_reserve=0.05, share_k_v=False",
+    "usable_GB": 218.88,
+    "weight_dtype": "bf16",
+    "weights_GB": 50.4
+   },
+   {
+    "accelerator": "tpu-v6e",
+    "context": 32768,
+    "decode_bound_tokens_per_s_per_seq": 2799.5,
+    "fits": true,
+    "kv_dtype": "bf16",
+    "kv_per_seq_GB": 0.88,
+    "london": false,
+    "max_sequences": 219,
+    "model": "gemma-4-26B-A4B-it",
+    "n_devices": 8,
+    "note": "utilisation=0.9, activation_reserve=0.05, share_k_v=False",
+    "usable_GB": 218.88,
+    "weight_dtype": "fp8",
+    "weights_GB": 25.2
+   }
+  ],
+  "kv_table": [
+   {
+    "context": 8192,
+    "kv_per_seq_GB": 1.51,
+    "kv_per_seq_GB_if_k_eq_v_shared": 1.174,
+    "kv_per_seq_GB_naive_all_full_layers": 7.382,
+    "model": "gemma-4-31B-it",
+    "weights_bf16_GB": 61.4
+   },
+   {
+    "context": 32768,
+    "kv_per_seq_GB": 3.523,
+    "kv_per_seq_GB_if_k_eq_v_shared": 2.181,
+    "kv_per_seq_GB_naive_all_full_layers": 29.528,
+    "model": "gemma-4-31B-it",
+    "weights_bf16_GB": 61.4
+   },
+   {
+    "context": 131072,
+    "kv_per_seq_GB": 11.576,
+    "kv_per_seq_GB_if_k_eq_v_shared": 6.208,
+    "kv_per_seq_GB_naive_all_full_layers": 118.112,
+    "model": "gemma-4-31B-it",
+    "weights_bf16_GB": 61.4
+   },
+   {
+    "context": 8192,
+    "kv_per_seq_GB": 0.377,
+    "kv_per_seq_GB_if_k_eq_v_shared": 0.294,
+    "kv_per_seq_GB_naive_all_full_layers": 1.845,
+    "model": "gemma-4-26B-A4B-it",
+    "weights_bf16_GB": 50.4
+   },
+   {
+    "context": 32768,
+    "kv_per_seq_GB": 0.881,
+    "kv_per_seq_GB_if_k_eq_v_shared": 0.545,
+    "kv_per_seq_GB_naive_all_full_layers": 7.382,
+    "model": "gemma-4-26B-A4B-it",
+    "weights_bf16_GB": 50.4
+   },
+   {
+    "context": 131072,
+    "kv_per_seq_GB": 2.894,
+    "kv_per_seq_GB_if_k_eq_v_shared": 1.552,
+    "kv_per_seq_GB_naive_all_full_layers": 29.528,
+    "model": "gemma-4-26B-A4B-it",
+    "weights_bf16_GB": 50.4
+   },
+   {
+    "context": 8192,
+    "kv_per_seq_GB": 0.155,
+    "kv_per_seq_GB_if_k_eq_v_shared": 0.155,
+    "kv_per_seq_GB_naive_all_full_layers": 0.47,
+    "model": "gemma-4-E4B-it",
+    "weights_bf16_GB": 16.0
+   },
+   {
+    "context": 32768,
+    "kv_per_seq_GB": 0.558,
+    "kv_per_seq_GB_if_k_eq_v_shared": 0.558,
+    "kv_per_seq_GB_naive_all_full_layers": 1.879,
+    "model": "gemma-4-E4B-it",
+    "weights_bf16_GB": 16.0
+   },
+   {
+    "context": 131072,
+    "kv_per_seq_GB": 2.168,
+    "kv_per_seq_GB_if_k_eq_v_shared": 2.168,
+    "kv_per_seq_GB_naive_all_full_layers": 7.516,
+    "model": "gemma-4-E4B-it",
+    "weights_bf16_GB": 16.0
+   }
+  ],
+  "label": "ARITHMETIC from published configs and vendor specs; not measured",
+  "layer_groups": {
+   "gemma-4-26B-A4B-it": [
+    {
+     "head_dim": 256,
+     "k_eq_v": false,
+     "kv_heads": 8,
+     "n_layers": 25,
+     "window": 1024
+    },
+    {
+     "head_dim": 512,
+     "k_eq_v": true,
+     "kv_heads": 2,
+     "n_layers": 5,
+     "window": null
+    }
+   ],
+   "gemma-4-31B-it": [
+    {
+     "head_dim": 256,
+     "k_eq_v": false,
+     "kv_heads": 16,
+     "n_layers": 50,
+     "window": 1024
+    },
+    {
+     "head_dim": 512,
+     "k_eq_v": true,
+     "kv_heads": 4,
+     "n_layers": 10,
+     "window": null
+    }
+   ],
+   "gemma-4-E4B-it": [
+    {
+     "head_dim": 256,
+     "k_eq_v": false,
+     "kv_heads": 2,
+     "n_layers": 20,
+     "window": 512
+    },
+    {
+     "head_dim": 512,
+     "k_eq_v": false,
+     "kv_heads": 2,
+     "n_layers": 4,
+     "window": null
+    }
+   ]
+  },
+  "published_comparison": {
+   "gemma-4-26B-A4B-it": {
+    "google_published_bf16_GB": 57.7,
+    "weights_only_bf16_GB": 50.4,
+    "weights_plus_20pct_GB": 60.5
+   },
+   "gemma-4-31B-it": {
+    "google_published_bf16_GB": 69.9,
+    "weights_only_bf16_GB": 61.4,
+    "weights_plus_20pct_GB": 73.7
+   },
+   "gemma-4-E4B-it": {
+    "google_published_bf16_GB": 17.9,
+    "weights_only_bf16_GB": 16.0,
+    "weights_plus_20pct_GB": 19.2
+   }
+  },
+  "tutorial_check": {
+   "calc_free_for_kv_GB": 25.2,
+   "calc_full_length_sequences_that_fit": 11,
+   "calc_kv_per_full_sequence_GB": 2.18,
+   "reading": "max_num_seqs above the full-length fit relies on paged KV allocation and shorter real prompts",
+   "source": "GKE tutorial 'Serve Gemma open models using GPUs on GKE with vLLM', read 1 Dec 2026",
+   "tutorial_settings": {
+    "dtype": "bfloat16",
+    "gpu": "1 x RTX PRO 6000 (G4)",
+    "gpu_memory_utilization": 0.95,
+    "max_model_len": 16384,
+    "max_num_seqs": 16
+   }
+  }
+ },
+ "quant": [
+  {
+   "bits": 8,
+   "bits_per_weight": 8.016,
+   "group": "row",
+   "rel_output_err": 0.0421,
+   "rel_weight_err": 0.0416
+  },
+  {
+   "bits": 8,
+   "bits_per_weight": 8.125,
+   "group": 128,
+   "rel_output_err": 0.0164,
+   "rel_weight_err": 0.0162
+  },
+  {
+   "bits": 4,
+   "bits_per_weight": 4.016,
+   "group": "row",
+   "rel_output_err": 0.5026,
+   "rel_weight_err": 0.4987
+  },
+  {
+   "bits": 4,
+   "bits_per_weight": 4.125,
+   "group": 128,
+   "rel_output_err": 0.2166,
+   "rel_weight_err": 0.2135
+  },
+  {
+   "bits": 4,
+   "bits_per_weight": 4.5,
+   "group": 32,
+   "rel_output_err": 0.1237,
+   "rel_weight_err": 0.1233
+  }
+ ],
+ "routing": [
+  {
+   "label": "SIMULATION with hypothetical cache sizes and arrivals",
+   "load_max_over_mean": 1.0,
+   "policy": "round_robin",
+   "prefill_tokens_saved_share": 0.585,
+   "prefix_hit_rate": 0.585,
+   "variant": "long_tail"
+  },
+  {
+   "label": "SIMULATION with hypothetical cache sizes and arrivals",
+   "load_max_over_mean": 1.143,
+   "policy": "prefix_affinity",
+   "prefill_tokens_saved_share": 0.808,
+   "prefix_hit_rate": 0.808,
+   "variant": "long_tail"
+  },
+  {
+   "label": "SIMULATION with hypothetical cache sizes and arrivals",
+   "load_max_over_mean": 1.0,
+   "policy": "round_robin",
+   "prefill_tokens_saved_share": 0.585,
+   "prefix_hit_rate": 0.585,
+   "variant": "long_tail_no_spill"
+  },
+  {
+   "label": "SIMULATION with hypothetical cache sizes and arrivals",
+   "load_max_over_mean": 1.573,
+   "policy": "prefix_affinity",
+   "prefill_tokens_saved_share": 0.867,
+   "prefix_hit_rate": 0.867,
+   "variant": "long_tail_no_spill"
+  },
+  {
+   "label": "SIMULATION with hypothetical cache sizes and arrivals",
+   "load_max_over_mean": 1.0,
+   "policy": "round_robin",
+   "prefill_tokens_saved_share": 0.975,
+   "prefix_hit_rate": 0.975,
+   "variant": "small_hot_set"
+  },
+  {
+   "label": "SIMULATION with hypothetical cache sizes and arrivals",
+   "load_max_over_mean": 1.196,
+   "policy": "prefix_affinity",
+   "prefill_tokens_saved_share": 0.989,
+   "prefix_hit_rate": 0.989,
+   "variant": "small_hot_set"
+  },
+  {
+   "label": "SIMULATION with hypothetical cache sizes and arrivals",
+   "load_max_over_mean": 1.0,
+   "policy": "round_robin",
+   "prefill_tokens_saved_share": 0.975,
+   "prefix_hit_rate": 0.975,
+   "variant": "small_hot_set_no_spill"
+  },
+  {
+   "label": "SIMULATION with hypothetical cache sizes and arrivals",
+   "load_max_over_mean": 2.641,
+   "policy": "prefix_affinity",
+   "prefill_tokens_saved_share": 0.993,
+   "prefix_hit_rate": 0.993,
+   "variant": "small_hot_set_no_spill"
+  }
+ ],
+ "specdec": {
+  "check": [
+   {
+    "alpha": 0.6,
+    "closed_form": 2.3056,
+    "gamma": 4,
+    "monte_carlo": 2.2999
+   },
+   {
+    "alpha": 0.8,
+    "closed_form": 3.6893,
+    "gamma": 5,
+    "monte_carlo": 3.6824
+   },
+   {
+    "alpha": 0.9,
+    "closed_form": 6.1258,
+    "gamma": 8,
+    "monte_carlo": 6.1151
+   }
+  ],
+  "grid": [
+   {
+    "E_tokens_at_best": 1.88,
+    "alpha": 0.5,
+    "best_gamma": 3,
+    "draft_cost": 0.05,
+    "speedup": 1.63
+   },
+   {
+    "E_tokens_at_best": 1.5,
+    "alpha": 0.5,
+    "best_gamma": 1,
+    "draft_cost": 0.2,
+    "speedup": 1.25
+   },
+   {
+    "E_tokens_at_best": 2.31,
+    "alpha": 0.6,
+    "best_gamma": 4,
+    "draft_cost": 0.05,
+    "speedup": 1.92
+   },
+   {
+    "E_tokens_at_best": 1.96,
+    "alpha": 0.6,
+    "best_gamma": 2,
+    "draft_cost": 0.2,
+    "speedup": 1.4
+   },
+   {
+    "E_tokens_at_best": 3.06,
+    "alpha": 0.7,
+    "best_gamma": 6,
+    "draft_cost": 0.05,
+    "speedup": 2.35
+   },
+   {
+    "E_tokens_at_best": 2.53,
+    "alpha": 0.7,
+    "best_gamma": 3,
+    "draft_cost": 0.2,
+    "speedup": 1.58
+   },
+   {
+    "E_tokens_at_best": 4.33,
+    "alpha": 0.8,
+    "best_gamma": 8,
+    "draft_cost": 0.05,
+    "speedup": 3.09
+   },
+   {
+    "E_tokens_at_best": 3.36,
+    "alpha": 0.8,
+    "best_gamma": 4,
+    "draft_cost": 0.2,
+    "speedup": 1.87
+   },
+   {
+    "E_tokens_at_best": 7.46,
+    "alpha": 0.9,
+    "best_gamma": 12,
+    "draft_cost": 0.05,
+    "speedup": 4.66
+   },
+   {
+    "E_tokens_at_best": 5.7,
+    "alpha": 0.9,
+    "best_gamma": 7,
+    "draft_cost": 0.2,
+    "speedup": 2.37
+   }
+  ],
+  "label": "ARITHMETIC; acceptance rates are inputs, not measurements"
+ }
+}

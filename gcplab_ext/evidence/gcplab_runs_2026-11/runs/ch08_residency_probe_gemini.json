@@ -1,0 +1,742 @@
+{
+  "run": "ch08_residency_probe_gemini",
+  "executed_utc": "2026-11-10T01:52:55+00:00",
+  "model": "gemini-3.1-flash-lite",
+  "model_platform": "Vertex AI (Gemini Enterprise Agent Platform), location global",
+  "python": "3.13.5",
+  "status": "executed",
+  "purpose": "Chapter 8: which model strings answer on which endpoint, joined to Google's ML-processing table (2026-11-10)",
+  "platform": "Gemini Enterprise Agent Platform (Vertex AI API), project [sandbox-project]",
+  "table_source": "docs.cloud.google.com/gemini-enterprise-agent-platform/resources/data-residency, snapshot 2026-11-10",
+  "rows": [
+    {
+      "model": "gemini-3.5-flash",
+      "endpoint": "europe-west2",
+      "host": "https://europe-west2-aiplatform.googleapis.com/",
+      "answered": true,
+      "kind": "generate",
+      "model_version": "gemini-3.5-flash",
+      "text": "Ok",
+      "latency_s": 2.06,
+      "attempts": 1,
+      "table_ml_processing": [
+        "Australia (australia-southeast1)",
+        "Canada (northamerica-northeast1)",
+        "EU multi-region",
+        "Germany (europe-west3)",
+        "India (asia-south1)",
+        "Japan (asia-northeast1)",
+        "Singapore (asia-southeast1)",
+        "US multi-region",
+        "United Kingdom (europe-west2)"
+      ],
+      "verdict": "UK-COMMITTED"
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "endpoint": "europe-west2",
+      "host": "https://europe-west2-aiplatform.googleapis.com/",
+      "answered": false,
+      "error_code": 404,
+      "error": "404 NOT_FOUND. {'error': {'code': 404, 'message': 'Publisher model `projects/[sandbox-project]/locations/europe-west2/publishers/google/models/gemini-3.1-",
+      "latency_s": 0.21,
+      "attempts": 1,
+      "table_ml_processing": [
+        "EU multi-region",
+        "US multi-region"
+      ],
+      "verdict": "NOT-SERVED"
+    },
+    {
+      "model": "gemini-4-argon",
+      "endpoint": "europe-west2",
+      "host": "https://europe-west2-aiplatform.googleapis.com/",
+      "answered": false,
+      "error_code": 429,
+      "error": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}",
+      "latency_s": 5.75,
+      "attempts": 3,
+      "table_ml_processing": [
+        "EU multi-region",
+        "Singapore (asia-southeast1)",
+        "US multi-region",
+        "United Kingdom (europe-west2)"
+      ],
+      "verdict": "QUOTA-429"
+    },
+    {
+      "model": "gemini-3.8-flash",
+      "endpoint": "europe-west2",
+      "host": "https://europe-west2-aiplatform.googleapis.com/",
+      "answered": false,
+      "error_code": 404,
+      "error": "404 NOT_FOUND. {'error': {'code': 404, 'message': 'Publisher model `projects/[sandbox-project]/locations/europe-west2/publishers/google/models/gemini-3.8-",
+      "latency_s": 0.97,
+      "attempts": 1,
+      "table_ml_processing": [
+        "EU multi-region",
+        "US multi-region"
+      ],
+      "verdict": "NOT-SERVED"
+    },
+    {
+      "model": "gemini-embedding-001",
+      "endpoint": "europe-west2",
+      "host": "https://europe-west2-aiplatform.googleapis.com/",
+      "answered": true,
+      "kind": "embed",
+      "dims": 3072,
+      "latency_s": 1.07,
+      "attempts": 1,
+      "table_ml_processing": [
+        "EU multi-region",
+        "US multi-region"
+      ],
+      "verdict": "SERVED-NO-UK"
+    },
+    {
+      "model": "gemini-embedding-2",
+      "endpoint": "europe-west2",
+      "host": "https://europe-west2-aiplatform.googleapis.com/",
+      "answered": false,
+      "error_code": 404,
+      "error": "404 NOT_FOUND. {'error': {'code': 404, 'message': 'Publisher model `projects/[sandbox-project]/locations/europe-west2/publishers/google/models/gemini-embe",
+      "latency_s": 0.21,
+      "attempts": 1,
+      "table_ml_processing": [
+        "EU multi-region",
+        "US multi-region"
+      ],
+      "verdict": "NOT-SERVED"
+    },
+    {
+      "model": "text-multilingual-embedding-002",
+      "endpoint": "europe-west2",
+      "host": "https://europe-west2-aiplatform.googleapis.com/",
+      "answered": true,
+      "kind": "embed",
+      "dims": 768,
+      "latency_s": 0.29,
+      "attempts": 1,
+      "table_ml_processing": [
+        "Canada (northamerica-northeast1)",
+        "EU multi-region",
+        "Japan (asia-northeast1)",
+        "US multi-region",
+        "United Kingdom (europe-west2)"
+      ],
+      "verdict": "UK-COMMITTED"
+    },
+    {
+      "model": "text-embedding-005",
+      "endpoint": "europe-west2",
+      "host": "https://europe-west2-aiplatform.googleapis.com/",
+      "answered": true,
+      "kind": "embed",
+      "dims": 768,
+      "latency_s": 0.64,
+      "attempts": 1,
+      "table_ml_processing": [
+        "EU multi-region",
+        "India (asia-south1)",
+        "US multi-region"
+      ],
+      "verdict": "SERVED-NO-UK"
+    },
+    {
+      "model": "gemini-3.5-flash",
+      "endpoint": "eu",
+      "host": "https://aiplatform.eu.rep.googleapis.com/",
+      "answered": true,
+      "kind": "generate",
+      "model_version": "gemini-3.5-flash",
+      "text": "ok",
+      "latency_s": 2.92,
+      "attempts": 1,
+      "table_ml_processing": [
+        "Australia (australia-southeast1)",
+        "Canada (northamerica-northeast1)",
+        "EU multi-region",
+        "Germany (europe-west3)",
+        "India (asia-south1)",
+        "Japan (asia-northeast1)",
+        "Singapore (asia-southeast1)",
+        "US multi-region",
+        "United Kingdom (europe-west2)"
+      ],
+      "verdict": "EU-ONLY"
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "endpoint": "eu",
+      "host": "https://aiplatform.eu.rep.googleapis.com/",
+      "answered": true,
+      "kind": "generate",
+      "model_version": "gemini-3.1-flash-lite",
+      "text": "Ok.",
+      "latency_s": 1.27,
+      "attempts": 1,
+      "table_ml_processing": [
+        "EU multi-region",
+        "US multi-region"
+      ],
+      "verdict": "EU-ONLY"
+    },
+    {
+      "model": "gemini-4-argon",
+      "endpoint": "eu",
+      "host": "https://aiplatform.eu.rep.googleapis.com/",
+      "answered": false,
+      "error_code": null,
+      "error": "Server disconnected without sending a response.",
+      "latency_s": 270.01,
+      "attempts": 1,
+      "table_ml_processing": [
+        "EU multi-region",
+        "Singapore (asia-southeast1)",
+        "US multi-region",
+        "United Kingdom (europe-west2)"
+      ],
+      "verdict": "NOT-SERVED"
+    },
+    {
+      "model": "gemini-3.8-flash",
+      "endpoint": "eu",
+      "host": "https://aiplatform.eu.rep.googleapis.com/",
+      "answered": true,
+      "kind": "generate",
+      "model_version": "gemini-3.8-flash",
+      "text": "ok",
+      "latency_s": 2.86,
+      "attempts": 1,
+      "table_ml_processing": [
+        "EU multi-region",
+        "US multi-region"
+      ],
+      "verdict": "EU-ONLY"
+    },
+    {
+      "model": "gemini-embedding-001",
+      "endpoint": "eu",
+      "host": "https://aiplatform.eu.rep.googleapis.com/",
+      "answered": false,
+      "error_code": 404,
+      "error": "404 NOT_FOUND. {'error': {'code': 404, 'message': 'Publisher model `projects/[sandbox-project]/locations/eu/publishers/google/models/gemini-embedding-001`",
+      "latency_s": 0.62,
+      "attempts": 1,
+      "table_ml_processing": [
+        "EU multi-region",
+        "US multi-region"
+      ],
+      "verdict": "NOT-SERVED"
+    },
+    {
+      "model": "gemini-embedding-2",
+      "endpoint": "eu",
+      "host": "https://aiplatform.eu.rep.googleapis.com/",
+      "answered": true,
+      "kind": "embed",
+      "dims": 3072,
+      "latency_s": 0.79,
+      "attempts": 1,
+      "table_ml_processing": [
+        "EU multi-region",
+        "US multi-region"
+      ],
+      "verdict": "EU-ONLY"
+    },
+    {
+      "model": "text-multilingual-embedding-002",
+      "endpoint": "eu",
+      "host": "https://aiplatform.eu.rep.googleapis.com/",
+      "answered": false,
+      "error_code": 404,
+      "error": "404 NOT_FOUND. {'error': {'code': 404, 'message': 'Publisher model `projects/[sandbox-project]/locations/eu/publishers/google/models/text-multilingual-emb",
+      "latency_s": 0.63,
+      "attempts": 1,
+      "table_ml_processing": [
+        "Canada (northamerica-northeast1)",
+        "EU multi-region",
+        "Japan (asia-northeast1)",
+        "US multi-region",
+        "United Kingdom (europe-west2)"
+      ],
+      "verdict": "NOT-SERVED"
+    },
+    {
+      "model": "text-embedding-005",
+      "endpoint": "eu",
+      "host": "https://aiplatform.eu.rep.googleapis.com/",
+      "answered": false,
+      "error_code": 404,
+      "error": "404 NOT_FOUND. {'error': {'code': 404, 'message': 'Publisher model `projects/[sandbox-project]/locations/eu/publishers/google/models/text-embedding-005` w",
+      "latency_s": 0.62,
+      "attempts": 1,
+      "table_ml_processing": [
+        "EU multi-region",
+        "India (asia-south1)",
+        "US multi-region"
+      ],
+      "verdict": "NOT-SERVED"
+    },
+    {
+      "model": "gemini-3.5-flash",
+      "endpoint": "europe-west4",
+      "host": "https://europe-west4-aiplatform.googleapis.com/",
+      "answered": false,
+      "error_code": 404,
+      "error": "404 NOT_FOUND. {'error': {'code': 404, 'message': 'Publisher model `projects/[sandbox-project]/locations/europe-west4/publishers/google/models/gemini-3.5-",
+      "latency_s": 1.12,
+      "attempts": 1,
+      "table_ml_processing": [
+        "Australia (australia-southeast1)",
+        "Canada (northamerica-northeast1)",
+        "EU multi-region",
+        "Germany (europe-west3)",
+        "India (asia-south1)",
+        "Japan (asia-northeast1)",
+        "Singapore (asia-southeast1)",
+        "US multi-region",
+        "United Kingdom (europe-west2)"
+      ],
+      "verdict": "NOT-SERVED"
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "endpoint": "europe-west4",
+      "host": "https://europe-west4-aiplatform.googleapis.com/",
+      "answered": false,
+      "error_code": 404,
+      "error": "404 NOT_FOUND. {'error': {'code': 404, 'message': 'Publisher model `projects/[sandbox-project]/locations/europe-west4/publishers/google/models/gemini-3.1-",
+      "latency_s": 0.22,
+      "attempts": 1,
+      "table_ml_processing": [
+        "EU multi-region",
+        "US multi-region"
+      ],
+      "verdict": "NOT-SERVED"
+    },
+    {
+      "model": "gemini-4-argon",
+      "endpoint": "europe-west4",
+      "host": "https://europe-west4-aiplatform.googleapis.com/",
+      "answered": false,
+      "error_code": 404,
+      "error": "404 NOT_FOUND. {'error': {'code': 404, 'message': 'Publisher model `projects/[sandbox-project]/locations/europe-west4/publishers/google/models/gemini-4-ar",
+      "latency_s": 0.68,
+      "attempts": 1,
+      "table_ml_processing": [
+        "EU multi-region",
+        "Singapore (asia-southeast1)",
+        "US multi-region",
+        "United Kingdom (europe-west2)"
+      ],
+      "verdict": "NOT-SERVED"
+    },
+    {
+      "model": "gemini-3.8-flash",
+      "endpoint": "europe-west4",
+      "host": "https://europe-west4-aiplatform.googleapis.com/",
+      "answered": false,
+      "error_code": 404,
+      "error": "404 NOT_FOUND. {'error': {'code': 404, 'message': 'Publisher model `projects/[sandbox-project]/locations/europe-west4/publishers/google/models/gemini-3.8-",
+      "latency_s": 0.24,
+      "attempts": 1,
+      "table_ml_processing": [
+        "EU multi-region",
+        "US multi-region"
+      ],
+      "verdict": "NOT-SERVED"
+    },
+    {
+      "model": "gemini-embedding-001",
+      "endpoint": "europe-west4",
+      "host": "https://europe-west4-aiplatform.googleapis.com/",
+      "answered": true,
+      "kind": "embed",
+      "dims": 3072,
+      "latency_s": 1.13,
+      "attempts": 1,
+      "table_ml_processing": [
+        "EU multi-region",
+        "US multi-region"
+      ],
+      "verdict": "SERVED-NOT-UK-ENDPOINT"
+    },
+    {
+      "model": "gemini-embedding-2",
+      "endpoint": "europe-west4",
+      "host": "https://europe-west4-aiplatform.googleapis.com/",
+      "answered": false,
+      "error_code": 404,
+      "error": "404 NOT_FOUND. {'error': {'code': 404, 'message': 'Publisher model `projects/[sandbox-project]/locations/europe-west4/publishers/google/models/gemini-embe",
+      "latency_s": 0.21,
+      "attempts": 1,
+      "table_ml_processing": [
+        "EU multi-region",
+        "US multi-region"
+      ],
+      "verdict": "NOT-SERVED"
+    },
+    {
+      "model": "text-multilingual-embedding-002",
+      "endpoint": "europe-west4",
+      "host": "https://europe-west4-aiplatform.googleapis.com/",
+      "answered": true,
+      "kind": "embed",
+      "dims": 768,
+      "latency_s": 1.01,
+      "attempts": 1,
+      "table_ml_processing": [
+        "Canada (northamerica-northeast1)",
+        "EU multi-region",
+        "Japan (asia-northeast1)",
+        "US multi-region",
+        "United Kingdom (europe-west2)"
+      ],
+      "verdict": "SERVED-NOT-UK-ENDPOINT"
+    },
+    {
+      "model": "text-embedding-005",
+      "endpoint": "europe-west4",
+      "host": "https://europe-west4-aiplatform.googleapis.com/",
+      "answered": true,
+      "kind": "embed",
+      "dims": 768,
+      "latency_s": 1.03,
+      "attempts": 1,
+      "table_ml_processing": [
+        "EU multi-region",
+        "India (asia-south1)",
+        "US multi-region"
+      ],
+      "verdict": "SERVED-NOT-UK-ENDPOINT"
+    },
+    {
+      "model": "gemini-3.5-flash",
+      "endpoint": "us",
+      "host": "https://aiplatform.us.rep.googleapis.com/",
+      "answered": true,
+      "kind": "generate",
+      "model_version": "gemini-3.5-flash",
+      "text": "Ok",
+      "latency_s": 2.92,
+      "attempts": 1,
+      "table_ml_processing": [
+        "Australia (australia-southeast1)",
+        "Canada (northamerica-northeast1)",
+        "EU multi-region",
+        "Germany (europe-west3)",
+        "India (asia-south1)",
+        "Japan (asia-northeast1)",
+        "Singapore (asia-southeast1)",
+        "US multi-region",
+        "United Kingdom (europe-west2)"
+      ],
+      "verdict": "SERVED-NOT-UK-ENDPOINT"
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "endpoint": "us",
+      "host": "https://aiplatform.us.rep.googleapis.com/",
+      "answered": true,
+      "kind": "generate",
+      "model_version": "gemini-3.1-flash-lite",
+      "text": "Ok.",
+      "latency_s": 0.89,
+      "attempts": 1,
+      "table_ml_processing": [
+        "EU multi-region",
+        "US multi-region"
+      ],
+      "verdict": "SERVED-NOT-UK-ENDPOINT"
+    },
+    {
+      "model": "gemini-4-argon",
+      "endpoint": "us",
+      "host": "https://aiplatform.us.rep.googleapis.com/",
+      "answered": true,
+      "kind": "generate",
+      "model_version": "gemini-4-argon",
+      "text": "ok",
+      "latency_s": 2.85,
+      "attempts": 1,
+      "table_ml_processing": [
+        "EU multi-region",
+        "Singapore (asia-southeast1)",
+        "US multi-region",
+        "United Kingdom (europe-west2)"
+      ],
+      "verdict": "SERVED-NOT-UK-ENDPOINT"
+    },
+    {
+      "model": "gemini-3.8-flash",
+      "endpoint": "us",
+      "host": "https://aiplatform.us.rep.googleapis.com/",
+      "answered": true,
+      "kind": "generate",
+      "model_version": "gemini-3.8-flash",
+      "text": "ok",
+      "latency_s": 1.99,
+      "attempts": 1,
+      "table_ml_processing": [
+        "EU multi-region",
+        "US multi-region"
+      ],
+      "verdict": "SERVED-NOT-UK-ENDPOINT"
+    },
+    {
+      "model": "gemini-embedding-001",
+      "endpoint": "us",
+      "host": "https://aiplatform.us.rep.googleapis.com/",
+      "answered": false,
+      "error_code": 404,
+      "error": "404 NOT_FOUND. {'error': {'code': 404, 'message': 'Publisher model `projects/[sandbox-project]/locations/us/publishers/google/models/gemini-embedding-001`",
+      "latency_s": 0.72,
+      "attempts": 1,
+      "table_ml_processing": [
+        "EU multi-region",
+        "US multi-region"
+      ],
+      "verdict": "NOT-SERVED"
+    },
+    {
+      "model": "gemini-embedding-2",
+      "endpoint": "us",
+      "host": "https://aiplatform.us.rep.googleapis.com/",
+      "answered": true,
+      "kind": "embed",
+      "dims": 3072,
+      "latency_s": 0.85,
+      "attempts": 1,
+      "table_ml_processing": [
+        "EU multi-region",
+        "US multi-region"
+      ],
+      "verdict": "SERVED-NOT-UK-ENDPOINT"
+    },
+    {
+      "model": "text-multilingual-embedding-002",
+      "endpoint": "us",
+      "host": "https://aiplatform.us.rep.googleapis.com/",
+      "answered": false,
+      "error_code": 404,
+      "error": "404 NOT_FOUND. {'error': {'code': 404, 'message': 'Publisher model `projects/[sandbox-project]/locations/us/publishers/google/models/text-multilingual-emb",
+      "latency_s": 0.77,
+      "attempts": 1,
+      "table_ml_processing": [
+        "Canada (northamerica-northeast1)",
+        "EU multi-region",
+        "Japan (asia-northeast1)",
+        "US multi-region",
+        "United Kingdom (europe-west2)"
+      ],
+      "verdict": "NOT-SERVED"
+    },
+    {
+      "model": "text-embedding-005",
+      "endpoint": "us",
+      "host": "https://aiplatform.us.rep.googleapis.com/",
+      "answered": false,
+      "error_code": 404,
+      "error": "404 NOT_FOUND. {'error': {'code': 404, 'message': 'Publisher model `projects/[sandbox-project]/locations/us/publishers/google/models/text-embedding-005` w",
+      "latency_s": 0.65,
+      "attempts": 1,
+      "table_ml_processing": [
+        "EU multi-region",
+        "India (asia-south1)",
+        "US multi-region"
+      ],
+      "verdict": "NOT-SERVED"
+    },
+    {
+      "model": "gemini-3.5-flash",
+      "endpoint": "global",
+      "host": "https://aiplatform.googleapis.com/",
+      "answered": true,
+      "kind": "generate",
+      "model_version": "gemini-3.5-flash",
+      "text": "OK",
+      "latency_s": 2.52,
+      "attempts": 1,
+      "table_ml_processing": [
+        "Australia (australia-southeast1)",
+        "Canada (northamerica-northeast1)",
+        "EU multi-region",
+        "Germany (europe-west3)",
+        "India (asia-south1)",
+        "Japan (asia-northeast1)",
+        "Singapore (asia-southeast1)",
+        "US multi-region",
+        "United Kingdom (europe-west2)"
+      ],
+      "verdict": "NO-GUARANTEE"
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "endpoint": "global",
+      "host": "https://aiplatform.googleapis.com/",
+      "answered": true,
+      "kind": "generate",
+      "model_version": "gemini-3.1-flash-lite",
+      "text": "Ok.",
+      "latency_s": 0.59,
+      "attempts": 1,
+      "table_ml_processing": [
+        "EU multi-region",
+        "US multi-region"
+      ],
+      "verdict": "NO-GUARANTEE"
+    },
+    {
+      "model": "gemini-4-argon",
+      "endpoint": "global",
+      "host": "https://aiplatform.googleapis.com/",
+      "answered": true,
+      "kind": "generate",
+      "model_version": "gemini-4-argon",
+      "text": "ok",
+      "latency_s": 2.63,
+      "attempts": 1,
+      "table_ml_processing": [
+        "EU multi-region",
+        "Singapore (asia-southeast1)",
+        "US multi-region",
+        "United Kingdom (europe-west2)"
+      ],
+      "verdict": "NO-GUARANTEE"
+    },
+    {
+      "model": "gemini-3.8-flash",
+      "endpoint": "global",
+      "host": "https://aiplatform.googleapis.com/",
+      "answered": true,
+      "kind": "generate",
+      "model_version": "gemini-3.8-flash",
+      "text": "ok",
+      "latency_s": 7.59,
+      "attempts": 1,
+      "table_ml_processing": [
+        "EU multi-region",
+        "US multi-region"
+      ],
+      "verdict": "NO-GUARANTEE"
+    },
+    {
+      "model": "gemini-embedding-001",
+      "endpoint": "global",
+      "host": "https://aiplatform.googleapis.com/",
+      "answered": true,
+      "kind": "embed",
+      "dims": 3072,
+      "latency_s": 0.37,
+      "attempts": 1,
+      "table_ml_processing": [
+        "EU multi-region",
+        "US multi-region"
+      ],
+      "verdict": "NO-GUARANTEE"
+    },
+    {
+      "model": "gemini-embedding-2",
+      "endpoint": "global",
+      "host": "https://aiplatform.googleapis.com/",
+      "answered": true,
+      "kind": "embed",
+      "dims": 3072,
+      "latency_s": 0.29,
+      "attempts": 1,
+      "table_ml_processing": [
+        "EU multi-region",
+        "US multi-region"
+      ],
+      "verdict": "NO-GUARANTEE"
+    },
+    {
+      "model": "text-multilingual-embedding-002",
+      "endpoint": "global",
+      "host": "https://aiplatform.googleapis.com/",
+      "answered": true,
+      "kind": "embed",
+      "dims": 768,
+      "latency_s": 0.35,
+      "attempts": 1,
+      "table_ml_processing": [
+        "Canada (northamerica-northeast1)",
+        "EU multi-region",
+        "Japan (asia-northeast1)",
+        "US multi-region",
+        "United Kingdom (europe-west2)"
+      ],
+      "verdict": "NO-GUARANTEE"
+    },
+    {
+      "model": "text-embedding-005",
+      "endpoint": "global",
+      "host": "https://aiplatform.googleapis.com/",
+      "answered": true,
+      "kind": "embed",
+      "dims": 768,
+      "latency_s": 0.31,
+      "attempts": 1,
+      "table_ml_processing": [
+        "EU multi-region",
+        "India (asia-south1)",
+        "US multi-region"
+      ],
+      "verdict": "NO-GUARANTEE"
+    }
+  ],
+  "verdict_counts": {
+    "UK-COMMITTED": 2,
+    "NOT-SERVED": 15,
+    "QUOTA-429": 1,
+    "SERVED-NO-UK": 2,
+    "EU-ONLY": 4,
+    "SERVED-NOT-UK-ENDPOINT": 8,
+    "NO-GUARANTEE": 8
+  },
+  "london_verdicts": {
+    "gemini-3.5-flash": "UK-COMMITTED",
+    "gemini-3.1-flash-lite": "NOT-SERVED",
+    "gemini-4-argon": "QUOTA-429",
+    "gemini-3.8-flash": "NOT-SERVED",
+    "gemini-embedding-001": "SERVED-NO-UK",
+    "gemini-embedding-2": "NOT-SERVED",
+    "text-multilingual-embedding-002": "UK-COMMITTED",
+    "text-embedding-005": "SERVED-NO-UK"
+  },
+  "project_settings": {
+    "cache_config": {
+      "http": 200,
+      "body": {
+        "name": "projects/[project-number]/cacheConfig",
+        "retentionConfig": {
+          "retentionType": "DURABLE"
+        }
+      }
+    },
+    "apis": {
+      "cloudkms.googleapis.com": "DISABLED",
+      "secretmanager.googleapis.com": "DISABLED",
+      "sts.googleapis.com": "DISABLED",
+      "dlp.googleapis.com": "DISABLED",
+      "logging.googleapis.com": "ENABLED",
+      "bigquery.googleapis.com": "ENABLED"
+    },
+    "permissions": {
+      "http": 200,
+      "held": {
+        "cloudkms.keyRings.create": false,
+        "cloudkms.cryptoKeys.create": false,
+        "secretmanager.secrets.create": false,
+        "secretmanager.versions.access": false,
+        "logging.buckets.update": false,
+        "logging.sinks.create": false,
+        "bigquery.datasets.create": false,
+        "aiplatform.endpoints.predict": true,
+        "resourcemanager.projects.getIamPolicy": false
+      }
+    }
+  }
+}

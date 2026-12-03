@@ -1,0 +1,33 @@
+Estate inventory for Halcyon Bank (synthetic) against the catalog of 2026-11-10: 30 needs
+  BLOCK 2  DEFER 6  VERIFY 3  CONDITION 1  EXCEPTION 1  OK 17
+  BLOCK     2 document extraction    Llama 4 Scout 17B-16E (open-weights fallback proposed by a data science team): only in us-east5
+  BLOCK     3 screening              Grounding with Google Search (adverse-media search on customer names): outside the data location commitments in the service terms
+  DEFER     5 NOC drafting           Agent Search (the customer's own case documents): customer data, no home-region location (only eu)
+  DEFER     6 customer communication gemini-3.8-flash: customer data, no home-region location (only eu)
+  DEFER     platform                 Semantic governance policies: Preview: not for production
+  DEFER     similar-case lookup      gemini-embedding-2: customer data, no home-region location (only eu)
+  DEFER     staff app                Agent Gateway for Gemini Enterprise app egress (govern the app's calls to Halcyon agents): customer data, no home-region location (only eu)
+  DEFER     staff app                Claude models in the Gemini Enterprise app: customer data, no home-region location (only eu)
+  VERIFY    platform                 Agent Observability: locations not confirmed in the catalog
+  VERIFY    platform                 Agent Evaluation and Agent Simulation: launch stage not confirmed in the catalog; locations not confirmed in the catalog
+  VERIFY    staff app                Workflow Builder (citizen-built workflows): locations not confirmed in the catalog
+  CONDITION platform                 Agent Gateway: perimeter enforced only under documented conditions: VPC-SC enforced only for gateways created after 2026-09-08 using an agent connectivity template in ALL_TRAFFIC egress mode
+  EXCEPTION 5 NOC drafting           Agent Search (lending policy manuals): internal data in eu needs a residency exception
+  OK        1 intake                 Agent Runtime: GA, home region, perimeter GA
+  OK        1 intake                 Agent Platform Sessions: GA, home region, perimeter GA
+  OK        1 intake                 gemini-3.5-flash: GA, home region, perimeter GA
+  OK        2 document extraction    Document AI: GA, home region, perimeter GA
+  OK        2 document extraction    gemini-3.5-flash: GA, home region, perimeter GA
+  OK        3 screening              BigQuery: GA, home region, perimeter GA
+  OK        4 risk assessment        gemini-4-argon: GA, home region, perimeter GA
+  OK        4 risk assessment        Agent Sandbox (code execution, shell, computer use): GA, home region, perimeter GA
+  OK        5 NOC drafting           gemini-3.5-flash: GA, home region, perimeter GA
+  OK        7 case closure           Workflows: GA, home region, perimeter GA
+  OK        platform                 Agent Identity: GA, home region, perimeter GA
+  OK        platform                 Agent Registry: GA, home region, perimeter GA
+  OK        platform                 IAM Unified Access Policies for agents: GA, home region, perimeter GA
+  OK        platform                 Model Armor: GA, home region, perimeter GA
+  OK        platform                 Inference request metadata logging: GA, home region, perimeter GA
+  OK        platform                 Agent Platform Memory Bank: GA, home region, perimeter GA
+  OK        staff app                Gemini Enterprise app: GA with allowlist; firm is allowlisted; home region
+exit=1

@@ -1,0 +1,6 @@
+from gcplab_ext.governance_c236.gate import evaluate, approve, fixture
+case = fixture('IN', 'regulated_lender')
+case['paths']['evaluation'] = ['US']
+result = evaluate(approve(case))
+assert result['decision'] == 'HOLD'
+assert 'location:evaluation' in result['reasons']

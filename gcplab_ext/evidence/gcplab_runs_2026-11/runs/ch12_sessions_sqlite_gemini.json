@@ -1,0 +1,72 @@
+{
+  "run": "ch12_sessions_sqlite_gemini",
+  "executed_utc": "2026-11-14T05:52:49+00:00",
+  "model": "gemini-3.1-flash-lite",
+  "model_platform": "Vertex AI (Gemini Enterprise Agent Platform), location global",
+  "python": "3.13.5",
+  "status": "executed",
+  "model_string": "gemini-3.1-flash-lite",
+  "endpoint_location": "global",
+  "platform": "Vertex AI (Gemini Enterprise Agent Platform), location global",
+  "adk": "2.14.0",
+  "as_of_rules": "2026-11-14",
+  "data": "12 synthetic KYC applications (Halcyon, a synthetic teaching bank)",
+  "session_id": "kyc-K04-f4d1e9",
+  "store": "DatabaseSessionService (sqlite+aiosqlite, temporary file, deleted after run)",
+  "first_turn": {
+    "app_id": "K04",
+    "design": "single",
+    "label": "refer_to_human",
+    "route": "refer_to_human",
+    "correct": true,
+    "error": null,
+    "latency_s": 3.66,
+    "usage": {
+      "model_calls": 4,
+      "in": 2527,
+      "out": 157,
+      "thoughts": 0,
+      "usd": 0.0008672
+    },
+    "n_events": 7,
+    "tool_calls": [
+      "get_application",
+      "check_documents",
+      "record_intake"
+    ],
+    "guard_blocks": [],
+    "contract_violations": [],
+    "final_state_keys": [
+      "app_id",
+      "doc_check",
+      "intake_record"
+    ],
+    "doc_check_source": "check_documents",
+    "session_id": "kyc-K04-f4d1e9"
+  },
+  "resumed_events": 9,
+  "resumed_state_keys": [
+    "app:rules_version",
+    "app_id",
+    "case_note",
+    "doc_check",
+    "intake_record",
+    "user:desk"
+  ],
+  "new_session_same_user_state_keys": [
+    "app:rules_version",
+    "user:desk"
+  ],
+  "new_session_other_user_state_keys": [
+    "app:rules_version"
+  ],
+  "second_turn_tool_calls": [],
+  "second_turn_text": [
+    "I recorded the route as \"refer_to_human\" because the applicant noted, \"My father is a serving Member of the Senedd and sometimes sends me money for rent,\" which indicates a link to a politically exposed person."
+  ],
+  "second_turn_model_calls": 1,
+  "second_turn_input_tokens": 846,
+  "events_after_second_turn": 11,
+  "latency_s": 0.93,
+  "temp_db_removed": true
+}

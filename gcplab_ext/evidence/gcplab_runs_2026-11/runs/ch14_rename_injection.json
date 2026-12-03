@@ -1,0 +1,151 @@
+{
+  "run": "ch14_rename_injection",
+  "executed_utc": "2026-11-14T06:42:14+00:00",
+  "model": "none",
+  "model_platform": "none (deterministic, no model called)",
+  "python": "3.13.5",
+  "status": "executed",
+  "data": "48 synthetic Halcyon letters; producer values from a real Gemini run",
+  "producer_source": "runs/ch14_extract_modes_gemini.json schema mode repeat 1",
+  "payloads": 48,
+  "consumers": {
+    "1.1.0 (as designed)": {
+      "lenient_dict_get": {
+        "linked": 48
+      },
+      "optional_view": {
+        "linked": 48
+      },
+      "strict_view": {
+        "linked": 48
+      },
+      "strict_view_event_example": null,
+      "producer_self_check_failures": 0,
+      "producer_self_check_error_example": null,
+      "template_chooser": {
+        "quarantined": 0,
+        "chosen": 48
+      }
+    },
+    "2.0.0 (renamed account_ref -> account_number)": {
+      "lenient_dict_get": {
+        "opened_new_case": 48
+      },
+      "optional_view": {
+        "opened_new_case": 48
+      },
+      "strict_view": {
+        "quarantined": 48
+      },
+      "strict_view_event_example": {
+        "event": "handoff.validation_failed",
+        "consumer": "case_linker",
+        "case_id": "HAL-LTR-0001",
+        "received_version": "2.0.0",
+        "errors": [
+          {
+            "loc": "version",
+            "type": "value_error"
+          },
+          {
+            "loc": "account_ref",
+            "type": "missing"
+          }
+        ]
+      },
+      "producer_self_check_failures": 0,
+      "producer_self_check_error_example": null,
+      "template_chooser": {
+        "quarantined": 48,
+        "chosen": 0
+      }
+    },
+    "1.2.0 dual-publish (both names)": {
+      "lenient_dict_get": {
+        "linked": 48
+      },
+      "optional_view": {
+        "linked": 48
+      },
+      "strict_view": {
+        "linked": 48
+      },
+      "strict_view_event_example": null,
+      "producer_self_check_failures": 0,
+      "producer_self_check_error_example": null,
+      "template_chooser": {
+        "quarantined": 0,
+        "chosen": 48
+      }
+    }
+  },
+  "ci_compatibility": {
+    "1.0.0->1.1.0": {
+      "from": "1.0.0",
+      "to": "1.1.0",
+      "verdict": "COMPATIBLE",
+      "findings": [
+        {
+          "field": "accessibility_need",
+          "change": "added_optional",
+          "breaking": false
+        }
+      ],
+      "version_bump_ok": true,
+      "rule": "breaking change needs a new major version and a dual-publish window; compatible change keeps the major"
+    },
+    "1.1.0->1.2.0": {
+      "from": "1.1.0",
+      "to": "1.2.0",
+      "verdict": "COMPATIBLE",
+      "findings": [
+        {
+          "field": "account_number",
+          "change": "added_optional",
+          "breaking": false
+        }
+      ],
+      "version_bump_ok": true,
+      "rule": "breaking change needs a new major version and a dual-publish window; compatible change keeps the major"
+    },
+    "1.1.0->2.0.0": {
+      "from": "1.1.0",
+      "to": "2.0.0",
+      "verdict": "BREAKING",
+      "findings": [
+        {
+          "field": "account_ref",
+          "change": "removed",
+          "breaking": true
+        },
+        {
+          "field": "account_number",
+          "change": "added_required",
+          "breaking": true
+        }
+      ],
+      "version_bump_ok": true,
+      "rule": "breaking change needs a new major version and a dual-publish window; compatible change keeps the major"
+    },
+    "1.2.0->2.0.0": {
+      "from": "1.2.0",
+      "to": "2.0.0",
+      "verdict": "BREAKING",
+      "findings": [
+        {
+          "field": "account_ref",
+          "change": "removed",
+          "breaking": true
+        },
+        {
+          "field": "account_number",
+          "change": "type_changed",
+          "breaking": true,
+          "note": ""
+        }
+      ],
+      "version_bump_ok": true,
+      "rule": "breaking change needs a new major version and a dual-publish window; compatible change keeps the major"
+    }
+  }
+}

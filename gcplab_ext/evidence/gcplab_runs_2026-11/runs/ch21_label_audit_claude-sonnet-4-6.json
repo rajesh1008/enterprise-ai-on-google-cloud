@@ -1,0 +1,315 @@
+{
+  "run": "ch21_label_audit_claude-sonnet-4-6",
+  "executed_utc": "2026-11-14T12:55:15+00:00",
+  "model": "anthropic/claude-sonnet-4-6",
+  "model_platform": "Anthropic API via LiteLLM",
+  "python": "3.13.5",
+  "status": "executed",
+  "source_record": "ch21_retrieval_quality_gemini (R6 misses)",
+  "judge": "claude-sonnet-4-6 (Anthropic API)",
+  "misses": 12,
+  "misses_where_a_retrieved_document_answers": 6,
+  "rows": [
+    {
+      "qid": "Q014",
+      "style": "colloquial",
+      "q": "how many wage stubs do I need for someone with a steady job?",
+      "gold": "LEN-04",
+      "gold_title": "Affordability Assessment Framework",
+      "top3": [
+        {
+          "id": "MOR-01",
+          "title": "Mortgage Application Verification Policy",
+          "answers": false
+        },
+        {
+          "id": "LEN-01",
+          "title": "Personal Loan Origination Standards",
+          "answers": false
+        },
+        {
+          "id": "OPE-08",
+          "title": "Staff Training and Certification Policy",
+          "answers": false
+        }
+      ],
+      "another_document_answers": false
+    },
+    {
+      "qid": "Q018",
+      "style": "colloquial",
+      "q": "when do I need to send a loan file to a person for review?",
+      "gold": "LEN-05",
+      "gold_title": "Underwriting Referral Procedures",
+      "top3": [
+        {
+          "id": "MOR-01",
+          "title": "Mortgage Application Verification Policy",
+          "answers": true
+        },
+        {
+          "id": "MOR-07",
+          "title": "Mortgage Underwriting Governance",
+          "answers": true
+        },
+        {
+          "id": "MOR-03",
+          "title": "Remortgage Processing Guidelines",
+          "answers": false
+        }
+      ],
+      "another_document_answers": true
+    },
+    {
+      "qid": "Q028",
+      "style": "colloquial",
+      "q": "what do i need to run on a borrower to get their cash approved?",
+      "gold": "LEN-07",
+      "gold_title": "Anti-Money Laundering Lending Checks",
+      "top3": [
+        {
+          "id": "LEN-01",
+          "title": "Personal Loan Origination Standards",
+          "answers": true
+        },
+        {
+          "id": "MOR-07",
+          "title": "Mortgage Underwriting Governance",
+          "answers": false
+        },
+        {
+          "id": "LEN-05",
+          "title": "Underwriting Referral Procedures",
+          "answers": false
+        }
+      ],
+      "another_document_answers": true
+    },
+    {
+      "qid": "Q032",
+      "style": "colloquial",
+      "q": "how long do they take to check if someone can still afford their debt?",
+      "gold": "LEN-08",
+      "gold_title": "Loan Product Modification and Refinancing",
+      "top3": [
+        {
+          "id": "LEN-04",
+          "title": "Affordability Assessment Framework",
+          "answers": true
+        },
+        {
+          "id": "MOR-06",
+          "title": "Forbearance and Repayment Plans",
+          "answers": false
+        },
+        {
+          "id": "LEN-06",
+          "title": "Debt Collection and Arrears Management",
+          "answers": false
+        }
+      ],
+      "another_document_answers": true
+    },
+    {
+      "qid": "Q044",
+      "style": "colloquial",
+      "q": "how early do i need to get a switch request in before the rate ends?",
+      "gold": "MOR-03",
+      "gold_title": "Remortgage Processing Guidelines",
+      "top3": [
+        {
+          "id": "MOR-02",
+          "title": "Mortgage Porting Procedures",
+          "answers": false
+        },
+        {
+          "id": "LEN-08",
+          "title": "Loan Product Modification and Refinancing",
+          "answers": false
+        },
+        {
+          "id": "MOR-06",
+          "title": "Forbearance and Repayment Plans",
+          "answers": false
+        }
+      ],
+      "another_document_answers": false
+    },
+    {
+      "qid": "Q056",
+      "style": "colloquial",
+      "q": "how long can a temporary payment break last?",
+      "gold": "MOR-06",
+      "gold_title": "Forbearance and Repayment Plans",
+      "top3": [
+        {
+          "id": "MOR-05",
+          "title": "Mortgage Arrears Management",
+          "answers": true
+        },
+        {
+          "id": "PAY-08",
+          "title": "Standing Order Administration",
+          "answers": true
+        },
+        {
+          "id": "LEN-06",
+          "title": "Debt Collection and Arrears Management",
+          "answers": false
+        }
+      ],
+      "another_document_answers": true
+    },
+    {
+      "qid": "Q068",
+      "style": "colloquial",
+      "q": "how fast do i need to log a dodgy move?",
+      "gold": "FIN-01",
+      "gold_title": "Internal Fraud Referral Policy",
+      "top3": [
+        {
+          "id": "PAY-01",
+          "title": "Faster Payments Operational Standards",
+          "answers": true
+        },
+        {
+          "id": "FIN-02",
+          "title": "Suspicious Activity Report (SAR) Filing Procedure",
+          "answers": true
+        },
+        {
+          "id": "FIN-07",
+          "title": "Transaction Monitoring and Threshold Alerts",
+          "answers": true
+        }
+      ],
+      "another_document_answers": true
+    },
+    {
+      "qid": "Q078",
+      "style": "colloquial",
+      "q": "can a client add a note if their history is wrong?",
+      "gold": "FIN-04",
+      "gold_title": "Notice of Correction Policy for Credit Reporting",
+      "top3": [
+        {
+          "id": "SER-08",
+          "title": "Third-Party Banking Authorization Policy",
+          "answers": false
+        },
+        {
+          "id": "LEN-08",
+          "title": "Loan Product Modification and Refinancing",
+          "answers": false
+        },
+        {
+          "id": "FIN-01",
+          "title": "Internal Fraud Referral Policy",
+          "answers": false
+        }
+      ],
+      "another_document_answers": false
+    },
+    {
+      "qid": "Q092",
+      "style": "colloquial",
+      "q": "how fast do flagged payments need checking?",
+      "gold": "FIN-07",
+      "gold_title": "Transaction Monitoring and Threshold Alerts",
+      "top3": [
+        {
+          "id": "FIN-03",
+          "title": "Sanctions Screening and Enforcement Protocol",
+          "answers": true
+        },
+        {
+          "id": "PAY-07",
+          "title": "International Wire Transfer Policy",
+          "answers": true
+        },
+        {
+          "id": "PAY-05",
+          "title": "Authorised Push Payment (APP) Scams",
+          "answers": false
+        }
+      ],
+      "another_document_answers": true
+    },
+    {
+      "qid": "Q106",
+      "style": "colloquial",
+      "q": "how are clients covered if money is taken from their account by mistake?",
+      "gold": "PAY-03",
+      "gold_title": "Direct Debit Management Policy",
+      "top3": [
+        {
+          "id": "PAY-06",
+          "title": "Customer Reimbursement Policy",
+          "answers": false
+        },
+        {
+          "id": "PAY-05",
+          "title": "Authorised Push Payment (APP) Scams",
+          "answers": false
+        },
+        {
+          "id": "FIN-01",
+          "title": "Internal Fraud Referral Policy",
+          "answers": false
+        }
+      ],
+      "another_document_answers": false
+    },
+    {
+      "qid": "Q157",
+      "style": "direct",
+      "q": "What is the deadline for submitting legal documents to the Legal Department for verification?",
+      "gold": "SER-08",
+      "gold_title": "Third-Party Banking Authorization Policy",
+      "top3": [
+        {
+          "id": "OPE-06",
+          "title": "Customer Data Privacy Procedure",
+          "answers": false
+        },
+        {
+          "id": "OPE-01",
+          "title": "Record Retention Policy",
+          "answers": false
+        },
+        {
+          "id": "OPE-03",
+          "title": "Four-Eyes Principle Procedure",
+          "answers": false
+        }
+      ],
+      "another_document_answers": false
+    },
+    {
+      "qid": "Q158",
+      "style": "colloquial",
+      "q": "how long do i have to send over these lawyer papers for checking?",
+      "gold": "SER-08",
+      "gold_title": "Third-Party Banking Authorization Policy",
+      "top3": [
+        {
+          "id": "MOR-01",
+          "title": "Mortgage Application Verification Policy",
+          "answers": false
+        },
+        {
+          "id": "OPE-03",
+          "title": "Four-Eyes Principle Procedure",
+          "answers": false
+        },
+        {
+          "id": "MOR-07",
+          "title": "Mortgage Underwriting Governance",
+          "answers": false
+        }
+      ],
+      "another_document_answers": false
+    }
+  ],
+  "note": "reported only; labels were not changed and the gate was not recomputed"
+}

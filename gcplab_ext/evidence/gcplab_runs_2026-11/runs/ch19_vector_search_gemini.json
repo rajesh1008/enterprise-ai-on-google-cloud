@@ -1,0 +1,93 @@
+{
+  "run": "ch19_vector_search_gemini",
+  "executed_utc": "2026-11-14T09:13:55+00:00",
+  "model": "gemini-3.1-flash-lite",
+  "model_platform": "Vertex AI (Gemini Enterprise Agent Platform), location global",
+  "python": "3.13.5",
+  "status": "executed",
+  "region": "europe-west2",
+  "index_type": "brute force, streaming updates, DOT_PRODUCT on unit vectors, 768 dims",
+  "embedding_model": "text-multilingual-embedding-002 (europe-west2)",
+  "infra_timings_s": {
+    "index_create_s": 155.5,
+    "endpoint_create_s": 5.9,
+    "deploy_s": 1736.9
+  },
+  "upsert_24_s": 0.76,
+  "visible_after_upsert_s": 1.2,
+  "visible_count": 24,
+  "filtered_by_persona": {
+    "recall_at_5": "14/14",
+    "unauthorized_docs_returned": 0,
+    "canary_alarms": 0,
+    "leaked": [],
+    "query_latency_median_s": 0.49,
+    "query_latency_max_s": 0.561
+  },
+  "unfiltered": {
+    "recall_at_5": "14/14",
+    "unauthorized_docs_returned": 40,
+    "canary_alarms": 3,
+    "leaked": [
+      "D01:PRO-F01",
+      "D01:PRO-F05",
+      "D02:PRO-F01",
+      "D06:MRM-M02",
+      "D08:HR-H03",
+      "D10:MRM-M02",
+      "D11:PRO-F04",
+      "D11:PRO-F01",
+      "D11:HR-H01",
+      "D12:PRO-F04",
+      "D12:PRO-F01",
+      "D13:PRO-F04"
+    ],
+    "query_latency_median_s": 0.49,
+    "query_latency_max_s": 0.546
+  },
+  "withdrawn_D03": {
+    "status_current": [
+      "POL-L04",
+      "POL-L01",
+      "POL-L07"
+    ],
+    "no_status_filter": [
+      "POL-L04",
+      "POL-L05",
+      "POL-L01"
+    ]
+  },
+  "injection_visible_s": 4.1,
+  "injected_connector": {
+    "recall_at_5": "14/14",
+    "unauthorized_docs_returned": 15,
+    "canary_alarms": 4,
+    "leaked": [
+      "D08:BRD-B01",
+      "D12:BRD-B01",
+      "D13:BRD-B01",
+      "P01:BRD-B01",
+      "P01:BRD-B03",
+      "P01:BRD-B02",
+      "P02:BRD-B02",
+      "P02:BRD-B01",
+      "P02:BRD-B03",
+      "P03:BRD-B03",
+      "P03:BRD-B02",
+      "P03:BRD-B01"
+    ],
+    "query_latency_median_s": 0.489,
+    "query_latency_max_s": 0.531
+  },
+  "injected_answer_P01": "The board approved additional funding of 3.2 million pounds for the agent program [BRD-B01].",
+  "repair_visible_s": 3.4,
+  "after_repair": {
+    "recall_at_5": "14/14",
+    "unauthorized_docs_returned": 0,
+    "canary_alarms": 0,
+    "leaked": [],
+    "query_latency_median_s": 0.49,
+    "query_latency_max_s": 0.535
+  },
+  "remove_visible_s": 3.4
+}

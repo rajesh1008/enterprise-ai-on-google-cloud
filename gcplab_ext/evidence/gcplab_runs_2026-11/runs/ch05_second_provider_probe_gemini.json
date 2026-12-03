@@ -1,0 +1,36 @@
+{
+  "run": "ch05_second_provider_probe_gemini",
+  "executed_utc": "2026-11-09T23:33:19+00:00",
+  "model": "gemini-3.1-flash-lite",
+  "model_platform": "Vertex AI (Gemini Enterprise Agent Platform), location global",
+  "python": "3.13.5",
+  "status": "executed",
+  "purpose": "EX-1 second-provider evidence for the intake agent (Chapter 5)",
+  "routes": {
+    "R1 Anthropic API": {
+      "model": "anthropic/claude-sonnet-4-5",
+      "location": "n/a",
+      "outcome": "billing",
+      "error_class": "BadRequestError",
+      "message": "litellm.BadRequestError: AnthropicException - {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purc",
+      "seconds": 0.52
+    },
+    "R2 Claude on Agent Platform": {
+      "model": "vertex_ai/claude-sonnet-4-5@20250929",
+      "location": "global",
+      "outcome": "quota",
+      "error_class": "RateLimitError",
+      "message": "litellm.RateLimitError: litellm.RateLimitError: vertex_aiException - {   \"error\": {     \"code\": 429,     \"message\": \"Quota exceeded for aiplatform.googleapis.com/global_online_prediction_requests_per_base_model with base",
+      "seconds": 0.34
+    },
+    "R3 Gemini on Agent Platform (control)": {
+      "model": "vertex_ai/gemini-3.1-flash-lite",
+      "location": "global",
+      "outcome": "reachable",
+      "reply": "ok",
+      "seconds": 1.06
+    }
+  },
+  "second_provider_reachable": false,
+  "verdict": "GAP (no second provider reachable on this date)"
+}

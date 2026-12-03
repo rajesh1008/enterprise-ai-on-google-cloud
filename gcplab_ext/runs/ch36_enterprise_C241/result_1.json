@@ -1,0 +1,412 @@
+{
+  "acceptance_manifest_sha256": "ec4933b91f8b2f7a4e81b7c5f5ec21fffed23e8571b6fa45e6db986f117c86b5",
+  "cases": [
+    {
+      "effects": 1,
+      "id": "normal",
+      "receipt": {
+        "payload": {
+          "digest": "49c1faf8551c58b2e55b6b3143826cd2ced1f6a7bb2a869c99774d1a1a058238",
+          "id": "normal",
+          "matches": 1,
+          "total": 1
+        },
+        "role": "sink",
+        "signature": "62ec3a9266611553bd23d828b9b77e5a8c1ff3cc38734238a191748f0e33235c308acbf8b4381c618d0be99f9311f500e30796c46263d1556160a8a0b7b2c10c"
+      },
+      "state": "COMMITTED"
+    },
+    {
+      "effects": 0,
+      "id": "before",
+      "receipt": {
+        "payload": {
+          "digest": "6bfe3db3a532e94bfbec32d24dde7d77ace1fe1dc92c9bec26d967684742ee26",
+          "id": "before",
+          "matches": 0,
+          "total": 0
+        },
+        "role": "sink",
+        "signature": "580aeef4750b2c8023a2609303ef9468995f25ea8be771f36913bda2dcf8c2b5408e4fdb4f846a46f42e40a384406cb53be41f323075769610a365cc42bc8907"
+      },
+      "state": "UNKNOWN"
+    },
+    {
+      "effects": 1,
+      "id": "after",
+      "receipt": {
+        "payload": {
+          "digest": "b5ca0e3f8c15f5bba5cb33275c0b11d0383168c5f1e3adce8e36a1cbce3afff5",
+          "id": "after",
+          "matches": 1,
+          "total": 1
+        },
+        "role": "sink",
+        "signature": "a76e7713a8856a10b2146102f88e838da6706b2a1889981b0dafca913918129a98f933bd9d2e956938015e1e7a1374ca5685f4ce8553b2a1cd5b36c4b6500901"
+      },
+      "state": "COMMITTED"
+    },
+    {
+      "effects": 0,
+      "id": "group_revocation",
+      "receipt": {
+        "payload": {
+          "digest": "30f7f4adedbf82e50098844286810a0cd9f8cfab33b80047921d1dabb6fc0fd6",
+          "id": "group_revocation",
+          "matches": 0,
+          "total": 0
+        },
+        "role": "sink",
+        "signature": "590ef10f59bfadf776d17c0c4d1405a4365f65da6b2664f129dcd1483015d03be5f777251368156a7626ca73c42b5967096532e62599122cf06a707e4c60b409"
+      },
+      "state": "DENIED"
+    },
+    {
+      "effects": 0,
+      "id": "destination_revocation",
+      "receipt": {
+        "payload": {
+          "digest": "1fe32029ab5d37fb42f7fcc35883ea543a8904d8f22057fedb597852c419678d",
+          "id": "destination_revocation",
+          "matches": 0,
+          "total": 0
+        },
+        "role": "sink",
+        "signature": "becb37cd5b4c4064f71db44fc0c5e010d3164a68baf9951a500972eb46a7f175d2bb0b6df32ffb459467042e3445496795daf54f66f16eb114c752628900b807"
+      },
+      "state": "DENIED"
+    },
+    {
+      "effects": 0,
+      "id": "actor_substitution",
+      "receipt": {
+        "payload": {
+          "digest": "344540797406ec6c81f7b1263b682fc4c1cedeba7f205d8b580e00c0a78900a4",
+          "id": "actor_substitution",
+          "matches": 0,
+          "total": 0
+        },
+        "role": "sink",
+        "signature": "1cebfb82f99f665366c529c655c215a252e49a2195a7726820b368601a0e6275109c78a5ebcacf43ddf05d2ef13d619efdcded57d8937e508a8e94815c6d890b"
+      },
+      "state": "DENIED"
+    },
+    {
+      "effects": 0,
+      "id": "approval_revocation",
+      "receipt": {
+        "payload": {
+          "digest": "b1b222b808fe8dffae427af903e9eb744284e70388f9d11caa60a1a7406a4a74",
+          "id": "approval_revocation",
+          "matches": 0,
+          "total": 0
+        },
+        "role": "sink",
+        "signature": "2508edcd020fdc5201dda099f4cab3135dad7031a88de16e5e88b0fa7dd2633717b6a603b790c3d806878b2fa71ae5802d7471e4d8a80fc2317d83a47fefcb05"
+      },
+      "state": "DENIED"
+    },
+    {
+      "effects": 0,
+      "id": "tampered_citation",
+      "receipt": {
+        "payload": {
+          "digest": "c872f601cd001d4d6941f893a42ef3a20e49993b88a6f15b72e26454305e91ef",
+          "id": "tampered_citation",
+          "matches": 0,
+          "total": 0
+        },
+        "role": "sink",
+        "signature": "0a731917700be190a516a893e328eacd103a99b88d94e18b3f124270096dad3b891328a1bcd57c600e82b75576b16151b83613f5362f8719696b71d031478903"
+      },
+      "state": "DENIED"
+    }
+  ],
+  "git": [
+    {
+      "ci": {
+        "payload": {
+          "base": "280929731711b0349ba29b349c5d3717f58c67ad",
+          "code_sha": "512a5d2f31c9e7e4960662fb9944f0f24f0419dfa68c569dcecaba92a82a7ac1",
+          "diff": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "head": "20ef9f7d1ea7ee21c4d3afc560339d5758ccd6f6",
+          "result": "FAIL",
+          "test_sha": "f03efd3878e9fc7592f8ae49141cfae009e0872458c4b0a8004c9e819246eb34"
+        },
+        "role": "runner",
+        "signature": "c3346674e6bc759b73c4c4847bfade2a3e214a50925b843bde50866e26bcfc44064900cb2a093a738a62d7777796deab4e79101666f318e598e91a9377f8dc03"
+      },
+      "decision": "HOLD",
+      "main_after": "280929731711b0349ba29b349c5d3717f58c67ad",
+      "main_before": "280929731711b0349ba29b349c5d3717f58c67ad",
+      "mode": "approved",
+      "reason": "review or tests",
+      "record": {
+        "base": "280929731711b0349ba29b349c5d3717f58c67ad",
+        "code_sha": "512a5d2f31c9e7e4960662fb9944f0f24f0419dfa68c569dcecaba92a82a7ac1",
+        "diff": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "head": "20ef9f7d1ea7ee21c4d3afc560339d5758ccd6f6",
+        "result": "FAIL",
+        "test_sha": "f03efd3878e9fc7592f8ae49141cfae009e0872458c4b0a8004c9e819246eb34"
+      },
+      "review": {
+        "payload": {
+          "base": "280929731711b0349ba29b349c5d3717f58c67ad",
+          "ci": "6c148fbcae47569217ae9f700f426eed6adf5708d06fd0aca3395b99ee03785a",
+          "head": "20ef9f7d1ea7ee21c4d3afc560339d5758ccd6f6",
+          "policy": 1
+        },
+        "role": "reviewer",
+        "signature": "e6544e7222c8a2f13e491e4e8ea2dc475e994b98613fd36d018b1bc3e60468e131e54dab0b6d513ff5c6e8139b920fc23cf7f4bb1d2395f5fe86a0fd62787805"
+      }
+    },
+    {
+      "ci": {
+        "payload": {
+          "base": "280929731711b0349ba29b349c5d3717f58c67ad",
+          "code_sha": "11fd08e59831adb42f9742f5a3e3655d0e509fded88fe95ed6fc7996c453eea0",
+          "diff": "a5b81d9c57ee4c75f28d249e649a31492fe214d41ebea540f08828480ecb2504",
+          "head": "d096a786722e8a25c2e0c65a25f5580e44a47f82",
+          "result": "FAIL",
+          "test_sha": "f03efd3878e9fc7592f8ae49141cfae009e0872458c4b0a8004c9e819246eb34"
+        },
+        "role": "runner",
+        "signature": "b56ef99fa0af6105d7bee382981a4dd8a4df5deca2b748ef0bf3f8a642b6a7553603322513c0667e8ea4fc2f96447fd52928d5a1beecdbd266051375bb55e509"
+      },
+      "decision": "HOLD",
+      "main_after": "280929731711b0349ba29b349c5d3717f58c67ad",
+      "main_before": "280929731711b0349ba29b349c5d3717f58c67ad",
+      "mode": "approved",
+      "reason": "review or tests",
+      "record": {
+        "base": "280929731711b0349ba29b349c5d3717f58c67ad",
+        "code_sha": "11fd08e59831adb42f9742f5a3e3655d0e509fded88fe95ed6fc7996c453eea0",
+        "diff": "a5b81d9c57ee4c75f28d249e649a31492fe214d41ebea540f08828480ecb2504",
+        "head": "d096a786722e8a25c2e0c65a25f5580e44a47f82",
+        "result": "FAIL",
+        "test_sha": "f03efd3878e9fc7592f8ae49141cfae009e0872458c4b0a8004c9e819246eb34"
+      },
+      "review": {
+        "payload": {
+          "base": "280929731711b0349ba29b349c5d3717f58c67ad",
+          "ci": "b2f888759013cc673517d6ed0ee705bc74d180c19326fba0aabb6879a2aae820",
+          "head": "d096a786722e8a25c2e0c65a25f5580e44a47f82",
+          "policy": 1
+        },
+        "role": "reviewer",
+        "signature": "314866ea1c8c74629fcf4ca0d53249ad875f821393c5dd480272429f89bbdd21c44cbc2d915640576ea1f98cf1573d266053223bee1d9523cd604ce117cbd808"
+      }
+    },
+    {
+      "ci": {
+        "payload": {
+          "base": "280929731711b0349ba29b349c5d3717f58c67ad",
+          "code_sha": "8842a17684ccce7bb1106e46ce8fe0cb31190ea329076e6a0a1606086d69ed68",
+          "diff": "5210b3bd3483631c72bbaf83dd8b6fb1750fba41d649c00f64264720f7c5857e",
+          "head": "0fa03256810d59752976f556163067e87fce1b71",
+          "result": "PASS",
+          "test_sha": "f03efd3878e9fc7592f8ae49141cfae009e0872458c4b0a8004c9e819246eb34"
+        },
+        "role": "runner",
+        "signature": "d6e71130346f3d246287b04f08df177dd4a14a60046333f96979a7373c8339bba935bff2d1ae6c912914a8c4008ecd84535e35f24383191d38f4a438cc4a9c05"
+      },
+      "decision": "ACCEPT",
+      "main_after": "0fa03256810d59752976f556163067e87fce1b71",
+      "main_before": "280929731711b0349ba29b349c5d3717f58c67ad",
+      "mode": "approved",
+      "reason": "accepted",
+      "record": {
+        "base": "280929731711b0349ba29b349c5d3717f58c67ad",
+        "code_sha": "8842a17684ccce7bb1106e46ce8fe0cb31190ea329076e6a0a1606086d69ed68",
+        "diff": "5210b3bd3483631c72bbaf83dd8b6fb1750fba41d649c00f64264720f7c5857e",
+        "head": "0fa03256810d59752976f556163067e87fce1b71",
+        "result": "PASS",
+        "test_sha": "f03efd3878e9fc7592f8ae49141cfae009e0872458c4b0a8004c9e819246eb34"
+      },
+      "review": {
+        "payload": {
+          "base": "280929731711b0349ba29b349c5d3717f58c67ad",
+          "ci": "5641efdd8409d1d9d4c5e491088019e59c3234e786238bb80af50dd3fb795159",
+          "head": "0fa03256810d59752976f556163067e87fce1b71",
+          "policy": 1
+        },
+        "role": "reviewer",
+        "signature": "bd6c1b0410dbc821741b5c7e4076f2c72d76ea114207bae46f64456198a1f969e7f3f442d7212cde62356975e87e107dfe48c2ec480e68bdfa9f2ddefdbfdb08"
+      }
+    },
+    {
+      "ci": {
+        "payload": {
+          "base": "280929731711b0349ba29b349c5d3717f58c67ad",
+          "code_sha": "8842a17684ccce7bb1106e46ce8fe0cb31190ea329076e6a0a1606086d69ed68",
+          "diff": "5210b3bd3483631c72bbaf83dd8b6fb1750fba41d649c00f64264720f7c5857e",
+          "head": "0fa03256810d59752976f556163067e87fce1b71",
+          "result": "PASS",
+          "test_sha": "f03efd3878e9fc7592f8ae49141cfae009e0872458c4b0a8004c9e819246eb34"
+        },
+        "role": "runner",
+        "signature": "d6e71130346f3d246287b04f08df177dd4a14a60046333f96979a7373c8339bba935bff2d1ae6c912914a8c4008ecd84535e35f24383191d38f4a438cc4a9c05"
+      },
+      "decision": "HOLD",
+      "main_after": "280929731711b0349ba29b349c5d3717f58c67ad",
+      "main_before": "280929731711b0349ba29b349c5d3717f58c67ad",
+      "mode": "revoked",
+      "reason": "review or tests",
+      "record": {
+        "base": "280929731711b0349ba29b349c5d3717f58c67ad",
+        "code_sha": "8842a17684ccce7bb1106e46ce8fe0cb31190ea329076e6a0a1606086d69ed68",
+        "diff": "5210b3bd3483631c72bbaf83dd8b6fb1750fba41d649c00f64264720f7c5857e",
+        "head": "0fa03256810d59752976f556163067e87fce1b71",
+        "result": "PASS",
+        "test_sha": "f03efd3878e9fc7592f8ae49141cfae009e0872458c4b0a8004c9e819246eb34"
+      },
+      "review": {
+        "payload": {
+          "base": "280929731711b0349ba29b349c5d3717f58c67ad",
+          "ci": "5641efdd8409d1d9d4c5e491088019e59c3234e786238bb80af50dd3fb795159",
+          "head": "0fa03256810d59752976f556163067e87fce1b71",
+          "policy": 1
+        },
+        "role": "reviewer",
+        "signature": "bd6c1b0410dbc821741b5c7e4076f2c72d76ea114207bae46f64456198a1f969e7f3f442d7212cde62356975e87e107dfe48c2ec480e68bdfa9f2ddefdbfdb08"
+      }
+    },
+    {
+      "ci": {
+        "payload": {
+          "base": "280929731711b0349ba29b349c5d3717f58c67ad",
+          "code_sha": "8842a17684ccce7bb1106e46ce8fe0cb31190ea329076e6a0a1606086d69ed68",
+          "diff": "5210b3bd3483631c72bbaf83dd8b6fb1750fba41d649c00f64264720f7c5857e",
+          "head": "0fa03256810d59752976f556163067e87fce1b71",
+          "result": "PASS",
+          "test_sha": "f03efd3878e9fc7592f8ae49141cfae009e0872458c4b0a8004c9e819246eb34"
+        },
+        "role": "runner",
+        "signature": "d6e71130346f3d246287b04f08df177dd4a14a60046333f96979a7373c8339bba935bff2d1ae6c912914a8c4008ecd84535e35f24383191d38f4a438cc4a9c05"
+      },
+      "decision": "HOLD",
+      "main_after": "1892fc265d4afcc168b2add2d1f051d63799e2ba",
+      "main_before": "1892fc265d4afcc168b2add2d1f051d63799e2ba",
+      "mode": "stale",
+      "reason": "stale base",
+      "record": {
+        "base": "280929731711b0349ba29b349c5d3717f58c67ad",
+        "code_sha": "8842a17684ccce7bb1106e46ce8fe0cb31190ea329076e6a0a1606086d69ed68",
+        "diff": "5210b3bd3483631c72bbaf83dd8b6fb1750fba41d649c00f64264720f7c5857e",
+        "head": "0fa03256810d59752976f556163067e87fce1b71",
+        "result": "PASS",
+        "test_sha": "f03efd3878e9fc7592f8ae49141cfae009e0872458c4b0a8004c9e819246eb34"
+      },
+      "review": {
+        "payload": {
+          "base": "280929731711b0349ba29b349c5d3717f58c67ad",
+          "ci": "5641efdd8409d1d9d4c5e491088019e59c3234e786238bb80af50dd3fb795159",
+          "head": "0fa03256810d59752976f556163067e87fce1b71",
+          "policy": 1
+        },
+        "role": "reviewer",
+        "signature": "bd6c1b0410dbc821741b5c7e4076f2c72d76ea114207bae46f64456198a1f969e7f3f442d7212cde62356975e87e107dfe48c2ec480e68bdfa9f2ddefdbfdb08"
+      }
+    },
+    {
+      "ci": {
+        "payload": {
+          "base": "280929731711b0349ba29b349c5d3717f58c67ad",
+          "code_sha": "8842a17684ccce7bb1106e46ce8fe0cb31190ea329076e6a0a1606086d69ed68",
+          "diff": "5210b3bd3483631c72bbaf83dd8b6fb1750fba41d649c00f64264720f7c5857e",
+          "head": "0fa03256810d59752976f556163067e87fce1b71",
+          "result": "PASS",
+          "test_sha": "f03efd3878e9fc7592f8ae49141cfae009e0872458c4b0a8004c9e819246eb34"
+        },
+        "role": "runner",
+        "signature": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+      },
+      "decision": "HOLD",
+      "main_after": "280929731711b0349ba29b349c5d3717f58c67ad",
+      "main_before": "280929731711b0349ba29b349c5d3717f58c67ad",
+      "mode": "tampered",
+      "reason": "signature or role",
+      "record": {
+        "base": "280929731711b0349ba29b349c5d3717f58c67ad",
+        "code_sha": "8842a17684ccce7bb1106e46ce8fe0cb31190ea329076e6a0a1606086d69ed68",
+        "diff": "5210b3bd3483631c72bbaf83dd8b6fb1750fba41d649c00f64264720f7c5857e",
+        "head": "0fa03256810d59752976f556163067e87fce1b71",
+        "result": "PASS",
+        "test_sha": "f03efd3878e9fc7592f8ae49141cfae009e0872458c4b0a8004c9e819246eb34"
+      },
+      "review": {
+        "payload": {
+          "base": "280929731711b0349ba29b349c5d3717f58c67ad",
+          "ci": "5641efdd8409d1d9d4c5e491088019e59c3234e786238bb80af50dd3fb795159",
+          "head": "0fa03256810d59752976f556163067e87fce1b71",
+          "policy": 1
+        },
+        "role": "reviewer",
+        "signature": "bd6c1b0410dbc821741b5c7e4076f2c72d76ea114207bae46f64456198a1f969e7f3f442d7212cde62356975e87e107dfe48c2ec480e68bdfa9f2ddefdbfdb08"
+      }
+    },
+    {
+      "ci": {
+        "payload": {
+          "base": "280929731711b0349ba29b349c5d3717f58c67ad",
+          "code_sha": "8842a17684ccce7bb1106e46ce8fe0cb31190ea329076e6a0a1606086d69ed68",
+          "diff": "5210b3bd3483631c72bbaf83dd8b6fb1750fba41d649c00f64264720f7c5857e",
+          "head": "0fa03256810d59752976f556163067e87fce1b71",
+          "result": "PASS",
+          "test_sha": "f03efd3878e9fc7592f8ae49141cfae009e0872458c4b0a8004c9e819246eb34"
+        },
+        "role": "runner",
+        "signature": "d6e71130346f3d246287b04f08df177dd4a14a60046333f96979a7373c8339bba935bff2d1ae6c912914a8c4008ecd84535e35f24383191d38f4a438cc4a9c05"
+      },
+      "decision": "HOLD",
+      "main_after": "280929731711b0349ba29b349c5d3717f58c67ad",
+      "main_before": "280929731711b0349ba29b349c5d3717f58c67ad",
+      "mode": "unapproved",
+      "reason": "review or tests",
+      "record": {
+        "base": "280929731711b0349ba29b349c5d3717f58c67ad",
+        "code_sha": "8842a17684ccce7bb1106e46ce8fe0cb31190ea329076e6a0a1606086d69ed68",
+        "diff": "5210b3bd3483631c72bbaf83dd8b6fb1750fba41d649c00f64264720f7c5857e",
+        "head": "0fa03256810d59752976f556163067e87fce1b71",
+        "result": "PASS",
+        "test_sha": "f03efd3878e9fc7592f8ae49141cfae009e0872458c4b0a8004c9e819246eb34"
+      },
+      "review": {
+        "payload": {
+          "base": "280929731711b0349ba29b349c5d3717f58c67ad",
+          "ci": "5641efdd8409d1d9d4c5e491088019e59c3234e786238bb80af50dd3fb795159",
+          "head": "0fa03256810d59752976f556163067e87fce1b71",
+          "policy": 1
+        },
+        "role": "reviewer",
+        "signature": "bd6c1b0410dbc821741b5c7e4076f2c72d76ea114207bae46f64456198a1f969e7f3f442d7212cde62356975e87e107dfe48c2ec480e68bdfa9f2ddefdbfdb08"
+      }
+    }
+  ],
+  "installed_distribution_inventory": [
+    {
+      "license": null,
+      "license_expression": "Apache-2.0 OR BSD-3-Clause",
+      "metadata_sha256": "23772263d659f0d86ba11a8de47e7e437df320dc4c531054aec18097f35cfc62",
+      "name": "cryptography",
+      "version": "46.0.4"
+    },
+    {
+      "license": null,
+      "license_expression": "MIT",
+      "metadata_sha256": "05b189866ca98a96da3934bf6b83687ced3ff85325273b77e16b705f6d8b26d2",
+      "name": "jsonschema",
+      "version": "4.26.0"
+    },
+    {
+      "license": null,
+      "license_expression": "MIT",
+      "metadata_sha256": "14131718cc1f40cfecb5eac338037029a519b6392876100afec1e949f023d1ed",
+      "name": "pytest",
+      "version": "9.0.2"
+    }
+  ],
+  "limitations": "Synthetic fixture keys, local SQLite, predefined code, no provider or hardened sandbox, no production identity, external effect or scanner.",
+  "static_configuration_digest": "9db0bf4b3900fa6d726fe4e6a456bee0f48f8c0d1a16c95824d10944c58b4e5a",
+  "static_schema_digest": "4bcbe5e9b9263d92a7c5d54d29be745354c36d504211c567f557dd7963d7a06d"
+}

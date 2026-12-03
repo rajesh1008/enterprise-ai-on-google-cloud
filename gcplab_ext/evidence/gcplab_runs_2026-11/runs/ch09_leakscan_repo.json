@@ -1,0 +1,43 @@
+{
+  "run": "ch09_leakscan_repo",
+  "executed_utc": "2026-11-10T02:03:49+00:00",
+  "model": "none (deterministic scan)",
+  "model_platform": "none",
+  "python": "3.13.5",
+  "status": "executed",
+  "current_rules": {
+    "files_scanned": 215,
+    "hits": 0,
+    "by_kind": {},
+    "findings": []
+  },
+  "first_version_rules": {
+    "files_scanned": 215,
+    "hits": 2,
+    "by_kind": {
+      "sk_key": 2
+    },
+    "findings": [
+      {
+        "where": "gcplab/secrets/leakscan.py",
+        "kind": "sk_key",
+        "preview": "sk-m\u2026(24 chars)",
+        "offset": 1497
+      },
+      {
+        "where": "../../02-manuscript/ch01.md",
+        "kind": "sk_key",
+        "preview": "sk-m\u2026(37 chars)",
+        "offset": 118961
+      }
+    ]
+  },
+  "paths": [
+    "runs",
+    "gcplab",
+    "terraform",
+    "deploy",
+    "tests",
+    "../../02-manuscript"
+  ]
+}

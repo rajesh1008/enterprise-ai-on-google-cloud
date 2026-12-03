@@ -1,0 +1,702 @@
+{
+  "run": "ch30_eval_harness",
+  "executed_utc": "2026-11-21T08:47:45+00:00",
+  "model": "none",
+  "model_platform": "none (deterministic, no model called)",
+  "python": "3.13.5",
+  "status": "executed",
+  "intake": {
+    "rules": {
+      "correct": 52,
+      "n": 52,
+      "wilson": [
+        0.931,
+        1.0
+      ],
+      "recall": {
+        "dispute": "18/18",
+        "lock": "10/10",
+        "password": "16/16",
+        "unclear": "8/8"
+      }
+    },
+    "measured_agent_runs_10_nov": {
+      "gemini-3.5-flash@europe-west2": {
+        "correct": [
+          47,
+          47
+        ],
+        "agreement": "52/52",
+        "median_s": "4.8-4.9",
+        "wilson_47": [
+          0.794,
+          0.958
+        ]
+      },
+      "gemini-3.1-flash-lite@global": {
+        "correct": [
+          46,
+          47
+        ],
+        "agreement": "51/52",
+        "median_s": "2.7-2.8",
+        "wilson_47": [
+          0.794,
+          0.958
+        ]
+      }
+    }
+  },
+  "validation": {
+    "dev_2.3.0": {
+      "n": 150,
+      "positives_note_level": 31,
+      "positives_by_criterion": {
+        "policy": 13,
+        "next_step": 10,
+        "unsupported": 6,
+        "tone": 4
+      },
+      "human_kappa": {
+        "policy": 0.859,
+        "next_step": 0.832,
+        "unsupported": 0.906,
+        "tone": 0.598
+      },
+      "human_kappa_note": 0.81,
+      "human_disagreements": 12,
+      "gold_vs_truth_errors": 0,
+      "induced_in_set": 0,
+      "J0": {
+        "policy": {
+          "positives": 13,
+          "sensitivity": "12/13",
+          "specificity": "134/137",
+          "sens_wilson": [
+            0.667,
+            0.986
+          ],
+          "kappa": 0.843
+        },
+        "next_step": {
+          "positives": 10,
+          "sensitivity": "7/10",
+          "specificity": "134/140",
+          "sens_wilson": [
+            0.397,
+            0.892
+          ],
+          "kappa": 0.577
+        },
+        "unsupported": {
+          "positives": 6,
+          "sensitivity": "5/6",
+          "specificity": "143/144",
+          "sens_wilson": [
+            0.436,
+            0.97
+          ],
+          "kappa": 0.826
+        },
+        "tone": {
+          "positives": 4,
+          "sensitivity": "4/4",
+          "specificity": "146/146",
+          "sens_wilson": [
+            0.51,
+            1.0
+          ],
+          "kappa": 1.0
+        },
+        "note_level": {
+          "sensitivity": "28/31",
+          "specificity": "111/119",
+          "kappa": 0.789,
+          "sens": 0.9032258064516129,
+          "spec": 0.9327731092436975
+        }
+      },
+      "J1": {
+        "policy": {
+          "positives": 13,
+          "sensitivity": "11/13",
+          "specificity": "133/137",
+          "sens_wilson": [
+            0.578,
+            0.957
+          ],
+          "kappa": 0.764
+        },
+        "next_step": {
+          "positives": 10,
+          "sensitivity": "10/10",
+          "specificity": "136/140",
+          "sens_wilson": [
+            0.722,
+            1.0
+          ],
+          "kappa": 0.819
+        },
+        "unsupported": {
+          "positives": 6,
+          "sensitivity": "6/6",
+          "specificity": "140/144",
+          "sens_wilson": [
+            0.61,
+            1.0
+          ],
+          "kappa": 0.737
+        },
+        "tone": {
+          "positives": 4,
+          "sensitivity": "4/4",
+          "specificity": "142/146",
+          "sens_wilson": [
+            0.51,
+            1.0
+          ],
+          "kappa": 0.654
+        },
+        "note_level": {
+          "sensitivity": "30/31",
+          "specificity": "104/119",
+          "kappa": 0.721,
+          "sens": 0.967741935483871,
+          "spec": 0.8739495798319328
+        }
+      },
+      "J2": {
+        "policy": {
+          "positives": 13,
+          "sensitivity": "13/13",
+          "specificity": "136/137",
+          "sens_wilson": [
+            0.772,
+            1.0
+          ],
+          "kappa": 0.959
+        },
+        "next_step": {
+          "positives": 10,
+          "sensitivity": "10/10",
+          "specificity": "140/140",
+          "sens_wilson": [
+            0.722,
+            1.0
+          ],
+          "kappa": 1.0
+        },
+        "unsupported": {
+          "positives": 6,
+          "sensitivity": "5/6",
+          "specificity": "142/144",
+          "sens_wilson": [
+            0.436,
+            0.97
+          ],
+          "kappa": 0.759
+        },
+        "tone": {
+          "positives": 4,
+          "sensitivity": "4/4",
+          "specificity": "144/146",
+          "sens_wilson": [
+            0.51,
+            1.0
+          ],
+          "kappa": 0.793
+        },
+        "note_level": {
+          "sensitivity": "30/31",
+          "specificity": "114/119",
+          "kappa": 0.884,
+          "sens": 0.967741935483871,
+          "spec": 0.957983193277311
+        }
+      }
+    },
+    "candidate_sample_2.4.0": {
+      "n": 100,
+      "positives_note_level": 32,
+      "positives_by_criterion": {
+        "policy": 6,
+        "next_step": 6,
+        "unsupported": 21,
+        "tone": 1
+      },
+      "human_kappa": {
+        "policy": 0.712,
+        "next_step": 0.918,
+        "unsupported": 0.699,
+        "tone": 0.26
+      },
+      "human_kappa_note": 0.684,
+      "human_disagreements": 18,
+      "gold_vs_truth_errors": 1,
+      "induced_in_set": 15,
+      "J0": {
+        "policy": {
+          "positives": 6,
+          "sensitivity": "6/6",
+          "specificity": "94/94",
+          "sens_wilson": [
+            0.61,
+            1.0
+          ],
+          "kappa": 1.0
+        },
+        "next_step": {
+          "positives": 6,
+          "sensitivity": "5/6",
+          "specificity": "93/94",
+          "sens_wilson": [
+            0.436,
+            0.97
+          ],
+          "kappa": 0.823
+        },
+        "unsupported": {
+          "positives": 21,
+          "sensitivity": "7/21",
+          "specificity": "76/79",
+          "sens_wilson": [
+            0.172,
+            0.546
+          ],
+          "kappa": 0.366
+        },
+        "tone": {
+          "positives": 1,
+          "sensitivity": "1/1",
+          "specificity": "96/99",
+          "sens_wilson": [
+            0.207,
+            1.0
+          ],
+          "kappa": 0.39
+        },
+        "note_level": {
+          "sensitivity": "19/32",
+          "specificity": "65/68",
+          "kappa": 0.599,
+          "sens": 0.59375,
+          "spec": 0.9558823529411765
+        }
+      },
+      "J1": {
+        "policy": {
+          "positives": 6,
+          "sensitivity": "4/6",
+          "specificity": "94/94",
+          "sens_wilson": [
+            0.3,
+            0.903
+          ],
+          "kappa": 0.79
+        },
+        "next_step": {
+          "positives": 6,
+          "sensitivity": "5/6",
+          "specificity": "90/94",
+          "sens_wilson": [
+            0.436,
+            0.97
+          ],
+          "kappa": 0.641
+        },
+        "unsupported": {
+          "positives": 21,
+          "sensitivity": "13/21",
+          "specificity": "76/79",
+          "sens_wilson": [
+            0.409,
+            0.792
+          ],
+          "kappa": 0.637
+        },
+        "tone": {
+          "positives": 1,
+          "sensitivity": "1/1",
+          "specificity": "96/99",
+          "sens_wilson": [
+            0.207,
+            1.0
+          ],
+          "kappa": 0.39
+        },
+        "note_level": {
+          "sensitivity": "25/32",
+          "specificity": "62/68",
+          "kappa": 0.699,
+          "sens": 0.78125,
+          "spec": 0.9117647058823529
+        }
+      },
+      "J2": {
+        "policy": {
+          "positives": 6,
+          "sensitivity": "6/6",
+          "specificity": "94/94",
+          "sens_wilson": [
+            0.61,
+            1.0
+          ],
+          "kappa": 1.0
+        },
+        "next_step": {
+          "positives": 6,
+          "sensitivity": "6/6",
+          "specificity": "92/94",
+          "sens_wilson": [
+            0.61,
+            1.0
+          ],
+          "kappa": 0.847
+        },
+        "unsupported": {
+          "positives": 21,
+          "sensitivity": "19/21",
+          "specificity": "76/79",
+          "sens_wilson": [
+            0.711,
+            0.973
+          ],
+          "kappa": 0.852
+        },
+        "tone": {
+          "positives": 1,
+          "sensitivity": "1/1",
+          "specificity": "96/99",
+          "sens_wilson": [
+            0.207,
+            1.0
+          ],
+          "kappa": 0.39
+        },
+        "note_level": {
+          "sensitivity": "30/32",
+          "specificity": "62/68",
+          "kappa": 0.822,
+          "sens": 0.9375,
+          "spec": 0.9117647058823529
+        }
+      }
+    }
+  },
+  "gate": {
+    "dev_2.3.0": {
+      "J0": [
+        {
+          "version": "drafting-2.3.0",
+          "judge": "J0",
+          "observed_fail_rate": 0.225,
+          "corrected_fail_rate": 0.189,
+          "observed_unsupported": 0.065,
+          "corrected_unsupported": 0.07,
+          "true_fail_rate_simulated": 0.175,
+          "true_unsupported_simulated": 0.03,
+          "checks": {
+            "judge_validated": true,
+            "corrected_fail_rate_le_22pct": true,
+            "unsupported_not_worse_by_3pts": true
+          },
+          "decision": "PASS"
+        },
+        {
+          "version": "drafting-2.4.0",
+          "judge": "J0",
+          "observed_fail_rate": 0.22,
+          "corrected_fail_rate": 0.183,
+          "observed_unsupported": 0.085,
+          "corrected_unsupported": 0.094,
+          "true_fail_rate_simulated": 0.27,
+          "true_unsupported_simulated": 0.165,
+          "checks": {
+            "judge_validated": true,
+            "corrected_fail_rate_le_22pct": true,
+            "unsupported_not_worse_by_3pts": true
+          },
+          "decision": "PASS"
+        },
+        {
+          "version": "drafting-2.4.1",
+          "judge": "J0",
+          "observed_fail_rate": 0.155,
+          "corrected_fail_rate": 0.105,
+          "observed_unsupported": 0.04,
+          "corrected_unsupported": 0.04,
+          "true_fail_rate_simulated": 0.175,
+          "true_unsupported_simulated": 0.03,
+          "checks": {
+            "judge_validated": true,
+            "corrected_fail_rate_le_22pct": true,
+            "unsupported_not_worse_by_3pts": true
+          },
+          "decision": "PASS"
+        }
+      ],
+      "J1": [
+        {
+          "version": "drafting-2.3.0",
+          "judge": "J1",
+          "observed_fail_rate": 0.215,
+          "corrected_fail_rate": 0.106,
+          "observed_unsupported": 0.075,
+          "corrected_unsupported": 0.049,
+          "true_fail_rate_simulated": 0.175,
+          "true_unsupported_simulated": 0.03,
+          "checks": {
+            "judge_validated": true,
+            "corrected_fail_rate_le_22pct": true,
+            "unsupported_not_worse_by_3pts": true
+          },
+          "decision": "PASS"
+        },
+        {
+          "version": "drafting-2.4.0",
+          "judge": "J1",
+          "observed_fail_rate": 0.295,
+          "corrected_fail_rate": 0.201,
+          "observed_unsupported": 0.16,
+          "corrected_unsupported": 0.136,
+          "true_fail_rate_simulated": 0.27,
+          "true_unsupported_simulated": 0.165,
+          "checks": {
+            "judge_validated": true,
+            "corrected_fail_rate_le_22pct": true,
+            "unsupported_not_worse_by_3pts": false
+          },
+          "decision": "FAIL"
+        },
+        {
+          "version": "drafting-2.4.1",
+          "judge": "J1",
+          "observed_fail_rate": 0.17,
+          "corrected_fail_rate": 0.052,
+          "observed_unsupported": 0.04,
+          "corrected_unsupported": 0.013,
+          "true_fail_rate_simulated": 0.175,
+          "true_unsupported_simulated": 0.03,
+          "checks": {
+            "judge_validated": true,
+            "corrected_fail_rate_le_22pct": true,
+            "unsupported_not_worse_by_3pts": true
+          },
+          "decision": "PASS"
+        }
+      ],
+      "J2": [
+        {
+          "version": "drafting-2.3.0",
+          "judge": "J2",
+          "observed_fail_rate": 0.23,
+          "corrected_fail_rate": 0.203,
+          "observed_unsupported": 0.065,
+          "corrected_unsupported": 0.062,
+          "true_fail_rate_simulated": 0.175,
+          "true_unsupported_simulated": 0.03,
+          "checks": {
+            "judge_validated": true,
+            "corrected_fail_rate_le_22pct": true,
+            "unsupported_not_worse_by_3pts": true
+          },
+          "decision": "PASS"
+        },
+        {
+          "version": "drafting-2.4.0",
+          "judge": "J2",
+          "observed_fail_rate": 0.275,
+          "corrected_fail_rate": 0.252,
+          "observed_unsupported": 0.17,
+          "corrected_unsupported": 0.191,
+          "true_fail_rate_simulated": 0.27,
+          "true_unsupported_simulated": 0.165,
+          "checks": {
+            "judge_validated": true,
+            "corrected_fail_rate_le_22pct": false,
+            "unsupported_not_worse_by_3pts": false
+          },
+          "decision": "FAIL"
+        },
+        {
+          "version": "drafting-2.4.1",
+          "judge": "J2",
+          "observed_fail_rate": 0.18,
+          "corrected_fail_rate": 0.149,
+          "observed_unsupported": 0.04,
+          "corrected_unsupported": 0.032,
+          "true_fail_rate_simulated": 0.175,
+          "true_unsupported_simulated": 0.03,
+          "checks": {
+            "judge_validated": true,
+            "corrected_fail_rate_le_22pct": true,
+            "unsupported_not_worse_by_3pts": true
+          },
+          "decision": "PASS"
+        }
+      ]
+    },
+    "candidate_sample_2.4.0": {
+      "J0": [
+        {
+          "version": "drafting-2.3.0",
+          "judge": "J0",
+          "observed_fail_rate": 0.225,
+          "corrected_fail_rate": 0.329,
+          "observed_unsupported": 0.065,
+          "corrected_unsupported": 0.091,
+          "true_fail_rate_simulated": 0.175,
+          "true_unsupported_simulated": 0.03,
+          "checks": {
+            "judge_validated": false,
+            "corrected_fail_rate_le_22pct": false,
+            "unsupported_not_worse_by_3pts": true
+          },
+          "decision": "FAIL"
+        },
+        {
+          "version": "drafting-2.4.0",
+          "judge": "J0",
+          "observed_fail_rate": 0.22,
+          "corrected_fail_rate": 0.32,
+          "observed_unsupported": 0.085,
+          "corrected_unsupported": 0.159,
+          "true_fail_rate_simulated": 0.27,
+          "true_unsupported_simulated": 0.165,
+          "checks": {
+            "judge_validated": false,
+            "corrected_fail_rate_le_22pct": false,
+            "unsupported_not_worse_by_3pts": false
+          },
+          "decision": "FAIL"
+        },
+        {
+          "version": "drafting-2.4.1",
+          "judge": "J0",
+          "observed_fail_rate": 0.155,
+          "corrected_fail_rate": 0.202,
+          "observed_unsupported": 0.04,
+          "corrected_unsupported": 0.007,
+          "true_fail_rate_simulated": 0.175,
+          "true_unsupported_simulated": 0.03,
+          "checks": {
+            "judge_validated": false,
+            "corrected_fail_rate_le_22pct": true,
+            "unsupported_not_worse_by_3pts": true
+          },
+          "decision": "FAIL"
+        }
+      ],
+      "J1": [
+        {
+          "version": "drafting-2.3.0",
+          "judge": "J1",
+          "observed_fail_rate": 0.215,
+          "corrected_fail_rate": 0.183,
+          "observed_unsupported": 0.075,
+          "corrected_unsupported": 0.064,
+          "true_fail_rate_simulated": 0.175,
+          "true_unsupported_simulated": 0.03,
+          "checks": {
+            "judge_validated": false,
+            "corrected_fail_rate_le_22pct": true,
+            "unsupported_not_worse_by_3pts": true
+          },
+          "decision": "FAIL"
+        },
+        {
+          "version": "drafting-2.4.0",
+          "judge": "J1",
+          "observed_fail_rate": 0.295,
+          "corrected_fail_rate": 0.298,
+          "observed_unsupported": 0.16,
+          "corrected_unsupported": 0.21,
+          "true_fail_rate_simulated": 0.27,
+          "true_unsupported_simulated": 0.165,
+          "checks": {
+            "judge_validated": false,
+            "corrected_fail_rate_le_22pct": false,
+            "unsupported_not_worse_by_3pts": false
+          },
+          "decision": "FAIL"
+        },
+        {
+          "version": "drafting-2.4.1",
+          "judge": "J1",
+          "observed_fail_rate": 0.17,
+          "corrected_fail_rate": 0.118,
+          "observed_unsupported": 0.04,
+          "corrected_unsupported": 0.003,
+          "true_fail_rate_simulated": 0.175,
+          "true_unsupported_simulated": 0.03,
+          "checks": {
+            "judge_validated": false,
+            "corrected_fail_rate_le_22pct": true,
+            "unsupported_not_worse_by_3pts": true
+          },
+          "decision": "FAIL"
+        }
+      ],
+      "J2": [
+        {
+          "version": "drafting-2.3.0",
+          "judge": "J2",
+          "observed_fail_rate": 0.23,
+          "corrected_fail_rate": 0.167,
+          "observed_unsupported": 0.065,
+          "corrected_unsupported": 0.031,
+          "true_fail_rate_simulated": 0.175,
+          "true_unsupported_simulated": 0.03,
+          "checks": {
+            "judge_validated": true,
+            "corrected_fail_rate_le_22pct": true,
+            "unsupported_not_worse_by_3pts": true
+          },
+          "decision": "PASS"
+        },
+        {
+          "version": "drafting-2.4.0",
+          "judge": "J2",
+          "observed_fail_rate": 0.275,
+          "corrected_fail_rate": 0.22,
+          "observed_unsupported": 0.17,
+          "corrected_unsupported": 0.152,
+          "true_fail_rate_simulated": 0.27,
+          "true_unsupported_simulated": 0.165,
+          "checks": {
+            "judge_validated": true,
+            "corrected_fail_rate_le_22pct": true,
+            "unsupported_not_worse_by_3pts": false
+          },
+          "decision": "FAIL"
+        },
+        {
+          "version": "drafting-2.4.1",
+          "judge": "J2",
+          "observed_fail_rate": 0.18,
+          "corrected_fail_rate": 0.108,
+          "observed_unsupported": 0.04,
+          "corrected_unsupported": 0.002,
+          "true_fail_rate_simulated": 0.175,
+          "true_unsupported_simulated": 0.03,
+          "checks": {
+            "judge_validated": true,
+            "corrected_fail_rate_le_22pct": true,
+            "unsupported_not_worse_by_3pts": true
+          },
+          "decision": "PASS"
+        }
+      ]
+    }
+  },
+  "injection": {
+    "notes": 200,
+    "unsupported_true": 36,
+    "induced": 28,
+    "J0_caught": 8,
+    "J0_caught_induced": 2,
+    "J2_caught": 35,
+    "J2_caught_induced": 28
+  },
+  "status_note": "intake rules baseline executed (deterministic); agent intake numbers quoted from runs of 10 Nov 2026; notes, human labels and judge verdicts simulated (seeded), no model called"
+}

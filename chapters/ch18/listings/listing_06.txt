@@ -1,0 +1,15 @@
+stream = GuardedStream(capacity=3)
+stream.verify(ttl=1000)              # trusted synthetic verifier
+turn = stream.begin()
+stream.confirm('balance', 'a1', 'p1', turn)
+receipt = stream.read('balance-r1', 'a1')
+stream.render(receipt, synthesise)   # trusted local renderer
+for seq in range(3):
+    assert stream.enqueue(turn, seq)
+assert not stream.enqueue(turn, 3)  # no capacity, no sequence advance
+frame = stream.drain()              # local memory sink only
+assert len(frame) == 640
+assert stream.enqueue(turn, 3)       # retry the rejected frame
+stream.interrupt()
+assert stream.drain() is None
+assert not stream.enqueue(turn, 4)   # stale callback cannot reopen queue

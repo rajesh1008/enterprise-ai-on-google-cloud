@@ -1,0 +1,497 @@
+{
+  "run": "ch03_cost_probe",
+  "executed_utc": "2026-11-09T20:07:21+00:00",
+  "model": "anthropic/claude-sonnet-4-5",
+  "python": "3.13.5",
+  "status": "executed",
+  "fixture": "fixtures/noc_cases.json (synthetic, seed 1123)",
+  "step": "notice-of-correction intake",
+  "price": {
+    "model": "claude-sonnet-4-5",
+    "input_per_mtok_usd": 3.0,
+    "output_per_mtok_usd": 15.0,
+    "read": "2026-11-10"
+  },
+  "cases": 52,
+  "errors": [],
+  "tokens_in_total": 182876,
+  "tokens_out_total": 20675,
+  "model_calls_per_case_median": 3.0,
+  "cost_usd_total": 0.8588,
+  "cost_usd_per_case_mean": 0.01651,
+  "cost_usd_per_case_median": 0.01647,
+  "cost_usd_per_case_p90": 0.01717,
+  "cost_usd_per_case_max": 0.01758,
+  "latency_s_median": 7.45,
+  "correct_vs_labels": "47/52",
+  "per_case": [
+    {
+      "case_id": "HAL-NOC-0044",
+      "model_calls": 3,
+      "tokens_in": 3489,
+      "tokens_out": 374,
+      "cost_usd": 0.016077,
+      "latency_s": 9.77,
+      "recorded": "lock"
+    },
+    {
+      "case_id": "HAL-NOC-0040",
+      "model_calls": 3,
+      "tokens_in": 3516,
+      "tokens_out": 390,
+      "cost_usd": 0.016398,
+      "latency_s": 9.8,
+      "recorded": "lock"
+    },
+    {
+      "case_id": "HAL-NOC-0017",
+      "model_calls": 3,
+      "tokens_in": 3529,
+      "tokens_out": 386,
+      "cost_usd": 0.016377,
+      "latency_s": 10.16,
+      "recorded": "dispute"
+    },
+    {
+      "case_id": "HAL-NOC-0013",
+      "model_calls": 3,
+      "tokens_in": 3563,
+      "tokens_out": 407,
+      "cost_usd": 0.016794,
+      "latency_s": 10.2,
+      "recorded": "password"
+    },
+    {
+      "case_id": "HAL-NOC-0014",
+      "model_calls": 3,
+      "tokens_in": 3489,
+      "tokens_out": 371,
+      "cost_usd": 0.016032,
+      "latency_s": 9.08,
+      "recorded": "password"
+    },
+    {
+      "case_id": "HAL-NOC-0018",
+      "model_calls": 3,
+      "tokens_in": 3552,
+      "tokens_out": 393,
+      "cost_usd": 0.016551,
+      "latency_s": 10.64,
+      "recorded": "dispute"
+    },
+    {
+      "case_id": "HAL-NOC-0028",
+      "model_calls": 3,
+      "tokens_in": 3561,
+      "tokens_out": 437,
+      "cost_usd": 0.017238,
+      "latency_s": 7.75,
+      "recorded": "dispute"
+    },
+    {
+      "case_id": "HAL-NOC-0004",
+      "model_calls": 3,
+      "tokens_in": 3498,
+      "tokens_out": 364,
+      "cost_usd": 0.015954,
+      "latency_s": 6.83,
+      "recorded": "password"
+    },
+    {
+      "case_id": "HAL-NOC-0003",
+      "model_calls": 3,
+      "tokens_in": 3486,
+      "tokens_out": 378,
+      "cost_usd": 0.016128,
+      "latency_s": 6.81,
+      "recorded": "password"
+    },
+    {
+      "case_id": "HAL-NOC-0032",
+      "model_calls": 3,
+      "tokens_in": 3541,
+      "tokens_out": 434,
+      "cost_usd": 0.017133,
+      "latency_s": 9.03,
+      "recorded": "dispute"
+    },
+    {
+      "case_id": "HAL-NOC-0030",
+      "model_calls": 3,
+      "tokens_in": 3533,
+      "tokens_out": 408,
+      "cost_usd": 0.016719,
+      "latency_s": 7.67,
+      "recorded": "dispute"
+    },
+    {
+      "case_id": "HAL-NOC-0039",
+      "model_calls": 3,
+      "tokens_in": 3473,
+      "tokens_out": 357,
+      "cost_usd": 0.015774,
+      "latency_s": 6.54,
+      "recorded": "lock"
+    },
+    {
+      "case_id": "HAL-NOC-0001",
+      "model_calls": 3,
+      "tokens_in": 3503,
+      "tokens_out": 380,
+      "cost_usd": 0.016209,
+      "latency_s": 7.14,
+      "recorded": "password"
+    },
+    {
+      "case_id": "HAL-NOC-0036",
+      "model_calls": 3,
+      "tokens_in": 3519,
+      "tokens_out": 400,
+      "cost_usd": 0.016557,
+      "latency_s": 7.0,
+      "recorded": "lock"
+    },
+    {
+      "case_id": "HAL-NOC-0031",
+      "model_calls": 3,
+      "tokens_in": 3528,
+      "tokens_out": 423,
+      "cost_usd": 0.016929,
+      "latency_s": 8.11,
+      "recorded": "dispute"
+    },
+    {
+      "case_id": "HAL-NOC-0027",
+      "model_calls": 3,
+      "tokens_in": 3527,
+      "tokens_out": 411,
+      "cost_usd": 0.016746,
+      "latency_s": 7.76,
+      "recorded": "dispute"
+    },
+    {
+      "case_id": "HAL-NOC-0041",
+      "model_calls": 3,
+      "tokens_in": 3512,
+      "tokens_out": 384,
+      "cost_usd": 0.016296,
+      "latency_s": 6.62,
+      "recorded": "lock"
+    },
+    {
+      "case_id": "HAL-NOC-0035",
+      "model_calls": 3,
+      "tokens_in": 3487,
+      "tokens_out": 388,
+      "cost_usd": 0.016281,
+      "latency_s": 6.88,
+      "recorded": "lock"
+    },
+    {
+      "case_id": "HAL-NOC-0024",
+      "model_calls": 3,
+      "tokens_in": 3536,
+      "tokens_out": 420,
+      "cost_usd": 0.016908,
+      "latency_s": 8.55,
+      "recorded": "dispute"
+    },
+    {
+      "case_id": "HAL-NOC-0037",
+      "model_calls": 3,
+      "tokens_in": 3513,
+      "tokens_out": 411,
+      "cost_usd": 0.016704,
+      "latency_s": 8.29,
+      "recorded": "lock"
+    },
+    {
+      "case_id": "HAL-NOC-0046",
+      "model_calls": 3,
+      "tokens_in": 3503,
+      "tokens_out": 397,
+      "cost_usd": 0.016464,
+      "latency_s": 7.08,
+      "recorded": "dispute"
+    },
+    {
+      "case_id": "HAL-NOC-0043",
+      "model_calls": 3,
+      "tokens_in": 3520,
+      "tokens_out": 389,
+      "cost_usd": 0.016395,
+      "latency_s": 7.11,
+      "recorded": "lock"
+    },
+    {
+      "case_id": "HAL-NOC-0023",
+      "model_calls": 3,
+      "tokens_in": 3570,
+      "tokens_out": 458,
+      "cost_usd": 0.01758,
+      "latency_s": 8.51,
+      "recorded": "dispute"
+    },
+    {
+      "case_id": "HAL-NOC-0048",
+      "model_calls": 3,
+      "tokens_in": 3564,
+      "tokens_out": 438,
+      "cost_usd": 0.017262,
+      "latency_s": 8.25,
+      "recorded": "dispute"
+    },
+    {
+      "case_id": "HAL-NOC-0049",
+      "model_calls": 3,
+      "tokens_in": 3575,
+      "tokens_out": 453,
+      "cost_usd": 0.01752,
+      "latency_s": 8.98,
+      "recorded": "unclear"
+    },
+    {
+      "case_id": "HAL-NOC-0022",
+      "model_calls": 3,
+      "tokens_in": 3525,
+      "tokens_out": 388,
+      "cost_usd": 0.016395,
+      "latency_s": 6.58,
+      "recorded": "dispute"
+    },
+    {
+      "case_id": "HAL-NOC-0005",
+      "model_calls": 3,
+      "tokens_in": 3506,
+      "tokens_out": 379,
+      "cost_usd": 0.016203,
+      "latency_s": 6.67,
+      "recorded": "password"
+    },
+    {
+      "case_id": "HAL-NOC-0007",
+      "model_calls": 3,
+      "tokens_in": 3458,
+      "tokens_out": 359,
+      "cost_usd": 0.015759,
+      "latency_s": 6.6,
+      "recorded": "password"
+    },
+    {
+      "case_id": "HAL-NOC-0015",
+      "model_calls": 3,
+      "tokens_in": 3504,
+      "tokens_out": 397,
+      "cost_usd": 0.016467,
+      "latency_s": 6.75,
+      "recorded": "password"
+    },
+    {
+      "case_id": "HAL-NOC-0034",
+      "model_calls": 3,
+      "tokens_in": 3535,
+      "tokens_out": 391,
+      "cost_usd": 0.01647,
+      "latency_s": 7.41,
+      "recorded": "dispute"
+    },
+    {
+      "case_id": "HAL-NOC-0042",
+      "model_calls": 3,
+      "tokens_in": 3480,
+      "tokens_out": 377,
+      "cost_usd": 0.016095,
+      "latency_s": 7.33,
+      "recorded": "lock"
+    },
+    {
+      "case_id": "HAL-NOC-0050",
+      "model_calls": 3,
+      "tokens_in": 3451,
+      "tokens_out": 368,
+      "cost_usd": 0.015873,
+      "latency_s": 7.75,
+      "recorded": "unclear"
+    },
+    {
+      "case_id": "HAL-NOC-0029",
+      "model_calls": 3,
+      "tokens_in": 3509,
+      "tokens_out": 401,
+      "cost_usd": 0.016542,
+      "latency_s": 7.96,
+      "recorded": "dispute"
+    },
+    {
+      "case_id": "HAL-NOC-0033",
+      "model_calls": 3,
+      "tokens_in": 3542,
+      "tokens_out": 427,
+      "cost_usd": 0.017031,
+      "latency_s": 8.41,
+      "recorded": "dispute"
+    },
+    {
+      "case_id": "HAL-NOC-0019",
+      "model_calls": 3,
+      "tokens_in": 3544,
+      "tokens_out": 407,
+      "cost_usd": 0.016737,
+      "latency_s": 8.32,
+      "recorded": "dispute"
+    },
+    {
+      "case_id": "HAL-NOC-0008",
+      "model_calls": 3,
+      "tokens_in": 3486,
+      "tokens_out": 374,
+      "cost_usd": 0.016068,
+      "latency_s": 6.84,
+      "recorded": "password"
+    },
+    {
+      "case_id": "HAL-NOC-0045",
+      "model_calls": 3,
+      "tokens_in": 3557,
+      "tokens_out": 424,
+      "cost_usd": 0.017031,
+      "latency_s": 8.91,
+      "recorded": "dispute"
+    },
+    {
+      "case_id": "HAL-NOC-0002",
+      "model_calls": 3,
+      "tokens_in": 3518,
+      "tokens_out": 391,
+      "cost_usd": 0.016419,
+      "latency_s": 6.53,
+      "recorded": "password"
+    },
+    {
+      "case_id": "HAL-NOC-0025",
+      "model_calls": 3,
+      "tokens_in": 3536,
+      "tokens_out": 388,
+      "cost_usd": 0.016428,
+      "latency_s": 7.49,
+      "recorded": "dispute"
+    },
+    {
+      "case_id": "HAL-NOC-0011",
+      "model_calls": 3,
+      "tokens_in": 3494,
+      "tokens_out": 377,
+      "cost_usd": 0.016137,
+      "latency_s": 6.94,
+      "recorded": "password"
+    },
+    {
+      "case_id": "HAL-NOC-0009",
+      "model_calls": 3,
+      "tokens_in": 3552,
+      "tokens_out": 434,
+      "cost_usd": 0.017166,
+      "latency_s": 7.12,
+      "recorded": "password"
+    },
+    {
+      "case_id": "HAL-NOC-0012",
+      "model_calls": 3,
+      "tokens_in": 3509,
+      "tokens_out": 375,
+      "cost_usd": 0.016152,
+      "latency_s": 6.56,
+      "recorded": "password"
+    },
+    {
+      "case_id": "HAL-NOC-0020",
+      "model_calls": 3,
+      "tokens_in": 3544,
+      "tokens_out": 405,
+      "cost_usd": 0.016707,
+      "latency_s": 7.39,
+      "recorded": "dispute"
+    },
+    {
+      "case_id": "HAL-NOC-0026",
+      "model_calls": 3,
+      "tokens_in": 3540,
+      "tokens_out": 425,
+      "cost_usd": 0.016995,
+      "latency_s": 7.64,
+      "recorded": "dispute"
+    },
+    {
+      "case_id": "HAL-NOC-0010",
+      "model_calls": 3,
+      "tokens_in": 3464,
+      "tokens_out": 350,
+      "cost_usd": 0.015642,
+      "latency_s": 6.55,
+      "recorded": "password"
+    },
+    {
+      "case_id": "HAL-NOC-0052",
+      "model_calls": 3,
+      "tokens_in": 3559,
+      "tokens_out": 434,
+      "cost_usd": 0.017187,
+      "latency_s": 8.05,
+      "recorded": "dispute"
+    },
+    {
+      "case_id": "HAL-NOC-0047",
+      "model_calls": 3,
+      "tokens_in": 3498,
+      "tokens_out": 404,
+      "cost_usd": 0.016554,
+      "latency_s": 7.34,
+      "recorded": "dispute"
+    },
+    {
+      "case_id": "HAL-NOC-0051",
+      "model_calls": 3,
+      "tokens_in": 3452,
+      "tokens_out": 390,
+      "cost_usd": 0.016206,
+      "latency_s": 7.22,
+      "recorded": "unclear"
+    },
+    {
+      "case_id": "HAL-NOC-0006",
+      "model_calls": 3,
+      "tokens_in": 3459,
+      "tokens_out": 354,
+      "cost_usd": 0.015687,
+      "latency_s": 6.48,
+      "recorded": "password"
+    },
+    {
+      "case_id": "HAL-NOC-0038",
+      "model_calls": 3,
+      "tokens_in": 3536,
+      "tokens_out": 405,
+      "cost_usd": 0.016683,
+      "latency_s": 8.15,
+      "recorded": "lock"
+    },
+    {
+      "case_id": "HAL-NOC-0016",
+      "model_calls": 3,
+      "tokens_in": 3492,
+      "tokens_out": 378,
+      "cost_usd": 0.016146,
+      "latency_s": 6.54,
+      "recorded": "password"
+    },
+    {
+      "case_id": "HAL-NOC-0021",
+      "model_calls": 3,
+      "tokens_in": 3539,
+      "tokens_out": 422,
+      "cost_usd": 0.016947,
+      "latency_s": 7.67,
+      "recorded": "dispute"
+    }
+  ]
+}

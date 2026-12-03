@@ -1,0 +1,6 @@
+# gcloud CLI 592.0.0, sandbox runner identity, 2026-11-10 IST
+$ gcloud services enable modelarmor.googleapis.com --project [sandbox-project]
+ERROR: (gcloud.services.enable) PERMISSION_DENIED: Permission denied to enable service [modelarmor.googleapis.com]
+  violations: ... permission=serviceusage.services.enable
+
+Same identity: serviceusage.services.list = true, logging.logEntries.list = false (runs/ch01_sandbox_probe_gemini.json).

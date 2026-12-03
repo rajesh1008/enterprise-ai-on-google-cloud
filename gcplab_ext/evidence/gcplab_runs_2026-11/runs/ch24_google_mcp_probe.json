@@ -1,0 +1,691 @@
+{
+  "run": "ch24_google_mcp_probe",
+  "executed_utc": "2026-11-14T15:49:35+00:00",
+  "model": "none",
+  "model_platform": "none (deterministic, no model called)",
+  "python": "3.13.5",
+  "status": "executed",
+  "description": "Read-only probe of Google remote MCP servers (initialize, tools/list, two BigQuery read calls) with the sandbox credentials.",
+  "results": [
+    {
+      "server": "bigquery",
+      "endpoint": "https://bigquery.googleapis.com/mcp",
+      "initialize": {
+        "status": 200,
+        "ms": 113.8,
+        "server_info": {
+          "name": "StatelessServer",
+          "version": "ESF"
+        },
+        "protocol": "2025-06-18",
+        "error": null
+      },
+      "tools_list": {
+        "status": 200,
+        "ms": 134.6,
+        "count": 9,
+        "error": null,
+        "tools": [
+          {
+            "name": "list_dataset_ids",
+            "annotations": {
+              "destructiveHint": false,
+              "idempotentHint": true,
+              "openWorldHint": false,
+              "readOnlyHint": true
+            },
+            "description_chars": 168
+          },
+          {
+            "name": "get_dataset_info",
+            "annotations": {
+              "destructiveHint": false,
+              "idempotentHint": true,
+              "openWorldHint": false,
+              "readOnlyHint": true
+            },
+            "description_chars": 71
+          },
+          {
+            "name": "list_table_ids",
+            "annotations": {
+              "destructiveHint": false,
+              "idempotentHint": true,
+              "openWorldHint": false,
+              "readOnlyHint": true
+            },
+            "description_chars": 151
+          },
+          {
+            "name": "get_table_info",
+            "annotations": {
+              "destructiveHint": false,
+              "idempotentHint": true,
+              "openWorldHint": false,
+              "readOnlyHint": true
+            },
+            "description_chars": 65
+          },
+          {
+            "name": "execute_sql_readonly",
+            "annotations": {
+              "destructiveHint": false,
+              "idempotentHint": true,
+              "openWorldHint": false,
+              "readOnlyHint": true
+            },
+            "description_chars": 3600
+          },
+          {
+            "name": "execute_sql",
+            "annotations": {
+              "destructiveHint": true,
+              "idempotentHint": false,
+              "openWorldHint": true,
+              "readOnlyHint": false
+            },
+            "description_chars": 2586
+          },
+          {
+            "name": "get_query_results",
+            "annotations": {
+              "destructiveHint": false,
+              "idempotentHint": true,
+              "openWorldHint": false,
+              "readOnlyHint": true
+            },
+            "description_chars": 642
+          },
+          {
+            "name": "cancel_job",
+            "annotations": {
+              "destructiveHint": true,
+              "idempotentHint": true,
+              "openWorldHint": false,
+              "readOnlyHint": false
+            },
+            "description_chars": 224
+          },
+          {
+            "name": "get_job",
+            "annotations": {
+              "destructiveHint": false,
+              "idempotentHint": true,
+              "openWorldHint": false,
+              "readOnlyHint": true
+            },
+            "description_chars": 142
+          }
+        ]
+      },
+      "call_list_dataset_ids": {
+        "status": 200,
+        "ms": 171.9,
+        "is_error": true,
+        "error": null,
+        "content_preview": "[{\"text\": \"Access Denied: Project [sandbox-project]: User does not have mcp.tools.call permission in project [sandbox-project].\", \"type\": \"text\"}]"
+      },
+      "call_execute_sql_select1": {
+        "status": 200,
+        "ms": 149.1,
+        "is_error": true,
+        "error": null,
+        "content_preview": "[{\"text\": \"Access Denied: Project [sandbox-project]: User does not have mcp.tools.call permission in project [sandbox-project].\", \"type\": \"text\"}]"
+      }
+    },
+    {
+      "server": "agentregistry",
+      "endpoint": "https://agentregistry.googleapis.com/mcp",
+      "initialize": {
+        "status": 200,
+        "ms": 394.3,
+        "server_info": {
+          "name": "StatelessServer",
+          "version": "ESF"
+        },
+        "protocol": "2025-06-18",
+        "error": null
+      },
+      "tools_list": {
+        "status": 200,
+        "ms": 91.5,
+        "count": 38,
+        "error": null,
+        "tools": [
+          {
+            "name": "list_agents",
+            "annotations": {
+              "destructiveHint": false,
+              "idempotentHint": true,
+              "openWorldHint": false,
+              "readOnlyHint": true
+            },
+            "description_chars": 234
+          },
+          {
+            "name": "search_agents",
+            "annotations": {
+              "destructiveHint": false,
+              "idempotentHint": true,
+              "openWorldHint": false,
+              "readOnlyHint": true
+            },
+            "description_chars": 208
+          },
+          {
+            "name": "get_agent",
+            "annotations": {
+              "destructiveHint": false,
+              "idempotentHint": true,
+              "openWorldHint": false,
+              "readOnlyHint": true
+            },
+            "description_chars": 213
+          },
+          {
+            "name": "list_endpoints",
+            "annotations": {
+              "destructiveHint": false,
+              "idempotentHint": true,
+              "openWorldHint": false,
+              "readOnlyHint": true
+            },
+            "description_chars": 99
+          },
+          {
+            "name": "get_endpoint",
+            "annotations": {
+              "destructiveHint": false,
+              "idempotentHint": true,
+              "openWorldHint": false,
+              "readOnlyHint": true
+            },
+            "description_chars": 139
+          },
+          {
+            "name": "list_mcp_servers",
+            "annotations": {
+              "destructiveHint": false,
+              "idempotentHint": true,
+              "openWorldHint": false,
+              "readOnlyHint": true
+            },
+            "description_chars": 178
+          },
+          {
+            "name": "search_mcp_servers",
+            "annotations": {
+              "destructiveHint": false,
+              "idempotentHint": true,
+              "openWorldHint": false,
+              "readOnlyHint": true
+            },
+            "description_chars": 173
+          },
+          {
+            "name": "get_mcp_server",
+            "annotations": {
+              "destructiveHint": false,
+              "idempotentHint": true,
+              "openWorldHint": false,
+              "readOnlyHint": true
+            },
+            "description_chars": 158
+          },
+          {
+            "name": "list_services",
+            "annotations": {
+              "destructiveHint": false,
+              "idempotentHint": true,
+              "openWorldHint": false,
+              "readOnlyHint": true
+            },
+            "description_chars": 127
+          },
+          {
+            "name": "get_service",
+            "annotations": {
+              "destructiveHint": false,
+              "idempotentHint": true,
+              "openWorldHint": false,
+              "readOnlyHint": true
+            },
+            "description_chars": 206
+          },
+          {
+            "name": "create_service",
+            "annotations": {
+              "destructiveHint": true,
+              "idempotentHint": false,
+              "openWorldHint": false,
+              "readOnlyHint": false
+            },
+            "description_chars": 264
+          },
+          {
+            "name": "update_service",
+            "annotations": {
+              "destructiveHint": true,
+              "idempotentHint": false,
+              "openWorldHint": false,
+              "readOnlyHint": false
+            },
+            "description_chars": 231
+          },
+          {
+            "name": "delete_service",
+            "annotations": {
+              "destructiveHint": true,
+              "idempotentHint": false,
+              "openWorldHint": false,
+              "readOnlyHint": false
+            },
+            "description_chars": 128
+          },
+          {
+            "name": "list_bindings",
+            "annotations": {
+              "destructiveHint": false,
+              "idempotentHint": true,
+              "openWorldHint": false,
+              "readOnlyHint": true
+            },
+            "description_chars": 89
+          },
+          {
+            "name": "get_binding",
+            "annotations": {
+              "destructiveHint": false,
+              "idempotentHint": true,
+              "openWorldHint": false,
+              "readOnlyHint": true
+            },
+            "description_chars": 68
+          },
+          {
+            "name": "create_binding",
+            "annotations": {
+              "destructiveHint": true,
+              "idempotentHint": false,
+              "openWorldHint": false,
+              "readOnlyHint": false
+            },
+            "description_chars": 92
+          },
+          {
+            "name": "update_binding",
+            "annotations": {
+              "destructiveHint": true,
+              "idempotentHint": false,
+              "openWorldHint": false,
+              "readOnlyHint": false
+            },
+            "description_chars": 62
+          },
+          {
+            "name": "delete_binding",
+            "annotations": {
+              "destructiveHint": true,
+              "idempotentHint": false,
+              "openWorldHint": false,
+              "readOnlyHint": false
+            },
+            "description_chars": 79
+          },
+          {
+            "name": "fetch_available_bindings",
+            "annotations": {
+              "destructiveHint": false,
+              "idempotentHint": true,
+              "openWorldHint": false,
+              "readOnlyHint": true
+            },
+            "description_chars": 53
+          },
+          {
+            "name": "list_skills",
+            "annotations": {
+              "destructiveHint": false,
+              "idempotentHint": true,
+              "openWorldHint": false,
+              "readOnlyHint": true
+            },
+            "description_chars": 87
+          },
+          {
+            "name": "search_skills",
+            "annotations": {
+              "destructiveHint": false,
+              "idempotentHint": true,
+              "openWorldHint": false,
+              "readOnlyHint": true
+            },
+            "description_chars": 120
+          },
+          {
+            "name": "get_skill",
+            "annotations": {
+              "destructiveHint": false,
+              "idempotentHint": true,
+              "openWorldHint": false,
+              "readOnlyHint": true
+            },
+            "description_chars": 66
+          },
+          {
+            "name": "create_skill",
+            "annotations": {
+              "destructiveHint": false,
+              "idempotentHint": false,
+              "openWorldHint": false,
+              "readOnlyHint": false
+            },
+            "description_chars": 68
+          },
+          {
+            "name": "update_skill",
+            "annotations": {
+              "destructiveHint": true,
+              "idempotentHint": false,
+              "openWorldHint": false,
+              "readOnlyHint": false
+            },
+            "description_chars": 58
+          },
+          {
+            "name": "delete_skill",
+            "annotations": {
+              "destructiveHint": true,
+              "idempotentHint": false,
+              "openWorldHint": false,
+              "readOnlyHint": false
+            },
+            "description_chars": 42
+          },
+          {
+            "name": "list_skill_revisions",
+            "annotations": {
+              "destructiveHint": false,
+              "idempotentHint": true,
+              "openWorldHint": false,
+              "readOnlyHint": true
+            },
+            "description_chars": 58
+          },
+          {
+            "name": "get_skill_revision",
+            "annotations": {
+              "destructiveHint": false,
+              "idempotentHint": true,
+              "openWorldHint": false,
+              "readOnlyHint": true
+            },
+            "description_chars": 77
+          },
+          {
+            "name": "create_skill_revision",
+            "annotations": {
+              "destructiveHint": false,
+              "idempotentHint": false,
+              "openWorldHint": false,
+              "readOnlyHint": false
+            },
+            "description_chars": 54
+          },
+          {
+            "name": "delete_skill_revision",
+            "annotations": {
+              "destructiveHint": true,
+              "idempotentHint": false,
+              "openWorldHint": false,
+              "readOnlyHint": false
+            },
+            "description_chars": 38
+          },
+          {
+            "name": "get_operation",
+            "annotations": {
+              "destructiveHint": false,
+              "idempotentHint": true,
+              "openWorldHint": false,
+              "readOnlyHint": true
+            },
+            "description_chars": 50
+          },
+          {
+            "name": "get_ai_application",
+            "annotations": {
+              "destructiveHint": false,
+              "idempotentHint": true,
+              "openWorldHint": false,
+              "readOnlyHint": true
+            },
+            "description_chars": 113
+          },
+          {
+            "name": "list_ai_applications",
+            "annotations": {
+              "destructiveHint": false,
+              "idempotentHint": true,
+              "openWorldHint": false,
+              "readOnlyHint": true
+            },
+            "description_chars": 96
+          },
+          {
+            "name": "get_ai_application_agent",
+            "annotations": {
+              "destructiveHint": false,
+              "idempotentHint": true,
+              "openWorldHint": false,
+              "readOnlyHint": true
+            },
+            "description_chars": 109
+          },
+          {
+            "name": "list_ai_application_agents",
+            "annotations": {
+              "destructiveHint": false,
+              "idempotentHint": true,
+              "openWorldHint": false,
+              "readOnlyHint": true
+            },
+            "description_chars": 77
+          },
+          {
+            "name": "get_ai_application_mcp_server",
+            "annotations": {
+              "destructiveHint": false,
+              "idempotentHint": true,
+              "openWorldHint": false,
+              "readOnlyHint": true
+            },
+            "description_chars": 114
+          },
+          {
+            "name": "list_ai_application_mcp_servers",
+            "annotations": {
+              "destructiveHint": false,
+              "idempotentHint": true,
+              "openWorldHint": false,
+              "readOnlyHint": true
+            },
+            "description_chars": 82
+          },
+          {
+            "name": "get_ai_application_endpoint",
+            "annotations": {
+              "destructiveHint": false,
+              "idempotentHint": true,
+              "openWorldHint": false,
+              "readOnlyHint": true
+            },
+            "description_chars": 112
+          },
+          {
+            "name": "list_ai_application_endpoints",
+            "annotations": {
+              "destructiveHint": false,
+              "idempotentHint": true,
+              "openWorldHint": false,
+              "readOnlyHint": true
+            },
+            "description_chars": 80
+          }
+        ]
+      }
+    },
+    {
+      "server": "cloudrun",
+      "endpoint": "https://run.googleapis.com/mcp",
+      "initialize": {
+        "status": 200,
+        "ms": 138.8,
+        "server_info": {
+          "name": "StatelessServer",
+          "version": "ESF"
+        },
+        "protocol": "2025-06-18",
+        "error": null
+      },
+      "tools_list": {
+        "status": 200,
+        "ms": 74.6,
+        "count": 5,
+        "error": null,
+        "tools": [
+          {
+            "name": "get_service",
+            "annotations": {
+              "destructiveHint": false,
+              "openWorldHint": false,
+              "readOnlyHint": true
+            },
+            "description_chars": 85
+          },
+          {
+            "name": "list_services",
+            "annotations": {
+              "destructiveHint": false,
+              "openWorldHint": false,
+              "readOnlyHint": true
+            },
+            "description_chars": 68
+          },
+          {
+            "name": "deploy_service_from_image",
+            "annotations": {
+              "destructiveHint": true,
+              "idempotentHint": false,
+              "openWorldHint": false,
+              "readOnlyHint": false
+            },
+            "description_chars": 86
+          },
+          {
+            "name": "deploy_service_from_archive",
+            "annotations": {
+              "destructiveHint": true,
+              "idempotentHint": false,
+              "openWorldHint": false,
+              "readOnlyHint": false
+            },
+            "description_chars": 1314
+          },
+          {
+            "name": "deploy_service_from_file_contents",
+            "annotations": {
+              "destructiveHint": true,
+              "idempotentHint": false,
+              "openWorldHint": false,
+              "readOnlyHint": false
+            },
+            "description_chars": 599
+          }
+        ]
+      }
+    },
+    {
+      "server": "logging",
+      "endpoint": "https://logging.googleapis.com/mcp",
+      "initialize": {
+        "status": 200,
+        "ms": 137.6,
+        "server_info": {
+          "name": "StatelessServer",
+          "version": "ESF"
+        },
+        "protocol": "2025-06-18",
+        "error": null
+      },
+      "tools_list": {
+        "status": 200,
+        "ms": 68.3,
+        "count": 6,
+        "error": null,
+        "tools": [
+          {
+            "name": "list_log_entries",
+            "annotations": {
+              "destructiveHint": false,
+              "idempotentHint": true,
+              "openWorldHint": false,
+              "readOnlyHint": true
+            },
+            "description_chars": 429
+          },
+          {
+            "name": "list_log_names",
+            "annotations": {
+              "destructiveHint": false,
+              "idempotentHint": true,
+              "openWorldHint": false,
+              "readOnlyHint": true
+            },
+            "description_chars": 196
+          },
+          {
+            "name": "get_bucket",
+            "annotations": {
+              "destructiveHint": false,
+              "idempotentHint": true,
+              "openWorldHint": false,
+              "readOnlyHint": true
+            },
+            "description_chars": 132
+          },
+          {
+            "name": "list_buckets",
+            "annotations": {
+              "destructiveHint": false,
+              "idempotentHint": true,
+              "openWorldHint": false,
+              "readOnlyHint": true
+            },
+            "description_chars": 254
+          },
+          {
+            "name": "get_view",
+            "annotations": {
+              "destructiveHint": false,
+              "idempotentHint": true,
+              "openWorldHint": false,
+              "readOnlyHint": true
+            },
+            "description_chars": 143
+          },
+          {
+            "name": "list_views",
+            "annotations": {
+              "destructiveHint": false,
+              "idempotentHint": true,
+              "openWorldHint": false,
+              "readOnlyHint": true
+            },
+            "description_chars": 206
+          }
+        ]
+      }
+    }
+  ]
+}

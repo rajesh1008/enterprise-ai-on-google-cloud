@@ -1,0 +1,39 @@
+{
+  "run": "ch20_grounding_probe_gemini",
+  "executed_utc": "2026-11-14T11:21:37+00:00",
+  "model": "gemini-3.1-flash-lite",
+  "model_platform": "Vertex AI (Gemini Enterprise Agent Platform), location global",
+  "python": "3.13.5",
+  "status": "executed",
+  "google_search": {
+    "status": "ok",
+    "grounding_metadata_present": true,
+    "grounding_chunks": 3,
+    "retrieval_queries": [],
+    "seconds": 1.56,
+    "answer": "The Financial Ombudsman Service is an independent, free-to-use UK body that settles unresolved disputes between consumers and financial services businesses, such as banks, insurers, and lenders.",
+    "web_search_queries": [
+      "what is the UK Financial Ombudsman Service"
+    ],
+    "sources": [
+      "youthlegal.org.uk",
+      "extendfinance.co.uk",
+      "swiftmoney.com"
+    ]
+  },
+  "enterprise_web_search": {
+    "status": "ok",
+    "grounding_metadata_present": false,
+    "grounding_chunks": 0,
+    "retrieval_queries": [],
+    "seconds": 1.08,
+    "answer": "The UK Financial Ombudsman Service is an independent, free-to-use organization established by Parliament to resolve unresolved disputes between consumers and financial businesses.",
+    "web_search_queries": [],
+    "sources": []
+  },
+  "agent_search_datastore": {
+    "status": "error",
+    "seconds": 0.72,
+    "error": "403 PERMISSION_DENIED. {'error': {'code': 403, 'message': 'Discovery Engine API has not been used in project [sandbox-project] before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/discoveryengine.googleapis.com/overview?project=[sandbox-project] "
+  }
+}

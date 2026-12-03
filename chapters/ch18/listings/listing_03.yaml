@@ -1,0 +1,15 @@
+from gcplab_ext.voice.delivery import Delivery
+from gcplab_ext.voice.gateway import Refused
+
+g = Delivery()
+g.grant('call-7', 'p1', 'a1', 'balance', ttl=200)
+r = g.read('request-1', 'call-7', 'p1', 'a1', 'balance', g.turn)
+assert g.render(r) == 'GBP 123.45'
+g.advance(101)
+assert not g.deliverable(r)  # grant still valid; balance is stale
+try:
+    g.render(r)
+except Refused:
+    pass
+else:
+    raise AssertionError('stale disclosure')

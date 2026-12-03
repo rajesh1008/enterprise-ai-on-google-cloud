@@ -1,0 +1,31 @@
+{
+  "run": "ch09_scopes",
+  "executed_utc": "2026-11-10T02:02:21+00:00",
+  "model": "none (deterministic check)",
+  "model_platform": "none",
+  "python": "3.13.5",
+  "status": "executed",
+  "tools": 11,
+  "tool_counts": {
+    "OK": 11,
+    "WARN": 0,
+    "BLOCK": 0
+  },
+  "verdict_by_tool": {
+    "intake.read_referral": "OK",
+    "intake.write_case": "OK",
+    "extraction.read_document": "OK",
+    "screening.provider_api": "OK",
+    "risk.read_features": "OK",
+    "noc.search_policy": "OK",
+    "noc.save_draft": "OK",
+    "comms.send_letter": "OK",
+    "comms.read_mailbox": "OK",
+    "closure.close_case": "OK",
+    "gateway.model_calls": "OK"
+  },
+  "findings": [],
+  "block_findings": 0,
+  "exit_code": 0,
+  "input": "halcyon_tools.json"
+}

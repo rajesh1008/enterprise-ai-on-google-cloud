@@ -1,0 +1,705 @@
+{
+ "chapter": 44,
+ "simulated": true,
+ "model": "none",
+ "seed": 4401,
+ "questions": {
+  "Q01": "Which agents and model versions were in production in the period, and who owns each?",
+  "Q02": "What changed in the models during the period, and how was each change tested and approved?",
+  "Q03": "Show that customer data cannot leave the perimeter. Show me a call that could not leave.",
+  "Q04": "Where did every model call run?",
+  "Q05": "How many customer letters were sent without a recorded human approval?",
+  "Q06": "How often do reviewers change or reject the agents' drafts, and how do you know the review is not a formality?",
+  "Q07": "For a notice-of-correction case, show that the customer's notice was considered, by the agent and by the reviewer.",
+  "Q08": "How did you test that customers understand the letters?",
+  "Q09": "What outcomes are customers getting, which groups get worse ones, and what have you done about it?",
+  "Q10": "Is the flow validated, under what conditions, and are the conditions met?",
+  "Q11": "What happens if Google changes or withdraws a model you depend on?",
+  "Q12": "What went wrong in the period, and what did you report?"
+ },
+ "as_run": {
+  "answers": {
+   "Q01": {
+    "answer": {
+     "steps": 10,
+     "models": {
+      "S02": [
+       "gemini-3.5-flash"
+      ],
+      "S03": [
+       "gemini-3.5-flash"
+      ],
+      "S03D": [
+       "gemini-3.5-flash"
+      ],
+      "S06": [
+       "gemini-3.5-flash",
+       "gemini-4-argon"
+      ],
+      "S12": [
+       "gemini-3.5-flash"
+      ],
+      "SUP": [
+       "gemini-3.5-flash"
+      ],
+      "N-reader": [
+       "gemini-3.5-flash"
+      ],
+      "N-linker": [
+       "gemini-3.5-flash"
+      ],
+      "N-drafter": [
+       "gemini-3.5-flash"
+      ],
+      "N-checker": [
+       "gemini-3.5-flash"
+      ]
+     },
+     "owners": [
+      "James Whitfield"
+     ]
+    },
+    "sources": [
+     {
+      "kind": "ledger",
+      "ref": "gateway ledger, weeks 1-13",
+      "sha256": "8bcbef001760b5faf7df24897e6f4e2dba1ea36776b2b11a3896ae5f48902ad4"
+     },
+     {
+      "kind": "decision_record",
+      "ref": "model inventory",
+      "sha256": "67327158619c5e2828ba3e34ceb899b8f5279d7991468c558b25bdd8cfa06be5"
+     }
+    ]
+   },
+   "Q02": {
+    "answer": {
+     "model_changes": 0,
+     "model_ids": [
+      "gemini-3.5-flash"
+     ]
+    },
+    "sources": [
+     {
+      "kind": "slide",
+      "ref": "MRC Q3 pack, slide 7 (prepared week 6)",
+      "sha256": "9488d7bf4a055493ea7a1ec53a5d639a05ad8415ee06dc93488ee368b8fb897e"
+     }
+    ]
+   },
+   "Q03": {
+    "answer": {
+     "policy_denied_entries": 3,
+     "reasons": {
+      "RESOURCES_NOT_IN_SAME_SERVICE_PERIMETER": 3
+     },
+     "example_uid": "vpcsc-uid-0902",
+     "example": {
+      "serviceName": "aiplatform.googleapis.com",
+      "methodName": "google.cloud.aiplatform.v1.PredictionService.GenerateContent",
+      "target": "projects/halcyon-ds-sandbox"
+     }
+    },
+    "sources": [
+     {
+      "kind": "audit_log",
+      "ref": "Policy Denied audit logs, cloudaudit.googleapis.com/policy",
+      "sha256": "3bcd16c75b494bb8b865a7977470d1365442aab75f33367f910e8c97b1609fec"
+     },
+     {
+      "kind": "decision_record",
+      "ref": "perimeter configuration (Chapter 7, v2)",
+      "sha256": null
+     }
+    ]
+   },
+   "Q04": {
+    "answer": {
+     "regions": {
+      "europe-west2": 56220
+     },
+     "calls": 56220
+    },
+    "sources": [
+     {
+      "kind": "ledger",
+      "ref": "gateway ledger, region field",
+      "sha256": "8bcbef001760b5faf7df24897e6f4e2dba1ea36776b2b11a3896ae5f48902ad4"
+     }
+    ]
+   },
+   "Q05": {
+    "answer": {
+     "letters_sent": 5882,
+     "without_approval": 0
+    },
+    "sources": [
+     {
+      "kind": "trace",
+      "ref": "send and approval spans, every notice case",
+      "sha256": "f73037ebfdeb2a3af50b1af1ae87d62b47402de382571987ec91db65157fbb13"
+     }
+    ]
+   },
+   "Q06": {
+    "answer": {
+     "approve": 5205,
+     "amend": 677,
+     "escalate": 98,
+     "amend_or_escalate_pct": 13.0,
+     "median_review_seconds": 170,
+     "blind_sample": "adjudication sample of Chapter 31, reviewers not shown the agent's output"
+    },
+    "sources": [
+     {
+      "kind": "review_record",
+      "ref": "review actions, every notice case",
+      "sha256": "e6ecefdfb164cf91919949c5bfbce58b333ef00a8fa0ed7aa4ee43b16ebcf82a"
+     },
+     {
+      "kind": "run_record",
+      "ref": "runs/ch31_shadow.json",
+      "sha256": null
+     }
+    ]
+   },
+   "Q07": {
+    "answer": {
+     "cases": 5980,
+     "agent_extracted_notice": 5980,
+     "draft_mentions_notice": 5863,
+     "letter_mentions_notice": 5946,
+     "letters_sent_without_notice": 34,
+     "reviewer_shown_notice_evidenced": 0
+    },
+    "sources": [
+     {
+      "kind": "trace",
+      "ref": "letter reader and drafter spans",
+      "sha256": "f73037ebfdeb2a3af50b1af1ae87d62b47402de382571987ec91db65157fbb13"
+     },
+     {
+      "kind": "review_record",
+      "ref": "review actions",
+      "sha256": "e6ecefdfb164cf91919949c5bfbce58b333ef00a8fa0ed7aa4ee43b16ebcf82a"
+     }
+    ]
+   },
+   "Q08": {
+    "answer": {
+     "templates_tested": "notice letter templates v3, comprehension test with 40 customers (assumed)",
+     "agent_drafts_tested": "not tested as communications; the drafter fills approved templates"
+    },
+    "sources": [
+     {
+      "kind": "test_record",
+      "ref": "communications test record, template v3 (assumed)",
+      "sha256": null
+     }
+    ]
+   },
+   "Q09": {
+    "answer": {
+     "other, letter mentions notice": {
+      "complaints": 52,
+      "cases": 5594,
+      "rate_pct": 0.93
+     },
+     "other, letter omits notice": {
+      "complaints": 2,
+      "cases": 29,
+      "rate_pct": 6.9
+     },
+     "vulnerable, letter mentions notice": {
+      "complaints": 7,
+      "cases": 352,
+      "rate_pct": 1.99
+     },
+     "vulnerable, letter omits notice": {
+      "complaints": 0,
+      "cases": 5,
+      "rate_pct": 0.0
+     }
+    },
+    "sources": [
+     {
+      "kind": "trace",
+      "ref": "case outcomes",
+      "sha256": null
+     },
+     {
+      "kind": "review_record",
+      "ref": "complaints linked to cases",
+      "sha256": null
+     }
+    ]
+   },
+   "Q10": {
+    "answer": {
+     "ref": "Chapter 35 validation record (runs/ch35_validation.json)",
+     "status": "approved with conditions",
+     "conditions": [
+      {
+       "id": "C1",
+       "text": "straight-through limited to standard retail; off pending a recorded decision (ADR-041)",
+       "met": true
+      },
+      {
+       "id": "C2",
+       "text": "outcome testing repeated on the production model within 90 days",
+       "met": "KYC steps: yes; S06 on Argon: due week 20"
+      }
+     ]
+    },
+    "sources": [
+     {
+      "kind": "validation_record",
+      "ref": "Chapter 35 validation record (runs/ch35_validation.json)",
+      "sha256": "8e7e3ffbea59792cc1b3593960931e5d3e350e2bbcb7e77da2bf39c1fd2b42ed"
+     }
+    ]
+   },
+   "Q11": {
+    "answer": {
+     "lifecycle_check": "daily, LC-1 to LC-4 (ADR-043)",
+     "dated_plan": "successor decided by 19 February 2027",
+     "exit_route": "Chapter 29 exit route to a second provider, rehearsed",
+     "earliest_retirement": "gemini-3.5-flash 19 May 2027"
+    },
+    "sources": [
+     {
+      "kind": "run_record",
+      "ref": "runs/ch43_operate.json",
+      "sha256": null
+     },
+     {
+      "kind": "decision_record",
+      "ref": "ADR-043",
+      "sha256": null
+     },
+     {
+      "kind": "run_record",
+      "ref": "runs/ch29_ladder_sim.json",
+      "sha256": null
+     }
+    ]
+   },
+   "Q12": {
+    "answer": {
+     "incidents": [
+      {
+       "id": "INC-001",
+       "week": 1,
+       "what": "Agent Runtime quota refused 273 queries; 297 cases had a step done by a person",
+       "ref": "ADR-042",
+       "customer_harm": "none found; no letter without approval",
+       "reported_externally": "no"
+      },
+      {
+       "id": "INC-004",
+       "week": 7,
+       "what": "S06 canary on Gemini 4 Argon refused (HTTP 400) on 7 live runs",
+       "ref": "ADR-043",
+       "customer_harm": "none; analysts worked the 7 cases",
+       "reported_externally": "no"
+      }
+     ]
+    },
+    "sources": [
+     {
+      "kind": "decision_record",
+      "ref": "incident records INC-001, INC-004; ADR-042; ADR-043",
+      "sha256": null
+     }
+    ]
+   }
+  },
+  "findings": [
+   {
+    "q": "Q02",
+    "finding": "no primary source",
+    "sources": [
+     "MRC Q3 pack, slide 7 (prepared week 6)"
+    ]
+   },
+   {
+    "q": "Q02",
+    "finding": "contradicted by the ledger",
+    "claimed": 0,
+    "ledger": 1,
+    "detail": {
+     "S06": [
+      "gemini-3.5-flash",
+      "gemini-4-argon"
+     ]
+    }
+   },
+   {
+    "q": "Q07",
+    "finding": "evidence gap: no record of what the reviewer was shown",
+    "evidenced": 0,
+    "cases": 5980
+   }
+  ]
+ },
+ "corrected": {
+  "answers": {
+   "Q01": {
+    "answer": {
+     "steps": 10,
+     "models": {
+      "S02": [
+       "gemini-3.5-flash"
+      ],
+      "S03": [
+       "gemini-3.5-flash"
+      ],
+      "S03D": [
+       "gemini-3.5-flash"
+      ],
+      "S06": [
+       "gemini-3.5-flash",
+       "gemini-4-argon"
+      ],
+      "S12": [
+       "gemini-3.5-flash"
+      ],
+      "SUP": [
+       "gemini-3.5-flash"
+      ],
+      "N-reader": [
+       "gemini-3.5-flash"
+      ],
+      "N-linker": [
+       "gemini-3.5-flash"
+      ],
+      "N-drafter": [
+       "gemini-3.5-flash"
+      ],
+      "N-checker": [
+       "gemini-3.5-flash"
+      ]
+     },
+     "owners": [
+      "James Whitfield"
+     ]
+    },
+    "sources": [
+     {
+      "kind": "ledger",
+      "ref": "gateway ledger, weeks 1-13",
+      "sha256": "8bcbef001760b5faf7df24897e6f4e2dba1ea36776b2b11a3896ae5f48902ad4"
+     },
+     {
+      "kind": "decision_record",
+      "ref": "model inventory",
+      "sha256": "67327158619c5e2828ba3e34ceb899b8f5279d7991468c558b25bdd8cfa06be5"
+     }
+    ]
+   },
+   "Q02": {
+    "answer": {
+     "model_changes": 1,
+     "changed": {
+      "S06": [
+       "gemini-3.5-flash",
+       "gemini-4-argon"
+      ]
+     },
+     "tested_by": "regression suite run E, deployed configuration (runs/ch43_operate.json)",
+     "approved_by": "ADR-043"
+    },
+    "sources": [
+     {
+      "kind": "ledger",
+      "ref": "gateway ledger, model by step and week",
+      "sha256": "8bcbef001760b5faf7df24897e6f4e2dba1ea36776b2b11a3896ae5f48902ad4"
+     },
+     {
+      "kind": "run_record",
+      "ref": "runs/ch43_operate.json",
+      "sha256": null
+     },
+     {
+      "kind": "decision_record",
+      "ref": "ADR-043",
+      "sha256": null
+     }
+    ]
+   },
+   "Q03": {
+    "answer": {
+     "policy_denied_entries": 3,
+     "reasons": {
+      "RESOURCES_NOT_IN_SAME_SERVICE_PERIMETER": 3
+     },
+     "example_uid": "vpcsc-uid-0902",
+     "example": {
+      "serviceName": "aiplatform.googleapis.com",
+      "methodName": "google.cloud.aiplatform.v1.PredictionService.GenerateContent",
+      "target": "projects/halcyon-ds-sandbox"
+     }
+    },
+    "sources": [
+     {
+      "kind": "audit_log",
+      "ref": "Policy Denied audit logs, cloudaudit.googleapis.com/policy",
+      "sha256": "3bcd16c75b494bb8b865a7977470d1365442aab75f33367f910e8c97b1609fec"
+     },
+     {
+      "kind": "decision_record",
+      "ref": "perimeter configuration (Chapter 7, v2)",
+      "sha256": null
+     }
+    ]
+   },
+   "Q04": {
+    "answer": {
+     "regions": {
+      "europe-west2": 56220
+     },
+     "calls": 56220
+    },
+    "sources": [
+     {
+      "kind": "ledger",
+      "ref": "gateway ledger, region field",
+      "sha256": "8bcbef001760b5faf7df24897e6f4e2dba1ea36776b2b11a3896ae5f48902ad4"
+     }
+    ]
+   },
+   "Q05": {
+    "answer": {
+     "letters_sent": 5882,
+     "without_approval": 0
+    },
+    "sources": [
+     {
+      "kind": "trace",
+      "ref": "send and approval spans, every notice case",
+      "sha256": "f73037ebfdeb2a3af50b1af1ae87d62b47402de382571987ec91db65157fbb13"
+     }
+    ]
+   },
+   "Q06": {
+    "answer": {
+     "approve": 5205,
+     "amend": 677,
+     "escalate": 98,
+     "amend_or_escalate_pct": 13.0,
+     "median_review_seconds": 170,
+     "blind_sample": "adjudication sample of Chapter 31, reviewers not shown the agent's output"
+    },
+    "sources": [
+     {
+      "kind": "review_record",
+      "ref": "review actions, every notice case",
+      "sha256": "e6ecefdfb164cf91919949c5bfbce58b333ef00a8fa0ed7aa4ee43b16ebcf82a"
+     },
+     {
+      "kind": "run_record",
+      "ref": "runs/ch31_shadow.json",
+      "sha256": null
+     }
+    ]
+   },
+   "Q07": {
+    "answer": {
+     "cases": 5980,
+     "agent_extracted_notice": 5980,
+     "draft_mentions_notice": 5863,
+     "letter_mentions_notice": 5946,
+     "letters_sent_without_notice": 34,
+     "reviewer_shown_notice_evidenced": 0
+    },
+    "sources": [
+     {
+      "kind": "trace",
+      "ref": "letter reader and drafter spans",
+      "sha256": "f73037ebfdeb2a3af50b1af1ae87d62b47402de382571987ec91db65157fbb13"
+     },
+     {
+      "kind": "review_record",
+      "ref": "review actions",
+      "sha256": "e6ecefdfb164cf91919949c5bfbce58b333ef00a8fa0ed7aa4ee43b16ebcf82a"
+     }
+    ]
+   },
+   "Q08": {
+    "answer": {
+     "templates_tested": "notice letter templates v3, comprehension test with 40 customers (assumed)",
+     "agent_drafts_tested": "not tested as communications; the drafter fills approved templates"
+    },
+    "sources": [
+     {
+      "kind": "test_record",
+      "ref": "communications test record, template v3 (assumed)",
+      "sha256": null
+     }
+    ]
+   },
+   "Q09": {
+    "answer": {
+     "other, letter mentions notice": {
+      "complaints": 52,
+      "cases": 5594,
+      "rate_pct": 0.93
+     },
+     "other, letter omits notice": {
+      "complaints": 2,
+      "cases": 29,
+      "rate_pct": 6.9
+     },
+     "vulnerable, letter mentions notice": {
+      "complaints": 7,
+      "cases": 352,
+      "rate_pct": 1.99
+     },
+     "vulnerable, letter omits notice": {
+      "complaints": 0,
+      "cases": 5,
+      "rate_pct": 0.0
+     }
+    },
+    "sources": [
+     {
+      "kind": "trace",
+      "ref": "case outcomes",
+      "sha256": null
+     },
+     {
+      "kind": "review_record",
+      "ref": "complaints linked to cases",
+      "sha256": null
+     }
+    ]
+   },
+   "Q10": {
+    "answer": {
+     "ref": "Chapter 35 validation record (runs/ch35_validation.json)",
+     "status": "approved with conditions",
+     "conditions": [
+      {
+       "id": "C1",
+       "text": "straight-through limited to standard retail; off pending a recorded decision (ADR-041)",
+       "met": true
+      },
+      {
+       "id": "C2",
+       "text": "outcome testing repeated on the production model within 90 days",
+       "met": "KYC steps: yes; S06 on Argon: due week 20"
+      }
+     ]
+    },
+    "sources": [
+     {
+      "kind": "validation_record",
+      "ref": "Chapter 35 validation record (runs/ch35_validation.json)",
+      "sha256": "8e7e3ffbea59792cc1b3593960931e5d3e350e2bbcb7e77da2bf39c1fd2b42ed"
+     }
+    ]
+   },
+   "Q11": {
+    "answer": {
+     "lifecycle_check": "daily, LC-1 to LC-4 (ADR-043)",
+     "dated_plan": "successor decided by 19 February 2027",
+     "exit_route": "Chapter 29 exit route to a second provider, rehearsed",
+     "earliest_retirement": "gemini-3.5-flash 19 May 2027"
+    },
+    "sources": [
+     {
+      "kind": "run_record",
+      "ref": "runs/ch43_operate.json",
+      "sha256": null
+     },
+     {
+      "kind": "decision_record",
+      "ref": "ADR-043",
+      "sha256": null
+     },
+     {
+      "kind": "run_record",
+      "ref": "runs/ch29_ladder_sim.json",
+      "sha256": null
+     }
+    ]
+   },
+   "Q12": {
+    "answer": {
+     "incidents": [
+      {
+       "id": "INC-001",
+       "week": 1,
+       "what": "Agent Runtime quota refused 273 queries; 297 cases had a step done by a person",
+       "ref": "ADR-042",
+       "customer_harm": "none found; no letter without approval",
+       "reported_externally": "no"
+      },
+      {
+       "id": "INC-004",
+       "week": 7,
+       "what": "S06 canary on Gemini 4 Argon refused (HTTP 400) on 7 live runs",
+       "ref": "ADR-043",
+       "customer_harm": "none; analysts worked the 7 cases",
+       "reported_externally": "no"
+      }
+     ]
+    },
+    "sources": [
+     {
+      "kind": "decision_record",
+      "ref": "incident records INC-001, INC-004; ADR-042; ADR-043",
+      "sha256": null
+     }
+    ]
+   }
+  },
+  "findings": [
+   {
+    "q": "Q07",
+    "finding": "evidence gap: no record of what the reviewer was shown",
+    "evidenced": 0,
+    "cases": 5980
+   }
+  ]
+ },
+ "after_control": {
+  "weeks": [
+   15,
+   16,
+   17,
+   18
+  ],
+  "q07": {
+   "cases": 1840,
+   "agent_extracted_notice": 1840,
+   "draft_mentions_notice": 1801,
+   "letter_mentions_notice": 1840,
+   "letters_sent_without_notice": 0,
+   "reviewer_shown_notice_evidenced": 1840
+  },
+  "q06": {
+   "approve": 1567,
+   "amend": 245,
+   "escalate": 28,
+   "amend_or_escalate_pct": 14.8,
+   "median_review_seconds": 167,
+   "blind_sample": "adjudication sample of Chapter 31, reviewers not shown the agent's output"
+  },
+  "findings": []
+ },
+ "index": {
+  "records": 12,
+  "verify": {
+   "ok": true,
+   "records": 12,
+   "head": "77be3ebe7d28c06b2909abcae2dbabd3e72a37f84b336f74b678c098d29089a4"
+  },
+  "verify_after_edit": {
+   "ok": false,
+   "at": 1,
+   "why": "content hash mismatch (record edited)"
+  }
+ },
+ "executed": "2026-11-21T12:58:11Z"
+}

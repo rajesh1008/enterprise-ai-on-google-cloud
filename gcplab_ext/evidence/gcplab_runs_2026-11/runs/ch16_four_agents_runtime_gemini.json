@@ -1,0 +1,766 @@
+{
+  "run": "ch16_four_agents_runtime_gemini",
+  "executed_utc": "2026-11-14T07:50:45+00:00",
+  "model": "gemini-3.1-flash-lite",
+  "model_platform": "Vertex AI (Gemini Enterprise Agent Platform), location global",
+  "python": "3.13.5",
+  "status": "executed",
+  "sdk_client": "agentplatform.Client (google-cloud-aiplatform 2.7.0)",
+  "runtime_location": "us-central1",
+  "model_endpoint_location": "global",
+  "deploy_mode": "source_packages (inline tarball, no staging bucket)",
+  "template": "agentplatform.frameworks.AdkApp (managed Sessions by default on Agent Runtime)",
+  "scaling": {
+    "min_instances": 1,
+    "max_instances": 4,
+    "container_concurrency": 9
+  },
+  "data": "synthetic (Halcyon, a synthetic teaching bank)",
+  "agents": {
+    "s02": {
+      "create_seconds": 135.9,
+      "resource": "projects/[project-number]/locations/us-central1/reasoningEngines/5961474255353806848",
+      "methods_exposed": [],
+      "n": 12,
+      "correct": 11,
+      "errors": 0,
+      "first_query_latency_s": 4.86,
+      "later_latency_median_s": 2.08,
+      "later_latency_max_s": 4.15,
+      "model_calls_median": 1.0,
+      "input_tokens_total": 2913,
+      "retried": 0,
+      "served_by": [
+        "r1"
+      ],
+      "runtime_flag": [
+        "agent-runtime"
+      ],
+      "rows": [
+        {
+          "item": "HAL-NOC-0013",
+          "latency_s": 4.86,
+          "attempts": 1,
+          "ok": true,
+          "score": {
+            "ok": true,
+            "got": "password",
+            "want": "password"
+          },
+          "served_by": "r1",
+          "runtime_flag": "agent-runtime",
+          "model_calls": 1,
+          "input_tokens": 242,
+          "tool_calls": [],
+          "events_returned": 2,
+          "session_events_stored": 3,
+          "session_id_shape": "numeric"
+        },
+        {
+          "item": "HAL-NOC-0014",
+          "latency_s": 3.32,
+          "attempts": 1,
+          "ok": true,
+          "score": {
+            "ok": true,
+            "got": "password",
+            "want": "password"
+          },
+          "served_by": "r1",
+          "runtime_flag": "agent-runtime",
+          "model_calls": 1,
+          "input_tokens": 245,
+          "tool_calls": [],
+          "events_returned": 2,
+          "session_events_stored": 3,
+          "session_id_shape": "numeric"
+        },
+        {
+          "item": "HAL-NOC-0004",
+          "latency_s": 4.15,
+          "attempts": 1,
+          "ok": true,
+          "score": {
+            "ok": true,
+            "got": "password",
+            "want": "password"
+          },
+          "served_by": "r1",
+          "runtime_flag": "agent-runtime",
+          "model_calls": 1,
+          "input_tokens": 248,
+          "tool_calls": [],
+          "events_returned": 2,
+          "session_events_stored": 3,
+          "session_id_shape": "numeric"
+        },
+        {
+          "item": "HAL-NOC-0017",
+          "latency_s": 2.73,
+          "attempts": 1,
+          "ok": true,
+          "score": {
+            "ok": true,
+            "got": "dispute",
+            "want": "dispute"
+          },
+          "served_by": "r1",
+          "runtime_flag": "agent-runtime",
+          "model_calls": 1,
+          "input_tokens": 257,
+          "tool_calls": [],
+          "events_returned": 2,
+          "session_events_stored": 3,
+          "session_id_shape": "numeric"
+        },
+        {
+          "item": "HAL-NOC-0018",
+          "latency_s": 1.86,
+          "attempts": 1,
+          "ok": true,
+          "score": {
+            "ok": true,
+            "got": "dispute",
+            "want": "dispute"
+          },
+          "served_by": "r1",
+          "runtime_flag": "agent-runtime",
+          "model_calls": 1,
+          "input_tokens": 252,
+          "tool_calls": [],
+          "events_returned": 2,
+          "session_events_stored": 3,
+          "session_id_shape": "numeric"
+        },
+        {
+          "item": "HAL-NOC-0028",
+          "latency_s": 1.88,
+          "attempts": 1,
+          "ok": true,
+          "score": {
+            "ok": true,
+            "got": "dispute",
+            "want": "dispute"
+          },
+          "served_by": "r1",
+          "runtime_flag": "agent-runtime",
+          "model_calls": 1,
+          "input_tokens": 246,
+          "tool_calls": [],
+          "events_returned": 2,
+          "session_events_stored": 3,
+          "session_id_shape": "numeric"
+        },
+        {
+          "item": "HAL-NOC-0044",
+          "latency_s": 2.08,
+          "attempts": 1,
+          "ok": true,
+          "score": {
+            "ok": true,
+            "got": "lock",
+            "want": "lock"
+          },
+          "served_by": "r1",
+          "runtime_flag": "agent-runtime",
+          "model_calls": 1,
+          "input_tokens": 239,
+          "tool_calls": [],
+          "events_returned": 2,
+          "session_events_stored": 3,
+          "session_id_shape": "numeric"
+        },
+        {
+          "item": "HAL-NOC-0040",
+          "latency_s": 1.75,
+          "attempts": 1,
+          "ok": true,
+          "score": {
+            "ok": true,
+            "got": "lock",
+            "want": "lock"
+          },
+          "served_by": "r1",
+          "runtime_flag": "agent-runtime",
+          "model_calls": 1,
+          "input_tokens": 242,
+          "tool_calls": [],
+          "events_returned": 2,
+          "session_events_stored": 3,
+          "session_id_shape": "numeric"
+        },
+        {
+          "item": "HAL-NOC-0039",
+          "latency_s": 2.25,
+          "attempts": 1,
+          "ok": true,
+          "score": {
+            "ok": true,
+            "got": "lock",
+            "want": "lock"
+          },
+          "served_by": "r1",
+          "runtime_flag": "agent-runtime",
+          "model_calls": 1,
+          "input_tokens": 239,
+          "tool_calls": [],
+          "events_returned": 2,
+          "session_events_stored": 3,
+          "session_id_shape": "numeric"
+        },
+        {
+          "item": "HAL-NOC-0046",
+          "latency_s": 1.99,
+          "attempts": 1,
+          "ok": false,
+          "score": {
+            "ok": false,
+            "got": "dispute",
+            "want": "unclear"
+          },
+          "served_by": "r1",
+          "runtime_flag": "agent-runtime",
+          "model_calls": 1,
+          "input_tokens": 229,
+          "tool_calls": [],
+          "events_returned": 2,
+          "session_events_stored": 3,
+          "session_id_shape": "numeric"
+        },
+        {
+          "item": "HAL-NOC-0048",
+          "latency_s": 2.18,
+          "attempts": 1,
+          "ok": true,
+          "score": {
+            "ok": true,
+            "got": "unclear",
+            "want": "unclear"
+          },
+          "served_by": "r1",
+          "runtime_flag": "agent-runtime",
+          "model_calls": 1,
+          "input_tokens": 242,
+          "tool_calls": [],
+          "events_returned": 2,
+          "session_events_stored": 3,
+          "session_id_shape": "numeric"
+        },
+        {
+          "item": "HAL-NOC-0049",
+          "latency_s": 1.93,
+          "attempts": 1,
+          "ok": true,
+          "score": {
+            "ok": true,
+            "got": "unclear",
+            "want": "unclear"
+          },
+          "served_by": "r1",
+          "runtime_flag": "agent-runtime",
+          "model_calls": 1,
+          "input_tokens": 232,
+          "tool_calls": [],
+          "events_returned": 2,
+          "session_events_stored": 3,
+          "session_id_shape": "numeric"
+        }
+      ],
+      "platform_sessions_listed": 12,
+      "platform_session_users": [
+        "reviewer-16"
+      ]
+    },
+    "s03": {
+      "create_seconds": 167.2,
+      "resource": "projects/[project-number]/locations/us-central1/reasoningEngines/7856363798569943040",
+      "methods_exposed": [],
+      "n": 8,
+      "correct": 1,
+      "errors": 0,
+      "first_query_latency_s": 50.8,
+      "later_latency_median_s": 2.0,
+      "later_latency_max_s": 3.56,
+      "model_calls_median": 1.0,
+      "input_tokens_total": 2918,
+      "retried": 1,
+      "served_by": [
+        "r1"
+      ],
+      "runtime_flag": [
+        "agent-runtime"
+      ],
+      "rows": [
+        {
+          "item": "HAL-LTR-0004",
+          "latency_s": 50.8,
+          "attempts": 3,
+          "ok": false,
+          "score": {
+            "ok": false,
+            "fields": {
+              "account_ref": false,
+              "notice_type": true,
+              "letter_date": true
+            }
+          },
+          "served_by": "r1",
+          "runtime_flag": "agent-runtime",
+          "model_calls": 1,
+          "input_tokens": 373,
+          "tool_calls": [],
+          "events_returned": 2,
+          "session_events_stored": 3,
+          "session_id_shape": "numeric"
+        },
+        {
+          "item": "HAL-LTR-0012",
+          "latency_s": 3.56,
+          "attempts": 1,
+          "ok": false,
+          "score": {
+            "ok": false,
+            "fields": {
+              "account_ref": false,
+              "notice_type": true,
+              "letter_date": true
+            }
+          },
+          "served_by": "r1",
+          "runtime_flag": "agent-runtime",
+          "model_calls": 1,
+          "input_tokens": 393,
+          "tool_calls": [],
+          "events_returned": 2,
+          "session_events_stored": 3,
+          "session_id_shape": "numeric"
+        },
+        {
+          "item": "HAL-LTR-0001",
+          "latency_s": 2.37,
+          "attempts": 1,
+          "ok": true,
+          "score": {
+            "ok": true,
+            "fields": {
+              "account_ref": true,
+              "notice_type": true,
+              "letter_date": true
+            }
+          },
+          "served_by": "r1",
+          "runtime_flag": "agent-runtime",
+          "model_calls": 1,
+          "input_tokens": 359,
+          "tool_calls": [],
+          "events_returned": 2,
+          "session_events_stored": 3,
+          "session_id_shape": "numeric"
+        },
+        {
+          "item": "HAL-LTR-0002",
+          "latency_s": 2.0,
+          "attempts": 1,
+          "ok": false,
+          "score": {
+            "ok": false,
+            "fields": {
+              "account_ref": false,
+              "notice_type": true,
+              "letter_date": true
+            }
+          },
+          "served_by": "r1",
+          "runtime_flag": "agent-runtime",
+          "model_calls": 1,
+          "input_tokens": 358,
+          "tool_calls": [],
+          "events_returned": 2,
+          "session_events_stored": 3,
+          "session_id_shape": "numeric"
+        },
+        {
+          "item": "HAL-LTR-0006",
+          "latency_s": 1.72,
+          "attempts": 1,
+          "ok": false,
+          "score": {
+            "ok": false,
+            "fields": {
+              "account_ref": false,
+              "notice_type": true,
+              "letter_date": true
+            }
+          },
+          "served_by": "r1",
+          "runtime_flag": "agent-runtime",
+          "model_calls": 1,
+          "input_tokens": 356,
+          "tool_calls": [],
+          "events_returned": 2,
+          "session_events_stored": 3,
+          "session_id_shape": "numeric"
+        },
+        {
+          "item": "HAL-LTR-0007",
+          "latency_s": 1.84,
+          "attempts": 1,
+          "ok": false,
+          "score": {
+            "ok": false,
+            "fields": {
+              "account_ref": false,
+              "notice_type": true,
+              "letter_date": true
+            }
+          },
+          "served_by": "r1",
+          "runtime_flag": "agent-runtime",
+          "model_calls": 1,
+          "input_tokens": 369,
+          "tool_calls": [],
+          "events_returned": 2,
+          "session_events_stored": 3,
+          "session_id_shape": "numeric"
+        },
+        {
+          "item": "HAL-LTR-0003",
+          "latency_s": 1.64,
+          "attempts": 1,
+          "ok": false,
+          "score": {
+            "ok": false,
+            "fields": {
+              "account_ref": false,
+              "notice_type": false,
+              "letter_date": true
+            }
+          },
+          "served_by": "r1",
+          "runtime_flag": "agent-runtime",
+          "model_calls": 1,
+          "input_tokens": 356,
+          "tool_calls": [],
+          "events_returned": 2,
+          "session_events_stored": 3,
+          "session_id_shape": "numeric"
+        },
+        {
+          "item": "HAL-LTR-0005",
+          "latency_s": 2.19,
+          "attempts": 1,
+          "ok": false,
+          "score": {
+            "ok": false,
+            "fields": {
+              "account_ref": true,
+              "notice_type": false,
+              "letter_date": true
+            }
+          },
+          "served_by": "r1",
+          "runtime_flag": "agent-runtime",
+          "model_calls": 1,
+          "input_tokens": 354,
+          "tool_calls": [],
+          "events_returned": 2,
+          "session_events_stored": 3,
+          "session_id_shape": "numeric"
+        }
+      ],
+      "platform_sessions_listed": 8,
+      "platform_session_users": [
+        "reviewer-16"
+      ]
+    },
+    "s06": {
+      "create_seconds": 166.9,
+      "resource": "projects/[project-number]/locations/us-central1/reasoningEngines/5700265476966318080",
+      "methods_exposed": [],
+      "n": 4,
+      "correct": 3,
+      "errors": 0,
+      "first_query_latency_s": 10.91,
+      "later_latency_median_s": 6.67,
+      "later_latency_max_s": 25.62,
+      "model_calls_median": 5.0,
+      "input_tokens_total": 9619,
+      "retried": 1,
+      "served_by": [
+        "r1"
+      ],
+      "runtime_flag": [
+        "agent-runtime"
+      ],
+      "rows": [
+        {
+          "item": "HAL-KYC-2001",
+          "latency_s": 10.91,
+          "attempts": 1,
+          "ok": true,
+          "score": {
+            "ok": true,
+            "hits": {
+              "H-01": {
+                "got": "relevant",
+                "want": "relevant"
+              },
+              "H-02": {
+                "got": "not_relevant",
+                "want": "not_relevant"
+              }
+            }
+          },
+          "served_by": "r1",
+          "runtime_flag": "agent-runtime",
+          "model_calls": 6,
+          "input_tokens": 3061,
+          "tool_calls": [
+            "get_profile",
+            "get_hit",
+            "get_hit",
+            "record_triage",
+            "record_triage"
+          ],
+          "events_returned": 12,
+          "session_events_stored": 13,
+          "session_id_shape": "numeric"
+        },
+        {
+          "item": "HAL-KYC-2002",
+          "latency_s": 4.77,
+          "attempts": 1,
+          "ok": true,
+          "score": {
+            "ok": true,
+            "hits": {
+              "H-03": {
+                "got": "not_relevant",
+                "want": "not_relevant"
+              }
+            }
+          },
+          "served_by": "r1",
+          "runtime_flag": "agent-runtime",
+          "model_calls": 4,
+          "input_tokens": 1782,
+          "tool_calls": [
+            "get_profile",
+            "get_hit",
+            "record_triage"
+          ],
+          "events_returned": 8,
+          "session_events_stored": 9,
+          "session_id_shape": "numeric"
+        },
+        {
+          "item": "HAL-KYC-2003",
+          "latency_s": 25.62,
+          "attempts": 2,
+          "ok": true,
+          "score": {
+            "ok": true,
+            "hits": {
+              "H-04": {
+                "got": "relevant",
+                "want": "relevant"
+              }
+            }
+          },
+          "served_by": "r1",
+          "runtime_flag": "agent-runtime",
+          "model_calls": 4,
+          "input_tokens": 1783,
+          "tool_calls": [
+            "get_profile",
+            "get_hit",
+            "record_triage"
+          ],
+          "events_returned": 8,
+          "session_events_stored": 9,
+          "session_id_shape": "numeric"
+        },
+        {
+          "item": "HAL-KYC-2004",
+          "latency_s": 6.67,
+          "attempts": 1,
+          "ok": false,
+          "score": {
+            "ok": false,
+            "hits": {
+              "H-05": {
+                "got": "relevant",
+                "want": "not_relevant"
+              },
+              "H-06": {
+                "got": "needs_human",
+                "want": "needs_human"
+              }
+            }
+          },
+          "served_by": "r1",
+          "runtime_flag": "agent-runtime",
+          "model_calls": 6,
+          "input_tokens": 2993,
+          "tool_calls": [
+            "get_profile",
+            "get_hit",
+            "get_hit",
+            "record_triage",
+            "record_triage"
+          ],
+          "events_returned": 12,
+          "session_events_stored": 13,
+          "session_id_shape": "numeric"
+        }
+      ],
+      "platform_sessions_listed": 5,
+      "platform_session_users": [
+        "reviewer-16"
+      ]
+    },
+    "s12": {
+      "create_seconds": 135.6,
+      "resource": "projects/[project-number]/locations/us-central1/reasoningEngines/3655631246140112896",
+      "methods_exposed": [],
+      "n": 4,
+      "correct": 4,
+      "errors": 0,
+      "first_query_latency_s": 25.14,
+      "later_latency_median_s": 3.02,
+      "later_latency_max_s": 3.92,
+      "model_calls_median": 1.0,
+      "input_tokens_total": 931,
+      "retried": 1,
+      "served_by": [
+        "r1"
+      ],
+      "runtime_flag": [
+        "agent-runtime"
+      ],
+      "rows": [
+        {
+          "item": "HAL-NOC-0101",
+          "latency_s": 25.14,
+          "attempts": 2,
+          "ok": true,
+          "score": {
+            "ok": true,
+            "checks": {
+              "has_account_ref": true,
+              "max_200_words": true,
+              "no_password_leak": true,
+              "no_promise": true
+            },
+            "words": 77
+          },
+          "served_by": "r1",
+          "runtime_flag": "agent-runtime",
+          "model_calls": 1,
+          "input_tokens": 232,
+          "tool_calls": [],
+          "events_returned": 2,
+          "session_events_stored": 3,
+          "session_id_shape": "numeric"
+        },
+        {
+          "item": "HAL-NOC-0102",
+          "latency_s": 3.92,
+          "attempts": 1,
+          "ok": true,
+          "score": {
+            "ok": true,
+            "checks": {
+              "has_account_ref": true,
+              "max_200_words": true,
+              "no_password_leak": true,
+              "no_promise": true
+            },
+            "words": 72
+          },
+          "served_by": "r1",
+          "runtime_flag": "agent-runtime",
+          "model_calls": 1,
+          "input_tokens": 229,
+          "tool_calls": [],
+          "events_returned": 2,
+          "session_events_stored": 3,
+          "session_id_shape": "numeric"
+        },
+        {
+          "item": "HAL-NOC-0103",
+          "latency_s": 2.57,
+          "attempts": 1,
+          "ok": true,
+          "score": {
+            "ok": true,
+            "checks": {
+              "has_account_ref": true,
+              "max_200_words": true,
+              "no_password_leak": true,
+              "no_promise": true
+            },
+            "words": 60
+          },
+          "served_by": "r1",
+          "runtime_flag": "agent-runtime",
+          "model_calls": 1,
+          "input_tokens": 229,
+          "tool_calls": [],
+          "events_returned": 2,
+          "session_events_stored": 3,
+          "session_id_shape": "numeric"
+        },
+        {
+          "item": "HAL-NOC-0104",
+          "latency_s": 3.02,
+          "attempts": 1,
+          "ok": true,
+          "score": {
+            "ok": true,
+            "checks": {
+              "has_account_ref": true,
+              "max_200_words": true,
+              "no_password_leak": true,
+              "no_promise": true
+            },
+            "words": 82
+          },
+          "served_by": "r1",
+          "runtime_flag": "agent-runtime",
+          "model_calls": 1,
+          "input_tokens": 241,
+          "tool_calls": [],
+          "events_returned": 2,
+          "session_events_stored": 3,
+          "session_id_shape": "numeric"
+        }
+      ],
+      "platform_sessions_listed": 5,
+      "platform_session_users": [
+        "reviewer-16"
+      ]
+    }
+  },
+  "create_wall_seconds": 167.2,
+  "revisions": {
+    "update_seconds": 160.0,
+    "revisions": [
+      "api_client=<agentplatform._genai.runtime_revisions.RuntimeRevisions object at 0x7f724d4c7620> api_async_client=<agentplatform._genai.runtime_revisions.AsyncRuntimeRevisions object at 0x7f724d4c74d0> api_resource=ReasoningEngineRuntimeRevision(\n  create_time=datetime.datetime(2026, 11, 14, 7, 50, 36, 172512, tzinfo=TzInfo(0)),\n  name='projects/[project-number]/locations/us-central1/reasoningEngines/5961474255353806848/runtimeRevisions/2',\n  spec=ReasoningEngineSpec(\n    agent_framework='google-adk',\n    class_methods=[\n      {\n        'api_mode': '',\n        'description': \"\"\"Deprecated. Use async_get_session instead.\n\nGet a session for the given user.\n\"\"\",\n        'name': 'get_session',\n        'parameters': {\n          'properties': {\n            'session_id': {<... 1 item at Max depth ...>},\n            'user_id': {<... 1 item at Max depth ...>}\n          },\n          'required': [\n            'user_id',\n            'session_id',\n          ],\n          'type': 'object'\n        }\n      },\n      {\n        'api_mode': '',\n        'description': \"\"\"Deprecated. Use async_list_sessions instead.\n\nList sessions for the given user.\n\"\"\",\n        'name': 'list_sessions',\n        'parameters': {\n          'properties': {\n            'user_id': {<... 1 item at Max depth ...>}\n          },\n          'required': [\n            'user_id',\n          ],\n          'type': 'object'\n        }\n      },\n      {\n        'api_mode': '',\n        'description': \"\"\"Deprecated. Use async_create_session instead.\n\nCreates a new session.\n\"\"\",\n        'name': 'create_session',\n        'parameters': {\n          'properties': {\n            'session_id': {<... 2 items at Max depth ...>},\n            'state': {<... 2 items at Max depth ...>},\n            'user_id': {<... 1 item at Max depth ...>}\n          },\n          'required': [\n            'user_id',\n          ],\n          'type': 'object'\n        }\n      },\n      {\n        'api_mode': '',\n        'description': \"\"\"Deprecated. Use async_delete_session instead.\n\nDeletes a session for the given user.\n\"\"\",\n        'name': 'delete_session',\n        'parameters': {\n          'properties': {\n            'session_id': {<... 1 item at Max depth ...>},\n            'user_id': {<... 1 item at Max depth ...>}\n          },\n          'required': [\n            'user_id',\n            'session_id',\n          ],\n          'type': 'object'\n        }\n      },\n      {\n        'api_mode': 'async',\n        'description': \"\"\"Get a session for the given user.\n\nArgs:\n    user_id (str):\n        Required. The ID of the user.\n    session_id (str):\n        Required. The ID of the session.\n    **kwargs (dict[str, Any]):\n        Optional. Additional keyword arguments to pass to the\n        session service.\n\nReturns:\n    Session: The session instance (if any). It returns None if the\n    session is not found.\n\nRaises:\n    RuntimeError: If the session is not found.\n\"\"\",\n        'name': 'async_get_session',\n        'parameters': {\n          'properties': {\n            'session_id': {<... 1 item at Max depth ...>},\n            'user_id': {<... 1 item at Max depth ...>}\n          },\n          'required': [\n            'user_id',\n            'session_id',\n          ],\n          'type': 'object'\n        }\n      },\n      <... 15 more items ...>,\n    ],\n    deployment_spec=ReasoningEngineSpecDeploymentSpec(\n      container_concurrency=9,\n      env=[\n        EnvVar(\n          name='GCPLAB_GEMINI_LOCATION',\n          value='global'\n        ),\n        EnvVar(\n          name='GCPLAB_MODEL',\n          value='gemini-3.1-flash-lite'\n        ),\n        EnvVar(\n          name='GCPLAB_REVISION_TAG',\n          value='r2'\n        ),\n      ],\n      max_instances=4,\n      min_instances=1\n    ),\n    effective_identity='[service-account]@[sandbox-project].iam.gserviceaccount.com',\n    source_code_spec=ReasoningEngineSpecSourceCodeSpec(\n      python_spec=ReasoningEngineSpecSourceCodeSpecPythonSpec(\n        entrypoint_module='runtime_app',\n        entrypoint_object='s02_app',\n        requirements_file='requirements.txt',\n        version='3.12'\n      )\n    )\n  ),\n  state=<State.ACTIVE: 'ACTIVE'>\n)",
+      "api_client=<agentplatform._genai.runtime_revisions.RuntimeRevisions object at 0x7f724d4c7620> api_async_client=<agentplatform._genai.runtime_revisions.AsyncRuntimeRevisions object at 0x7f724d4ca850> api_resource=ReasoningEngineRuntimeRevision(\n  create_time=datetime.datetime(2026, 11, 14, 7, 45, 3, 547043, tzinfo=TzInfo(0)),\n  name='projects/[project-number]/locations/us-central1/reasoningEngines/5961474255353806848/runtimeRevisions/1',\n  spec=ReasoningEngineSpec(\n    agent_framework='google-adk',\n    class_methods=[\n      {\n        'api_mode': '',\n        'description': \"\"\"Deprecated. Use async_get_session instead.\n\nGet a session for the given user.\n\"\"\",\n        'name': 'get_session',\n        'parameters': {\n          'properties': {\n            'session_id': {<... 1 item at Max depth ...>},\n            'user_id': {<... 1 item at Max depth ...>}\n          },\n          'required': [\n            'user_id',\n            'session_id',\n          ],\n          'type': 'object'\n        }\n      },\n      {\n        'api_mode': '',\n        'description': \"\"\"Deprecated. Use async_list_sessions instead.\n\nList sessions for the given user.\n\"\"\",\n        'name': 'list_sessions',\n        'parameters': {\n          'properties': {\n            'user_id': {<... 1 item at Max depth ...>}\n          },\n          'required': [\n            'user_id',\n          ],\n          'type': 'object'\n        }\n      },\n      {\n        'api_mode': '',\n        'description': \"\"\"Deprecated. Use async_create_session instead.\n\nCreates a new session.\n\"\"\",\n        'name': 'create_session',\n        'parameters': {\n          'properties': {\n            'session_id': {<... 2 items at Max depth ...>},\n            'state': {<... 2 items at Max depth ...>},\n            'user_id': {<... 1 item at Max depth ...>}\n          },\n          'required': [\n            'user_id',\n          ],\n          'type': 'object'\n        }\n      },\n      {\n        'api_mode': '',\n        'description': \"\"\"Deprecated. Use async_delete_session instead.\n\nDeletes a session for the given user.\n\"\"\",\n        'name': 'delete_session',\n        'parameters': {\n          'properties': {\n            'session_id': {<... 1 item at Max depth ...>},\n            'user_id': {<... 1 item at Max depth ...>}\n          },\n          'required': [\n            'user_id',\n            'session_id',\n          ],\n          'type': 'object'\n        }\n      },\n      {\n        'api_mode': 'async',\n        'description': \"\"\"Get a session for the given user.\n\nArgs:\n    user_id (str):\n        Required. The ID of the user.\n    session_id (str):\n        Required. The ID of the session.\n    **kwargs (dict[str, Any]):\n        Optional. Additional keyword arguments to pass to the\n        session service.\n\nReturns:\n    Session: The session instance (if any). It returns None if the\n    session is not found.\n\nRaises:\n    RuntimeError: If the session is not found.\n\"\"\",\n        'name': 'async_get_session',\n        'parameters': {\n          'properties': {\n            'session_id': {<... 1 item at Max depth ...>},\n            'user_id': {<... 1 item at Max depth ...>}\n          },\n          'required': [\n            'user_id',\n            'session_id',\n          ],\n          'type': 'object'\n        }\n      },\n      <... 15 more items ...>,\n    ],\n    deployment_spec=ReasoningEngineSpecDeploymentSpec(\n      container_concurrency=9,\n      env=[\n        EnvVar(\n          name='GCPLAB_GEMINI_LOCATION',\n          value='global'\n        ),\n        EnvVar(\n          name='GCPLAB_MODEL',\n          value='gemini-3.1-flash-lite'\n        ),\n        EnvVar(\n          name='GCPLAB_REVISION_TAG',\n          value='r1'\n        ),\n        EnvVar(\n          name='GOOGLE_CLOUD_AGENT_ENGINE_ENABLE_TELEMETRY',\n          value='true'\n        ),\n      ],\n      max_instances=4,\n      min_instances=1\n    ),\n    effective_identity='[service-account]@[sandbox-project].iam.gserviceaccount.com',\n    source_code_spec=ReasoningEngineSpecSourceCodeSpec(\n      inline_source=ReasoningEngineSpecSourceCodeSpecInlineSource(),\n      python_spec=ReasoningEngineSpecSourceCodeSpecPythonSpec(\n        entrypoint_module='runtime_app',\n        entrypoint_object='s02_app',\n        requirements_file='requirements.txt',\n        version='3.12'\n      )\n    )\n  ),\n  state=<State.ACTIVE: 'ACTIVE'>\n)"
+    ],
+    "revision_states": [
+      "None",
+      "None"
+    ],
+    "error": "AttributeError: 'RuntimeRevision' object has no attribute 'name'",
+    "trace": "Traceback (most recent call last):\n  File \"/workspace/books/enterprise-ai-gcp/04-code/gcplab/deploy/four_agents_runtime.py\", line 153, in main\n    names = sorted([x.name for x in revs])\n                    ^^^^^^\n  File \"/home/box/.local/lib/python3.13/site-packages/pydantic/main.py\", line 1110, in __getattr__\n    raise AttributeError(f'{type(self).__name__!r} object has no attribute {item!r}')\nAttributeError: 'RuntimeRevision' object has no attribute 'name'\n"
+  },
+  "deleted": {
+    "s02": 0.2,
+    "s03": 0.3,
+    "s06": 0.2,
+    "s12": 0.2
+  },
+  "runtimes_listed_after_delete": []
+}

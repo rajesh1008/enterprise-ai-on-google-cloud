@@ -1,0 +1,17 @@
+# NEEDS GCP AND GPUs. Statically reviewed; not applied.
+# Flex-start for inference on GKE was documented as Preview on 1 December 2026.
+apiVersion: cloud.google.com/v1
+kind: ComputeClass
+metadata:
+  name: halcyon-g4-london
+spec:
+  priorities:
+    - machineType: g4-standard-48
+    - machineType: g4-standard-48
+      flexStart:
+        enabled: true
+        nodeRecycling:
+          leadTimeSeconds: 3600
+  nodePoolAutoCreation:
+    enabled: true
+  whenUnsatisfiable: DoNotScaleUp

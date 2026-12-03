@@ -1,0 +1,59 @@
+-- Chapter 21A: GQL for the investigation agent's tools. STATIC: reviewed against the Spanner Graph query
+-- documentation read on 1 December 2026; never run. Parameters: @company_id, @as_of, @known_on, @query_embedding.
+
+-- 1. Every ownership path into the company valid on @as_of, as Halcyon knew it on @known_on (economic view).
+--    The product of percentages is computed as EXP(SUM(LN(share))) over the group variable o.
+GRAPH KycGraph
+MATCH p = (h:Entity)-[o:Holds WHERE o.measure = 'shares'
+                              AND o.valid_from <= @as_of
+                              AND (o.valid_to IS NULL OR o.valid_to >= @as_of OR o.closed_recorded_on > @known_on)
+                              AND o.recorded_on <= @known_on]->{1, 6}(c:Entity {entity_id: @company_id})
+WHERE h.kind = 'person'
+LET effective_pct = 100 * EXP(SUM(LN(o.pct / 100)))
+RETURN h.entity_id, h.name, ARRAY_LENGTH(o) AS hops, effective_pct, TO_JSON(p) AS path;
+
+-- 2. Majority-stake attribution: every link above the last must be a majority stake; the last link counts in full.
+GRAPH KycGraph
+MATCH (h:Entity)-[m:Holds WHERE m.measure = 'shares' AND m.pct > 50
+                          AND m.valid_from <= @as_of AND (m.valid_to IS NULL OR m.valid_to >= @as_of)]->{0, 5}
+      (mid:Entity)-[l:Holds WHERE l.measure = 'shares'
+                             AND l.valid_from <= @as_of AND (l.valid_to IS NULL OR l.valid_to >= @as_of)]->
+      (c:Entity {entity_id: @company_id})
+WHERE h.kind = 'person'
+RETURN h.entity_id, h.name, SUM(l.pct) AS attributed_pct
+GROUP BY h.entity_id, h.name;
+
+-- 3. Politically exposed persons within one family relationship of anyone on an ownership path.
+GRAPH KycGraph
+MATCH (c:Entity {entity_id: @company_id})<-[:Holds]-{1, 6}(u:Entity WHERE u.kind = 'person')
+      -[r:Related WHERE r.rel_type = 'FAMILY_OF']-(x:Entity WHERE x.pep)
+RETURN DISTINCT u.name AS owner, x.name AS pep, r.relation;
+
+-- 4. GraphRAG: approximate nearest-neighbour search over documents, then traverse from what they are about.
+GRAPH KycGraph
+MATCH (@{FORCE_INDEX=DocumentEmbedding} d:Document)
+WHERE d.embedding IS NOT NULL AND d.sensitivity IN ('registry', 'customer')
+RETURN d, APPROX_COSINE_DISTANCE(d.embedding, @query_embedding,
+                                 options => JSON '{"num_leaves_to_search": 10}') AS distance
+ORDER BY distance
+LIMIT 20
+NEXT
+MATCH (d)-[:About]->(c:Entity)<-[o:Holds]-{1, 6}(h:Entity WHERE h.kind = 'person')
+RETURN DISTINCT d.doc_id, d.sha256, c.name AS about, h.name AS holder;
+
+-- 5. Keyword route into the same traversal (full-text search on the hidden token column).
+GRAPH KycGraph
+MATCH (d:Document)-[:About]->(c:Entity)
+WHERE SEARCH(d.body_tokens, @terms)
+RETURN d.doc_id, c.entity_id, SCORE(d.body_tokens, @terms) AS score
+ORDER BY score DESC
+LIMIT 20;
+
+-- 6. PREVIEW on 1 December 2026: Spanner Graph algorithms. Connected components over ownership, exported for review.
+EXPORT DATA OPTIONS (
+  uri = "gs://halcyon-kyc-graph-exports/wcc/ownership-*.csv",
+  format = "csv"
+) AS
+GRAPH KycGraph
+CALL WeaklyConnectedComponents(node_labels => ['Entity'], edge_labels => ['Holds']) YIELD node, cluster
+RETURN node.entity_id, cluster;

@@ -1,0 +1,104 @@
+{
+ "run": "ch03_baseline",
+ "executed_utc": "2026-11-09T20:08:24+00:00",
+ "model": null,
+ "note": "deterministic computation over repository records; no model call",
+ "firm": "Halcyon Bank (synthetic)",
+ "as_of": "2026-11-10",
+ "boundary": {
+  "definition": "BF-1",
+  "value": 1,
+  "findings": [
+   {
+    "id": "P1",
+    "severity": "block",
+    "resource": "google_project.notebook",
+    "detail": "project is not referenced by any service perimeter"
+   }
+  ]
+ },
+ "lead_time": {
+  "definition": "LT-1",
+  "live": 0,
+  "designed": 7,
+  "median_days": null,
+  "open_items_age_days_max": 39,
+  "reference_class_2025": {
+   "definition": "LT-1",
+   "projects": 6,
+   "median_days": 157.5,
+   "min_days": 105,
+   "max_days": 210
+  }
+ },
+ "eval_coverage": {
+  "definition": "EC-1",
+  "covered": 0,
+  "designed": 7,
+  "value_pct": 0.0,
+  "synthetic_development_sets": [
+   {
+    "agent": "intake",
+    "items": 52,
+    "fresh": true,
+    "exit_rule": false
+   }
+  ]
+ },
+ "cost_per_case": {
+  "definition": "CPC-1",
+  "case_types": {
+   "notice_review": {
+    "steps": {
+     "intake": {
+      "usd_per_case_median": 0.01647,
+      "model": "anthropic/claude-sonnet-4-5",
+      "executed_utc": "2026-11-09T20:07:21+00:00",
+      "price_read": "2026-11-10"
+     },
+     "document_extraction": null,
+     "noc_drafting": null,
+     "case_closure": null
+    },
+    "unmeasured": [
+     "document_extraction",
+     "noc_drafting",
+     "case_closure"
+    ],
+    "value_usd": null,
+    "measured_part_usd": 0.01647
+   },
+   "kyc_refresh": {
+    "steps": {
+     "intake": null,
+     "document_extraction": null,
+     "screening": null,
+     "risk_assessment": null,
+     "case_closure": null
+    },
+    "unmeasured": [
+     "intake",
+     "document_extraction",
+     "screening",
+     "risk_assessment",
+     "case_closure"
+    ],
+    "value_usd": null,
+    "measured_part_usd": 0
+   }
+  }
+ },
+ "exit": {
+  "definition": "EX-1",
+  "evidenced": 3,
+  "of": 6,
+  "items": {
+   "open agent framework (ADK imported, not a console-built agent)": true,
+   "model string is configuration (environment, not code)": true,
+   "runs recorded on two or more providers (found: anthropic)": false,
+   "authoritative case record outside the agent runtime": false,
+   "infrastructure as code for the estate": true,
+   "written exit plan with a restore test run": false
+  }
+ }
+}

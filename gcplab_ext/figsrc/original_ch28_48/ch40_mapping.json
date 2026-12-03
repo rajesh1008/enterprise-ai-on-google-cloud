@@ -1,0 +1,540 @@
+{
+ "coverage": {
+  "GAIL": {
+   "0": 0.0,
+   "1": 48.2,
+   "2": 51.8
+  },
+  "PMLE": {
+   "0": 25.8,
+   "1": 50.3,
+   "2": 24.8
+  },
+  "PAA": {
+   "0": 8.5,
+   "1": 8.5,
+   "2": 83.0
+  }
+ },
+ "exams": {
+  "GAIL": {
+   "name": "Generative AI Leader",
+   "len": "90 min",
+   "fee": 99,
+   "valid": 3,
+   "labs": false,
+   "sections": [
+    [
+     "Fundamentals of gen AI",
+     30
+    ],
+    [
+     "Google Cloud's gen AI offerings",
+     35
+    ],
+    [
+     "Techniques to improve model output",
+     20
+    ],
+    [
+     "Business strategies",
+     15
+    ]
+   ],
+   "subs": [
+    [
+     "1.1",
+     "Core concepts and ML lifecycle",
+     [
+      2
+     ],
+     1
+    ],
+    [
+     "1.2",
+     "Data types and quality",
+     [
+      21,
+      22,
+      23
+     ],
+     1
+    ],
+    [
+     "1.3",
+     "Layers: infrastructure to applications",
+     [
+      2
+     ],
+     2
+    ],
+    [
+     "1.4",
+     "Google's foundation models",
+     [
+      2,
+      33
+     ],
+     1
+    ],
+    [
+     "2.1",
+     "Google Cloud's strengths",
+     [
+      2,
+      5
+     ],
+     1
+    ],
+    [
+     "2.2",
+     "Gemini app, Gemini Enterprise, Workspace",
+     [
+      36,
+      37,
+      38
+     ],
+     2
+    ],
+    [
+     "2.3",
+     "Customer experience offerings",
+     [
+      19
+     ],
+     1
+    ],
+    [
+     "2.4",
+     "Building on Agent Platform; RAG",
+     [
+      2,
+      12,
+      19,
+      20
+     ],
+     2
+    ],
+    [
+     "2.5",
+     "Agent tooling",
+     [
+      12,
+      24,
+      38
+     ],
+     2
+    ],
+    [
+     "3.1",
+     "Model limitations and mitigations",
+     [
+      18,
+      20,
+      30,
+      43
+     ],
+     2
+    ],
+    [
+     "3.2",
+     "Prompt engineering",
+     [
+      15
+     ],
+     1
+    ],
+    [
+     "3.3",
+     "Grounding and sampling settings",
+     [
+      19,
+      20,
+      21
+     ],
+     2
+    ],
+    [
+     "4.1",
+     "Implementation steps; measuring impact",
+     [
+      3,
+      39,
+      45
+     ],
+     2
+    ],
+    [
+     "4.2",
+     "Secure AI, SAIF, IAM",
+     [
+      6,
+      7,
+      10,
+      11
+     ],
+     2
+    ],
+    [
+     "4.3",
+     "Responsible AI and privacy",
+     [
+      8,
+      17,
+      35
+     ],
+     1
+    ]
+   ]
+  },
+  "PMLE": {
+   "name": "Professional Machine Learning Engineer",
+   "len": "2 h",
+   "fee": 200,
+   "valid": 2,
+   "labs": false,
+   "sections": [
+    [
+     "Low-code AI solutions",
+     13
+    ],
+    [
+     "Managing data and models",
+     16
+    ],
+    [
+     "Scaling prototypes into models",
+     21
+    ],
+    [
+     "Serving and scaling",
+     20
+    ],
+    [
+     "ML pipelines",
+     18
+    ],
+    [
+     "Monitoring AI solutions",
+     13
+    ]
+   ],
+   "subs": [
+    [
+     "1.1",
+     "BigQuery ML and AutoML",
+     [],
+     0
+    ],
+    [
+     "1.2",
+     "AI APIs and foundation models",
+     [
+      2,
+      22,
+      29,
+      33
+     ],
+     2
+    ],
+    [
+     "2.1",
+     "Data preprocessing; PII",
+     [
+      8,
+      22
+     ],
+     1
+    ],
+    [
+     "2.2",
+     "Prototyping in notebooks",
+     [],
+     0
+    ],
+    [
+     "2.3",
+     "Experiments; evaluation incl. LLM-as-a-judge",
+     [
+      30
+     ],
+     2
+    ],
+    [
+     "3.1",
+     "Choosing model type and product",
+     [
+      4,
+      13
+     ],
+     1
+    ],
+    [
+     "3.2",
+     "Training and fine-tuning",
+     [],
+     0
+    ],
+    [
+     "3.3",
+     "Training hardware",
+     [],
+     0
+    ],
+    [
+     "4.1",
+     "Serving, registry, rollout strategies",
+     [
+      16,
+      34
+     ],
+     1
+    ],
+    [
+     "4.2",
+     "Scaling online serving",
+     [
+      29
+     ],
+     1
+    ],
+    [
+     "5.1",
+     "End-to-end pipelines",
+     [
+      27,
+      34
+     ],
+     1
+    ],
+    [
+     "5.2",
+     "Retraining policy; CI/CD/CT",
+     [
+      34,
+      43
+     ],
+     1
+    ],
+    [
+     "6.1",
+     "Risks: exfiltration, malicious prompts, bias",
+     [
+      7,
+      10
+     ],
+     2
+    ],
+    [
+     "6.2",
+     "Monitoring, drift, gen AI evaluation",
+     [
+      30,
+      32,
+      43
+     ],
+     2
+    ]
+   ]
+  },
+  "PAA": {
+   "name": "Professional Agentic Architect",
+   "len": "2 h + two labs",
+   "fee": 200,
+   "valid": 1,
+   "labs": true,
+   "sections": [
+    [
+     "Low-code agents",
+     13
+    ],
+    [
+     "Coding agents",
+     17
+    ],
+    [
+     "Custom agents",
+     33
+    ],
+    [
+     "Evaluate and deploy",
+     22
+    ],
+    [
+     "Secure and govern",
+     15
+    ]
+   ],
+   "subs": [
+    [
+     "1.1",
+     "Workflow Builder, CX Agent Studio",
+     [
+      38
+     ],
+     2
+    ],
+    [
+     "1.2",
+     "Enterprise data into Gemini Enterprise",
+     [
+      19,
+      36
+     ],
+     2
+    ],
+    [
+     "2.1",
+     "Coding agents with MCP, sandboxes",
+     [
+      24
+     ],
+     1
+    ],
+    [
+     "2.2",
+     "Customizing coding agents",
+     [],
+     0
+    ],
+    [
+     "3.1",
+     "ADK agents, sessions, memory, model choice",
+     [
+      4,
+      12,
+      16,
+      17
+     ],
+     2
+    ],
+    [
+     "3.2",
+     "RAG, Agent Identity, Registry, MCP",
+     [
+      6,
+      19,
+      21,
+      24
+     ],
+     2
+    ],
+    [
+     "3.3",
+     "Orchestration: MCP, A2A, multiagent",
+     [
+      13,
+      25,
+      27
+     ],
+     2
+    ],
+    [
+     "4.1",
+     "Evaluation: golden sets, continuous",
+     [
+      30,
+      31
+     ],
+     2
+    ],
+    [
+     "4.2",
+     "Runtime choice, troubleshooting, cost",
+     [
+      16,
+      29,
+      32,
+      33
+     ],
+     2
+    ],
+    [
+     "5.1",
+     "Auth, Agent Gateway, Model Armor",
+     [
+      6,
+      9,
+      10,
+      26
+     ],
+     2
+    ],
+    [
+     "5.2",
+     "Guardrails, HITL, identity propagation",
+     [
+      10,
+      18,
+      25
+     ],
+     2
+    ]
+   ]
+  }
+ },
+ "omit": [
+  [
+   "Perimeter (VPC Service Controls)",
+   [
+    7
+   ]
+  ],
+  [
+   "Residency, CMEK, retention",
+   [
+    8
+   ]
+  ],
+  [
+   "Audit evidence for a regulator",
+   [
+    11,
+    44
+   ]
+  ],
+  [
+   "What should not be an agent",
+   [
+    13
+   ]
+  ],
+  [
+   "Shadow mode and the exit rule",
+   [
+    31
+   ]
+  ],
+  [
+   "Model risk and validation",
+   [
+    35
+   ]
+  ],
+  [
+   "Exit: portability, model retirement",
+   [
+    5,
+    43
+   ]
+  ],
+  [
+   "Release gates in Terraform and Cloud Build",
+   [
+    34
+   ]
+  ],
+  [
+   "Systems that cannot change",
+   [
+    28
+   ]
+  ],
+  [
+   "Operating: on-call, vendor change",
+   [
+    43
+   ]
+  ]
+ ]
+}

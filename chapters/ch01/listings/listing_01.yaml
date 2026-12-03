@@ -1,0 +1,31 @@
+agent: noc_intake
+owner: Priya Raman (business), Sarah Lindell (platform)
+model_inventory_id: null            # assigned by Model Risk (Chapter 35)
+decision_it_supports: route a notice of correction to password | dispute | lock | refer
+decision_it_never_makes: approve or decline credit
+properties:
+  principal:
+    claim: runs as its own agent identity; acts on behalf of the referred case, not a person
+    evidence: [iam_policy_ref, agent_identity_ref, audit_log_query]
+    status: missing                 # Chapter 6
+  boundary:
+    claim: all data, prompts, traces and memory stay in europe-west2 under CMEK in halcyon_main
+    evidence: [perimeter_dry_run_report, resource_location_report, retention_settings]
+    status: in progress             # Chapter 1 static check passes; Chapters 7-8
+  door:
+    claim: every model and tool call passes the gateway; no direct egress
+    evidence: [gateway_policy_ref, gateway_log_sample, egress_denied_test]
+    status: missing                 # Chapter 26
+  evaluation:
+    claim: beats the rule baseline on the residue; refers at least as many unclear notices as the rule
+    evidence: [labeled_set_ref, eval_report, judge_validation, repeat_run_agreement]
+    status: in progress
+  cost:
+    claim: cost per notice within an agreed range
+    evidence: [cost_model, billing_reconciliation]
+    status: missing                 # Chapter 33
+  exit:
+    claim: model swap and switch-off both tested; process runs without the agent
+    evidence: [portability_test_report, degradation_ladder, switch_off_drill]
+    status: missing                 # Chapters 5 and 29
+approved: false

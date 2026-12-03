@@ -1,0 +1,108 @@
+{
+  "run": "ch32_observe",
+  "executed_utc": "2026-11-21T09:14:33+00:00",
+  "model": "none",
+  "model_platform": "none (deterministic, no model called)",
+  "python": "3.13.5",
+  "status": "executed",
+  "hops": [
+    "intake-api.receive",
+    "pubsub.publish letters",
+    "pubsub.deliver letters",
+    "workflows.execution",
+    "intake.validate",
+    "documents.extract",
+    "gateway.policy",
+    "mcp.halcyon-customers.lookup",
+    "a2a.letter-reader",
+    "gen_ai.chat letter-reader",
+    "case-linker.link",
+    "cloud-tasks.hcb-lookup",
+    "case-system.write",
+    "teams.notify-reviewer"
+  ],
+  "completeness": {
+    "injected_old_image": {
+      "cases": 48,
+      "connected": 32,
+      "split": 16,
+      "traces": 64,
+      "orphan_roots": 16,
+      "spans": 672,
+      "split_case_ids": [
+        "HAL-LTR-0003",
+        "HAL-LTR-0006",
+        "HAL-LTR-0009",
+        "HAL-LTR-0012",
+        "HAL-LTR-0015",
+        "HAL-LTR-0018",
+        "HAL-LTR-0021",
+        "HAL-LTR-0024",
+        "HAL-LTR-0027",
+        "HAL-LTR-0030",
+        "HAL-LTR-0033",
+        "HAL-LTR-0036",
+        "HAL-LTR-0039",
+        "HAL-LTR-0042",
+        "HAL-LTR-0045",
+        "HAL-LTR-0048"
+      ],
+      "HAL-LTR-0024_traces": 2,
+      "HAL-LTR-0024_spans_in_entry_trace": 2
+    },
+    "fixed_propagation": {
+      "cases": 48,
+      "connected": 48,
+      "split": 0,
+      "traces": 48,
+      "orphan_roots": 0,
+      "spans": 672,
+      "split_case_ids": [],
+      "HAL-LTR-0024_traces": 1,
+      "HAL-LTR-0024_spans_in_entry_trace": 14
+    }
+  },
+  "failed_cases": {
+    "HAL-LTR-0024": {
+      "truth": "lock",
+      "recorded": "dispute",
+      "first_wrong_hop": "gen_ai.chat letter-reader"
+    },
+    "HAL-LTR-0027": {
+      "truth": "unclear",
+      "recorded": "dispute",
+      "first_wrong_hop": "gen_ai.chat letter-reader"
+    },
+    "HAL-LTR-0040": {
+      "truth": "lock",
+      "recorded": "dispute",
+      "first_wrong_hop": "gen_ai.chat letter-reader"
+    }
+  },
+  "severe_failed": [
+    "HAL-LTR-0024",
+    "HAL-LTR-0040"
+  ],
+  "replay_identical": "48/48",
+  "explained_case": "HAL-LTR-0024",
+  "counterfactual": {
+    "case_id": "HAL-LTR-0024",
+    "result": {
+      "case_type": "lock",
+      "route": "control"
+    },
+    "identical": false,
+    "first_divergence": "gen_ai.chat letter-reader",
+    "diverging_hops": [
+      "gen_ai.chat letter-reader",
+      "case-linker.link",
+      "case-system.write"
+    ]
+  },
+  "capsule_bytes": {
+    "median": 1212,
+    "max": 1222,
+    "total": 58156
+  },
+  "status_note": "OpenTelemetry SDK, propagation, completeness check, capsule and replay executed (deterministic); letter-reader model step simulated with three seeded errors; no model called"
+}

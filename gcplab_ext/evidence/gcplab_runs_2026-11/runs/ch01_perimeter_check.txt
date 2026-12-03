@@ -1,0 +1,3 @@
+0 finding(s) in terraform/ch01-skeleton
+P1 BLOCK google_project.notebook: project is not referenced by any service perimeter
+1 finding(s) in terraform/ch01-failure-injection

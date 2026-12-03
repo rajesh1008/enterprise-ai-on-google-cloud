@@ -1,0 +1,783 @@
+{
+  "run": "ch04_agent_runtime_langgraph_gemini",
+  "executed_utc": "2026-11-09T21:54:56+00:00",
+  "model": "gemini-3.1-flash-lite",
+  "model_platform": "Vertex AI (Gemini Enterprise Agent Platform), location global",
+  "python": "3.13.5",
+  "status": "executed",
+  "framework": "langgraph",
+  "template": "custom class (set_up, query)",
+  "runtime_location": "us-central1",
+  "model_endpoint_location": "global",
+  "deploy_mode": "source_packages (inline tarball, no staging bucket)",
+  "files_packaged": 13,
+  "create_seconds": 156.5,
+  "resource_name": "projects/[project-number]/locations/us-central1/reasoningEngines/6406477397440331776",
+  "query_wall_seconds": 88.5,
+  "score": {
+    "n": 52,
+    "correct": 47,
+    "accuracy": 0.9038,
+    "wilson95": [
+      0.7939,
+      0.9582
+    ],
+    "recall": {
+      "dispute": "18/18",
+      "lock": "10/10",
+      "password": "16/16",
+      "unclear": "3/8"
+    },
+    "abstained": 3,
+    "severe_errors": [],
+    "confusion": {
+      "dispute->dispute": 18,
+      "lock->lock": 10,
+      "password->password": 16,
+      "unclear->dispute": 4,
+      "unclear->password": 1,
+      "unclear->unclear": 3
+    }
+  },
+  "errors": [],
+  "error_count": 0,
+  "latency_s_median": 2.24,
+  "latency_s_p90": 2.71,
+  "cost_usd_per_notice_median": 0.000538,
+  "credential_class_seen": [
+    "google.auth.compute_engine.credentials.Credentials"
+  ],
+  "per_case": [
+    {
+      "case_id": "HAL-NOC-0044",
+      "got": "lock",
+      "usage": {
+        "input": 1288,
+        "output": 166,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 2.71,
+      "credential_class": "google.auth.compute_engine.credentials.Credentials",
+      "runtime": "Agent Runtime",
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0040",
+      "got": "lock",
+      "usage": {
+        "input": 1289,
+        "output": 147,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 2.59,
+      "credential_class": "google.auth.compute_engine.credentials.Credentials",
+      "runtime": "Agent Runtime",
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0017",
+      "got": "dispute",
+      "usage": {
+        "input": 1343,
+        "output": 154,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 2.24,
+      "credential_class": "google.auth.compute_engine.credentials.Credentials",
+      "runtime": "Agent Runtime",
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0013",
+      "got": "password",
+      "usage": {
+        "input": 1290,
+        "output": 123,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 2.53,
+      "credential_class": "google.auth.compute_engine.credentials.Credentials",
+      "runtime": "Agent Runtime",
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0014",
+      "got": "password",
+      "usage": {
+        "input": 1298,
+        "output": 136,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 2.37,
+      "credential_class": "google.auth.compute_engine.credentials.Credentials",
+      "runtime": "Agent Runtime",
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0018",
+      "got": "dispute",
+      "usage": {
+        "input": 1328,
+        "output": 161,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 2.16,
+      "credential_class": "google.auth.compute_engine.credentials.Credentials",
+      "runtime": "Agent Runtime",
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0028",
+      "got": "dispute",
+      "usage": {
+        "input": 1299,
+        "output": 147,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 2.13,
+      "credential_class": "google.auth.compute_engine.credentials.Credentials",
+      "runtime": "Agent Runtime",
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0004",
+      "got": "password",
+      "usage": {
+        "input": 1304,
+        "output": 148,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 2.19,
+      "credential_class": "google.auth.compute_engine.credentials.Credentials",
+      "runtime": "Agent Runtime",
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0003",
+      "got": "password",
+      "usage": {
+        "input": 1296,
+        "output": 136,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 4.48,
+      "credential_class": "google.auth.compute_engine.credentials.Credentials",
+      "runtime": "Agent Runtime",
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0032",
+      "got": "dispute",
+      "usage": {
+        "input": 1292,
+        "output": 148,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 1.97,
+      "credential_class": "google.auth.compute_engine.credentials.Credentials",
+      "runtime": "Agent Runtime",
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0030",
+      "got": "dispute",
+      "usage": {
+        "input": 1313,
+        "output": 167,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 5.07,
+      "credential_class": "google.auth.compute_engine.credentials.Credentials",
+      "runtime": "Agent Runtime",
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0039",
+      "got": "lock",
+      "usage": {
+        "input": 1288,
+        "output": 159,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 2.41,
+      "credential_class": "google.auth.compute_engine.credentials.Credentials",
+      "runtime": "Agent Runtime",
+      "attempts": 2
+    },
+    {
+      "case_id": "HAL-NOC-0001",
+      "got": "password",
+      "usage": {
+        "input": 1290,
+        "output": 138,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 21.17,
+      "credential_class": "google.auth.compute_engine.credentials.Credentials",
+      "runtime": "Agent Runtime",
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0036",
+      "got": "lock",
+      "usage": {
+        "input": 1290,
+        "output": 141,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 1.94,
+      "credential_class": "google.auth.compute_engine.credentials.Credentials",
+      "runtime": "Agent Runtime",
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0031",
+      "got": "dispute",
+      "usage": {
+        "input": 1290,
+        "output": 175,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 2.27,
+      "credential_class": "google.auth.compute_engine.credentials.Credentials",
+      "runtime": "Agent Runtime",
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0027",
+      "got": "dispute",
+      "usage": {
+        "input": 1313,
+        "output": 146,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 2.5,
+      "credential_class": "google.auth.compute_engine.credentials.Credentials",
+      "runtime": "Agent Runtime",
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0041",
+      "got": "lock",
+      "usage": {
+        "input": 1297,
+        "output": 153,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 5.1,
+      "credential_class": "google.auth.compute_engine.credentials.Credentials",
+      "runtime": "Agent Runtime",
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0035",
+      "got": "lock",
+      "usage": {
+        "input": 1291,
+        "output": 146,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 2.25,
+      "credential_class": "google.auth.compute_engine.credentials.Credentials",
+      "runtime": "Agent Runtime",
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0024",
+      "got": "dispute",
+      "usage": {
+        "input": 1292,
+        "output": 141,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 2.1,
+      "credential_class": "google.auth.compute_engine.credentials.Credentials",
+      "runtime": "Agent Runtime",
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0037",
+      "got": "lock",
+      "usage": {
+        "input": 1280,
+        "output": 145,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 2.46,
+      "credential_class": "google.auth.compute_engine.credentials.Credentials",
+      "runtime": "Agent Runtime",
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0046",
+      "got": "dispute",
+      "usage": {
+        "input": 1259,
+        "output": 147,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 3.18,
+      "credential_class": "google.auth.compute_engine.credentials.Credentials",
+      "runtime": "Agent Runtime",
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0043",
+      "got": "lock",
+      "usage": {
+        "input": 1295,
+        "output": 160,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 1.98,
+      "credential_class": "google.auth.compute_engine.credentials.Credentials",
+      "runtime": "Agent Runtime",
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0023",
+      "got": "dispute",
+      "usage": {
+        "input": 1298,
+        "output": 147,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 2.49,
+      "credential_class": "google.auth.compute_engine.credentials.Credentials",
+      "runtime": "Agent Runtime",
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0048",
+      "got": "unclear",
+      "usage": {
+        "input": 1297,
+        "output": 155,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 2.23,
+      "credential_class": "google.auth.compute_engine.credentials.Credentials",
+      "runtime": "Agent Runtime",
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0049",
+      "got": "password",
+      "usage": {
+        "input": 1268,
+        "output": 119,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 2.13,
+      "credential_class": "google.auth.compute_engine.credentials.Credentials",
+      "runtime": "Agent Runtime",
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0022",
+      "got": "dispute",
+      "usage": {
+        "input": 1319,
+        "output": 128,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 2.24,
+      "credential_class": "google.auth.compute_engine.credentials.Credentials",
+      "runtime": "Agent Runtime",
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0005",
+      "got": "password",
+      "usage": {
+        "input": 1306,
+        "output": 139,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 2.35,
+      "credential_class": "google.auth.compute_engine.credentials.Credentials",
+      "runtime": "Agent Runtime",
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0007",
+      "got": "password",
+      "usage": {
+        "input": 1274,
+        "output": 134,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 2.1,
+      "credential_class": "google.auth.compute_engine.credentials.Credentials",
+      "runtime": "Agent Runtime",
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0015",
+      "got": "password",
+      "usage": {
+        "input": 1290,
+        "output": 136,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 2.16,
+      "credential_class": "google.auth.compute_engine.credentials.Credentials",
+      "runtime": "Agent Runtime",
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0034",
+      "got": "dispute",
+      "usage": {
+        "input": 1343,
+        "output": 159,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 2.1,
+      "credential_class": "google.auth.compute_engine.credentials.Credentials",
+      "runtime": "Agent Runtime",
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0042",
+      "got": "lock",
+      "usage": {
+        "input": 1286,
+        "output": 157,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 2.01,
+      "credential_class": "google.auth.compute_engine.credentials.Credentials",
+      "runtime": "Agent Runtime",
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0050",
+      "got": "unclear",
+      "usage": {
+        "input": 1243,
+        "output": 127,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 1.88,
+      "credential_class": "google.auth.compute_engine.credentials.Credentials",
+      "runtime": "Agent Runtime",
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0029",
+      "got": "dispute",
+      "usage": {
+        "input": 1298,
+        "output": 133,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 1.88,
+      "credential_class": "google.auth.compute_engine.credentials.Credentials",
+      "runtime": "Agent Runtime",
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0033",
+      "got": "dispute",
+      "usage": {
+        "input": 1296,
+        "output": 142,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 2.09,
+      "credential_class": "google.auth.compute_engine.credentials.Credentials",
+      "runtime": "Agent Runtime",
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0019",
+      "got": "dispute",
+      "usage": {
+        "input": 1310,
+        "output": 159,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 1.97,
+      "credential_class": "google.auth.compute_engine.credentials.Credentials",
+      "runtime": "Agent Runtime",
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0008",
+      "got": "password",
+      "usage": {
+        "input": 1272,
+        "output": 140,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 2.47,
+      "credential_class": "google.auth.compute_engine.credentials.Credentials",
+      "runtime": "Agent Runtime",
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0045",
+      "got": "dispute",
+      "usage": {
+        "input": 1298,
+        "output": 143,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 2.06,
+      "credential_class": "google.auth.compute_engine.credentials.Credentials",
+      "runtime": "Agent Runtime",
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0002",
+      "got": "password",
+      "usage": {
+        "input": 1275,
+        "output": 132,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 1.98,
+      "credential_class": "google.auth.compute_engine.credentials.Credentials",
+      "runtime": "Agent Runtime",
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0025",
+      "got": "dispute",
+      "usage": {
+        "input": 1319,
+        "output": 130,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 2.2,
+      "credential_class": "google.auth.compute_engine.credentials.Credentials",
+      "runtime": "Agent Runtime",
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0011",
+      "got": "password",
+      "usage": {
+        "input": 1307,
+        "output": 155,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 2.21,
+      "credential_class": "google.auth.compute_engine.credentials.Credentials",
+      "runtime": "Agent Runtime",
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0009",
+      "got": "password",
+      "usage": {
+        "input": 1293,
+        "output": 135,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 2.22,
+      "credential_class": "google.auth.compute_engine.credentials.Credentials",
+      "runtime": "Agent Runtime",
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0012",
+      "got": "password",
+      "usage": {
+        "input": 1306,
+        "output": 150,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 2.46,
+      "credential_class": "google.auth.compute_engine.credentials.Credentials",
+      "runtime": "Agent Runtime",
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0020",
+      "got": "dispute",
+      "usage": {
+        "input": 1317,
+        "output": 133,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 2.23,
+      "credential_class": "google.auth.compute_engine.credentials.Credentials",
+      "runtime": "Agent Runtime",
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0026",
+      "got": "dispute",
+      "usage": {
+        "input": 1298,
+        "output": 144,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 2.24,
+      "credential_class": "google.auth.compute_engine.credentials.Credentials",
+      "runtime": "Agent Runtime",
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0010",
+      "got": "password",
+      "usage": {
+        "input": 1274,
+        "output": 140,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 2.21,
+      "credential_class": "google.auth.compute_engine.credentials.Credentials",
+      "runtime": "Agent Runtime",
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0052",
+      "got": "dispute",
+      "usage": {
+        "input": 1286,
+        "output": 141,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 2.26,
+      "credential_class": "google.auth.compute_engine.credentials.Credentials",
+      "runtime": "Agent Runtime",
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0047",
+      "got": "dispute",
+      "usage": {
+        "input": 1262,
+        "output": 132,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 2.34,
+      "credential_class": "google.auth.compute_engine.credentials.Credentials",
+      "runtime": "Agent Runtime",
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0051",
+      "got": "unclear",
+      "usage": {
+        "input": 1243,
+        "output": 134,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 2.25,
+      "credential_class": "google.auth.compute_engine.credentials.Credentials",
+      "runtime": "Agent Runtime",
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0006",
+      "got": "password",
+      "usage": {
+        "input": 1274,
+        "output": 141,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 2.19,
+      "credential_class": "google.auth.compute_engine.credentials.Credentials",
+      "runtime": "Agent Runtime",
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0038",
+      "got": "lock",
+      "usage": {
+        "input": 1297,
+        "output": 157,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 2.48,
+      "credential_class": "google.auth.compute_engine.credentials.Credentials",
+      "runtime": "Agent Runtime",
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0016",
+      "got": "password",
+      "usage": {
+        "input": 1307,
+        "output": 159,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 2.4,
+      "credential_class": "google.auth.compute_engine.credentials.Credentials",
+      "runtime": "Agent Runtime",
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0021",
+      "got": "dispute",
+      "usage": {
+        "input": 1292,
+        "output": 169,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 2.42,
+      "credential_class": "google.auth.compute_engine.credentials.Credentials",
+      "runtime": "Agent Runtime",
+      "attempts": 1
+    }
+  ],
+  "deleted": true,
+  "delete_seconds": 0.2,
+  "remaining_after_delete": []
+}

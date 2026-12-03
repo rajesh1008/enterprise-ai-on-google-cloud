@@ -1,0 +1,2 @@
+PYTHONPATH=. python -m gcplab_ext.evalscience.integrated fixtures/evalscience
+PYTHONPATH=. pytest -q tests/test_evalscience_paired.py tests/test_evalscience_integrated.py

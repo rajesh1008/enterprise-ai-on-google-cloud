@@ -1,0 +1,2 @@
+LT-1  lead time: 0 of 7 agents live; median n/a; oldest open design 39 days
+      | 2025 reference class: median 157.5 days (range 105-210, 6 projects)

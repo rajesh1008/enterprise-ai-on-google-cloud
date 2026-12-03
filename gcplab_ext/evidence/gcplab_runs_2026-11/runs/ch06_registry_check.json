@@ -1,0 +1,27 @@
+{
+  "run": "ch06_registry_check",
+  "executed_utc": "2026-11-10T00:55:38+00:00",
+  "model": "none (deterministic check)",
+  "model_platform": "none",
+  "python": "3.13.5",
+  "status": "executed",
+  "registry": "Halcyon Agent Registry export (synthetic)",
+  "inventory_as_of": "2026-11-10",
+  "agents_registered": 7,
+  "block": 1,
+  "warn": 1,
+  "findings": [
+    {
+      "rule": "R2",
+      "severity": "BLOCK",
+      "actor": "agent.customer_comms",
+      "finding": "depends on gemini-3.8-flash (inventory: DEFER) without a recorded exception"
+    },
+    {
+      "rule": "R4",
+      "severity": "WARN",
+      "actor": "tool.case_record_mcp:close_case",
+      "finding": "tool does not declare destructive_hint"
+    }
+  ]
+}

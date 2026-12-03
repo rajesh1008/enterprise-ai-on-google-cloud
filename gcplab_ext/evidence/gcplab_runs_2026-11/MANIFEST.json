@@ -1,0 +1,857 @@
+[
+ {
+  "file": "runs/ch01_agent_runtime_deploy_gemini.json",
+  "sha256": "ae19b45a3b295bdd0500b458326040bff7d777f5cee94e452753a23fc88a2926",
+  "bytes": 2103
+ },
+ {
+  "file": "runs/ch01_api_enable_attempt.txt",
+  "sha256": "abc08283d36802534789f1a3a77f2ed2007363e8cf1b5586ff20d07d7125bb67",
+  "bytes": 436
+ },
+ {
+  "file": "runs/ch01_hello_agent.json",
+  "sha256": "54acae5594ba343691bbdc58f755d3c8933267e67580dc30d41a73eb9ebc5fb4",
+  "bytes": 832
+ },
+ {
+  "file": "runs/ch01_hello_agent_gemini.json",
+  "sha256": "2c559571ce203bebb107bbee4b0e0be584b92063144b885efb19c138e00299ab",
+  "bytes": 1012
+ },
+ {
+  "file": "runs/ch01_perimeter_check.txt",
+  "sha256": "2667de910a09839caa5d4a6111e3ff335fa15e87365c8a3e73274a593163e54d",
+  "bytes": 174
+ },
+ {
+  "file": "runs/ch01_sandbox_probe_gemini.json",
+  "sha256": "a8a180c70aab623d54212b1e8cf4fc777193b8203458f800c2e77c41846a76fb",
+  "bytes": 7302
+ },
+ {
+  "file": "runs/ch01_terraform_cli.txt",
+  "sha256": "cc22b65b4c7f33a191daa35f4543a7ae73bd866226976343e2eeda8717253c4d",
+  "bytes": 1460
+ },
+ {
+  "file": "runs/ch02_estate_inventory.txt",
+  "sha256": "cad2c7608dffd10df25a33e36264f5b43db6de79b175076ce11500cf5297f154",
+  "bytes": 3331
+ },
+ {
+  "file": "runs/ch02_estate_inventory_injected.txt",
+  "sha256": "3688d786d770e14dffdb2da9a86a9437960ab3cbe4e5801b9ed2b7b1c616b6f0",
+  "bytes": 3464
+ },
+ {
+  "file": "runs/ch02_estate_inventory_revised.txt",
+  "sha256": "49d8154b49da022da7d12395ca41e6244ca0e647e10cd86079e398fc6203fe4c",
+  "bytes": 3164
+ },
+ {
+  "file": "runs/ch02_release_reader.json",
+  "sha256": "f8f86038f74300abb91b78acd7f8db3913ca4ee9c5fc87928a98daf5ffd63648",
+  "bytes": 16981
+ },
+ {
+  "file": "runs/ch02_release_reader_gemini.json",
+  "sha256": "435ffe5d851f228997c2ee8f281ec87a88d8cf9c0bc510e89c4133dc1ad14199",
+  "bytes": 18724
+ },
+ {
+  "file": "runs/ch03_baseline.json",
+  "sha256": "0cb810f2596ef6dfd878bd27568c1a2dd5bfd698fcf57489a77d045e73ebc84d",
+  "bytes": 2348
+ },
+ {
+  "file": "runs/ch03_baseline.txt",
+  "sha256": "753d8edc2622c2d4206ea188b261a22781ffd35eed54f3074e739abedbe5ea89",
+  "bytes": 1152
+ },
+ {
+  "file": "runs/ch03_baseline_rerun.json",
+  "sha256": "4e7b9ef2e0afb89362b63121053fda8cfbc162a30c44da173a4e8b91db08233a",
+  "bytes": 2442
+ },
+ {
+  "file": "runs/ch03_cost_probe.json",
+  "sha256": "2a07595f431dcdb012b99273ad90750c135ecc5115cdcdd6801e7e97cc31c47e",
+  "bytes": 11227
+ },
+ {
+  "file": "runs/ch03_cost_probe_gemini-3-5-flash_europe-west2.json",
+  "sha256": "16f88de5f06f6b85bafa2b4a210fca0d8d0ee58136bf52e87b14a22310bd74dc",
+  "bytes": 13014
+ },
+ {
+  "file": "runs/ch03_cost_probe_gemini.json",
+  "sha256": "efdff53c750e8ea05e98f9206d9636b4e7a567fca9d056c5c0862f1816475f53",
+  "bytes": 12883
+ },
+ {
+  "file": "runs/ch03_lead_time_injected.txt",
+  "sha256": "1999ff2a06ac73a4c32874124d1e2641e5b9504db2aa1e59afc39acfdb77734a",
+  "bytes": 357
+ },
+ {
+  "file": "runs/ch04_agent_runtime_adk_gemini.json",
+  "sha256": "687d1a7abd34b28bfd1d5172cbdeff83628a37badab865a23fb0dc86b1c9a1e2",
+  "bytes": 15086
+ },
+ {
+  "file": "runs/ch04_agent_runtime_adk_gemini_attempt1.json",
+  "sha256": "aad3505bf37ec493f4c5a038aeb2afe2a6e91bb0450c8167618209dd699a7233",
+  "bytes": 17905
+ },
+ {
+  "file": "runs/ch04_agent_runtime_adk_gemini_attempt2.json",
+  "sha256": "13a5577020053c852b68056e261919456f09488ef080fd4498377349e4676220",
+  "bytes": 21233
+ },
+ {
+  "file": "runs/ch04_agent_runtime_adk_guarded_gemini.json",
+  "sha256": "458a4d69c51fb58695cdd2cadb5ccf6827ce17ccb7e8608fc2fd8b8d84b7bdbb",
+  "bytes": 14260
+ },
+ {
+  "file": "runs/ch04_agent_runtime_langgraph_gemini.json",
+  "sha256": "69d85778bc37f1b5be5e54347932c90dd361b73f470287aa6bd58044361b4d8f",
+  "bytes": 19508
+ },
+ {
+  "file": "runs/ch04_agent_runtime_langgraph_gemini_attempt1.json",
+  "sha256": "8ede9546be26ae0679ee9cdcf75c5127526272bb7c40a26317959dc023ab3cf9",
+  "bytes": 36999
+ },
+ {
+  "file": "runs/ch04_framework_compare_gemini.json",
+  "sha256": "11cf4fbe747a4e6dc833721868987ac47ee4a3934daa45a6eb8eaf67d96798e5",
+  "bytes": 19570
+ },
+ {
+  "file": "runs/ch04_framework_compare_gemini_429.json",
+  "sha256": "971c4653cfd00a835b126a2a941c10a8ae7ffc8d71ea00f63989a5a645f40ca6",
+  "bytes": 76911
+ },
+ {
+  "file": "runs/ch04_framework_compare_gemini_contended.json",
+  "sha256": "a5fc1bbadda1b46a72847c72e0e9311c0124e05a1f1852ec45a50bc4bcba998b",
+  "bytes": 24701
+ },
+ {
+  "file": "runs/ch04_guarded_agent_gemini.json",
+  "sha256": "d77220500f5e258247b5507bac9f1afb4c21f6a0e2957567637c499f4d2f9633",
+  "bytes": 1138
+ },
+ {
+  "file": "runs/ch04_identity_injection_gemini.json",
+  "sha256": "e041647d07955c88b1a6a329a248aadbc12d0468b020a6e7f92b102f39fb396d",
+  "bytes": 2037
+ },
+ {
+  "file": "runs/ch05_ex1_rerun.json",
+  "sha256": "5dc5cc83a2dbaba31c061ec5ed565949aab9515ce40ad9c57648a35611509c75",
+  "bytes": 2354
+ },
+ {
+  "file": "runs/ch05_portability_test_gemini.json",
+  "sha256": "6c4e3a7bdd131f80094cec8e1022f617e13eea3555f8c3859cd4fbfe08f78075",
+  "bytes": 2614
+ },
+ {
+  "file": "runs/ch05_portability_test_injected_gemini.json",
+  "sha256": "603ea55e48a5ce70d96690cfbfe544b8116cb1954ef8807bcab67a07c2fd3a29",
+  "bytes": 3554
+ },
+ {
+  "file": "runs/ch05_restore_test_gemini.json",
+  "sha256": "17567f37cbb0ce3ffd7d4b378a5dfca2c7aaccb39865a550ab2e1d797ed74ec1",
+  "bytes": 1881
+ },
+ {
+  "file": "runs/ch05_second_provider_probe_gemini.json",
+  "sha256": "a59206d02ceb8dd922c1a0040c461e2a0045e23748d3cf30a97eaa74b616ac87",
+  "bytes": 1576
+ },
+ {
+  "file": "runs/ch06_agent_runtime_identity_agent_gemini.json",
+  "sha256": "dfd47ff1905ba92786ac7968ef32c4011bed4f0aa8dad89ca18d0cb25cb02e66",
+  "bytes": 2335
+ },
+ {
+  "file": "runs/ch06_agent_runtime_identity_agent_run2_gemini.json",
+  "sha256": "3edcbca171ebe2e347024a320d03978ae9bc1ff25173dd3761be9104d1bb2b39",
+  "bytes": 2941
+ },
+ {
+  "file": "runs/ch06_agent_runtime_identity_default_gemini.json",
+  "sha256": "26296348291767e202d6450d00cf66c45de8999d2d51be7c492dbb7d90329a8f",
+  "bytes": 2866
+ },
+ {
+  "file": "runs/ch06_audit_chain.json",
+  "sha256": "ae6cd8b90f379f892a03be53e7ce723c6eeee45846a367fb2363893b6e3becd3",
+  "bytes": 2823
+ },
+ {
+  "file": "runs/ch06_identity_model.json",
+  "sha256": "e82890259189c9147ebc8c5cd53397ee70bda8d2cc0a95e93680ec947e70bd94",
+  "bytes": 558
+ },
+ {
+  "file": "runs/ch06_identity_model_injected.json",
+  "sha256": "15eaa7fdfde2a43ae3bb39db46adc9526f7ef3956bf5ef98c63fa832d0b09f05",
+  "bytes": 976
+ },
+ {
+  "file": "runs/ch06_identity_model_sandbox.json",
+  "sha256": "8736f3e80df3e76e85ba14228fd6407755e1cd87f8c1d1d27071c8fe6509e1a1",
+  "bytes": 723
+ },
+ {
+  "file": "runs/ch06_registry_check.json",
+  "sha256": "de2d40b6c562eba47ac817c8025c7d6960c96270e781be4807429f87572d42e5",
+  "bytes": 724
+ },
+ {
+  "file": "runs/ch06_sandbox_identity_gemini.json",
+  "sha256": "f7743bcc0e36256e19cb54bb180ea2b8cc5b2e9bb6dd82c38fb0f04fcf7fb4b9",
+  "bytes": 3223
+ },
+ {
+  "file": "runs/ch06_terraform_cli.txt",
+  "sha256": "97175040bd62e668c230c103c3d0f895bfcd0b038de4fe4e6dc9d54f29dfaad0",
+  "bytes": 1574
+ },
+ {
+  "file": "runs/ch07_dryrun_week.json",
+  "sha256": "2aa91c0e91583fb465187d527312352bb24ad061ea307dd69a079294305739e2",
+  "bytes": 9557
+ },
+ {
+  "file": "runs/ch07_dryrun_week_injected.json",
+  "sha256": "6a946d74f2109431e80177267afca080198ea484126257851e0f0e619381e8f2",
+  "bytes": 10896
+ },
+ {
+  "file": "runs/ch07_sandbox_check_gemini.json",
+  "sha256": "9ef51dafb2d7196dc59ba3d41091070a7484778fc628c36be328f7d549cb3648",
+  "bytes": 2757
+ },
+ {
+  "file": "runs/ch07_terraform_cli.txt",
+  "sha256": "f22e0235cee123a5d996090f9e8a574cb8fa37c112e7cbd074fb28ff9272b702",
+  "bytes": 759
+ },
+ {
+  "file": "runs/ch08_commitments.json",
+  "sha256": "946f072e8e811a85e18b166020c379866050ce07f709047d4df504fe7c371ac2",
+  "bytes": 1544
+ },
+ {
+  "file": "runs/ch08_commitments_injected.json",
+  "sha256": "9d26b58559b6e15d45b86fbcbc23792a033554b257e19ffeb10deb3b74cc438b",
+  "bytes": 2679
+ },
+ {
+  "file": "runs/ch08_commitments_sandbox.json",
+  "sha256": "be954958bc549a6c3e026c73d17a68a4ddeee6979538b67228f96d73da58be8e",
+  "bytes": 1520
+ },
+ {
+  "file": "runs/ch08_fallback_injection_gemini.json",
+  "sha256": "d497c52377610bc138fac6fd8ba20e778ea94554400e1b5aac00392468a4d1a5",
+  "bytes": 15539
+ },
+ {
+  "file": "runs/ch08_residency_probe_gemini.json",
+  "sha256": "34cb3fbe6bf690cbfa0bc20e9ed623ea82453b134953c0692f4373310708a591",
+  "bytes": 22741
+ },
+ {
+  "file": "runs/ch08_terraform_cli.txt",
+  "sha256": "b4c96423fb5fd9cfcb09fd1fc1c699c70a87a1b8d7c6a46361c0263cf8c0f310",
+  "bytes": 1747
+ },
+ {
+  "file": "runs/ch09_agent_runtime_secrets_gemini.json",
+  "sha256": "7129acadf79d9fd401afe3e236e5d34cffa0eec93de4924bf748ba988fc7004e",
+  "bytes": 2492
+ },
+ {
+  "file": "runs/ch09_leak_test_claude.json",
+  "sha256": "d158ba57542ad052d53acdcb4c3a18794f55da3a307f321e6588a3cd4d24b19c",
+  "bytes": 1334
+ },
+ {
+  "file": "runs/ch09_leak_test_gemini-3-5-flash_europe-west2.json",
+  "sha256": "1f369fb1312d79bac3427321c47f4fcf1d4febd8ed28d8cf92f175f025525386",
+  "bytes": 14704
+ },
+ {
+  "file": "runs/ch09_leak_test_gemini.json",
+  "sha256": "78063cc00d433152f6ad4de28dfd983e73c262373b50af97e703bf2b69d3eefa",
+  "bytes": 13705
+ },
+ {
+  "file": "runs/ch09_leakscan_repo.json",
+  "sha256": "50b98e9efbb332dc2320457be94bf0b410bd2fdbc92c42af4def3e4a989ad1de",
+  "bytes": 866
+ },
+ {
+  "file": "runs/ch09_scopes.json",
+  "sha256": "22d02577d82410c838cb26cb17711b685da7df7773aa0f316ad453a464bfc4d0",
+  "bytes": 748
+ },
+ {
+  "file": "runs/ch09_scopes_injected.json",
+  "sha256": "dd689cbbaa666dd6fd704184a77515d849e44e598d45135769b722ed2e528e46",
+  "bytes": 2126
+ },
+ {
+  "file": "runs/ch09_terraform_cli.txt",
+  "sha256": "68630a8f9fc0f162481d83837d589c04247289f94b59e6acb4d28009ac3f6bf3",
+  "bytes": 1122
+ },
+ {
+  "file": "runs/ch09_token_probe_gemini.json",
+  "sha256": "dd0d606a497bc1f0023c53c0946a74b7e8fc6e225819b257435da5c5f1900c81",
+  "bytes": 3997
+ },
+ {
+  "file": "runs/ch10_filter_probe_gemini.json",
+  "sha256": "5f30a8b1c863020d8c48324fc0617c7ac6fff938d018fa3f45b17ca30e93f1a0",
+  "bytes": 158255
+ },
+ {
+  "file": "runs/ch10_guard_layers.json",
+  "sha256": "df80fdcb768edfd4779a6d40275ea28c8ba891af559bcdcd179c9509e5023bd9",
+  "bytes": 26027
+ },
+ {
+  "file": "runs/ch10_guard_measure_gemini.json",
+  "sha256": "7fb5042f9ddd60576b44d4df7d21b8ac11690dffd06ef6975a594980c46e73c0",
+  "bytes": 483895
+ },
+ {
+  "file": "runs/ch10_keyword_injection.json",
+  "sha256": "1ed9b9d61b80a0b2f420a5ff1321f8c6d00d173be9c5358739f4d195830001c9",
+  "bytes": 1283
+ },
+ {
+  "file": "runs/ch10_model_armor_probe.json",
+  "sha256": "14cff1f33e300497f36fea3705ca007268fd4e834781e61285fb7cde6f0c93fa",
+  "bytes": 1836
+ },
+ {
+  "file": "runs/ch10_terraform_cli.txt",
+  "sha256": "5eb01adefde3f1fb100d392a687f722b7a5487240e0b40d0bd3693fd022daede",
+  "bytes": 738
+ },
+ {
+  "file": "runs/ch11_audit_questions.json",
+  "sha256": "77179be2c60dc788fd9d2633f8eb245ba7be129f46a9212bcef1cb6912de021d",
+  "bytes": 7282
+ },
+ {
+  "file": "runs/ch11_evidence_probe.json",
+  "sha256": "7249765fc6157a6662176a2b08dfbebd7f4589d4ebf94066c4fa3272e6b55070",
+  "bytes": 2088
+ },
+ {
+  "file": "runs/ch11_evidence_trace_gemini.json",
+  "sha256": "a9c8e925312f639e052b7bdf59543c6f8339bdaedec944881e31287999bbe787",
+  "bytes": 36628
+ },
+ {
+  "file": "runs/ch11_terraform_cli.txt",
+  "sha256": "a15171a15da4eb26c7428799598afa15f88540c38619173d4011613b174eca37",
+  "bytes": 1323
+ },
+ {
+  "file": "runs/ch12_adk_trace_claude-sonnet-4-6.json",
+  "sha256": "bef591012d2cfc8f0ce241c918132c518f7e46aa1561637b4eff6af55ab3699d",
+  "bytes": 12317
+ },
+ {
+  "file": "runs/ch12_adk_trace_claude.json",
+  "sha256": "1723ca7c8a1c99a6ce0a8bc96958533abaf06924b5365ccdb6261d714da5acac",
+  "bytes": 3722
+ },
+ {
+  "file": "runs/ch12_adk_trace_gemini.json",
+  "sha256": "10c7193d1a4fa8bb90416c15f39705f8f2d3054bbe2be88de571740521b4218e",
+  "bytes": 12492
+ },
+ {
+  "file": "runs/ch12_kyc_batch_claude-sonnet-4-6.json",
+  "sha256": "4351ba244811292ff90891e470962874d166856f289362a0924d940528150b2b",
+  "bytes": 23115
+ },
+ {
+  "file": "runs/ch12_kyc_batch_gemini.json",
+  "sha256": "52cd24f054943eefeb25556805c98e1190f59a582b9fc5343288f4ba0fa72fa6",
+  "bytes": 45791
+ },
+ {
+  "file": "runs/ch12_sessions_agent_platform_gemini.json",
+  "sha256": "7492411ca013eccc0d705d04c08ff265e9e9b15dcf35762178a2b0cc9d3eaa75",
+  "bytes": 1782
+ },
+ {
+  "file": "runs/ch12_sessions_sqlite_gemini.json",
+  "sha256": "4b89daceaa2e748fc7e8d66d3536858a5d16a27b7e22558f45e479ef369469cb",
+  "bytes": 2077
+ },
+ {
+  "file": "runs/ch12_state_mutation_injected_gemini.json",
+  "sha256": "b80c6aebaf97488b8b3282876e52b757092cc5dee03d33fbdbfd430489f8127f",
+  "bytes": 48701
+ },
+ {
+  "file": "runs/ch12_state_mutation_template_gemini.json",
+  "sha256": "87894586d0eb093acaeaa60c171d848be1c1266911541f2c4918f5c6ac7a3945",
+  "bytes": 69704
+ },
+ {
+  "file": "runs/ch13_date_rule_injection_gemini-3-5-flash_europe-west2.json",
+  "sha256": "0c061cbba72c0cda9b504a63d55fe6d8f47fb437f25db8f818405662f4431436",
+  "bytes": 15300
+ },
+ {
+  "file": "runs/ch13_date_rule_injection_gemini.json",
+  "sha256": "eeeaaef1f171467b70f7ff68c0546506473c93f96e79becfeb3791108c33882f",
+  "bytes": 19877
+ },
+ {
+  "file": "runs/ch13_flow_classification.json",
+  "sha256": "d3d3fd5ed81e6602a69122182bed3f41a7c599289c0b128b48500ed19c496afe",
+  "bytes": 4456
+ },
+ {
+  "file": "runs/ch13_recut_cost.json",
+  "sha256": "7a972d18b5d133486c7a2142f83b679d7746da2a9f4f9690bdc184e0389b5f70",
+  "bytes": 4326
+ },
+ {
+  "file": "runs/ch14_adk_handoff_gemini.json",
+  "sha256": "bf790a0a8b818e75bf743194138d2e1e4b43a56e35e73a4333d96fa4b037f1dc",
+  "bytes": 15107
+ },
+ {
+  "file": "runs/ch14_extract_modes_claude-sonnet-4-6.json",
+  "sha256": "cf97cfa0ac492b69ccbc28f98049fffc1ca09e212c89e1bc0a91454df5372624",
+  "bytes": 44397
+ },
+ {
+  "file": "runs/ch14_extract_modes_gemini.json",
+  "sha256": "5a3a0fe2366db97e9c9141a49527c341f4280fe57271af294589ca3649d7501d",
+  "bytes": 277850
+ },
+ {
+  "file": "runs/ch14_free_text_note_gemini.json",
+  "sha256": "95f697f0ac0473fa0c8514ed4ab79dd37f3b09889075ee4c1293c26d618390a5",
+  "bytes": 25413
+ },
+ {
+  "file": "runs/ch14_rename_injection.json",
+  "sha256": "1a2bdcd4b1b079ec4de38471af5810da19174fddc765122650106c1c6b134fb4",
+  "bytes": 3981
+ },
+ {
+  "file": "runs/ch15_baseline_noc_type_A.json",
+  "sha256": "37e488ef8dbde6449484f423a102f8650117407ff89c1218127a8662a2ed869f",
+  "bytes": 1752
+ },
+ {
+  "file": "runs/ch15_baseline_noc_type_B.json",
+  "sha256": "cd27e4fa80dd7238027f01356ce886f7964d0cf28fa923638882489247a1bd3b",
+  "bytes": 1753
+ },
+ {
+  "file": "runs/ch15_baseline_noc_type_C.json",
+  "sha256": "8686fbbe78f9cfe6f7c6ebf1d45a64727fcd70166fcc4352e319c310ee36a21e",
+  "bytes": 1748
+ },
+ {
+  "file": "runs/ch15_drift_check_gemini.json",
+  "sha256": "f47643b1d7ef63761f190a6314e72d55139dd53fd10366a184751d6dc543e364",
+  "bytes": 2731
+ },
+ {
+  "file": "runs/ch15_gate_noc_type_1-0-0_baseline.json",
+  "sha256": "a6cf8125f9187fc186a7bce1b609c2d96f80324e87b26dffc389383bdd80064e",
+  "bytes": 11224
+ },
+ {
+  "file": "runs/ch15_gate_noc_type_1-1-0_check.json",
+  "sha256": "76b1d01de6f71189239a813e7c9f72c166ec1199fe7a056cb501f37d50a40482",
+  "bytes": 12006
+ },
+ {
+  "file": "runs/ch15_gate_noc_type_1-2-0_check.json",
+  "sha256": "b8c193aae022a255e9e953afa6bc9dc0017932dca405cafe1ef096ee2282d938",
+  "bytes": 12355
+ },
+ {
+  "file": "runs/ch15_repo_check.json",
+  "sha256": "bdc7f75dcfd0a7f69e2cf1c3e7f398f0c53e90b626c3b8ce73be41d1ad0dff8b",
+  "bytes": 4270
+ },
+ {
+  "file": "runs/ch15_repo_check_after.json",
+  "sha256": "51037e833dfe8004641283413c78bf35b1d7a5ec7e0cfa0a017af8ee04131f19",
+  "bytes": 4121
+ },
+ {
+  "file": "runs/ch16_four_agents_runtime_gemini.json",
+  "sha256": "c5ea7be475e7aa7b1ea79853088bd79798e010f35ce7e3c651c6e5a2e9bea995",
+  "bytes": 29924
+ },
+ {
+  "file": "runs/ch16_revisions_traffic_gemini.json",
+  "sha256": "ffa93e699f18b18f32cef9e488a7863f042c09a6699d3930d5e45eb9e33a8c7c",
+  "bytes": 1594
+ },
+ {
+  "file": "runs/ch16_runtime_vs_cloud_run.json",
+  "sha256": "9118aa4945cd62c27fa7b573252e1a18a26e5f09a9a6b79b60897524418a9be5",
+  "bytes": 7784
+ },
+ {
+  "file": "runs/ch16_s03_fix_runtime_gemini.json",
+  "sha256": "ef116ed7c18361f7cab2893cd0e1ddb3dc2d3f7b7391afc8421da3452e57c8e7",
+  "bytes": 7177
+ },
+ {
+  "file": "runs/ch16_session_store_placement.json",
+  "sha256": "8c4237ac8e5a5b4a4fc4f09556918148e8174b677b26432a786e6aa8483b85c0",
+  "bytes": 1916
+ },
+ {
+  "file": "runs/ch17_deletion_map.json",
+  "sha256": "8dfe49e6da6014e06fd4edf43146b3ae3c9c044283011bb83926b2e74486c2b0",
+  "bytes": 1958
+ },
+ {
+  "file": "runs/ch17_memory_bank_lab_gemini.json",
+  "sha256": "f2c2beae2d11f6a9f0c846741d3aebd1cde49b9bed60a95ffb48539670e4732b",
+  "bytes": 15729
+ },
+ {
+  "file": "runs/ch17_memory_bank_lab_gemini_attempt1.json",
+  "sha256": "5d9a7f8068ddf1fdb98f90cae05e4ec316dfd9e302f0797d815f266e67f3568d",
+  "bytes": 14552
+ },
+ {
+  "file": "runs/ch18_adk_confirmation_gemini.json",
+  "sha256": "5895337c096a54880c7f935a938b2957fdfc4093a1b3e30c28a0cc82aae15f60",
+  "bytes": 4106
+ },
+ {
+  "file": "runs/ch18_proposals_gemini.json",
+  "sha256": "0d8861efa0dbd1251195e1f1b5f2ee15f2bf11c2498496aa2f5ddc7f24a02a47",
+  "bytes": 38332
+ },
+ {
+  "file": "runs/ch18_review_queue.json",
+  "sha256": "0c561c13f9bad26a2aa991bcb90eaef5cac1bab7212931aec7c4264cb78c1ffb",
+  "bytes": 34583
+ },
+ {
+  "file": "runs/ch18_reviewer_monitor.json",
+  "sha256": "7a429b27e71ea5b3d7ab48767a035a42dc8f06a4797c541448e548f953d73664",
+  "bytes": 9212
+ },
+ {
+  "file": "runs/ch18_reviewers_claude-sonnet-4-6.json",
+  "sha256": "346fa5bf42cf19c6a8a309f30c9e3555d80613f902ef467f172da34a4fd3b036",
+  "bytes": 13210
+ },
+ {
+  "file": "runs/ch18_reviewers_gemini.json",
+  "sha256": "e695a684c9430128348e612d1bc2fd434909bf9b830b438a0a0876f53271132c",
+  "bytes": 13365
+ },
+ {
+  "file": "runs/ch18_sla_model.json",
+  "sha256": "5919131297c607443278600514dbf9e410e29a386d26d72ea62bc1d03ee6089d",
+  "bytes": 2510
+ },
+ {
+  "file": "runs/ch18_terraform_cli.txt",
+  "sha256": "11326de5adf8c45dcba06cfcef11599cb0ce95a4b115709e4baa3bafbaa5bc2b",
+  "bytes": 1920
+ },
+ {
+  "file": "runs/ch19_retrieval_lab_gemini.json",
+  "sha256": "2eb8440f02629b44ead08f65830786fed3d8405882cac6c98e48033aa479f281",
+  "bytes": 7324
+ },
+ {
+  "file": "runs/ch19_retrieval_probe.json",
+  "sha256": "cecd985eff1acd39047ef50ccc1ad6dd29e5d06c55a2b83628001ac71225d8e5",
+  "bytes": 1197
+ },
+ {
+  "file": "runs/ch19_vector_search_gemini.json",
+  "sha256": "d2a034635c043f6abc64c5ff89ecc42ebd7bce4c796f132f6fd6ae856c04f766",
+  "bytes": 2353
+ },
+ {
+  "file": "runs/ch20_claim_judge_claude-sonnet-4-6.json",
+  "sha256": "f1e88d3bab38e9a70fdec9235b45ad2c3fa6e387f0c34faa9f576a0a2e60ef1a",
+  "bytes": 3188
+ },
+ {
+  "file": "runs/ch20_grounding_confidence_gemini.json",
+  "sha256": "bd5e71ed5f2d49492f20a0f45fb39ff4e57454b3bf4fcada70c7bc913381a8dd",
+  "bytes": 52959
+ },
+ {
+  "file": "runs/ch20_grounding_lab_gemini.json",
+  "sha256": "7b36a50b208a8d0e29d9ec563b19a9f870c0980b2717b30658f0e2ccdd2dc30e",
+  "bytes": 368849
+ },
+ {
+  "file": "runs/ch20_grounding_probe_gemini.json",
+  "sha256": "2925cab9b5176bb0f74ca04923c7971a304045bb09e74c3fdf2dd39ce4693411",
+  "bytes": 1619
+ },
+ {
+  "file": "runs/ch20_web_default_gemini.json",
+  "sha256": "b914956b546c875323f7520d5a48768ccfe1ba71624ba32c44f0a713c53a76da",
+  "bytes": 89362
+ },
+ {
+  "file": "runs/ch21_label_audit_claude-sonnet-4-6.json",
+  "sha256": "63c4b3f4f3455a888d2ba3ea9a690db5b0939ff01b75fc6cf4030283b12d642a",
+  "bytes": 8668
+ },
+ {
+  "file": "runs/ch21_labeled_set_build_gemini.json",
+  "sha256": "03dac8aed3744328e379c2e656b70d3d4200e8fe5b16615462c4949a0ad8f430",
+  "bytes": 1072
+ },
+ {
+  "file": "runs/ch21_release_gate.json",
+  "sha256": "c1245affcebb20cb1e3b2316c30e9628350c7b1d31b074a381b31fea758f5270",
+  "bytes": 4034
+ },
+ {
+  "file": "runs/ch21_retrieval_quality_gemini.json",
+  "sha256": "82a4384a2e999b94afe8864adfc80ea968a2a1bbb0a6b5675a9ec22df2b99a64",
+  "bytes": 190934
+ },
+ {
+  "file": "runs/ch22_document_pipeline_gemini.json",
+  "sha256": "ce9c56784d2e34c501fd975f62e37c77d07236881b1c42c426c9e97654b2a407",
+  "bytes": 91638
+ },
+ {
+  "file": "runs/ch22_documentai_probe.json",
+  "sha256": "55ef067ed651ad691add8957fcb113003d222760cef9201323c9730e427fd444",
+  "bytes": 536
+ },
+ {
+  "file": "runs/ch22_extract_claude-sonnet-4-6.json",
+  "sha256": "e2f364ddf1c5286465a364d4fe4d9bf2e6208803e228aa5833fe630f291dc08e",
+  "bytes": 79715
+ },
+ {
+  "file": "runs/ch22_rotation_injection_gemini.json",
+  "sha256": "86a3d1970a7e97ce6fcb874e34443d04c265255fe5c6e08e63adc96a5df1cd7b",
+  "bytes": 72105
+ },
+ {
+  "file": "runs/ch22_routing.json",
+  "sha256": "2dc8947307d64e28f746c195815edb349f2323f579708ed824bb7503baa44cda",
+  "bytes": 13064
+ },
+ {
+  "file": "runs/ch23_corpus_controls.json",
+  "sha256": "48472c333b72cf561ec6af5886b0eb406f0da89a8a6a92a31de101904fd1ea34",
+  "bytes": 5094
+ },
+ {
+  "file": "runs/ch23_withdrawal_propagation_gemini.json",
+  "sha256": "260279dbe137d9d3d4e75e8f22db945a7b1a8e3f995fcb8b7176642fc560fffe",
+  "bytes": 98257
+ },
+ {
+  "file": "runs/ch24_google_mcp_probe.json",
+  "sha256": "47ac9fd9c7b8db8795bfe7538d5e7e6583183478b0232199b4a51eb9cd6caa9a",
+  "bytes": 20059
+ },
+ {
+  "file": "runs/ch24_mcp_lab_claude-sonnet-4-6.json",
+  "sha256": "a8ff64ee33f3477adb9b8d056f2038ea859b22868d9b05270555086831221b6c",
+  "bytes": 54671
+ },
+ {
+  "file": "runs/ch24_mcp_lab_gemini.json",
+  "sha256": "6fb3376479c4f5bfa4ff62c34d3c88b90b2b66a9123333ec4a61ca481574cb04",
+  "bytes": 74832
+ },
+ {
+  "file": "runs/ch24_mcp_lab_gemini_429.json",
+  "sha256": "877a61d8cb5b4c04c06393fccb3ccbd8895fca126fe48973e778c59559f53777",
+  "bytes": 74061
+ },
+ {
+  "file": "runs/ch25_a2a_flow_claude-sonnet-4-6.json",
+  "sha256": "f36ec6cdb19c16339126860b44e71a706f76234169f44c13837191b6a8e64788",
+  "bytes": 164643
+ },
+ {
+  "file": "runs/ch25_a2a_flow_claude-sonnet-4-6_probe_v1.json",
+  "sha256": "ae7dd3b39960c2eaa00b49181132750affab632b13ddede4086787657536005f",
+  "bytes": 122574
+ },
+ {
+  "file": "runs/ch25_a2a_flow_gemini.json",
+  "sha256": "c00794ec4961f455969ddc62e96df88d474b70cbbce8b359625db2e38dbf0ea1",
+  "bytes": 279819
+ },
+ {
+  "file": "runs/ch26_gateway_lab_gemini.json",
+  "sha256": "2a0e995effc0361de76e503ec790180ad6fdd4fa8b5fdd86985d6e3b85db3015",
+  "bytes": 60017
+ },
+ {
+  "file": "runs/ch26_ledger_tail.json",
+  "sha256": "26d4ad22ba4496e7deeef8c79b04d0e801bfe6fc4d3304d9097fa4f2ff5e4836",
+  "bytes": 995
+ },
+ {
+  "file": "runs/ch27_orchestration_lab_gemini.json",
+  "sha256": "7e18367ec77773b9e066b08edcada5c6af69aec8f78f86653fbcae874c3220fd",
+  "bytes": 31526
+ },
+ {
+  "file": "runs/ch28_integration_lab.json",
+  "sha256": "7e5ab8fe34d99e64d22a5f700293f52bcadd5915d24e6204a4b5698272b13a55",
+  "bytes": 117653
+ },
+ {
+  "file": "runs/ch29_ladder_sim.json",
+  "sha256": "8b65f2ea37df1f9c096d3843714c121914f2d7b2a18dda7ce113caf26444ee81",
+  "bytes": 211075
+ },
+ {
+  "file": "runs/ch30_eval_harness.json",
+  "sha256": "761e26c92e4c98a5868d84faaa76fa6ecce052b5bf213474b6bcd565ce91920d",
+  "bytes": 19003
+ },
+ {
+  "file": "runs/ch30_noc_eval.json",
+  "sha256": "840ba9862c05dd6a54c0c9880479f105e89330e538aeb901f34d134c8b9f936f",
+  "bytes": 14058
+ },
+ {
+  "file": "runs/ch30_noc_eval_gemini-3-5-flash_europe-west2.json",
+  "sha256": "d79ad0e6fc2e769e90354c636ce19760c94da04c1b51867bb5d0ff9d3a94cc35",
+  "bytes": 14525
+ },
+ {
+  "file": "runs/ch30_noc_eval_gemini.json",
+  "sha256": "0650bb6324de028aff89052a5e1ae9d91b59ff48b56dd831b39a400227353815",
+  "bytes": 13555
+ },
+ {
+  "file": "runs/ch30_noc_unclear_probe.json",
+  "sha256": "5be45c9d62f720a52eb8485bf21bd9a3b1d4c23deaf77423a3023bc38a68b207",
+  "bytes": 25002
+ },
+ {
+  "file": "runs/ch30_noc_unclear_probe_gemini.json",
+  "sha256": "2eaed89968702b45cd571a62badf53372d97365d5a7279546dc6e7f6b41ea042",
+  "bytes": 18200
+ },
+ {
+  "file": "runs/ch31_shadow.json",
+  "sha256": "9d9fcfb92b28c350394d6a1650963c6082bda3e8d532a801b9389984f4a7bb3c",
+  "bytes": 34910
+ },
+ {
+  "file": "runs/ch32_observe.json",
+  "sha256": "38c20dc8c125e86bc4dcd7a3c4889bce8ebfc4471189836fa99654a0b781bdc1",
+  "bytes": 2711
+ },
+ {
+  "file": "runs/ch33_cost.json",
+  "sha256": "849f3555651dfadb7551d661548e65c1728942579751c282663129406c149ea9",
+  "bytes": 4594
+ },
+ {
+  "file": "runs/ch34_delivery.json",
+  "sha256": "aab0bc41a0642bd853175ce8f6ad477bcd88af114e97ad00de6351067e458312",
+  "bytes": 6532
+ },
+ {
+  "file": "runs/ch35_validation.json",
+  "sha256": "6ac361a737c179a3c7345d0210896f61ba10748701efa6e713fe673f85b9292a",
+  "bytes": 4058
+ },
+ {
+  "file": "runs/ch36_enterprise.json",
+  "sha256": "05058747b4f69c89f12bdbd2bfc5ea024bd6a768d5518e47d021ab5dc80f4e2e",
+  "bytes": 29925
+ },
+ {
+  "file": "runs/ch37_workspace.json",
+  "sha256": "cfd5c9eb0f35bdde1c7e50e2c8ca3351d770abe94512836e25d82807da019b23",
+  "bytes": 42954
+ },
+ {
+  "file": "runs/ch38_citizen.json",
+  "sha256": "79860cb46095b2b53f7f6a0f9258bd20f25cff2ec4f4b0379e8e34b4f5b9880f",
+  "bytes": 81189
+ },
+ {
+  "file": "runs/ch39_adoption.json",
+  "sha256": "4e93b940ad31f07ca0ef6bc8ae0065faaf04d6ba2d8a5fbefc7ee024ca3c1f96",
+  "bytes": 11683
+ },
+ {
+  "file": "runs/ch41_flow.json",
+  "sha256": "9e528cfacb85c2df115694a6eec7686f35bd76eb007026b7597af199fb6d9926",
+  "bytes": 36370
+ },
+ {
+  "file": "runs/ch42_golive.json",
+  "sha256": "188f29a556ea50cbadc9f56e075655d7101af555c571ad6aa67e004993ff6f84",
+  "bytes": 25024
+ },
+ {
+  "file": "runs/ch42_records/as_run_ledger.jsonl.gz",
+  "sha256": "f48e7f15b9c3eb3c0cd568edfff46f3b04de54e8ecfa894b0421f40f4bb94c12",
+  "bytes": 80530
+ },
+ {
+  "file": "runs/ch42_records/as_run_spans.jsonl.gz",
+  "sha256": "06f374b93fa39636bde3581297e8673a5537ab410bf65a6cc1b2050bbe1d1b22",
+  "bytes": 292896
+ },
+ {
+  "file": "runs/ch43_operate.json",
+  "sha256": "6349069a772c5936d91d2fbd76d56e81e726feb119d529e3e35ebb289e5ccbe1",
+  "bytes": 35960
+ },
+ {
+  "file": "runs/ch44_review.json",
+  "sha256": "036b508eb104238b182dc89972097340fb4af2d570fb183059fe72ac6641cd97",
+  "bytes": 17333
+ },
+ {
+  "file": "runs/ch45_yearend.json",
+  "sha256": "80a3ff54fc6383e708307afec9809f64a4bd5b7028ad8ea000a5b5f4184d4a8e",
+  "bytes": 8447
+ },
+ {
+  "file": "runs/ch46_antipatterns.json",
+  "sha256": "4266f5e825a5e841448e186545fb58701a8897ba4b99995cca15a3e6ae43c3f2",
+  "bytes": 17284
+ }
+]

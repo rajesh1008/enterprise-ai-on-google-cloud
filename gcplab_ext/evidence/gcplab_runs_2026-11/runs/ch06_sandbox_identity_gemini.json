@@ -1,0 +1,80 @@
+{
+  "run": "ch06_sandbox_identity_gemini",
+  "executed_utc": "2026-11-10T00:37:26+00:00",
+  "model": "gemini-3.1-flash-lite",
+  "model_platform": "Vertex AI (Gemini Enterprise Agent Platform), location global",
+  "python": "3.13.5",
+  "status": "executed",
+  "credential": {
+    "class": "google.oauth2.service_account.Credentials",
+    "kind": "service account key file (long-lived private key on disk)",
+    "long_lived_key": true
+  },
+  "token": {
+    "client_side_expiry_minutes": 60.0,
+    "scopes": [
+      "https://www.googleapis.com/auth/cloud-platform"
+    ],
+    "expires_in_s": 3599,
+    "principal_class": "service account",
+    "token_audience_is_client_id": true
+  },
+  "permissions": {
+    "iam.serviceAccounts.create": false,
+    "iam.serviceAccounts.list": false,
+    "iam.serviceAccounts.actAs": false,
+    "iam.serviceAccounts.getAccessToken": false,
+    "iam.serviceAccounts.signJwt": false,
+    "iam.serviceAccounts.getOpenIdToken": false,
+    "iam.serviceAccountKeys.create": false,
+    "iam.serviceAccountKeys.list": false,
+    "iam.workloadIdentityPools.create": false,
+    "iam.workloadIdentityPoolProviders.create": false,
+    "iam.roles.create": false,
+    "resourcemanager.projects.getIamPolicy": false,
+    "resourcemanager.projects.setIamPolicy": false,
+    "orgpolicy.policy.get": false,
+    "aiplatform.endpoints.predict": true,
+    "aiplatform.reasoningEngines.create": true,
+    "aiplatform.reasoningEngines.query": true,
+    "aiplatform.reasoningEngines.delete": true
+  },
+  "self_mint_1h": {
+    "http": 403,
+    "status": "PERMISSION_DENIED",
+    "message": "Permission 'iam.serviceAccounts.getAccessToken' denied on resource (or it may not exist). Remediate access with this Troubleshooter URL or share it with your administrator - https://console.cloud.google.com/iam-admin/tro"
+  },
+  "self_mint_12h": {
+    "http": 403,
+    "status": "PERMISSION_DENIED",
+    "message": "Permission 'iam.serviceAccounts.getAccessToken' denied on resource (or it may not exist). Remediate access with this Troubleshooter URL or share it with your administrator - https://console.cloud.google.com/iam-admin/tro"
+  },
+  "list_own_user_managed_keys": {
+    "http": 403,
+    "status": "PERMISSION_DENIED",
+    "message": "Permission 'iam.serviceAccountKeys.list' denied on resource '//iam.googleapis.com/projects/-/serviceAccounts/[sa-unique-id]' (or it may not exist). Remediate access with this Troubleshooter URL or share it with yo"
+  },
+  "identity_services": {
+    "iam.googleapis.com": "ENABLED",
+    "iamcredentials.googleapis.com": "ENABLED",
+    "sts.googleapis.com": "DISABLED",
+    "agentidentity.googleapis.com": "DISABLED",
+    "agentregistry.googleapis.com": "DISABLED",
+    "orgpolicy.googleapis.com": "DISABLED",
+    "cloudresourcemanager.googleapis.com": "ENABLED",
+    "aiplatform.googleapis.com": "ENABLED"
+  },
+  "project_parent": {
+    "has_parent": false,
+    "parent_type": null
+  },
+  "summary": {
+    "held": 4,
+    "tested": 18,
+    "findings": [
+      "F1 the lab authenticates with a long-lived service account key file",
+      "F2 token carries the broad cloud-platform scope",
+      "F3 project has no organization: org policy (key creation) cannot be set here"
+    ]
+  }
+}

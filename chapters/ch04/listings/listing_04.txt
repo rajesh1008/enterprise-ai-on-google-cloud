@@ -1,0 +1,4 @@
+$ python -m gcplab.identity.model --from-probe runs/ch06_sandbox_identity_gemini.json
+gcplab sandbox (real probe record): 1 actors {'workload': 1}; BLOCK 2, WARN 0
+  BLOCK I2  gcplab.runner: authenticates with a long-lived credential (key_file)
+  BLOCK I2  org_policy: service account key creation is not blocked by organization policy

@@ -1,0 +1,317 @@
+{
+  "dimension_count": 8,
+  "examples": {
+    "branch_scope": {
+      "admission_work_units": 448,
+      "execution": "EXECUTED-LOCAL / synthetic fixture",
+      "interval": [
+        "2026-09",
+        "2026-10"
+      ],
+      "metric": "revenue",
+      "metric_revision": "cfo-v1",
+      "owner": "finance",
+      "query_sha256": "27ee89a70115cc1523dec9987f9b5c081c40bee0bf2c4dc08abde4b0fafd5024",
+      "reconciliation": "PASS: scoped SQL components match Python reference",
+      "rows": [
+        {
+          "denominator": null,
+          "fact_count": 8,
+          "group": {
+            "branch": "N1"
+          },
+          "numerator": 432000,
+          "value": "4320.00"
+        }
+      ],
+      "scope_sha256": "9ee270bb0babac490cebd97e4d4d813de35123e2b1feaef6ec9e9032b1ecf3c7",
+      "scoped_fact_count": 8,
+      "snapshot": "halcyon-cfo-fixture-v1",
+      "snapshot_sha256": "dc8c3a07787d56447ca234f6c1e5a1de632faf3acee0fe3e7a4aa8ac17a89cc8",
+      "sql": "SELECT branch, SUM(interest+fees) AS numerator, COUNT(*) AS fact_count FROM scoped_facts GROUP BY branch ORDER BY branch",
+      "unit": "GBP"
+    },
+    "cac": {
+      "admission_work_units": 448,
+      "execution": "EXECUTED-LOCAL / synthetic fixture",
+      "interval": [
+        "2026-09",
+        "2026-10"
+      ],
+      "metric": "cac",
+      "metric_revision": "cfo-v1",
+      "owner": "growth",
+      "query_sha256": "b49496236a38327cdd27a9953553a1a61d49b03642542cba2b18c510450f3e32",
+      "reconciliation": "PASS: scoped SQL components match Python reference",
+      "rows": [
+        {
+          "denominator": 152,
+          "fact_count": 16,
+          "group": {},
+          "numerator": 182400,
+          "value": "12.00"
+        }
+      ],
+      "scope_sha256": "8ce340c9cf1f14540d6faab931459b187c8ba407706636b5b1fe67ee4ea4ddcc",
+      "scoped_fact_count": 16,
+      "snapshot": "halcyon-cfo-fixture-v1",
+      "snapshot_sha256": "dc8c3a07787d56447ca234f6c1e5a1de632faf3acee0fe3e7a4aa8ac17a89cc8",
+      "sql": "SELECT SUM(acquisition_cost) AS numerator, SUM(new_customers) AS denominator, COUNT(*) AS fact_count FROM scoped_facts",
+      "unit": "GBP/customer"
+    },
+    "cost_income_ratio": {
+      "admission_work_units": 448,
+      "execution": "EXECUTED-LOCAL / synthetic fixture",
+      "interval": [
+        "2026-09",
+        "2026-10"
+      ],
+      "metric": "cost_income_ratio",
+      "metric_revision": "cfo-v1",
+      "owner": "finance",
+      "query_sha256": "fbb5d6f195094cd84c8f820fa3273feded6b79bd098f5124f9b2f4812bc16136",
+      "reconciliation": "PASS: scoped SQL components match Python reference",
+      "rows": [
+        {
+          "denominator": 1824000,
+          "fact_count": 16,
+          "group": {},
+          "numerator": 684000,
+          "value": "37.50"
+        }
+      ],
+      "scope_sha256": "8ce340c9cf1f14540d6faab931459b187c8ba407706636b5b1fe67ee4ea4ddcc",
+      "scoped_fact_count": 16,
+      "snapshot": "halcyon-cfo-fixture-v1",
+      "snapshot_sha256": "dc8c3a07787d56447ca234f6c1e5a1de632faf3acee0fe3e7a4aa8ac17a89cc8",
+      "sql": "SELECT SUM(opex) AS numerator, SUM(interest+fees) AS denominator, COUNT(*) AS fact_count FROM scoped_facts",
+      "unit": "percent"
+    },
+    "cost_to_serve": {
+      "admission_work_units": 448,
+      "execution": "EXECUTED-LOCAL / synthetic fixture",
+      "interval": [
+        "2026-09",
+        "2026-10"
+      ],
+      "metric": "cost_to_serve",
+      "metric_revision": "cfo-v1",
+      "owner": "operations",
+      "query_sha256": "a16adb6c0e3e3acb869a54f4e51f9a51d028d2a5f30589bcf5e6f074b0995636",
+      "reconciliation": "PASS: scoped SQL components match Python reference",
+      "rows": [
+        {
+          "denominator": 456,
+          "fact_count": 16,
+          "group": {},
+          "numerator": 136800,
+          "value": "3.00"
+        }
+      ],
+      "scope_sha256": "8ce340c9cf1f14540d6faab931459b187c8ba407706636b5b1fe67ee4ea4ddcc",
+      "scoped_fact_count": 16,
+      "snapshot": "halcyon-cfo-fixture-v1",
+      "snapshot_sha256": "dc8c3a07787d56447ca234f6c1e5a1de632faf3acee0fe3e7a4aa8ac17a89cc8",
+      "sql": "SELECT SUM(service_cost) AS numerator, SUM(service_events) AS denominator, COUNT(*) AS fact_count FROM scoped_facts",
+      "unit": "GBP/event"
+    },
+    "credit_loss": {
+      "admission_work_units": 448,
+      "execution": "EXECUTED-LOCAL / synthetic fixture",
+      "interval": [
+        "2026-09",
+        "2026-10"
+      ],
+      "metric": "credit_loss",
+      "metric_revision": "cfo-v1",
+      "owner": "risk",
+      "query_sha256": "dd074242bc39279cb34ccfbb96e58017bc776be7ed5ad315a585d37099363187",
+      "reconciliation": "PASS: scoped SQL components match Python reference",
+      "rows": [
+        {
+          "denominator": null,
+          "fact_count": 16,
+          "group": {},
+          "numerator": 76000,
+          "value": "760.00"
+        }
+      ],
+      "scope_sha256": "8ce340c9cf1f14540d6faab931459b187c8ba407706636b5b1fe67ee4ea4ddcc",
+      "scoped_fact_count": 16,
+      "snapshot": "halcyon-cfo-fixture-v1",
+      "snapshot_sha256": "dc8c3a07787d56447ca234f6c1e5a1de632faf3acee0fe3e7a4aa8ac17a89cc8",
+      "sql": "SELECT SUM(credit_loss) AS numerator, COUNT(*) AS fact_count FROM scoped_facts",
+      "unit": "GBP"
+    },
+    "historical_regions": {
+      "admission_work_units": 448,
+      "execution": "EXECUTED-LOCAL / synthetic fixture",
+      "interval": [
+        "2026-09",
+        "2026-10"
+      ],
+      "metric": "revenue",
+      "metric_revision": "cfo-v1",
+      "owner": "finance",
+      "query_sha256": "c7fadbf46012b3599fa351327ad718a038a404554916ee5c51e930909aefd097",
+      "reconciliation": "PASS: scoped SQL components match Python reference",
+      "rows": [
+        {
+          "denominator": null,
+          "fact_count": 4,
+          "group": {
+            "region": "Central"
+          },
+          "numerator": 312000,
+          "value": "3120.00"
+        },
+        {
+          "denominator": null,
+          "fact_count": 4,
+          "group": {
+            "region": "North"
+          },
+          "numerator": 120000,
+          "value": "1200.00"
+        },
+        {
+          "denominator": null,
+          "fact_count": 8,
+          "group": {
+            "region": "South"
+          },
+          "numerator": 1392000,
+          "value": "13920.00"
+        }
+      ],
+      "scope_sha256": "8ce340c9cf1f14540d6faab931459b187c8ba407706636b5b1fe67ee4ea4ddcc",
+      "scoped_fact_count": 16,
+      "snapshot": "halcyon-cfo-fixture-v1",
+      "snapshot_sha256": "dc8c3a07787d56447ca234f6c1e5a1de632faf3acee0fe3e7a4aa8ac17a89cc8",
+      "sql": "SELECT region, SUM(interest+fees) AS numerator, COUNT(*) AS fact_count FROM scoped_facts GROUP BY region ORDER BY region",
+      "unit": "GBP"
+    },
+    "opex": {
+      "admission_work_units": 448,
+      "execution": "EXECUTED-LOCAL / synthetic fixture",
+      "interval": [
+        "2026-09",
+        "2026-10"
+      ],
+      "metric": "opex",
+      "metric_revision": "cfo-v1",
+      "owner": "finance",
+      "query_sha256": "9fe1cb4c0f3248a4de803927116e63c781387a00112aabec001991d914b9cbc3",
+      "reconciliation": "PASS: scoped SQL components match Python reference",
+      "rows": [
+        {
+          "denominator": null,
+          "fact_count": 16,
+          "group": {},
+          "numerator": 684000,
+          "value": "6840.00"
+        }
+      ],
+      "scope_sha256": "8ce340c9cf1f14540d6faab931459b187c8ba407706636b5b1fe67ee4ea4ddcc",
+      "scoped_fact_count": 16,
+      "snapshot": "halcyon-cfo-fixture-v1",
+      "snapshot_sha256": "dc8c3a07787d56447ca234f6c1e5a1de632faf3acee0fe3e7a4aa8ac17a89cc8",
+      "sql": "SELECT SUM(opex) AS numerator, COUNT(*) AS fact_count FROM scoped_facts",
+      "unit": "GBP"
+    },
+    "portfolio_balance": {
+      "admission_work_units": 448,
+      "execution": "EXECUTED-LOCAL / synthetic fixture",
+      "interval": [
+        "2026-09",
+        "2026-09"
+      ],
+      "metric": "portfolio_balance",
+      "metric_revision": "cfo-v1",
+      "owner": "risk",
+      "query_sha256": "ae72ead32e7e6e13627eeb3361541dd415c7d44951df9fd9608cd2aaca7ec90b",
+      "reconciliation": "PASS: scoped SQL components match Python reference",
+      "rows": [
+        {
+          "denominator": null,
+          "fact_count": 8,
+          "group": {},
+          "numerator": 6000000,
+          "value": "60000.00"
+        }
+      ],
+      "scope_sha256": "8ce340c9cf1f14540d6faab931459b187c8ba407706636b5b1fe67ee4ea4ddcc",
+      "scoped_fact_count": 8,
+      "snapshot": "halcyon-cfo-fixture-v1",
+      "snapshot_sha256": "dc8c3a07787d56447ca234f6c1e5a1de632faf3acee0fe3e7a4aa8ac17a89cc8",
+      "sql": "SELECT SUM(balance) AS numerator, COUNT(*) AS fact_count FROM scoped_facts",
+      "unit": "GBP"
+    },
+    "profit": {
+      "admission_work_units": 448,
+      "execution": "EXECUTED-LOCAL / synthetic fixture",
+      "interval": [
+        "2026-09",
+        "2026-10"
+      ],
+      "metric": "profit",
+      "metric_revision": "cfo-v1",
+      "owner": "finance",
+      "query_sha256": "0dd8f5c2c85623ccfc3d57de7c745f47f65344a9adcdd8007ea65ffa97d7c97b",
+      "reconciliation": "PASS: scoped SQL components match Python reference",
+      "rows": [
+        {
+          "denominator": null,
+          "fact_count": 16,
+          "group": {},
+          "numerator": 1064000,
+          "value": "10640.00"
+        }
+      ],
+      "scope_sha256": "8ce340c9cf1f14540d6faab931459b187c8ba407706636b5b1fe67ee4ea4ddcc",
+      "scoped_fact_count": 16,
+      "snapshot": "halcyon-cfo-fixture-v1",
+      "snapshot_sha256": "dc8c3a07787d56447ca234f6c1e5a1de632faf3acee0fe3e7a4aa8ac17a89cc8",
+      "sql": "SELECT SUM(interest+fees+(-opex)+(-credit_loss)) AS numerator, COUNT(*) AS fact_count FROM scoped_facts",
+      "unit": "GBP"
+    },
+    "revenue": {
+      "admission_work_units": 448,
+      "execution": "EXECUTED-LOCAL / synthetic fixture",
+      "interval": [
+        "2026-09",
+        "2026-10"
+      ],
+      "metric": "revenue",
+      "metric_revision": "cfo-v1",
+      "owner": "finance",
+      "query_sha256": "f35fc91cc7701688705d0d0fb3e78c7b38bfa17f56bd8c1f5e719e9c9f105f3b",
+      "reconciliation": "PASS: scoped SQL components match Python reference",
+      "rows": [
+        {
+          "denominator": null,
+          "fact_count": 16,
+          "group": {},
+          "numerator": 1824000,
+          "value": "18240.00"
+        }
+      ],
+      "scope_sha256": "8ce340c9cf1f14540d6faab931459b187c8ba407706636b5b1fe67ee4ea4ddcc",
+      "scoped_fact_count": 16,
+      "snapshot": "halcyon-cfo-fixture-v1",
+      "snapshot_sha256": "dc8c3a07787d56447ca234f6c1e5a1de632faf3acee0fe3e7a4aa8ac17a89cc8",
+      "sql": "SELECT SUM(interest+fees) AS numerator, COUNT(*) AS fact_count FROM scoped_facts",
+      "unit": "GBP"
+    }
+  },
+  "fact_count": 32,
+  "fixture_sha256": "dc8c3a07787d56447ca234f6c1e5a1de632faf3acee0fe3e7a4aa8ac17a89cc8",
+  "limits": [
+    "deterministic structured plans, no model",
+    "local in-memory synthetic database",
+    "no cloud or real customer data",
+    "no multi-user inference or timing assurance",
+    "fixture ledger not independent production source"
+  ],
+  "sqlite_version": "3.46.1"
+}

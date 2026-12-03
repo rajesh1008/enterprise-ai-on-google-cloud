@@ -1,0 +1,2 @@
+PYTHONPATH=. python -m gcplab_ext.enterprise_c240.run
+PYTHONPATH=. python -m unittest discover -s tests -p test_enterprise_c240.py

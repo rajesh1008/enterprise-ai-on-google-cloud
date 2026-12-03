@@ -1,0 +1,12 @@
+                                                   Claude Sonnet 4.5     Gemini 3.1 Flash-Lite
+HAL-NOC-0046  "Not happy with how Wexford Energy   dispute, high (3/3)   dispute, high (3/3)
+               treated me."
+HAL-NOC-0047  "Not happy with how Bramley Finance  dispute, high (3/3)   dispute, high (3/3)
+               treated me."
+HAL-NOC-0045  "I have had problems in the past     dispute, high (3/3)   dispute, high (3/3)
+               but things are fine now, contact
+               me if needed, or my son."
+HAL-NOC-0048  same text as 0045                    dispute in 2 of 3     dispute in 1 of 3
+HAL-NOC-0052  same text as 0045                    dispute in 2 of 3     dispute in 2 of 3
+HAL-NOC-0049  "Ref 4471 as discussed with your     correct (unclear)     password, high (3/3)
+               colleague."

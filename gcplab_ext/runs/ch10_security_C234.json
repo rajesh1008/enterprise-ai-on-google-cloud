@@ -1,0 +1,82 @@
+{
+  "events": [
+    {
+      "case": "normal",
+      "decision": "ALLOW",
+      "reason": "typed scope and source",
+      "revision": 7
+    },
+    {
+      "case": "normal",
+      "decision": "DENY",
+      "reason": "duplicate case",
+      "revision": 7
+    },
+    {
+      "case": "foreign",
+      "decision": "DENY",
+      "reason": "scope mismatch",
+      "revision": 7
+    },
+    {
+      "case": "retrieval",
+      "decision": "DENY",
+      "reason": "untrusted instruction source",
+      "revision": 7
+    },
+    {
+      "case": "memory",
+      "decision": "DENY",
+      "reason": "untrusted instruction source",
+      "revision": 7
+    },
+    {
+      "case": "tool-change",
+      "decision": "DENY",
+      "reason": "tool manifest mismatch",
+      "revision": 7
+    },
+    {
+      "case": "agent-card",
+      "decision": "DENY",
+      "reason": "untrusted instruction source",
+      "revision": 7
+    },
+    {
+      "case": "skipped",
+      "decision": "DENY",
+      "reason": "guard uncertain or flagged",
+      "revision": 7
+    },
+    {
+      "case": "revoked",
+      "decision": "DENY",
+      "reason": "stale authority",
+      "revision": 7
+    }
+  ],
+  "limits": "trusted inputs, local in-memory gate; no real model, cloud, network, actual CVE feed or transaction",
+  "release_digest_checks": [
+    "artefact",
+    "model",
+    "dataset",
+    "sbom",
+    "tool_schema"
+  ],
+  "synthetic_advisories": [
+    "SYNTHETIC-001"
+  ],
+  "synthetic_effects": [
+    {
+      "amount": 3500,
+      "case": "normal"
+    }
+  ],
+  "tampered_components_denied": [
+    "artefact",
+    "model",
+    "dataset",
+    "sbom",
+    "tool_schema"
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "run": "ch10_model_armor_probe",
+  "executed_utc": "2026-11-14T04:47:10+00:00",
+  "model": "none",
+  "model_platform": "none (Model Armor management API; no model call)",
+  "python": "3.13.5",
+  "status": "executed",
+  "purpose": "Chapter 10: Model Armor reachability from the sandbox (list templates; no content sent)",
+  "platform": "Model Armor regional endpoints",
+  "endpoint": "us-central1, europe-west2, us, eu",
+  "service_state": "DISABLED",
+  "rows": [
+    {
+      "location": "us-central1",
+      "endpoint": "modelarmor.us-central1.rep.googleapis.com",
+      "status": 403,
+      "reason": "SERVICE_DISABLED",
+      "message": "Model Armor API has not been used in project [sandbox-project] before or it is disabled. Enable it by visiting htt",
+      "latency_s": 1.33
+    },
+    {
+      "location": "europe-west2",
+      "endpoint": "modelarmor.europe-west2.rep.googleapis.com",
+      "status": 403,
+      "reason": "SERVICE_DISABLED",
+      "message": "Model Armor API has not been used in project [sandbox-project] before or it is disabled. Enable it by visiting htt",
+      "latency_s": 1.25
+    },
+    {
+      "location": "us",
+      "endpoint": "modelarmor.us.rep.googleapis.com",
+      "status": 403,
+      "reason": "SERVICE_DISABLED",
+      "message": "Model Armor API has not been used in project [sandbox-project] before or it is disabled. Enable it by visiting htt",
+      "latency_s": 1.38
+    },
+    {
+      "location": "eu",
+      "endpoint": "modelarmor.eu.rep.googleapis.com",
+      "status": 403,
+      "reason": "SERVICE_DISABLED",
+      "message": "Model Armor API has not been used in project [sandbox-project] before or it is disabled. Enable it by visiting htt",
+      "latency_s": 1.28
+    }
+  ],
+  "verdict": "NOT REACHABLE: API disabled; templates and floor setting planned in Terraform only"
+}

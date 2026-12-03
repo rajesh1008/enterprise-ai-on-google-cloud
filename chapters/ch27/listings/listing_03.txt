@@ -1,0 +1,5 @@
+for citation in citations:
+    for recipient in audience:
+        row = authoritative_source.allowed(citation.source, recipient)
+        if row is None or not exact_revision_and_excerpt_match(row, citation):
+            raise Denied('stale or inaccessible citation')

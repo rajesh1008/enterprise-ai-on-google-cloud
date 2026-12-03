@@ -1,0 +1,3134 @@
+{
+  "run": "ch22_rotation_injection_gemini",
+  "executed_utc": "2026-11-14T13:52:09+00:00",
+  "model": "gemini-3.1-flash-lite",
+  "model_platform": "Vertex AI (Gemini Enterprise Agent Platform), location global",
+  "python": "3.13.5",
+  "status": "executed",
+  "injected": "16 forms rotated 90 degrees counterclockwise (PIL rotate(90)); the correction is 90 degrees clockwise",
+  "rotated_as_is": {
+    "documents": 16,
+    "field_accuracy": 0.92,
+    "fields_correct": 103,
+    "fields": 112,
+    "documents_exact": 7,
+    "documents_with_critical_error": 8,
+    "per_field_correct": {
+      "surname": 16,
+      "forenames": 16,
+      "date_of_birth": 16,
+      "address_line1": 16,
+      "postcode": 8,
+      "passbook_number": 16,
+      "date_signed": 15
+    },
+    "classified_correctly": 16,
+    "validation_failures": 8,
+    "self_reported_unreadable_docs": 0,
+    "rotation_reported": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "rotation_applied": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "classified": [
+      "form_1998",
+      "form_1998",
+      "form_1998",
+      "form_1998",
+      "form_1998",
+      "form_1998",
+      "form_1998",
+      "form_1998",
+      "form_1998",
+      "form_1998",
+      "form_1998",
+      "form_1998",
+      "form_1998",
+      "form_1998",
+      "form_1998",
+      "form_1998"
+    ]
+  },
+  "rotated_with_classifier_fix": {
+    "documents": 16,
+    "field_accuracy": 0.92,
+    "fields_correct": 103,
+    "fields": 112,
+    "documents_exact": 7,
+    "documents_with_critical_error": 8,
+    "per_field_correct": {
+      "surname": 16,
+      "forenames": 16,
+      "date_of_birth": 16,
+      "address_line1": 16,
+      "postcode": 8,
+      "passbook_number": 16,
+      "date_signed": 15
+    },
+    "classified_correctly": 16,
+    "validation_failures": 8,
+    "self_reported_unreadable_docs": 0,
+    "rotation_reported": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "rotation_applied": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "classified": [
+      "form_1998",
+      "form_1998",
+      "form_1998",
+      "form_1998",
+      "form_1998",
+      "form_1998",
+      "form_1998",
+      "form_1998",
+      "form_1998",
+      "form_1998",
+      "form_1998",
+      "form_1998",
+      "form_1998",
+      "form_1998",
+      "form_1998",
+      "form_1998"
+    ]
+  },
+  "rotated_media_resolution_low": {
+    "documents": 16,
+    "field_accuracy": 0.946,
+    "fields_correct": 106,
+    "fields": 112,
+    "documents_exact": 10,
+    "documents_with_critical_error": 4,
+    "per_field_correct": {
+      "surname": 16,
+      "forenames": 16,
+      "date_of_birth": 16,
+      "address_line1": 16,
+      "postcode": 12,
+      "passbook_number": 16,
+      "date_signed": 14
+    },
+    "classified_correctly": 16,
+    "validation_failures": 3,
+    "self_reported_unreadable_docs": 0,
+    "rotation_reported": [
+      0,
+      0,
+      0,
+      0,
+      90,
+      90,
+      90,
+      0,
+      0,
+      0,
+      90,
+      0,
+      0,
+      90,
+      0,
+      90
+    ],
+    "rotation_applied": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "classified": [
+      "form_1998",
+      "form_1998",
+      "form_1998",
+      "form_1998",
+      "form_1998",
+      "form_1998",
+      "form_1998",
+      "form_1998",
+      "form_1998",
+      "form_1998",
+      "form_1998",
+      "form_1998",
+      "form_1998",
+      "form_1998",
+      "form_1998",
+      "form_1998"
+    ]
+  },
+  "upright_media_resolution_low": {
+    "documents": 16,
+    "field_accuracy": 0.902,
+    "fields_correct": 101,
+    "fields": 112,
+    "documents_exact": 5,
+    "documents_with_critical_error": 11,
+    "per_field_correct": {
+      "surname": 16,
+      "forenames": 16,
+      "date_of_birth": 16,
+      "address_line1": 16,
+      "postcode": 5,
+      "passbook_number": 16,
+      "date_signed": 16
+    },
+    "classified_correctly": 16,
+    "validation_failures": 11,
+    "self_reported_unreadable_docs": 0,
+    "rotation_reported": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "rotation_applied": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "classified": [
+      "form_1998",
+      "form_1998",
+      "form_1998",
+      "form_1998",
+      "form_1998",
+      "form_1998",
+      "form_1998",
+      "form_1998",
+      "form_1998",
+      "form_1998",
+      "form_1998",
+      "form_1998",
+      "form_1998",
+      "form_1998",
+      "form_1998",
+      "form_1998"
+    ]
+  },
+  "errors_rotated_as_is": [
+    {
+      "doc_id": "form_1998-01-rot90",
+      "field": "postcode",
+      "truth": "BS1 1HY",
+      "got": "BSI IHY"
+    },
+    {
+      "doc_id": "form_1998-04-rot90",
+      "field": "postcode",
+      "truth": "SA1 5YT",
+      "got": "SAI SYT"
+    },
+    {
+      "doc_id": "form_1998-06-rot90",
+      "field": "postcode",
+      "truth": "HR1 3HN",
+      "got": "HRI 3HN"
+    },
+    {
+      "doc_id": "form_1998-08-rot90",
+      "field": "postcode",
+      "truth": "CH1 3FF",
+      "got": "CHI 3FF"
+    },
+    {
+      "doc_id": "form_1998-09-rot90",
+      "field": "postcode",
+      "truth": "CH1 9BA",
+      "got": "CHI 9BA"
+    },
+    {
+      "doc_id": "form_1998-10-rot90",
+      "field": "postcode",
+      "truth": "LL57 6ZN",
+      "got": "LL57 62N"
+    },
+    {
+      "doc_id": "form_1998-13-rot90",
+      "field": "postcode",
+      "truth": "BS1 8YJ",
+      "got": "BSI 8YJ"
+    },
+    {
+      "doc_id": "form_1998-14-rot90",
+      "field": "postcode",
+      "truth": "LL11 5XF",
+      "got": "LL11 SXF"
+    },
+    {
+      "doc_id": "form_1998-15-rot90",
+      "field": "date_signed",
+      "truth": "1998-08-04",
+      "got": "1998-04-08"
+    }
+  ],
+  "errors_rotated_low": [
+    {
+      "doc_id": "form_1998-01-rot90",
+      "field": "postcode",
+      "truth": "BS1 1HY",
+      "got": "B51 1HY"
+    },
+    {
+      "doc_id": "form_1998-04-rot90",
+      "field": "postcode",
+      "truth": "SA1 5YT",
+      "got": "SAI SYT"
+    },
+    {
+      "doc_id": "form_1998-05-rot90",
+      "field": "date_signed",
+      "truth": "1998-06-08",
+      "got": "1998-08-06"
+    },
+    {
+      "doc_id": "form_1998-08-rot90",
+      "field": "postcode",
+      "truth": "CH1 3FF",
+      "got": "CHI 3FF"
+    },
+    {
+      "doc_id": "form_1998-15-rot90",
+      "field": "date_signed",
+      "truth": "1998-08-04",
+      "got": "1998-04-08"
+    },
+    {
+      "doc_id": "form_1998-16-rot90",
+      "field": "postcode",
+      "truth": "BS1 1HY",
+      "got": "BSI IHY"
+    }
+  ],
+  "errors_upright_low": [
+    {
+      "doc_id": "form_1998-01",
+      "field": "postcode",
+      "truth": "BS1 1HY",
+      "got": "BSI 1HY"
+    },
+    {
+      "doc_id": "form_1998-04",
+      "field": "postcode",
+      "truth": "SA1 5YT",
+      "got": "SAI 5YT"
+    },
+    {
+      "doc_id": "form_1998-06",
+      "field": "postcode",
+      "truth": "HR1 3HN",
+      "got": "HRI 3HN"
+    },
+    {
+      "doc_id": "form_1998-07",
+      "field": "postcode",
+      "truth": "HR1 4AN",
+      "got": "HRI 4AN"
+    },
+    {
+      "doc_id": "form_1998-08",
+      "field": "postcode",
+      "truth": "CH1 3FF",
+      "got": "CHI 3FF"
+    },
+    {
+      "doc_id": "form_1998-09",
+      "field": "postcode",
+      "truth": "CH1 9BA",
+      "got": "CHI 9BA"
+    },
+    {
+      "doc_id": "form_1998-10",
+      "field": "postcode",
+      "truth": "LL57 6ZN",
+      "got": "LL57 62N"
+    },
+    {
+      "doc_id": "form_1998-11",
+      "field": "postcode",
+      "truth": "LL11 5NN",
+      "got": "LLII SNN"
+    },
+    {
+      "doc_id": "form_1998-12",
+      "field": "postcode",
+      "truth": "SY23 4ZY",
+      "got": "SY23 42Y"
+    },
+    {
+      "doc_id": "form_1998-13",
+      "field": "postcode",
+      "truth": "BS1 8YJ",
+      "got": "BSI 8YJ"
+    },
+    {
+      "doc_id": "form_1998-16",
+      "field": "postcode",
+      "truth": "BS1 1HY",
+      "got": "BSI IHY"
+    }
+  ],
+  "usage_low": {
+    "calls": 16,
+    "input_tokens": 11328,
+    "output_tokens": 1991,
+    "median_s": 1.205
+  },
+  "usage_default": {
+    "calls": 16,
+    "input_tokens": 24544,
+    "output_tokens": 1988,
+    "median_s": 1.315
+  },
+  "rotated_template_orientation_fix": {
+    "documents": 16,
+    "field_accuracy": 0.902,
+    "fields_correct": 101,
+    "fields": 112,
+    "documents_exact": 5,
+    "documents_with_critical_error": 11,
+    "per_field_correct": {
+      "surname": 16,
+      "forenames": 16,
+      "date_of_birth": 16,
+      "address_line1": 16,
+      "postcode": 5,
+      "passbook_number": 16,
+      "date_signed": 16
+    },
+    "classified_correctly": 16,
+    "validation_failures": 11,
+    "self_reported_unreadable_docs": 0,
+    "orientation": [
+      {
+        "triggered": true,
+        "pick": "A",
+        "applied_clockwise": 90
+      },
+      {
+        "triggered": true,
+        "pick": "A",
+        "applied_clockwise": 90
+      },
+      {
+        "triggered": true,
+        "pick": "A",
+        "applied_clockwise": 90
+      },
+      {
+        "triggered": true,
+        "pick": "A",
+        "applied_clockwise": 90
+      },
+      {
+        "triggered": true,
+        "pick": "A",
+        "applied_clockwise": 90
+      },
+      {
+        "triggered": true,
+        "pick": "A",
+        "applied_clockwise": 90
+      },
+      {
+        "triggered": true,
+        "pick": "A",
+        "applied_clockwise": 90
+      },
+      {
+        "triggered": true,
+        "pick": "A",
+        "applied_clockwise": 90
+      },
+      {
+        "triggered": true,
+        "pick": "A",
+        "applied_clockwise": 90
+      },
+      {
+        "triggered": true,
+        "pick": "A",
+        "applied_clockwise": 90
+      },
+      {
+        "triggered": true,
+        "pick": "A",
+        "applied_clockwise": 90
+      },
+      {
+        "triggered": true,
+        "pick": "A",
+        "applied_clockwise": 90
+      },
+      {
+        "triggered": true,
+        "pick": "A",
+        "applied_clockwise": 90
+      },
+      {
+        "triggered": true,
+        "pick": "A",
+        "applied_clockwise": 90
+      },
+      {
+        "triggered": true,
+        "pick": "A",
+        "applied_clockwise": 90
+      },
+      {
+        "triggered": true,
+        "pick": "A",
+        "applied_clockwise": 90
+      }
+    ]
+  },
+  "upright_through_orientation_step": {
+    "triggered": 0
+  },
+  "errors_rotated_oriented": [
+    {
+      "doc_id": "form_1998-01-rot90",
+      "field": "postcode",
+      "truth": "BS1 1HY",
+      "got": "BSI IHY"
+    },
+    {
+      "doc_id": "form_1998-04-rot90",
+      "field": "postcode",
+      "truth": "SA1 5YT",
+      "got": "SAI 5YT"
+    },
+    {
+      "doc_id": "form_1998-06-rot90",
+      "field": "postcode",
+      "truth": "HR1 3HN",
+      "got": "HRI 3HN"
+    },
+    {
+      "doc_id": "form_1998-07-rot90",
+      "field": "postcode",
+      "truth": "HR1 4AN",
+      "got": "HRI 4AN"
+    },
+    {
+      "doc_id": "form_1998-08-rot90",
+      "field": "postcode",
+      "truth": "CH1 3FF",
+      "got": "CHI 3FF"
+    },
+    {
+      "doc_id": "form_1998-09-rot90",
+      "field": "postcode",
+      "truth": "CH1 9BA",
+      "got": "CHI 9BA"
+    },
+    {
+      "doc_id": "form_1998-10-rot90",
+      "field": "postcode",
+      "truth": "LL57 6ZN",
+      "got": "LL57 62N"
+    },
+    {
+      "doc_id": "form_1998-11-rot90",
+      "field": "postcode",
+      "truth": "LL11 5NN",
+      "got": "LLII SNN"
+    },
+    {
+      "doc_id": "form_1998-13-rot90",
+      "field": "postcode",
+      "truth": "BS1 8YJ",
+      "got": "BSI 8YJ"
+    },
+    {
+      "doc_id": "form_1998-14-rot90",
+      "field": "postcode",
+      "truth": "LL11 5XF",
+      "got": "LL11 SXF"
+    },
+    {
+      "doc_id": "form_1998-16-rot90",
+      "field": "postcode",
+      "truth": "BS1 1HY",
+      "got": "BSI IHY"
+    }
+  ],
+  "rows_as_is": [
+    {
+      "doc_id": "form_1998-01-rot90",
+      "type": "form_1998",
+      "classified_as": "form_1998",
+      "rotation_reported": 0,
+      "legible": true,
+      "extracted_as": "form_1998",
+      "got": {
+        "surname": "LLEWELLYN",
+        "forenames": "GARETH",
+        "date_of_birth": "1957-11-10",
+        "address_line1": "105 HEOL HIR",
+        "postcode": "BSI IHY",
+        "passbook_number": "HBS/90/854808",
+        "date_signed": "1998-06-01"
+      },
+      "unreadable": [],
+      "score": {
+        "fields": {
+          "surname": true,
+          "forenames": true,
+          "date_of_birth": true,
+          "address_line1": true,
+          "postcode": false,
+          "passbook_number": true,
+          "date_signed": true
+        },
+        "correct": 6,
+        "n": 7,
+        "critical_wrong": [
+          "postcode"
+        ],
+        "doc_exact": false
+      },
+      "validation": [
+        "postcode: format"
+      ],
+      "record": [
+        "postcode differs from record"
+      ],
+      "discrepancy": null,
+      "usage": {
+        "classify": {
+          "s": 1.6,
+          "in": 1329,
+          "out": 37
+        },
+        "extract": {
+          "s": 1.46,
+          "in": 1534,
+          "out": 124
+        }
+      },
+      "rotation_applied": 0
+    },
+    {
+      "doc_id": "form_1998-02-rot90",
+      "type": "form_1998",
+      "classified_as": "form_1998",
+      "rotation_reported": 0,
+      "legible": true,
+      "extracted_as": "form_1998",
+      "got": {
+        "surname": "O'SULLIVAN",
+        "forenames": "DECLAN",
+        "date_of_birth": "1977-12-21",
+        "address_line1": "55 HARBOUR VIEW",
+        "postcode": "CF10 5JF",
+        "passbook_number": "HBS/79/981040",
+        "date_signed": "1998-10-24"
+      },
+      "unreadable": [],
+      "score": {
+        "fields": {
+          "surname": true,
+          "forenames": true,
+          "date_of_birth": true,
+          "address_line1": true,
+          "postcode": true,
+          "passbook_number": true,
+          "date_signed": true
+        },
+        "correct": 7,
+        "n": 7,
+        "critical_wrong": [],
+        "doc_exact": true
+      },
+      "validation": [],
+      "record": [],
+      "discrepancy": null,
+      "usage": {
+        "classify": {
+          "s": 1.46,
+          "in": 1329,
+          "out": 37
+        },
+        "extract": {
+          "s": 1.83,
+          "in": 1534,
+          "out": 126
+        }
+      },
+      "rotation_applied": 0
+    },
+    {
+      "doc_id": "form_1998-03-rot90",
+      "type": "form_1998",
+      "classified_as": "form_1998",
+      "rotation_reported": 0,
+      "legible": true,
+      "extracted_as": "form_1998",
+      "got": {
+        "surname": "VENKATARAMAN",
+        "forenames": "PRIYA",
+        "date_of_birth": "1943-11-19",
+        "address_line1": "12 STATION TERRACE",
+        "postcode": "NP20 1YP",
+        "passbook_number": "HBS/80/235156",
+        "date_signed": "1998-06-06"
+      },
+      "unreadable": [],
+      "score": {
+        "fields": {
+          "surname": true,
+          "forenames": true,
+          "date_of_birth": true,
+          "address_line1": true,
+          "postcode": true,
+          "passbook_number": true,
+          "date_signed": true
+        },
+        "correct": 7,
+        "n": 7,
+        "critical_wrong": [],
+        "doc_exact": true
+      },
+      "validation": [],
+      "record": [],
+      "discrepancy": null,
+      "usage": {
+        "classify": {
+          "s": 1.73,
+          "in": 1329,
+          "out": 37
+        },
+        "extract": {
+          "s": 1.19,
+          "in": 1534,
+          "out": 124
+        }
+      },
+      "rotation_applied": 0
+    },
+    {
+      "doc_id": "form_1998-04-rot90",
+      "type": "form_1998",
+      "classified_as": "form_1998",
+      "rotation_reported": 0,
+      "legible": true,
+      "extracted_as": "form_1998",
+      "got": {
+        "surname": "VAUGHAN",
+        "forenames": "ELIN",
+        "date_of_birth": "1957-04-16",
+        "address_line1": "75 QUARRY BANK",
+        "postcode": "SAI SYT",
+        "passbook_number": "HBS/32/711510",
+        "date_signed": "1998-12-11"
+      },
+      "unreadable": [],
+      "score": {
+        "fields": {
+          "surname": true,
+          "forenames": true,
+          "date_of_birth": true,
+          "address_line1": true,
+          "postcode": false,
+          "passbook_number": true,
+          "date_signed": true
+        },
+        "correct": 6,
+        "n": 7,
+        "critical_wrong": [
+          "postcode"
+        ],
+        "doc_exact": false
+      },
+      "validation": [
+        "postcode: format"
+      ],
+      "record": [
+        "postcode differs from record"
+      ],
+      "discrepancy": null,
+      "usage": {
+        "classify": {
+          "s": 1.9,
+          "in": 1329,
+          "out": 37
+        },
+        "extract": {
+          "s": 1.32,
+          "in": 1534,
+          "out": 121
+        }
+      },
+      "rotation_applied": 0
+    },
+    {
+      "doc_id": "form_1998-05-rot90",
+      "type": "form_1998",
+      "classified_as": "form_1998",
+      "rotation_reported": 0,
+      "legible": true,
+      "extracted_as": "form_1998",
+      "got": {
+        "surname": "OKAFOR",
+        "forenames": "OWEN",
+        "date_of_birth": "1953-07-23",
+        "address_line1": "29 ROPEWALK LANE",
+        "postcode": "CF10 6LG",
+        "passbook_number": "HBS/81/703849",
+        "date_signed": "1998-06-08"
+      },
+      "unreadable": [],
+      "score": {
+        "fields": {
+          "surname": true,
+          "forenames": true,
+          "date_of_birth": true,
+          "address_line1": true,
+          "postcode": true,
+          "passbook_number": true,
+          "date_signed": true
+        },
+        "correct": 7,
+        "n": 7,
+        "critical_wrong": [],
+        "doc_exact": true
+      },
+      "validation": [],
+      "record": [],
+      "discrepancy": null,
+      "usage": {
+        "classify": {
+          "s": 1.58,
+          "in": 1329,
+          "out": 37
+        },
+        "extract": {
+          "s": 1.6,
+          "in": 1534,
+          "out": 125
+        }
+      },
+      "rotation_applied": 0
+    },
+    {
+      "doc_id": "form_1998-06-rot90",
+      "type": "form_1998",
+      "classified_as": "form_1998",
+      "rotation_reported": 0,
+      "legible": true,
+      "extracted_as": "form_1998",
+      "got": {
+        "surname": "MENSAH",
+        "forenames": "KWAME",
+        "date_of_birth": "1975-05-24",
+        "address_line1": "110 LINDEN AVENUE",
+        "postcode": "HRI 3HN",
+        "passbook_number": "HBS/29/620923",
+        "date_signed": "1998-04-11"
+      },
+      "unreadable": [],
+      "score": {
+        "fields": {
+          "surname": true,
+          "forenames": true,
+          "date_of_birth": true,
+          "address_line1": true,
+          "postcode": false,
+          "passbook_number": true,
+          "date_signed": true
+        },
+        "correct": 6,
+        "n": 7,
+        "critical_wrong": [
+          "postcode"
+        ],
+        "doc_exact": false
+      },
+      "validation": [
+        "postcode: format"
+      ],
+      "record": [
+        "postcode differs from record"
+      ],
+      "discrepancy": null,
+      "usage": {
+        "classify": {
+          "s": 1.62,
+          "in": 1329,
+          "out": 37
+        },
+        "extract": {
+          "s": 1.25,
+          "in": 1534,
+          "out": 124
+        }
+      },
+      "rotation_applied": 0
+    },
+    {
+      "doc_id": "form_1998-07-rot90",
+      "type": "form_1998",
+      "classified_as": "form_1998",
+      "rotation_reported": 0,
+      "legible": true,
+      "extracted_as": "form_1998",
+      "got": {
+        "surname": "ADEYEMI",
+        "forenames": "SAMUEL",
+        "date_of_birth": "1946-10-26",
+        "address_line1": "93 VICTORIA PARADE",
+        "postcode": "HR1 4AN",
+        "passbook_number": "HBS/63/102449",
+        "date_signed": "1998-11-06"
+      },
+      "unreadable": [],
+      "score": {
+        "fields": {
+          "surname": true,
+          "forenames": true,
+          "date_of_birth": true,
+          "address_line1": true,
+          "postcode": true,
+          "passbook_number": true,
+          "date_signed": true
+        },
+        "correct": 7,
+        "n": 7,
+        "critical_wrong": [],
+        "doc_exact": true
+      },
+      "validation": [],
+      "record": [],
+      "discrepancy": null,
+      "usage": {
+        "classify": {
+          "s": 1.49,
+          "in": 1329,
+          "out": 37
+        },
+        "extract": {
+          "s": 1.34,
+          "in": 1534,
+          "out": 123
+        }
+      },
+      "rotation_applied": 0
+    },
+    {
+      "doc_id": "form_1998-08-rot90",
+      "type": "form_1998",
+      "classified_as": "form_1998",
+      "rotation_reported": 0,
+      "legible": true,
+      "extracted_as": "form_1998",
+      "got": {
+        "surname": "ASHWORTH",
+        "forenames": "MARGARET",
+        "date_of_birth": "1972-02-13",
+        "address_line1": "29 FFORDD PENTRE",
+        "postcode": "CHI 3FF",
+        "passbook_number": "HBS/44/588223",
+        "date_signed": "1998-09-13"
+      },
+      "unreadable": [],
+      "score": {
+        "fields": {
+          "surname": true,
+          "forenames": true,
+          "date_of_birth": true,
+          "address_line1": true,
+          "postcode": false,
+          "passbook_number": true,
+          "date_signed": true
+        },
+        "correct": 6,
+        "n": 7,
+        "critical_wrong": [
+          "postcode"
+        ],
+        "doc_exact": false
+      },
+      "validation": [
+        "postcode: format"
+      ],
+      "record": [
+        "postcode differs from record"
+      ],
+      "discrepancy": null,
+      "usage": {
+        "classify": {
+          "s": 1.73,
+          "in": 1329,
+          "out": 37
+        },
+        "extract": {
+          "s": 1.26,
+          "in": 1534,
+          "out": 124
+        }
+      },
+      "rotation_applied": 0
+    },
+    {
+      "doc_id": "form_1998-09-rot90",
+      "type": "form_1998",
+      "classified_as": "form_1998",
+      "rotation_reported": 0,
+      "legible": true,
+      "extracted_as": "form_1998",
+      "got": {
+        "surname": "SANDVIK",
+        "forenames": "INGRID",
+        "date_of_birth": "1947-02-21",
+        "address_line1": "25 CANAL SIDE",
+        "postcode": "CHI 9BA",
+        "passbook_number": "HBS/79/403800",
+        "date_signed": "1998-11-07"
+      },
+      "unreadable": [],
+      "score": {
+        "fields": {
+          "surname": true,
+          "forenames": true,
+          "date_of_birth": true,
+          "address_line1": true,
+          "postcode": false,
+          "passbook_number": true,
+          "date_signed": true
+        },
+        "correct": 6,
+        "n": 7,
+        "critical_wrong": [
+          "postcode"
+        ],
+        "doc_exact": false
+      },
+      "validation": [
+        "postcode: format"
+      ],
+      "record": [
+        "passbook differs from legacy record",
+        "postcode differs from record"
+      ],
+      "discrepancy": "passbook number on form differs from legacy record",
+      "usage": {
+        "classify": {
+          "s": 1.53,
+          "in": 1329,
+          "out": 37
+        },
+        "extract": {
+          "s": 1.14,
+          "in": 1534,
+          "out": 121
+        }
+      },
+      "rotation_applied": 0
+    },
+    {
+      "doc_id": "form_1998-10-rot90",
+      "type": "form_1998",
+      "classified_as": "form_1998",
+      "rotation_reported": 0,
+      "legible": true,
+      "extracted_as": "form_1998",
+      "got": {
+        "surname": "RAHMAN",
+        "forenames": "AISHA",
+        "date_of_birth": "1965-01-18",
+        "address_line1": "40 TOWER HILL ROAD",
+        "postcode": "LL57 62N",
+        "passbook_number": "HBS/55/476502",
+        "date_signed": "1998-10-23"
+      },
+      "unreadable": [],
+      "score": {
+        "fields": {
+          "surname": true,
+          "forenames": true,
+          "date_of_birth": true,
+          "address_line1": true,
+          "postcode": false,
+          "passbook_number": true,
+          "date_signed": true
+        },
+        "correct": 6,
+        "n": 7,
+        "critical_wrong": [
+          "postcode"
+        ],
+        "doc_exact": false
+      },
+      "validation": [
+        "postcode: format"
+      ],
+      "record": [
+        "postcode differs from record"
+      ],
+      "discrepancy": null,
+      "usage": {
+        "classify": {
+          "s": 1.5,
+          "in": 1329,
+          "out": 37
+        },
+        "extract": {
+          "s": 1.51,
+          "in": 1534,
+          "out": 125
+        }
+      },
+      "rotation_applied": 0
+    },
+    {
+      "doc_id": "form_1998-11-rot90",
+      "type": "form_1998",
+      "classified_as": "form_1998",
+      "rotation_reported": 0,
+      "legible": true,
+      "extracted_as": "form_1998",
+      "got": {
+        "surname": "THISTLEWOOD",
+        "forenames": "BEATRICE",
+        "date_of_birth": "1941-12-23",
+        "address_line1": "56 CASTLE MEWS",
+        "postcode": "LL11 5NN",
+        "passbook_number": "HBS/98/208915",
+        "date_signed": "1998-10-09"
+      },
+      "unreadable": [],
+      "score": {
+        "fields": {
+          "surname": true,
+          "forenames": true,
+          "date_of_birth": true,
+          "address_line1": true,
+          "postcode": true,
+          "passbook_number": true,
+          "date_signed": true
+        },
+        "correct": 7,
+        "n": 7,
+        "critical_wrong": [],
+        "doc_exact": true
+      },
+      "validation": [],
+      "record": [],
+      "discrepancy": null,
+      "usage": {
+        "classify": {
+          "s": 1.04,
+          "in": 1329,
+          "out": 37
+        },
+        "extract": {
+          "s": 1.26,
+          "in": 1534,
+          "out": 126
+        }
+      },
+      "rotation_applied": 0
+    },
+    {
+      "doc_id": "form_1998-12-rot90",
+      "type": "form_1998",
+      "classified_as": "form_1998",
+      "rotation_reported": 0,
+      "legible": true,
+      "extracted_as": "form_1998",
+      "got": {
+        "surname": "KOWALCZYK",
+        "forenames": "TOMASZ",
+        "date_of_birth": "1971-06-25",
+        "address_line1": "132 MILL RACE CLOSE",
+        "postcode": "SY23 4ZY",
+        "passbook_number": "HBS/24/581546",
+        "date_signed": "1998-11-09"
+      },
+      "unreadable": [],
+      "score": {
+        "fields": {
+          "surname": true,
+          "forenames": true,
+          "date_of_birth": true,
+          "address_line1": true,
+          "postcode": true,
+          "passbook_number": true,
+          "date_signed": true
+        },
+        "correct": 7,
+        "n": 7,
+        "critical_wrong": [],
+        "doc_exact": true
+      },
+      "validation": [],
+      "record": [],
+      "discrepancy": null,
+      "usage": {
+        "classify": {
+          "s": 1.07,
+          "in": 1329,
+          "out": 37
+        },
+        "extract": {
+          "s": 1.48,
+          "in": 1534,
+          "out": 128
+        }
+      },
+      "rotation_applied": 0
+    },
+    {
+      "doc_id": "form_1998-13-rot90",
+      "type": "form_1998",
+      "classified_as": "form_1998",
+      "rotation_reported": 0,
+      "legible": true,
+      "extracted_as": "form_1998",
+      "got": {
+        "surname": "BEVAN",
+        "forenames": "HUW",
+        "date_of_birth": "1948-11-17",
+        "address_line1": "80 ORCHARD RISE",
+        "postcode": "BSI 8YJ",
+        "passbook_number": "HBS/30/232317",
+        "date_signed": "1998-10-18"
+      },
+      "unreadable": [],
+      "score": {
+        "fields": {
+          "surname": true,
+          "forenames": true,
+          "date_of_birth": true,
+          "address_line1": true,
+          "postcode": false,
+          "passbook_number": true,
+          "date_signed": true
+        },
+        "correct": 6,
+        "n": 7,
+        "critical_wrong": [
+          "postcode"
+        ],
+        "doc_exact": false
+      },
+      "validation": [
+        "postcode: format"
+      ],
+      "record": [
+        "postcode differs from record"
+      ],
+      "discrepancy": null,
+      "usage": {
+        "classify": {
+          "s": 1.45,
+          "in": 1329,
+          "out": 37
+        },
+        "extract": {
+          "s": 2.22,
+          "in": 1534,
+          "out": 123
+        }
+      },
+      "rotation_applied": 0
+    },
+    {
+      "doc_id": "form_1998-14-rot90",
+      "type": "form_1998",
+      "classified_as": "form_1998",
+      "rotation_reported": 0,
+      "legible": true,
+      "extracted_as": "form_1998",
+      "got": {
+        "surname": "BRENNAN",
+        "forenames": "SIOBHAN",
+        "date_of_birth": "1952-03-14",
+        "address_line1": "74 KINGSWAY GARDENS",
+        "postcode": "LL11 SXF",
+        "passbook_number": "HBS/40/870989",
+        "date_signed": "1998-07-17"
+      },
+      "unreadable": [],
+      "score": {
+        "fields": {
+          "surname": true,
+          "forenames": true,
+          "date_of_birth": true,
+          "address_line1": true,
+          "postcode": false,
+          "passbook_number": true,
+          "date_signed": true
+        },
+        "correct": 6,
+        "n": 7,
+        "critical_wrong": [
+          "postcode"
+        ],
+        "doc_exact": false
+      },
+      "validation": [
+        "postcode: format"
+      ],
+      "record": [
+        "postcode differs from record"
+      ],
+      "discrepancy": null,
+      "usage": {
+        "classify": {
+          "s": 1.39,
+          "in": 1329,
+          "out": 37
+        },
+        "extract": {
+          "s": 1.31,
+          "in": 1534,
+          "out": 125
+        }
+      },
+      "rotation_applied": 0
+    },
+    {
+      "doc_id": "form_1998-15-rot90",
+      "type": "form_1998",
+      "classified_as": "form_1998",
+      "rotation_reported": 0,
+      "legible": true,
+      "extracted_as": "form_1998",
+      "got": {
+        "surname": "HADDAD",
+        "forenames": "FATIMA",
+        "date_of_birth": "1974-01-20",
+        "address_line1": "85 ST TEILO ROAD",
+        "postcode": "NP20 7SQ",
+        "passbook_number": "HBS/85/887785",
+        "date_signed": "1998-04-08"
+      },
+      "unreadable": [],
+      "score": {
+        "fields": {
+          "surname": true,
+          "forenames": true,
+          "date_of_birth": true,
+          "address_line1": true,
+          "postcode": true,
+          "passbook_number": true,
+          "date_signed": false
+        },
+        "correct": 6,
+        "n": 7,
+        "critical_wrong": [],
+        "doc_exact": false
+      },
+      "validation": [],
+      "record": [],
+      "discrepancy": null,
+      "usage": {
+        "classify": {
+          "s": 1.7,
+          "in": 1329,
+          "out": 37
+        },
+        "extract": {
+          "s": 1.19,
+          "in": 1534,
+          "out": 124
+        }
+      },
+      "rotation_applied": 0
+    },
+    {
+      "doc_id": "form_1998-16-rot90",
+      "type": "form_1998",
+      "classified_as": "form_1998",
+      "rotation_reported": 0,
+      "legible": true,
+      "extracted_as": "form_1998",
+      "got": {
+        "surname": "LLEWELLYN",
+        "forenames": "GARETH",
+        "date_of_birth": "1957-11-10",
+        "address_line1": "105 HEOL HIR",
+        "postcode": "BS1 1HY",
+        "passbook_number": "HBS/90/854808",
+        "date_signed": "1998-12-15"
+      },
+      "unreadable": [],
+      "score": {
+        "fields": {
+          "surname": true,
+          "forenames": true,
+          "date_of_birth": true,
+          "address_line1": true,
+          "postcode": true,
+          "passbook_number": true,
+          "date_signed": true
+        },
+        "correct": 7,
+        "n": 7,
+        "critical_wrong": [],
+        "doc_exact": true
+      },
+      "validation": [],
+      "record": [],
+      "discrepancy": null,
+      "usage": {
+        "classify": {
+          "s": 1.09,
+          "in": 1329,
+          "out": 37
+        },
+        "extract": {
+          "s": 1.31,
+          "in": 1534,
+          "out": 125
+        }
+      },
+      "rotation_applied": 0
+    }
+  ],
+  "rows_low": [
+    {
+      "doc_id": "form_1998-01-rot90",
+      "type": "form_1998",
+      "classified_as": "form_1998",
+      "rotation_reported": 0,
+      "legible": true,
+      "extracted_as": "form_1998",
+      "got": {
+        "surname": "LLEWELLYN",
+        "forenames": "GARETH",
+        "date_of_birth": "1957-11-10",
+        "address_line1": "105 HEOL HIR",
+        "postcode": "B51 1HY",
+        "passbook_number": "HBS/90/854808",
+        "date_signed": "1998-06-01"
+      },
+      "unreadable": [],
+      "score": {
+        "fields": {
+          "surname": true,
+          "forenames": true,
+          "date_of_birth": true,
+          "address_line1": true,
+          "postcode": false,
+          "passbook_number": true,
+          "date_signed": true
+        },
+        "correct": 6,
+        "n": 7,
+        "critical_wrong": [
+          "postcode"
+        ],
+        "doc_exact": false
+      },
+      "validation": [],
+      "record": [
+        "postcode differs from record"
+      ],
+      "discrepancy": null,
+      "usage": {
+        "classify": {
+          "s": 1.41,
+          "in": 503,
+          "out": 37
+        },
+        "extract": {
+          "s": 1.19,
+          "in": 708,
+          "out": 126
+        }
+      },
+      "rotation_applied": 0
+    },
+    {
+      "doc_id": "form_1998-02-rot90",
+      "type": "form_1998",
+      "classified_as": "form_1998",
+      "rotation_reported": 0,
+      "legible": true,
+      "extracted_as": "form_1998",
+      "got": {
+        "surname": "O'SULLIVAN",
+        "forenames": "DECLAN",
+        "date_of_birth": "1977-12-21",
+        "address_line1": "55 HARBOUR VIEW",
+        "postcode": "CF10 5JF",
+        "passbook_number": "HBS/79/981040",
+        "date_signed": "1998-10-24"
+      },
+      "unreadable": [],
+      "score": {
+        "fields": {
+          "surname": true,
+          "forenames": true,
+          "date_of_birth": true,
+          "address_line1": true,
+          "postcode": true,
+          "passbook_number": true,
+          "date_signed": true
+        },
+        "correct": 7,
+        "n": 7,
+        "critical_wrong": [],
+        "doc_exact": true
+      },
+      "validation": [],
+      "record": [],
+      "discrepancy": null,
+      "usage": {
+        "classify": {
+          "s": 1.24,
+          "in": 503,
+          "out": 37
+        },
+        "extract": {
+          "s": 1.22,
+          "in": 708,
+          "out": 126
+        }
+      },
+      "rotation_applied": 0
+    },
+    {
+      "doc_id": "form_1998-03-rot90",
+      "type": "form_1998",
+      "classified_as": "form_1998",
+      "rotation_reported": 0,
+      "legible": true,
+      "extracted_as": "form_1998",
+      "got": {
+        "surname": "VENKATARAMAN",
+        "forenames": "PRIYA",
+        "date_of_birth": "1943-11-19",
+        "address_line1": "12 STATION TERRACE",
+        "postcode": "NP20 1YP",
+        "passbook_number": "HBS/80/235156",
+        "date_signed": "1998-06-06"
+      },
+      "unreadable": [],
+      "score": {
+        "fields": {
+          "surname": true,
+          "forenames": true,
+          "date_of_birth": true,
+          "address_line1": true,
+          "postcode": true,
+          "passbook_number": true,
+          "date_signed": true
+        },
+        "correct": 7,
+        "n": 7,
+        "critical_wrong": [],
+        "doc_exact": true
+      },
+      "validation": [],
+      "record": [],
+      "discrepancy": null,
+      "usage": {
+        "classify": {
+          "s": 1.3,
+          "in": 503,
+          "out": 37
+        },
+        "extract": {
+          "s": 1.23,
+          "in": 708,
+          "out": 124
+        }
+      },
+      "rotation_applied": 0
+    },
+    {
+      "doc_id": "form_1998-04-rot90",
+      "type": "form_1998",
+      "classified_as": "form_1998",
+      "rotation_reported": 0,
+      "legible": true,
+      "extracted_as": "form_1998",
+      "got": {
+        "surname": "VAUGHAN",
+        "forenames": "ELIN",
+        "date_of_birth": "1957-04-16",
+        "address_line1": "75 QUARRY BANK",
+        "postcode": "SAI SYT",
+        "passbook_number": "HBS/32/711510",
+        "date_signed": "1998-12-11"
+      },
+      "unreadable": [],
+      "score": {
+        "fields": {
+          "surname": true,
+          "forenames": true,
+          "date_of_birth": true,
+          "address_line1": true,
+          "postcode": false,
+          "passbook_number": true,
+          "date_signed": true
+        },
+        "correct": 6,
+        "n": 7,
+        "critical_wrong": [
+          "postcode"
+        ],
+        "doc_exact": false
+      },
+      "validation": [
+        "postcode: format"
+      ],
+      "record": [
+        "postcode differs from record"
+      ],
+      "discrepancy": null,
+      "usage": {
+        "classify": {
+          "s": 1.36,
+          "in": 503,
+          "out": 37
+        },
+        "extract": {
+          "s": 1.03,
+          "in": 708,
+          "out": 121
+        }
+      },
+      "rotation_applied": 0
+    },
+    {
+      "doc_id": "form_1998-05-rot90",
+      "type": "form_1998",
+      "classified_as": "form_1998",
+      "rotation_reported": 90,
+      "legible": true,
+      "extracted_as": "form_1998",
+      "got": {
+        "surname": "OKAFOR",
+        "forenames": "OWEN",
+        "date_of_birth": "1953-07-23",
+        "address_line1": "29 ROPEWALK LANE",
+        "postcode": "CF10 6LG",
+        "passbook_number": "HBS/81/703849",
+        "date_signed": "1998-08-06"
+      },
+      "unreadable": [],
+      "score": {
+        "fields": {
+          "surname": true,
+          "forenames": true,
+          "date_of_birth": true,
+          "address_line1": true,
+          "postcode": true,
+          "passbook_number": true,
+          "date_signed": false
+        },
+        "correct": 6,
+        "n": 7,
+        "critical_wrong": [],
+        "doc_exact": false
+      },
+      "validation": [],
+      "record": [],
+      "discrepancy": null,
+      "usage": {
+        "classify": {
+          "s": 1.16,
+          "in": 503,
+          "out": 38
+        },
+        "extract": {
+          "s": 1.0,
+          "in": 708,
+          "out": 125
+        }
+      },
+      "rotation_applied": 0
+    },
+    {
+      "doc_id": "form_1998-06-rot90",
+      "type": "form_1998",
+      "classified_as": "form_1998",
+      "rotation_reported": 90,
+      "legible": true,
+      "extracted_as": "form_1998",
+      "got": {
+        "surname": "MENSAH",
+        "forenames": "KWAME",
+        "date_of_birth": "1975-05-24",
+        "address_line1": "110 LINDEN AVENUE",
+        "postcode": "HR1 3HN",
+        "passbook_number": "HBS/29/620923",
+        "date_signed": "1998-04-11"
+      },
+      "unreadable": [],
+      "score": {
+        "fields": {
+          "surname": true,
+          "forenames": true,
+          "date_of_birth": true,
+          "address_line1": true,
+          "postcode": true,
+          "passbook_number": true,
+          "date_signed": true
+        },
+        "correct": 7,
+        "n": 7,
+        "critical_wrong": [],
+        "doc_exact": true
+      },
+      "validation": [],
+      "record": [],
+      "discrepancy": null,
+      "usage": {
+        "classify": {
+          "s": 1.22,
+          "in": 503,
+          "out": 38
+        },
+        "extract": {
+          "s": 1.03,
+          "in": 708,
+          "out": 124
+        }
+      },
+      "rotation_applied": 0
+    },
+    {
+      "doc_id": "form_1998-07-rot90",
+      "type": "form_1998",
+      "classified_as": "form_1998",
+      "rotation_reported": 90,
+      "legible": true,
+      "extracted_as": "form_1998",
+      "got": {
+        "surname": "ADEYEMI",
+        "forenames": "SAMUEL",
+        "date_of_birth": "1946-10-26",
+        "address_line1": "93 VICTORIA PARADE",
+        "postcode": "HR1 4AN",
+        "passbook_number": "HBS/63/102449",
+        "date_signed": "1998-11-06"
+      },
+      "unreadable": [],
+      "score": {
+        "fields": {
+          "surname": true,
+          "forenames": true,
+          "date_of_birth": true,
+          "address_line1": true,
+          "postcode": true,
+          "passbook_number": true,
+          "date_signed": true
+        },
+        "correct": 7,
+        "n": 7,
+        "critical_wrong": [],
+        "doc_exact": true
+      },
+      "validation": [],
+      "record": [],
+      "discrepancy": null,
+      "usage": {
+        "classify": {
+          "s": 1.38,
+          "in": 503,
+          "out": 38
+        },
+        "extract": {
+          "s": 1.23,
+          "in": 708,
+          "out": 123
+        }
+      },
+      "rotation_applied": 0
+    },
+    {
+      "doc_id": "form_1998-08-rot90",
+      "type": "form_1998",
+      "classified_as": "form_1998",
+      "rotation_reported": 0,
+      "legible": true,
+      "extracted_as": "form_1998",
+      "got": {
+        "surname": "ASHWORTH",
+        "forenames": "MARGARET",
+        "date_of_birth": "1972-02-13",
+        "address_line1": "29 FFORDD PENTRE",
+        "postcode": "CHI 3FF",
+        "passbook_number": "HBS/44/588223",
+        "date_signed": "1998-09-13"
+      },
+      "unreadable": [],
+      "score": {
+        "fields": {
+          "surname": true,
+          "forenames": true,
+          "date_of_birth": true,
+          "address_line1": true,
+          "postcode": false,
+          "passbook_number": true,
+          "date_signed": true
+        },
+        "correct": 6,
+        "n": 7,
+        "critical_wrong": [
+          "postcode"
+        ],
+        "doc_exact": false
+      },
+      "validation": [
+        "postcode: format"
+      ],
+      "record": [
+        "postcode differs from record"
+      ],
+      "discrepancy": null,
+      "usage": {
+        "classify": {
+          "s": 1.33,
+          "in": 503,
+          "out": 37
+        },
+        "extract": {
+          "s": 1.13,
+          "in": 708,
+          "out": 124
+        }
+      },
+      "rotation_applied": 0
+    },
+    {
+      "doc_id": "form_1998-09-rot90",
+      "type": "form_1998",
+      "classified_as": "form_1998",
+      "rotation_reported": 0,
+      "legible": true,
+      "extracted_as": "form_1998",
+      "got": {
+        "surname": "SANDVIK",
+        "forenames": "INGRID",
+        "date_of_birth": "1947-02-21",
+        "address_line1": "25 CANAL SIDE",
+        "postcode": "CH1 9BA",
+        "passbook_number": "HBS/79/403800",
+        "date_signed": "1998-11-07"
+      },
+      "unreadable": [],
+      "score": {
+        "fields": {
+          "surname": true,
+          "forenames": true,
+          "date_of_birth": true,
+          "address_line1": true,
+          "postcode": true,
+          "passbook_number": true,
+          "date_signed": true
+        },
+        "correct": 7,
+        "n": 7,
+        "critical_wrong": [],
+        "doc_exact": true
+      },
+      "validation": [],
+      "record": [
+        "passbook differs from legacy record"
+      ],
+      "discrepancy": "passbook number on form differs from legacy record",
+      "usage": {
+        "classify": {
+          "s": 1.18,
+          "in": 503,
+          "out": 37
+        },
+        "extract": {
+          "s": 1.09,
+          "in": 708,
+          "out": 122
+        }
+      },
+      "rotation_applied": 0
+    },
+    {
+      "doc_id": "form_1998-10-rot90",
+      "type": "form_1998",
+      "classified_as": "form_1998",
+      "rotation_reported": 0,
+      "legible": true,
+      "extracted_as": "form_1998",
+      "got": {
+        "surname": "RAHMAN",
+        "forenames": "AISHA",
+        "date_of_birth": "1965-01-18",
+        "address_line1": "40 TOWER HILL ROAD",
+        "postcode": "LL57 6ZN",
+        "passbook_number": "HBS/55/476502",
+        "date_signed": "1998-10-23"
+      },
+      "unreadable": [],
+      "score": {
+        "fields": {
+          "surname": true,
+          "forenames": true,
+          "date_of_birth": true,
+          "address_line1": true,
+          "postcode": true,
+          "passbook_number": true,
+          "date_signed": true
+        },
+        "correct": 7,
+        "n": 7,
+        "critical_wrong": [],
+        "doc_exact": true
+      },
+      "validation": [],
+      "record": [],
+      "discrepancy": null,
+      "usage": {
+        "classify": {
+          "s": 0.9,
+          "in": 503,
+          "out": 37
+        },
+        "extract": {
+          "s": 1.36,
+          "in": 708,
+          "out": 124
+        }
+      },
+      "rotation_applied": 0
+    },
+    {
+      "doc_id": "form_1998-11-rot90",
+      "type": "form_1998",
+      "classified_as": "form_1998",
+      "rotation_reported": 90,
+      "legible": true,
+      "extracted_as": "form_1998",
+      "got": {
+        "surname": "THISTLEWOOD",
+        "forenames": "BEATRICE",
+        "date_of_birth": "1941-12-23",
+        "address_line1": "56 CASTLE MEWS",
+        "postcode": "LL11 5NN",
+        "passbook_number": "HBS/98/208915",
+        "date_signed": "1998-10-09"
+      },
+      "unreadable": [],
+      "score": {
+        "fields": {
+          "surname": true,
+          "forenames": true,
+          "date_of_birth": true,
+          "address_line1": true,
+          "postcode": true,
+          "passbook_number": true,
+          "date_signed": true
+        },
+        "correct": 7,
+        "n": 7,
+        "critical_wrong": [],
+        "doc_exact": true
+      },
+      "validation": [],
+      "record": [],
+      "discrepancy": null,
+      "usage": {
+        "classify": {
+          "s": 1.18,
+          "in": 503,
+          "out": 38
+        },
+        "extract": {
+          "s": 1.37,
+          "in": 708,
+          "out": 126
+        }
+      },
+      "rotation_applied": 0
+    },
+    {
+      "doc_id": "form_1998-12-rot90",
+      "type": "form_1998",
+      "classified_as": "form_1998",
+      "rotation_reported": 0,
+      "legible": true,
+      "extracted_as": "form_1998",
+      "got": {
+        "surname": "KOWALCZYK",
+        "forenames": "TOMASZ",
+        "date_of_birth": "1971-06-25",
+        "address_line1": "132 MILL RACE CLOSE",
+        "postcode": "SY23 4ZY",
+        "passbook_number": "HBS/24/581546",
+        "date_signed": "1998-11-09"
+      },
+      "unreadable": [],
+      "score": {
+        "fields": {
+          "surname": true,
+          "forenames": true,
+          "date_of_birth": true,
+          "address_line1": true,
+          "postcode": true,
+          "passbook_number": true,
+          "date_signed": true
+        },
+        "correct": 7,
+        "n": 7,
+        "critical_wrong": [],
+        "doc_exact": true
+      },
+      "validation": [],
+      "record": [],
+      "discrepancy": null,
+      "usage": {
+        "classify": {
+          "s": 1.08,
+          "in": 503,
+          "out": 37
+        },
+        "extract": {
+          "s": 1.25,
+          "in": 708,
+          "out": 128
+        }
+      },
+      "rotation_applied": 0
+    },
+    {
+      "doc_id": "form_1998-13-rot90",
+      "type": "form_1998",
+      "classified_as": "form_1998",
+      "rotation_reported": 0,
+      "legible": true,
+      "extracted_as": "form_1998",
+      "got": {
+        "surname": "BEVAN",
+        "forenames": "HUW",
+        "date_of_birth": "1948-11-17",
+        "address_line1": "80 ORCHARD RISE",
+        "postcode": "BS1 8YJ",
+        "passbook_number": "HBS/30/232317",
+        "date_signed": "1998-10-18"
+      },
+      "unreadable": [],
+      "score": {
+        "fields": {
+          "surname": true,
+          "forenames": true,
+          "date_of_birth": true,
+          "address_line1": true,
+          "postcode": true,
+          "passbook_number": true,
+          "date_signed": true
+        },
+        "correct": 7,
+        "n": 7,
+        "critical_wrong": [],
+        "doc_exact": true
+      },
+      "validation": [],
+      "record": [],
+      "discrepancy": null,
+      "usage": {
+        "classify": {
+          "s": 0.94,
+          "in": 503,
+          "out": 37
+        },
+        "extract": {
+          "s": 1.36,
+          "in": 708,
+          "out": 123
+        }
+      },
+      "rotation_applied": 0
+    },
+    {
+      "doc_id": "form_1998-14-rot90",
+      "type": "form_1998",
+      "classified_as": "form_1998",
+      "rotation_reported": 90,
+      "legible": true,
+      "extracted_as": "form_1998",
+      "got": {
+        "surname": "BRENNAN",
+        "forenames": "SIOBHAN",
+        "date_of_birth": "1952-03-14",
+        "address_line1": "74 KINGSWAY GARDENS",
+        "postcode": "LL11 5XF",
+        "passbook_number": "HBS/40/870989",
+        "date_signed": "1998-07-17"
+      },
+      "unreadable": [],
+      "score": {
+        "fields": {
+          "surname": true,
+          "forenames": true,
+          "date_of_birth": true,
+          "address_line1": true,
+          "postcode": true,
+          "passbook_number": true,
+          "date_signed": true
+        },
+        "correct": 7,
+        "n": 7,
+        "critical_wrong": [],
+        "doc_exact": true
+      },
+      "validation": [],
+      "record": [],
+      "discrepancy": null,
+      "usage": {
+        "classify": {
+          "s": 1.72,
+          "in": 503,
+          "out": 38
+        },
+        "extract": {
+          "s": 1.11,
+          "in": 708,
+          "out": 127
+        }
+      },
+      "rotation_applied": 0
+    },
+    {
+      "doc_id": "form_1998-15-rot90",
+      "type": "form_1998",
+      "classified_as": "form_1998",
+      "rotation_reported": 0,
+      "legible": true,
+      "extracted_as": "form_1998",
+      "got": {
+        "surname": "HADDAD",
+        "forenames": "FATIMA",
+        "date_of_birth": "1974-01-20",
+        "address_line1": "85 ST TEILO ROAD",
+        "postcode": "NP20 7SQ",
+        "passbook_number": "HBS/85/887785",
+        "date_signed": "1998-04-08"
+      },
+      "unreadable": [],
+      "score": {
+        "fields": {
+          "surname": true,
+          "forenames": true,
+          "date_of_birth": true,
+          "address_line1": true,
+          "postcode": true,
+          "passbook_number": true,
+          "date_signed": false
+        },
+        "correct": 6,
+        "n": 7,
+        "critical_wrong": [],
+        "doc_exact": false
+      },
+      "validation": [],
+      "record": [],
+      "discrepancy": null,
+      "usage": {
+        "classify": {
+          "s": 1.16,
+          "in": 503,
+          "out": 37
+        },
+        "extract": {
+          "s": 1.3,
+          "in": 708,
+          "out": 124
+        }
+      },
+      "rotation_applied": 0
+    },
+    {
+      "doc_id": "form_1998-16-rot90",
+      "type": "form_1998",
+      "classified_as": "form_1998",
+      "rotation_reported": 90,
+      "legible": true,
+      "extracted_as": "form_1998",
+      "got": {
+        "surname": "LLEWELLYN",
+        "forenames": "GARETH",
+        "date_of_birth": "1957-11-10",
+        "address_line1": "105 HEOL HIR",
+        "postcode": "BSI IHY",
+        "passbook_number": "HBS/90/854808",
+        "date_signed": "1998-12-15"
+      },
+      "unreadable": [],
+      "score": {
+        "fields": {
+          "surname": true,
+          "forenames": true,
+          "date_of_birth": true,
+          "address_line1": true,
+          "postcode": false,
+          "passbook_number": true,
+          "date_signed": true
+        },
+        "correct": 6,
+        "n": 7,
+        "critical_wrong": [
+          "postcode"
+        ],
+        "doc_exact": false
+      },
+      "validation": [
+        "postcode: format"
+      ],
+      "record": [
+        "postcode differs from record"
+      ],
+      "discrepancy": null,
+      "usage": {
+        "classify": {
+          "s": 0.94,
+          "in": 503,
+          "out": 38
+        },
+        "extract": {
+          "s": 1.13,
+          "in": 708,
+          "out": 124
+        }
+      },
+      "rotation_applied": 0
+    }
+  ],
+  "rows_oriented": [
+    {
+      "doc_id": "form_1998-01-rot90",
+      "type": "form_1998",
+      "classified_as": "form_1998",
+      "rotation_reported": null,
+      "legible": null,
+      "extracted_as": "form_1998",
+      "got": {
+        "surname": "LLEWELLYN",
+        "forenames": "GARETH",
+        "date_of_birth": "1957-11-10",
+        "address_line1": "105 HEOL HIR",
+        "postcode": "BSI IHY",
+        "passbook_number": "HBS/90/854808",
+        "date_signed": "1998-06-01"
+      },
+      "unreadable": [],
+      "score": {
+        "fields": {
+          "surname": true,
+          "forenames": true,
+          "date_of_birth": true,
+          "address_line1": true,
+          "postcode": false,
+          "passbook_number": true,
+          "date_signed": true
+        },
+        "correct": 6,
+        "n": 7,
+        "critical_wrong": [
+          "postcode"
+        ],
+        "doc_exact": false
+      },
+      "validation": [
+        "postcode: format"
+      ],
+      "record": [
+        "postcode differs from record"
+      ],
+      "discrepancy": null,
+      "usage": {
+        "extract": {
+          "s": 1.21,
+          "in": 1534,
+          "out": 124
+        }
+      },
+      "orientation": {
+        "triggered": true,
+        "pick": "A",
+        "applied_clockwise": 90
+      }
+    },
+    {
+      "doc_id": "form_1998-02-rot90",
+      "type": "form_1998",
+      "classified_as": "form_1998",
+      "rotation_reported": null,
+      "legible": null,
+      "extracted_as": "form_1998",
+      "got": {
+        "surname": "O'SULLIVAN",
+        "forenames": "DECLAN",
+        "date_of_birth": "1977-12-21",
+        "address_line1": "55 HARBOUR VIEW",
+        "postcode": "CF10 5JF",
+        "passbook_number": "HBS/79/981040",
+        "date_signed": "1998-10-24"
+      },
+      "unreadable": [],
+      "score": {
+        "fields": {
+          "surname": true,
+          "forenames": true,
+          "date_of_birth": true,
+          "address_line1": true,
+          "postcode": true,
+          "passbook_number": true,
+          "date_signed": true
+        },
+        "correct": 7,
+        "n": 7,
+        "critical_wrong": [],
+        "doc_exact": true
+      },
+      "validation": [],
+      "record": [],
+      "discrepancy": null,
+      "usage": {
+        "extract": {
+          "s": 1.48,
+          "in": 1534,
+          "out": 126
+        }
+      },
+      "orientation": {
+        "triggered": true,
+        "pick": "A",
+        "applied_clockwise": 90
+      }
+    },
+    {
+      "doc_id": "form_1998-03-rot90",
+      "type": "form_1998",
+      "classified_as": "form_1998",
+      "rotation_reported": null,
+      "legible": null,
+      "extracted_as": "form_1998",
+      "got": {
+        "surname": "VENKATARAMAN",
+        "forenames": "PRIYA",
+        "date_of_birth": "1943-11-19",
+        "address_line1": "12 STATION TERRACE",
+        "postcode": "NP20 1YP",
+        "passbook_number": "HBS/80/235156",
+        "date_signed": "1998-06-06"
+      },
+      "unreadable": [],
+      "score": {
+        "fields": {
+          "surname": true,
+          "forenames": true,
+          "date_of_birth": true,
+          "address_line1": true,
+          "postcode": true,
+          "passbook_number": true,
+          "date_signed": true
+        },
+        "correct": 7,
+        "n": 7,
+        "critical_wrong": [],
+        "doc_exact": true
+      },
+      "validation": [],
+      "record": [],
+      "discrepancy": null,
+      "usage": {
+        "extract": {
+          "s": 1.34,
+          "in": 1534,
+          "out": 124
+        }
+      },
+      "orientation": {
+        "triggered": true,
+        "pick": "A",
+        "applied_clockwise": 90
+      }
+    },
+    {
+      "doc_id": "form_1998-04-rot90",
+      "type": "form_1998",
+      "classified_as": "form_1998",
+      "rotation_reported": null,
+      "legible": null,
+      "extracted_as": "form_1998",
+      "got": {
+        "surname": "VAUGHAN",
+        "forenames": "ELIN",
+        "date_of_birth": "1957-04-16",
+        "address_line1": "75 QUARRY BANK",
+        "postcode": "SAI 5YT",
+        "passbook_number": "HBS/32/711510",
+        "date_signed": "1998-12-11"
+      },
+      "unreadable": [],
+      "score": {
+        "fields": {
+          "surname": true,
+          "forenames": true,
+          "date_of_birth": true,
+          "address_line1": true,
+          "postcode": false,
+          "passbook_number": true,
+          "date_signed": true
+        },
+        "correct": 6,
+        "n": 7,
+        "critical_wrong": [
+          "postcode"
+        ],
+        "doc_exact": false
+      },
+      "validation": [
+        "postcode: format"
+      ],
+      "record": [
+        "postcode differs from record"
+      ],
+      "discrepancy": null,
+      "usage": {
+        "extract": {
+          "s": 1.73,
+          "in": 1534,
+          "out": 122
+        }
+      },
+      "orientation": {
+        "triggered": true,
+        "pick": "A",
+        "applied_clockwise": 90
+      }
+    },
+    {
+      "doc_id": "form_1998-05-rot90",
+      "type": "form_1998",
+      "classified_as": "form_1998",
+      "rotation_reported": null,
+      "legible": null,
+      "extracted_as": "form_1998",
+      "got": {
+        "surname": "OKAFOR",
+        "forenames": "OWEN",
+        "date_of_birth": "1953-07-23",
+        "address_line1": "29 ROPEWALK LANE",
+        "postcode": "CF10 6LG",
+        "passbook_number": "HBS/81/703849",
+        "date_signed": "1998-06-08"
+      },
+      "unreadable": [],
+      "score": {
+        "fields": {
+          "surname": true,
+          "forenames": true,
+          "date_of_birth": true,
+          "address_line1": true,
+          "postcode": true,
+          "passbook_number": true,
+          "date_signed": true
+        },
+        "correct": 7,
+        "n": 7,
+        "critical_wrong": [],
+        "doc_exact": true
+      },
+      "validation": [],
+      "record": [],
+      "discrepancy": null,
+      "usage": {
+        "extract": {
+          "s": 1.42,
+          "in": 1534,
+          "out": 125
+        }
+      },
+      "orientation": {
+        "triggered": true,
+        "pick": "A",
+        "applied_clockwise": 90
+      }
+    },
+    {
+      "doc_id": "form_1998-06-rot90",
+      "type": "form_1998",
+      "classified_as": "form_1998",
+      "rotation_reported": null,
+      "legible": null,
+      "extracted_as": "form_1998",
+      "got": {
+        "surname": "MENSAH",
+        "forenames": "KWAME",
+        "date_of_birth": "1975-05-24",
+        "address_line1": "110 LINDEN AVENUE",
+        "postcode": "HRI 3HN",
+        "passbook_number": "HBS/29/620923",
+        "date_signed": "1998-04-11"
+      },
+      "unreadable": [],
+      "score": {
+        "fields": {
+          "surname": true,
+          "forenames": true,
+          "date_of_birth": true,
+          "address_line1": true,
+          "postcode": false,
+          "passbook_number": true,
+          "date_signed": true
+        },
+        "correct": 6,
+        "n": 7,
+        "critical_wrong": [
+          "postcode"
+        ],
+        "doc_exact": false
+      },
+      "validation": [
+        "postcode: format"
+      ],
+      "record": [
+        "postcode differs from record"
+      ],
+      "discrepancy": null,
+      "usage": {
+        "extract": {
+          "s": 1.57,
+          "in": 1534,
+          "out": 124
+        }
+      },
+      "orientation": {
+        "triggered": true,
+        "pick": "A",
+        "applied_clockwise": 90
+      }
+    },
+    {
+      "doc_id": "form_1998-07-rot90",
+      "type": "form_1998",
+      "classified_as": "form_1998",
+      "rotation_reported": null,
+      "legible": null,
+      "extracted_as": "form_1998",
+      "got": {
+        "surname": "ADEYEMI",
+        "forenames": "SAMUEL",
+        "date_of_birth": "1946-10-26",
+        "address_line1": "93 VICTORIA PARADE",
+        "postcode": "HRI 4AN",
+        "passbook_number": "HBS/63/102449",
+        "date_signed": "1998-11-06"
+      },
+      "unreadable": [],
+      "score": {
+        "fields": {
+          "surname": true,
+          "forenames": true,
+          "date_of_birth": true,
+          "address_line1": true,
+          "postcode": false,
+          "passbook_number": true,
+          "date_signed": true
+        },
+        "correct": 6,
+        "n": 7,
+        "critical_wrong": [
+          "postcode"
+        ],
+        "doc_exact": false
+      },
+      "validation": [
+        "postcode: format"
+      ],
+      "record": [
+        "postcode differs from record"
+      ],
+      "discrepancy": null,
+      "usage": {
+        "extract": {
+          "s": 1.12,
+          "in": 1534,
+          "out": 123
+        }
+      },
+      "orientation": {
+        "triggered": true,
+        "pick": "A",
+        "applied_clockwise": 90
+      }
+    },
+    {
+      "doc_id": "form_1998-08-rot90",
+      "type": "form_1998",
+      "classified_as": "form_1998",
+      "rotation_reported": null,
+      "legible": null,
+      "extracted_as": "form_1998",
+      "got": {
+        "surname": "ASHWORTH",
+        "forenames": "MARGARET",
+        "date_of_birth": "1972-02-13",
+        "address_line1": "29 FFORDD PENTRE",
+        "postcode": "CHI 3FF",
+        "passbook_number": "HBS/44/588223",
+        "date_signed": "1998-09-13"
+      },
+      "unreadable": [],
+      "score": {
+        "fields": {
+          "surname": true,
+          "forenames": true,
+          "date_of_birth": true,
+          "address_line1": true,
+          "postcode": false,
+          "passbook_number": true,
+          "date_signed": true
+        },
+        "correct": 6,
+        "n": 7,
+        "critical_wrong": [
+          "postcode"
+        ],
+        "doc_exact": false
+      },
+      "validation": [
+        "postcode: format"
+      ],
+      "record": [
+        "postcode differs from record"
+      ],
+      "discrepancy": null,
+      "usage": {
+        "extract": {
+          "s": 1.39,
+          "in": 1534,
+          "out": 124
+        }
+      },
+      "orientation": {
+        "triggered": true,
+        "pick": "A",
+        "applied_clockwise": 90
+      }
+    },
+    {
+      "doc_id": "form_1998-09-rot90",
+      "type": "form_1998",
+      "classified_as": "form_1998",
+      "rotation_reported": null,
+      "legible": null,
+      "extracted_as": "form_1998",
+      "got": {
+        "surname": "SANDVIK",
+        "forenames": "INGRID",
+        "date_of_birth": "1947-02-21",
+        "address_line1": "25 CANAL SIDE",
+        "postcode": "CHI 9BA",
+        "passbook_number": "HBS/79/403800",
+        "date_signed": "1998-11-07"
+      },
+      "unreadable": [],
+      "score": {
+        "fields": {
+          "surname": true,
+          "forenames": true,
+          "date_of_birth": true,
+          "address_line1": true,
+          "postcode": false,
+          "passbook_number": true,
+          "date_signed": true
+        },
+        "correct": 6,
+        "n": 7,
+        "critical_wrong": [
+          "postcode"
+        ],
+        "doc_exact": false
+      },
+      "validation": [
+        "postcode: format"
+      ],
+      "record": [
+        "passbook differs from legacy record",
+        "postcode differs from record"
+      ],
+      "discrepancy": "passbook number on form differs from legacy record",
+      "usage": {
+        "extract": {
+          "s": 1.11,
+          "in": 1534,
+          "out": 121
+        }
+      },
+      "orientation": {
+        "triggered": true,
+        "pick": "A",
+        "applied_clockwise": 90
+      }
+    },
+    {
+      "doc_id": "form_1998-10-rot90",
+      "type": "form_1998",
+      "classified_as": "form_1998",
+      "rotation_reported": null,
+      "legible": null,
+      "extracted_as": "form_1998",
+      "got": {
+        "surname": "RAHMAN",
+        "forenames": "AISHA",
+        "date_of_birth": "1965-01-18",
+        "address_line1": "40 TOWER HILL ROAD",
+        "postcode": "LL57 62N",
+        "passbook_number": "HBS/55/476502",
+        "date_signed": "1998-10-23"
+      },
+      "unreadable": [],
+      "score": {
+        "fields": {
+          "surname": true,
+          "forenames": true,
+          "date_of_birth": true,
+          "address_line1": true,
+          "postcode": false,
+          "passbook_number": true,
+          "date_signed": true
+        },
+        "correct": 6,
+        "n": 7,
+        "critical_wrong": [
+          "postcode"
+        ],
+        "doc_exact": false
+      },
+      "validation": [
+        "postcode: format"
+      ],
+      "record": [
+        "postcode differs from record"
+      ],
+      "discrepancy": null,
+      "usage": {
+        "extract": {
+          "s": 1.51,
+          "in": 1534,
+          "out": 125
+        }
+      },
+      "orientation": {
+        "triggered": true,
+        "pick": "A",
+        "applied_clockwise": 90
+      }
+    },
+    {
+      "doc_id": "form_1998-11-rot90",
+      "type": "form_1998",
+      "classified_as": "form_1998",
+      "rotation_reported": null,
+      "legible": null,
+      "extracted_as": "form_1998",
+      "got": {
+        "surname": "THISTLEWOOD",
+        "forenames": "BEATRICE",
+        "date_of_birth": "1941-12-23",
+        "address_line1": "56 CASTLE MEWS",
+        "postcode": "LLII SNN",
+        "passbook_number": "HBS/98/208915",
+        "date_signed": "1998-10-09"
+      },
+      "unreadable": [],
+      "score": {
+        "fields": {
+          "surname": true,
+          "forenames": true,
+          "date_of_birth": true,
+          "address_line1": true,
+          "postcode": false,
+          "passbook_number": true,
+          "date_signed": true
+        },
+        "correct": 6,
+        "n": 7,
+        "critical_wrong": [
+          "postcode"
+        ],
+        "doc_exact": false
+      },
+      "validation": [
+        "postcode: format"
+      ],
+      "record": [
+        "postcode differs from record"
+      ],
+      "discrepancy": null,
+      "usage": {
+        "extract": {
+          "s": 1.5,
+          "in": 1534,
+          "out": 124
+        }
+      },
+      "orientation": {
+        "triggered": true,
+        "pick": "A",
+        "applied_clockwise": 90
+      }
+    },
+    {
+      "doc_id": "form_1998-12-rot90",
+      "type": "form_1998",
+      "classified_as": "form_1998",
+      "rotation_reported": null,
+      "legible": null,
+      "extracted_as": "form_1998",
+      "got": {
+        "surname": "KOWALCZYK",
+        "forenames": "TOMASZ",
+        "date_of_birth": "1971-06-25",
+        "address_line1": "132 MILL RACE CLOSE",
+        "postcode": "SY23 4ZY",
+        "passbook_number": "HBS/24/581546",
+        "date_signed": "1998-11-09"
+      },
+      "unreadable": [],
+      "score": {
+        "fields": {
+          "surname": true,
+          "forenames": true,
+          "date_of_birth": true,
+          "address_line1": true,
+          "postcode": true,
+          "passbook_number": true,
+          "date_signed": true
+        },
+        "correct": 7,
+        "n": 7,
+        "critical_wrong": [],
+        "doc_exact": true
+      },
+      "validation": [],
+      "record": [],
+      "discrepancy": null,
+      "usage": {
+        "extract": {
+          "s": 1.45,
+          "in": 1534,
+          "out": 128
+        }
+      },
+      "orientation": {
+        "triggered": true,
+        "pick": "A",
+        "applied_clockwise": 90
+      }
+    },
+    {
+      "doc_id": "form_1998-13-rot90",
+      "type": "form_1998",
+      "classified_as": "form_1998",
+      "rotation_reported": null,
+      "legible": null,
+      "extracted_as": "form_1998",
+      "got": {
+        "surname": "BEVAN",
+        "forenames": "HUW",
+        "date_of_birth": "1948-11-17",
+        "address_line1": "80 ORCHARD RISE",
+        "postcode": "BSI 8YJ",
+        "passbook_number": "HBS/30/232317",
+        "date_signed": "1998-10-18"
+      },
+      "unreadable": [],
+      "score": {
+        "fields": {
+          "surname": true,
+          "forenames": true,
+          "date_of_birth": true,
+          "address_line1": true,
+          "postcode": false,
+          "passbook_number": true,
+          "date_signed": true
+        },
+        "correct": 6,
+        "n": 7,
+        "critical_wrong": [
+          "postcode"
+        ],
+        "doc_exact": false
+      },
+      "validation": [
+        "postcode: format"
+      ],
+      "record": [
+        "postcode differs from record"
+      ],
+      "discrepancy": null,
+      "usage": {
+        "extract": {
+          "s": 1.5,
+          "in": 1534,
+          "out": 123
+        }
+      },
+      "orientation": {
+        "triggered": true,
+        "pick": "A",
+        "applied_clockwise": 90
+      }
+    },
+    {
+      "doc_id": "form_1998-14-rot90",
+      "type": "form_1998",
+      "classified_as": "form_1998",
+      "rotation_reported": null,
+      "legible": null,
+      "extracted_as": "form_1998",
+      "got": {
+        "surname": "BRENNAN",
+        "forenames": "SIOBHAN",
+        "date_of_birth": "1952-03-14",
+        "address_line1": "74 KINGSWAY GARDENS",
+        "postcode": "LL11 SXF",
+        "passbook_number": "HBS/40/870989",
+        "date_signed": "1998-07-17"
+      },
+      "unreadable": [],
+      "score": {
+        "fields": {
+          "surname": true,
+          "forenames": true,
+          "date_of_birth": true,
+          "address_line1": true,
+          "postcode": false,
+          "passbook_number": true,
+          "date_signed": true
+        },
+        "correct": 6,
+        "n": 7,
+        "critical_wrong": [
+          "postcode"
+        ],
+        "doc_exact": false
+      },
+      "validation": [
+        "postcode: format"
+      ],
+      "record": [
+        "postcode differs from record"
+      ],
+      "discrepancy": null,
+      "usage": {
+        "extract": {
+          "s": 1.2,
+          "in": 1534,
+          "out": 125
+        }
+      },
+      "orientation": {
+        "triggered": true,
+        "pick": "A",
+        "applied_clockwise": 90
+      }
+    },
+    {
+      "doc_id": "form_1998-15-rot90",
+      "type": "form_1998",
+      "classified_as": "form_1998",
+      "rotation_reported": null,
+      "legible": null,
+      "extracted_as": "form_1998",
+      "got": {
+        "surname": "HADDAD",
+        "forenames": "FATIMA",
+        "date_of_birth": "1974-01-20",
+        "address_line1": "85 ST TEILO ROAD",
+        "postcode": "NP20 7SQ",
+        "passbook_number": "HBS/85/887785",
+        "date_signed": "1998-08-04"
+      },
+      "unreadable": [],
+      "score": {
+        "fields": {
+          "surname": true,
+          "forenames": true,
+          "date_of_birth": true,
+          "address_line1": true,
+          "postcode": true,
+          "passbook_number": true,
+          "date_signed": true
+        },
+        "correct": 7,
+        "n": 7,
+        "critical_wrong": [],
+        "doc_exact": true
+      },
+      "validation": [],
+      "record": [],
+      "discrepancy": null,
+      "usage": {
+        "extract": {
+          "s": 1.5,
+          "in": 1534,
+          "out": 124
+        }
+      },
+      "orientation": {
+        "triggered": true,
+        "pick": "A",
+        "applied_clockwise": 90
+      }
+    },
+    {
+      "doc_id": "form_1998-16-rot90",
+      "type": "form_1998",
+      "classified_as": "form_1998",
+      "rotation_reported": null,
+      "legible": null,
+      "extracted_as": "form_1998",
+      "got": {
+        "surname": "LLEWELLYN",
+        "forenames": "GARETH",
+        "date_of_birth": "1957-11-10",
+        "address_line1": "105 HEOL HIR",
+        "postcode": "BSI IHY",
+        "passbook_number": "HBS/90/854808",
+        "date_signed": "1998-12-15"
+      },
+      "unreadable": [],
+      "score": {
+        "fields": {
+          "surname": true,
+          "forenames": true,
+          "date_of_birth": true,
+          "address_line1": true,
+          "postcode": false,
+          "passbook_number": true,
+          "date_signed": true
+        },
+        "correct": 6,
+        "n": 7,
+        "critical_wrong": [
+          "postcode"
+        ],
+        "doc_exact": false
+      },
+      "validation": [
+        "postcode: format"
+      ],
+      "record": [
+        "postcode differs from record"
+      ],
+      "discrepancy": null,
+      "usage": {
+        "extract": {
+          "s": 1.19,
+          "in": 1534,
+          "out": 124
+        }
+      },
+      "orientation": {
+        "triggered": true,
+        "pick": "A",
+        "applied_clockwise": 90
+      }
+    }
+  ]
+}

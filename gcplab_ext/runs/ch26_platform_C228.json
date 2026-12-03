@@ -1,0 +1,208 @@
+{
+  "aggregate_micro_gbp": 198,
+  "balances": {
+    "commercial": {
+      "outstanding": 0,
+      "reserved": 0,
+      "spent": 36
+    },
+    "engineering": {
+      "outstanding": 0,
+      "reserved": 0,
+      "spent": 36
+    },
+    "finance": {
+      "outstanding": 0,
+      "reserved": 0,
+      "spent": 30
+    },
+    "retail": {
+      "outstanding": 0,
+      "reserved": 0,
+      "spent": 30
+    },
+    "risk": {
+      "outstanding": 0,
+      "reserved": 0,
+      "spent": 36
+    },
+    "service": {
+      "outstanding": 0,
+      "reserved": 0,
+      "spent": 30
+    }
+  },
+  "classification": "EXECUTED-LOCAL: SQLite and synthetic routes; no providers, real IAM, or protocols called",
+  "denials": [
+    {
+      "case": "noisy neighbour fourth queued job",
+      "reason": "outstanding quota exhausted"
+    },
+    {
+      "case": "cross-tenant forged claim",
+      "reason": "tenant mismatch"
+    },
+    {
+      "case": "unapproved capability",
+      "reason": "no approved compatible route"
+    },
+    {
+      "case": "budget exhausted after reservation",
+      "reason": "budget exhausted"
+    },
+    {
+      "case": "retired tenant delivery",
+      "reason": "denied"
+    }
+  ],
+  "departments": [
+    "retail",
+    "commercial",
+    "finance",
+    "risk",
+    "service",
+    "engineering"
+  ],
+  "fairness_scope": "job dispatch order only; not equal GPU time or production throughput",
+  "initial_dispatch_order": [
+    "commercial",
+    "engineering",
+    "finance",
+    "retail",
+    "risk",
+    "service",
+    "commercial",
+    "engineering",
+    "finance",
+    "retail",
+    "risk",
+    "service",
+    "commercial",
+    "engineering",
+    "finance",
+    "retail",
+    "risk",
+    "service"
+  ],
+  "price_basis": "hypothetical integer micro-GBP per synthetic work unit, not token price",
+  "retirement_after_reconciliation": {
+    "outstanding": 0,
+    "reserved": 0,
+    "spent": 36
+  },
+  "retirement_before_reconciliation": {
+    "outstanding": 1,
+    "reserved": 60,
+    "spent": 30
+  },
+  "settlements": [
+    {
+      "actual_micro_gbp": 10,
+      "id": "0",
+      "tenant": "commercial",
+      "units": 5
+    },
+    {
+      "actual_micro_gbp": 10,
+      "id": "0",
+      "tenant": "engineering",
+      "units": 5
+    },
+    {
+      "actual_micro_gbp": 8,
+      "id": "0",
+      "tenant": "finance",
+      "units": 4
+    },
+    {
+      "actual_micro_gbp": 8,
+      "id": "0",
+      "tenant": "retail",
+      "units": 4
+    },
+    {
+      "actual_micro_gbp": 10,
+      "id": "0",
+      "tenant": "risk",
+      "units": 5
+    },
+    {
+      "actual_micro_gbp": 8,
+      "id": "0",
+      "tenant": "service",
+      "units": 4
+    },
+    {
+      "actual_micro_gbp": 12,
+      "id": "1",
+      "tenant": "commercial",
+      "units": 6
+    },
+    {
+      "actual_micro_gbp": 12,
+      "id": "1",
+      "tenant": "engineering",
+      "units": 6
+    },
+    {
+      "actual_micro_gbp": 10,
+      "id": "1",
+      "tenant": "finance",
+      "units": 5
+    },
+    {
+      "actual_micro_gbp": 10,
+      "id": "1",
+      "tenant": "retail",
+      "units": 5
+    },
+    {
+      "actual_micro_gbp": 12,
+      "id": "1",
+      "tenant": "risk",
+      "units": 6
+    },
+    {
+      "actual_micro_gbp": 10,
+      "id": "1",
+      "tenant": "service",
+      "units": 5
+    },
+    {
+      "actual_micro_gbp": 14,
+      "id": "2",
+      "tenant": "commercial",
+      "units": 7
+    },
+    {
+      "actual_micro_gbp": 14,
+      "id": "2",
+      "tenant": "engineering",
+      "units": 7
+    },
+    {
+      "actual_micro_gbp": 12,
+      "id": "2",
+      "tenant": "finance",
+      "units": 6
+    },
+    {
+      "actual_micro_gbp": 12,
+      "id": "2",
+      "tenant": "retail",
+      "units": 6
+    },
+    {
+      "actual_micro_gbp": 14,
+      "id": "2",
+      "tenant": "risk",
+      "units": 7
+    },
+    {
+      "actual_micro_gbp": 12,
+      "id": "2",
+      "tenant": "service",
+      "units": 6
+    }
+  ]
+}

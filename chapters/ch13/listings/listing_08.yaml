@@ -1,0 +1,10 @@
+- await_review:
+    try:
+      call: events.await_callback
+      args: {callback: '${cb}', timeout: 10800}
+      result: review
+    except:
+      as: e
+      steps:
+        - escalate:
+            return: {outcome: escalated, case_id: '${claim.body.case_id}'}

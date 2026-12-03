@@ -1,0 +1,34 @@
+# Chapter 08 Terraform checks with the real CLI, 2026-11-10 07:27 IST
+# Terraform v1.17.1
+# on linux_amd64
+
+## terraform init -backend=false
+OK
+## terraform validate
+Success! The configuration is valid.
+
+
+## terraform plan (sandbox credentials, placeholder ids from plan.auto.tfvars; NOT applied)
+  # google_bigquery_dataset.cases will be created
+  # google_kms_crypto_key.keys["kr-agents"] will be created
+  # google_kms_crypto_key.keys["kr-data"] will be created
+  # google_kms_crypto_key.keys["kr-logs"] will be created
+  # google_kms_crypto_key.keys["kr-secrets"] will be created
+  # google_kms_crypto_key_iam_member.users["agents_aiplatform"] will be created
+  # google_kms_crypto_key_iam_member.users["agents_runtime"] will be created
+  # google_kms_crypto_key_iam_member.users["data_bigquery"] will be created
+  # google_kms_crypto_key_iam_member.users["data_storage"] will be created
+  # google_kms_crypto_key_iam_member.users["logs_logging"] will be created
+  # google_kms_crypto_key_iam_member.users["logs_storage"] will be created
+  # google_kms_crypto_key_iam_member.users["secrets_sm"] will be created
+  # google_kms_key_ring.ldn will be created
+  # google_logging_project_bucket_config.agents will be created
+  # google_org_policy_policy.cmek_key_projects will be created
+  # google_org_policy_policy.locations will be created
+  # google_org_policy_policy.require_cmek will be created
+  # google_storage_bucket.noc_docs will be created
+  # google_storage_bucket.traces will be created
+  # google_vertex_ai_cache_config.agents will be created
+Plan: 20 to add, 0 to change, 0 to destroy.
+
+Not applied: the sandbox cannot create key rings, keys, buckets, datasets or log buckets, and has no organization or folder for the org policies.

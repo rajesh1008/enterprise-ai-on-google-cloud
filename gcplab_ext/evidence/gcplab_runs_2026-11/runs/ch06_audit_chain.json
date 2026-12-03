@@ -1,0 +1,83 @@
+{
+  "run": "ch06_audit_chain",
+  "executed_utc": "2026-11-10T00:43:25+00:00",
+  "model": "none (deterministic check)",
+  "model_platform": "none",
+  "python": "3.13.5",
+  "status": "executed",
+  "entries": 6,
+  "by_origin": {
+    "workload": 3,
+    "human": 2,
+    "key": 1
+  },
+  "max_hops": 1,
+  "unattributable": [
+    "a6"
+  ],
+  "rows": [
+    {
+      "insertId": "a1",
+      "method": "google.cloud.aiplatform.v1.PredictionService.GenerateContent",
+      "resource": "projects/halcyon-agents-prod/locations/europe-west2/publishers/google/models/gemini-3.5-flash",
+      "chain": [
+        "principal://agents.global.org-[organization-id].system.id.goog/resources/aiplatform/projects/[project-number]/locations/europe-west2/reasoningEngines/intake"
+      ],
+      "hops": 0,
+      "origin": "workload"
+    },
+    {
+      "insertId": "a2",
+      "method": "google.pubsub.v1.Publisher.Publish",
+      "resource": "projects/halcyon-agents-prod/topics/noc-referrals",
+      "chain": [
+        "principal://iam.googleapis.com/projects/[project-number]/locations/global/workloadIdentityPools/halcyon-onprem-prod/subject/core-adapter-01"
+      ],
+      "hops": 0,
+      "origin": "workload"
+    },
+    {
+      "insertId": "a3",
+      "method": "google.cloud.aiplatform.v1.ReasoningEngineService.UpdateReasoningEngine",
+      "resource": "projects/halcyon-agents-prod/locations/europe-west2/reasoningEngines/intake",
+      "chain": [
+        "principal://iam.googleapis.com/projects/[project-number]/locations/global/workloadIdentityPools/halcyon-ci/subject/repo:halcyon/agent-platform:ref:refs/heads/main",
+        "sa-terraform-deployer@AGENTS_PROJECT.iam.gserviceaccount.com"
+      ],
+      "hops": 1,
+      "origin": "workload"
+    },
+    {
+      "insertId": "a4",
+      "method": "google.cloud.aiplatform.v1.ReasoningEngineExecutionService.QueryReasoningEngine",
+      "resource": "projects/halcyon-agents-prod/locations/europe-west2/reasoningEngines/intake",
+      "chain": [
+        "principal://iam.googleapis.com/locations/global/workforcePools/halcyon-staff/subject/reviewer-0417"
+      ],
+      "hops": 0,
+      "origin": "human"
+    },
+    {
+      "insertId": "a5",
+      "method": "storage.objects.get",
+      "resource": "projects/_/buckets/halcyon-noc-documents-ldn/objects/case-0045.pdf",
+      "chain": [
+        "n.brooks@halcyon-bank.example",
+        "sa-break-glass@AGENTS_PROJECT.iam.gserviceaccount.com"
+      ],
+      "hops": 1,
+      "origin": "human"
+    },
+    {
+      "insertId": "a6",
+      "method": "google.spanner.v1.Spanner.ExecuteSql",
+      "resource": "projects/halcyon-tools-dev/instances/case-record/databases/case-record",
+      "chain": [
+        "sa-case-record-mcp@TOOLS_DEV_PROJECT.iam.gserviceaccount.com"
+      ],
+      "hops": 0,
+      "origin": "key"
+    }
+  ],
+  "exit_code": 1
+}

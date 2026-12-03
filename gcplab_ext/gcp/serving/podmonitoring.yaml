@@ -1,0 +1,13 @@
+# NEEDS GCP AND GPUs. Statically reviewed; not applied.
+apiVersion: monitoring.googleapis.com/v1
+kind: PodMonitoring
+metadata:
+  name: vllm-gemma4-31b
+spec:
+  selector:
+    matchLabels:
+      app: gemma4-31b
+  endpoints:
+  - path: /metrics
+    port: 8000
+    interval: 15s

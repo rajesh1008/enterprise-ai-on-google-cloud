@@ -1,0 +1,217 @@
+{
+  "run": "ch13_recut_cost",
+  "executed_utc": "2026-11-14T06:06:59+00:00",
+  "model": "none",
+  "model_platform": "none (deterministic, no model called)",
+  "python": "3.13.5",
+  "status": "executed",
+  "model_note": "deterministic estimate from measured token profiles; no model called",
+  "label": "Illustrative design estimate (Halcyon, a synthetic teaching bank)",
+  "prices_usd_per_mtok": {
+    "gemini-3.5-flash@europe-west2": [
+      1.65,
+      9.9
+    ],
+    "gemini-3.1-flash-lite@non-global": [
+      0.275,
+      1.65
+    ]
+  },
+  "thinking_tokens_per_call_sensitivity": 157,
+  "base": {
+    "thinking_included": false,
+    "before_usd_per_case": 0.037099,
+    "after_usd_per_case": 0.008343,
+    "reduction_pct": 77.5,
+    "model_calls_before": 28.0,
+    "model_calls_after": 7.0,
+    "after_items": [
+      {
+        "id": "S01",
+        "class": "CODE",
+        "usd": 3e-05
+      },
+      {
+        "id": "S02",
+        "class": "SMALL_MODEL",
+        "usd": 0.0002087
+      },
+      {
+        "id": "S03",
+        "class": "GEMINI_CALL",
+        "usd": 0.0012523
+      },
+      {
+        "id": "S04",
+        "class": "RULE",
+        "usd": 3e-05
+      },
+      {
+        "id": "S05",
+        "class": "CODE",
+        "usd": 3e-05
+      },
+      {
+        "id": "S06",
+        "class": "AGENT",
+        "usd": 0.0052998
+      },
+      {
+        "id": "S07",
+        "class": "RULE",
+        "usd": 3e-05
+      },
+      {
+        "id": "S08",
+        "class": "RULE",
+        "usd": 3e-05
+      },
+      {
+        "id": "S09",
+        "class": "CODE",
+        "usd": 3e-05
+      },
+      {
+        "id": "S10",
+        "class": "RULE",
+        "usd": 3e-05
+      },
+      {
+        "id": "S11",
+        "class": "CODE",
+        "usd": 3e-05
+      },
+      {
+        "id": "S12",
+        "class": "GEMINI_CALL",
+        "usd": 0.0012523
+      },
+      {
+        "id": "S13",
+        "class": "RULE",
+        "usd": 3e-05
+      },
+      {
+        "id": "S14",
+        "class": "CODE",
+        "usd": 3e-05
+      },
+      {
+        "id": "S15",
+        "class": "CODE",
+        "usd": 3e-05
+      }
+    ],
+    "profiles": {
+      "agent": {
+        "calls": 4.0,
+        "in": 2483.0,
+        "out": 121.5
+      },
+      "one_call": {
+        "calls": 1.0,
+        "in": 459.0,
+        "out": 50.0
+      },
+      "source": "runs/ch12_kyc_batch_gemini.json (executed 2026-11-14T05:48:30+00:00, gemini-3.1-flash-lite, global)"
+    }
+  },
+  "sensitivity_thinking": {
+    "thinking_included": true,
+    "before_usd_per_case": 0.08066,
+    "after_usd_per_case": 0.017678,
+    "reduction_pct": 78.1,
+    "model_calls_before": 28.0,
+    "model_calls_after": 7.0,
+    "after_items": [
+      {
+        "id": "S01",
+        "class": "CODE",
+        "usd": 3e-05
+      },
+      {
+        "id": "S02",
+        "class": "SMALL_MODEL",
+        "usd": 0.0002087
+      },
+      {
+        "id": "S03",
+        "class": "GEMINI_CALL",
+        "usd": 0.0028081
+      },
+      {
+        "id": "S04",
+        "class": "RULE",
+        "usd": 3e-05
+      },
+      {
+        "id": "S05",
+        "class": "CODE",
+        "usd": 3e-05
+      },
+      {
+        "id": "S06",
+        "class": "AGENT",
+        "usd": 0.0115228
+      },
+      {
+        "id": "S07",
+        "class": "RULE",
+        "usd": 3e-05
+      },
+      {
+        "id": "S08",
+        "class": "RULE",
+        "usd": 3e-05
+      },
+      {
+        "id": "S09",
+        "class": "CODE",
+        "usd": 3e-05
+      },
+      {
+        "id": "S10",
+        "class": "RULE",
+        "usd": 3e-05
+      },
+      {
+        "id": "S11",
+        "class": "CODE",
+        "usd": 3e-05
+      },
+      {
+        "id": "S12",
+        "class": "GEMINI_CALL",
+        "usd": 0.0028081
+      },
+      {
+        "id": "S13",
+        "class": "RULE",
+        "usd": 3e-05
+      },
+      {
+        "id": "S14",
+        "class": "CODE",
+        "usd": 3e-05
+      },
+      {
+        "id": "S15",
+        "class": "CODE",
+        "usd": 3e-05
+      }
+    ],
+    "profiles": {
+      "agent": {
+        "calls": 4.0,
+        "in": 2483.0,
+        "out": 121.5
+      },
+      "one_call": {
+        "calls": 1.0,
+        "in": 459.0,
+        "out": 50.0
+      },
+      "source": "runs/ch12_kyc_batch_gemini.json (executed 2026-11-14T05:48:30+00:00, gemini-3.1-flash-lite, global)"
+    }
+  }
+}

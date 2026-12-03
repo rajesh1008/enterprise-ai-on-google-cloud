@@ -1,0 +1,5 @@
+Untrusted candidate -> typed clarification -> approved plan
+    -> scoped SQL -> independent reconciliation -> pending result
+    -> internal renderer -> claim validation -> current policy recheck
+    -> recompute immutable edition -> release gate -> delivered report
+                                          | denied -> no result

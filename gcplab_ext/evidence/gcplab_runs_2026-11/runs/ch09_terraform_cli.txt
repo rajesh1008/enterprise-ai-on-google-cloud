@@ -1,0 +1,21 @@
+# Chapter 09 Terraform checks with the real CLI, 2026-11-10 07:33 IST
+# Terraform v1.17.1
+
+## terraform init -backend=false
+OK
+## terraform validate
+Success! The configuration is valid.
+
+
+## terraform plan (sandbox credentials, placeholder ids from plan.auto.tfvars; NOT applied)
+  # google_apikeys_key.geocode will be created
+  # google_pubsub_topic.rotation will be created
+  # google_secret_manager_regional_secret.tool["print-mail-api-key"] will be created
+  # google_secret_manager_regional_secret.tool["screening-provider-key"] will be created
+  # google_secret_manager_regional_secret_iam_member.accessor["print-mail-api-key"] will be created
+  # google_secret_manager_regional_secret_iam_member.accessor["screening-provider-key"] will be created
+  # google_secret_manager_regional_secret_iam_member.rotator["print-mail-api-key"] will be created
+  # google_secret_manager_regional_secret_iam_member.rotator["screening-provider-key"] will be created
+Plan: 8 to add, 0 to change, 0 to destroy.
+
+Not applied: Secret Manager and Cloud KMS are disabled in the sandbox and the identity cannot enable APIs or create keys.

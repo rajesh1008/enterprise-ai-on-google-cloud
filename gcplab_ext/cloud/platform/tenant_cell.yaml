@@ -1,0 +1,40 @@
+# Illustrative namespace cell. Do NOT apply without security and environment review.
+# NetworkPolicy enforcement, workload identity configuration, IAM grants,
+# workload image and resource requests, storage, gateway and billing are separate.
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: halcyon-finance-example
+  labels:
+    halcyon.example/tenant: finance
+---
+apiVersion: v1
+kind: ServiceAccount
+metadata:
+  name: finance-worker-example
+  namespace: halcyon-finance-example
+automountServiceAccountToken: false
+---
+apiVersion: v1
+kind: ResourceQuota
+metadata:
+  name: example-quota
+  namespace: halcyon-finance-example
+spec:
+  hard:
+    requests.cpu: "2"
+    requests.memory: 4Gi
+    limits.cpu: "4"
+    limits.memory: 8Gi
+    pods: "8"
+---
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: default-deny-example
+  namespace: halcyon-finance-example
+spec:
+  podSelector: {}
+  policyTypes:
+    - Ingress
+    - Egress

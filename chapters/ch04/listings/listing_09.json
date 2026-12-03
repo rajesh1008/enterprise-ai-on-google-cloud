@@ -1,0 +1,14 @@
+{
+  "protoPayload": {
+    "methodName": "google.cloud.bigquery.v2.JobService.InsertJob",
+    "authenticationInfo": { "principalEmail": "[analyst-user]" },
+    "metadata": {
+      "@type": "type.googleapis.com/google.cloud.audit.VpcServiceControlAuditMetadata",
+      "dryRun": true,
+      "violationReason": "RESOURCES_NOT_IN_SAME_SERVICE_PERIMETER",
+      "securityPolicyInfo": { "servicePerimeterName": "accessPolicies/[policy]/servicePerimeters/halcyon_prod" },
+      "egressViolations": [ { "targetResource": "projects/analyst-sandbox-17" } ],
+      "vpcServiceControlsUniqueId": "[unique-id]"
+    }
+  }
+}

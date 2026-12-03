@@ -1,0 +1,31 @@
+{
+ "candidate_minutes": 435,
+ "interviewer_minutes": 735,
+ "interviewers": 9,
+ "formats_per_competency": {
+  "C1": 2,
+  "C2": 2,
+  "C3": 2,
+  "C4": 3,
+  "C5": 2,
+  "C6": 2,
+  "C7": 3
+ },
+ "primary_per_competency": {
+  "C1": 1,
+  "C2": 1,
+  "C3": 2,
+  "C4": 1,
+  "C5": 1,
+  "C6": 1,
+  "C7": 1
+ },
+ "competencies_per_format": {
+  "F1": 3,
+  "F2": 3,
+  "F3": 3,
+  "F4": 3,
+  "F5": 4
+ },
+ "max_competencies_scored_in_one_format": 4
+}

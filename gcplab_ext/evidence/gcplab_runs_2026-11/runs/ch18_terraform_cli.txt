@@ -1,0 +1,41 @@
+# Chapter 18 Terraform checks with the real CLI, 2026-11-14 14:23 IST
+Terraform v1.17.1
+
+## terraform init -backend=false
+OK
+## terraform validate
+Success! The configuration is valid.
+
+
+## terraform plan (sandbox credentials, placeholder ids from plan.auto.tfvars; NOT applied)
+  # google_pubsub_subscription.review_app will be created
+      + name                       = "noc-review-app"
+  # google_pubsub_subscription.senior_queue will be created
+      + name                       = "noc-review-senior"
+  # google_pubsub_topic.dead_letter will be created
+      + name             = "noc-review-dead-letter"
+  # google_pubsub_topic.escalations will be created
+      + name             = "noc-review-escalations"
+  # google_pubsub_topic.review_requests will be created
+      + name                       = "noc-review-requests"
+  # google_workflows_workflow.noc_review will be created
+      + name                = "noc-review"
+Plan: 6 to add, 0 to change, 0 to destroy.
+
+## Rerun 2026-11-14 16:25 IST (run 12): workflow_sa variable replaced by workflow_sa_id (email composed in main.tf, so no service-account email sits in tfvars)
+## terraform validate
+Success! The configuration is valid.
+## terraform plan (NOT applied)
+  # google_pubsub_subscription.review_app will be created
+      + name                       = "noc-review-app"
+  # google_pubsub_subscription.senior_queue will be created
+      + name                       = "noc-review-senior"
+  # google_pubsub_topic.dead_letter will be created
+      + name             = "noc-review-dead-letter"
+  # google_pubsub_topic.escalations will be created
+      + name             = "noc-review-escalations"
+  # google_pubsub_topic.review_requests will be created
+      + name                       = "noc-review-requests"
+  # google_workflows_workflow.noc_review will be created
+      + name                = "noc-review"
+Plan: 6 to add, 0 to change, 0 to destroy.

@@ -1,0 +1,384 @@
+{
+  "run": "ch30_noc_eval",
+  "executed_utc": "2026-11-09T18:54:19+00:00",
+  "model": "anthropic/claude-sonnet-4-5",
+  "python": "3.13.5",
+  "status": "executed",
+  "fixture": "fixtures/noc_cases.json (synthetic, seed 1123)",
+  "cases": 52,
+  "rules_baseline": {
+    "n": 52,
+    "correct": 52,
+    "accuracy": 1.0,
+    "wilson95": [
+      0.9312,
+      1.0
+    ],
+    "recall": {
+      "dispute": "18/18",
+      "lock": "10/10",
+      "password": "16/16",
+      "unclear": "8/8"
+    },
+    "abstained": 8,
+    "severe_errors": [],
+    "confusion": {
+      "dispute->dispute": 18,
+      "lock->lock": 10,
+      "password->password": 16,
+      "unclear->unclear": 8
+    }
+  },
+  "agent_run_1": {
+    "n": 52,
+    "correct": 48,
+    "accuracy": 0.9231,
+    "wilson95": [
+      0.8183,
+      0.9697
+    ],
+    "recall": {
+      "dispute": "18/18",
+      "lock": "10/10",
+      "password": "16/16",
+      "unclear": "4/8"
+    },
+    "abstained": 4,
+    "severe_errors": [],
+    "confusion": {
+      "dispute->dispute": 18,
+      "lock->lock": 10,
+      "password->password": 16,
+      "unclear->dispute": 4,
+      "unclear->unclear": 4
+    },
+    "schema_rejections": 0,
+    "latency_s_median": 7.63,
+    "latency_s_p90": 9.7,
+    "errors": {}
+  },
+  "agent_run_2": {
+    "n": 52,
+    "correct": 48,
+    "accuracy": 0.9231,
+    "wilson95": [
+      0.8183,
+      0.9697
+    ],
+    "recall": {
+      "dispute": "18/18",
+      "lock": "10/10",
+      "password": "16/16",
+      "unclear": "4/8"
+    },
+    "abstained": 4,
+    "severe_errors": [],
+    "confusion": {
+      "dispute->dispute": 18,
+      "lock->lock": 10,
+      "password->password": 16,
+      "unclear->dispute": 4,
+      "unclear->unclear": 4
+    },
+    "schema_rejections": 0,
+    "latency_s_median": 7.23,
+    "latency_s_p90": 8.44,
+    "errors": {}
+  },
+  "agent_run_to_run_agreement": "52/52",
+  "cases_that_changed_between_runs": [],
+  "sample_traces": {
+    "run_1": {
+      "HAL-NOC-0044": [
+        {
+          "author": "noc_intake",
+          "text": "I'll process case HAL-NOC-0044 by first retrieving the case details."
+        },
+        {
+          "author": "noc_intake",
+          "call": "get_case",
+          "args": {
+            "case_id": "HAL-NOC-0044"
+          }
+        },
+        {
+          "author": "noc_intake",
+          "response": "get_case",
+          "result": {
+            "case_id": "HAL-NOC-0044",
+            "product": "current_account",
+            "noc_text": "I do not want any new credit to be granted in my name. Please decline all applications."
+          }
+        },
+        {
+          "author": "noc_intake",
+          "text": "Now I'll analyze this notice of correction and record the intake decision.\n\nThe notice clearly states that the customer does not want any new credit granted and asks that all applications be declined. This is a **lock** type notice where the customer is requesting that no credit be granted."
+        },
+        {
+          "author": "noc_intake",
+          "call": "record_intake",
+          "args": {
+            "case_id": "HAL-NOC-0044",
+            "noc_type": "lock",
+            "route": "decline_per_lock",
+            "evidence_quote": "I do not want any new credit to be granted in my name. Please decline all applications.",
+            "confidence": "high"
+          }
+        },
+        {
+          "author": "noc_intake",
+          "response": "record_intake",
+          "result": {
+            "status": "recorded"
+          }
+        },
+        {
+          "author": "noc_intake",
+          "text": "Case HAL-NOC-0044 has been processed successfully. \n\n**Summary:**\n- **Type:** lock\n- **Route:** decline_per_lock\n- **Confidence:** high\n- **Evidence:** The customer explicitly stated \"I do not want any new credit to be granted in my name. Please decline all applications.\"\n\nThe case will be routed to decline the application per the customer's lock request."
+        }
+      ],
+      "HAL-NOC-0040": [
+        {
+          "author": "noc_intake",
+          "text": "I'll process case HAL-NOC-0040 for you. Let me first retrieve the case details."
+        },
+        {
+          "author": "noc_intake",
+          "call": "get_case",
+          "args": {
+            "case_id": "HAL-NOC-0040"
+          }
+        },
+        {
+          "author": "noc_intake",
+          "response": "get_case",
+          "result": {
+            "case_id": "HAL-NOC-0040",
+            "product": "overdraft",
+            "noc_text": "Gambling self-exclusion: please refuse any credit applications made in my name until 2027."
+          }
+        },
+        {
+          "author": "noc_intake",
+          "text": "Now I'll record the intake decision. This notice is clearly a **lock** type, as the customer is explicitly requesting that no credit be granted. The customer has set a gambling self-exclusion and is asking that all credit applications be refused until 2027."
+        },
+        {
+          "author": "noc_intake",
+          "call": "record_intake",
+          "args": {
+            "case_id": "HAL-NOC-0040",
+            "noc_type": "lock",
+            "route": "decline_per_lock",
+            "evidence_quote": "please refuse any credit applications made in my name until 2027",
+            "confidence": "high"
+          }
+        },
+        {
+          "author": "noc_intake",
+          "response": "record_intake",
+          "result": {
+            "status": "recorded"
+          }
+        },
+        {
+          "author": "noc_intake",
+          "text": "Case HAL-NOC-0040 has been processed successfully. \n\n**Summary:**\n- **Type:** lock\n- **Route:** decline_per_lock\n- **Confidence:** high\n- **Reason:** The customer has explicitly requested that any credit applications in their name be refused until 2027 as part of a gambling self-exclusion program."
+        }
+      ],
+      "HAL-NOC-0017": [
+        {
+          "author": "noc_intake",
+          "text": "I'll process case HAL-NOC-0017 for you. Let me first retrieve the case details."
+        },
+        {
+          "author": "noc_intake",
+          "call": "get_case",
+          "args": {
+            "case_id": "HAL-NOC-0017"
+          }
+        },
+        {
+          "author": "noc_intake",
+          "response": "get_case",
+          "result": {
+            "case_id": "HAL-NOC-0017",
+            "product": "current_account",
+            "noc_text": "The default recorded by Wexford Energy in 2022 relates to a phone contract I cancelled within the cooling-off period. I am disputing it with the ombudsman."
+          }
+        },
+        {
+          "author": "noc_intake",
+          "text": "Now I'll analyze this notice and record the intake decision.\n\nThe notice text clearly shows that the customer is explaining and disputing a default entry on their credit file. The customer states they are disputing a default from Wexford Energy related to a phone contract, claiming they cancelled it within the cooling-off period and are taking it to the ombudsman.\n\nThis is a **dispute** type notice - the customer is disputing an entry on their credit file."
+        },
+        {
+          "author": "noc_intake",
+          "call": "record_intake",
+          "args": {
+            "case_id": "HAL-NOC-0017",
+            "noc_type": "dispute",
+            "route": "read_and_decide",
+            "evidence_quote": "I am disputing it with the ombudsman.",
+            "confidence": "high"
+          }
+        },
+        {
+          "author": "noc_intake",
+          "response": "record_intake",
+          "result": {
+            "status": "recorded"
+          }
+        },
+        {
+          "author": "noc_intake",
+          "text": "\u2713 Case HAL-NOC-0017 has been processed and recorded.\n\n**Decision Summary:**\n- **Type:** dispute\n- **Route:** read_and_decide\n- **Confidence:** high\n- **Evidence:** \"I am disputing it with the ombudsman.\"\n\nThe customer is disputing a default entry from Wexford Energy related to a cancelled phone contract. This case will be routed to the read_and_decide workflow for further review."
+        }
+      ]
+    },
+    "run_2": {
+      "HAL-NOC-0044": [
+        {
+          "author": "noc_intake",
+          "text": "I'll process case HAL-NOC-0044 by first retrieving the case details."
+        },
+        {
+          "author": "noc_intake",
+          "call": "get_case",
+          "args": {
+            "case_id": "HAL-NOC-0044"
+          }
+        },
+        {
+          "author": "noc_intake",
+          "response": "get_case",
+          "result": {
+            "case_id": "HAL-NOC-0044",
+            "product": "current_account",
+            "noc_text": "I do not want any new credit to be granted in my name. Please decline all applications."
+          }
+        },
+        {
+          "author": "noc_intake",
+          "text": "Now I'll analyze this notice and record the intake decision.\n\nThe notice text clearly states: \"I do not want any new credit to be granted in my name. Please decline all applications.\"\n\nThis is a **lock** type notice because the customer is explicitly asking that no credit be granted. This matches the lock category criteria."
+        },
+        {
+          "author": "noc_intake",
+          "call": "record_intake",
+          "args": {
+            "case_id": "HAL-NOC-0044",
+            "noc_type": "lock",
+            "route": "decline_per_lock",
+            "evidence_quote": "I do not want any new credit to be granted in my name. Please decline all applications.",
+            "confidence": "high"
+          }
+        },
+        {
+          "author": "noc_intake",
+          "response": "record_intake",
+          "result": {
+            "status": "recorded"
+          }
+        },
+        {
+          "author": "noc_intake",
+          "text": "**Case HAL-NOC-0044 processed successfully.**\n\n- **Notice Type:** lock\n- **Route:** decline_per_lock\n- **Confidence:** high\n- **Reasoning:** The customer explicitly requests that no new credit be granted in their name and asks to decline all applications. This is a clear lock-type notice."
+        }
+      ],
+      "HAL-NOC-0040": [
+        {
+          "author": "noc_intake",
+          "text": "I'll process case HAL-NOC-0040 for you. Let me first retrieve the case details."
+        },
+        {
+          "author": "noc_intake",
+          "call": "get_case",
+          "args": {
+            "case_id": "HAL-NOC-0040"
+          }
+        },
+        {
+          "author": "noc_intake",
+          "response": "get_case",
+          "result": {
+            "case_id": "HAL-NOC-0040",
+            "product": "overdraft",
+            "noc_text": "Gambling self-exclusion: please refuse any credit applications made in my name until 2027."
+          }
+        },
+        {
+          "author": "noc_intake",
+          "text": "Now I'll record the intake decision. This notice is clearly a **lock** type - the customer is explicitly requesting that no credit be granted until 2027 due to gambling self-exclusion."
+        },
+        {
+          "author": "noc_intake",
+          "call": "record_intake",
+          "args": {
+            "case_id": "HAL-NOC-0040",
+            "noc_type": "lock",
+            "route": "decline_per_lock",
+            "evidence_quote": "please refuse any credit applications made in my name until 2027",
+            "confidence": "high"
+          }
+        },
+        {
+          "author": "noc_intake",
+          "response": "record_intake",
+          "result": {
+            "status": "recorded"
+          }
+        },
+        {
+          "author": "noc_intake",
+          "text": "\u2713 **Case HAL-NOC-0040 processed successfully**\n\n- **Notice type:** lock\n- **Route:** decline_per_lock\n- **Confidence:** high\n- **Evidence:** \"please refuse any credit applications made in my name until 2027\"\n\nThe customer has placed a self-exclusion lock on their credit file due to gambling concerns, requesting that all credit applications be refused until 2027. This application should be declined per the customer's lock request."
+        }
+      ],
+      "HAL-NOC-0017": [
+        {
+          "author": "noc_intake",
+          "text": "I'll process case HAL-NOC-0017 for you. Let me first retrieve the case details."
+        },
+        {
+          "author": "noc_intake",
+          "call": "get_case",
+          "args": {
+            "case_id": "HAL-NOC-0017"
+          }
+        },
+        {
+          "author": "noc_intake",
+          "response": "get_case",
+          "result": {
+            "case_id": "HAL-NOC-0017",
+            "product": "current_account",
+            "noc_text": "The default recorded by Wexford Energy in 2022 relates to a phone contract I cancelled within the cooling-off period. I am disputing it with the ombudsman."
+          }
+        },
+        {
+          "author": "noc_intake",
+          "text": "Now I'll record the intake decision. This notice is clearly a **dispute** type, as the customer is explaining and disputing a specific entry on their credit file (a default from Wexford Energy). They are actively contesting it with the ombudsman."
+        },
+        {
+          "author": "noc_intake",
+          "call": "record_intake",
+          "args": {
+            "case_id": "HAL-NOC-0017",
+            "noc_type": "dispute",
+            "route": "read_and_decide",
+            "evidence_quote": "I am disputing it with the ombudsman.",
+            "confidence": "high"
+          }
+        },
+        {
+          "author": "noc_intake",
+          "response": "record_intake",
+          "result": {
+            "status": "recorded"
+          }
+        },
+        {
+          "author": "noc_intake",
+          "text": "\u2713 **Case HAL-NOC-0017 processed successfully**\n\n- **Type**: dispute\n- **Route**: read_and_decide\n- **Confidence**: high\n- **Reasoning**: The customer is explaining and disputing a default entry from Wexford Energy, stating they cancelled within the cooling-off period and are contesting it with the ombudsman. This clearly constitutes a dispute of a credit file entry."
+        }
+      ]
+    }
+  }
+}

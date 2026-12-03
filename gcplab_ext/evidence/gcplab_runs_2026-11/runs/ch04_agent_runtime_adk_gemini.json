@@ -1,0 +1,687 @@
+{
+  "run": "ch04_agent_runtime_adk_gemini",
+  "executed_utc": "2026-11-09T22:07:06+00:00",
+  "model": "gemini-3.1-flash-lite",
+  "model_platform": "Vertex AI (Gemini Enterprise Agent Platform), location global",
+  "python": "3.13.5",
+  "status": "executed",
+  "framework": "adk",
+  "template": "AdkApp (full integration)",
+  "runtime_location": "us-central1",
+  "model_endpoint_location": "global",
+  "deploy_mode": "source_packages (inline tarball, no staging bucket)",
+  "files_packaged": 13,
+  "create_seconds": 187.9,
+  "resource_name": "projects/[project-number]/locations/us-central1/reasoningEngines/1539212100159668224",
+  "query_wall_seconds": 178.6,
+  "score": {
+    "n": 52,
+    "correct": 48,
+    "accuracy": 0.9231,
+    "wilson95": [
+      0.8183,
+      0.9697
+    ],
+    "recall": {
+      "dispute": "18/18",
+      "lock": "10/10",
+      "password": "16/16",
+      "unclear": "4/8"
+    },
+    "abstained": 4,
+    "severe_errors": [],
+    "confusion": {
+      "dispute->dispute": 18,
+      "lock->lock": 10,
+      "password->password": 16,
+      "unclear->dispute": 3,
+      "unclear->password": 1,
+      "unclear->unclear": 4
+    }
+  },
+  "errors": [],
+  "error_count": 0,
+  "cases_retried": 6,
+  "first_errors_sample": [
+    "event error 429: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': \"Quota exceeded for quota metric 'Session Event Append Requests' and limit 'Session "
+  ],
+  "latency_s_median": 3.11,
+  "latency_s_p90": 4.47,
+  "cost_usd_per_notice_median": 0.000559,
+  "credential_class_seen": [],
+  "per_case": [
+    {
+      "case_id": "HAL-NOC-0044",
+      "got": "lock",
+      "usage": {
+        "input": 1351,
+        "output": 148,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 5.88,
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0040",
+      "got": "lock",
+      "usage": {
+        "input": 1352,
+        "output": 161,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 6.19,
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0017",
+      "got": "dispute",
+      "usage": {
+        "input": 1380,
+        "output": 155,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 4.47,
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0013",
+      "got": "password",
+      "usage": {
+        "input": 1353,
+        "output": 143,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 4.16,
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0014",
+      "got": "password",
+      "usage": {
+        "input": 1361,
+        "output": 141,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 5.16,
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0018",
+      "got": "dispute",
+      "usage": {
+        "input": 1382,
+        "output": 153,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 4.59,
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0028",
+      "got": "dispute",
+      "usage": {
+        "input": 1362,
+        "output": 141,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 4.18,
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0004",
+      "got": "password",
+      "usage": {
+        "input": 1367,
+        "output": 149,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 3.07,
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0003",
+      "got": "password",
+      "usage": {
+        "input": 1359,
+        "output": 140,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 3.11,
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0032",
+      "got": "dispute",
+      "usage": {
+        "input": 1355,
+        "output": 165,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 3.38,
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0030",
+      "got": "dispute",
+      "usage": {
+        "input": 1376,
+        "output": 151,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 2.8,
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0039",
+      "got": "lock",
+      "usage": {
+        "input": 1351,
+        "output": 149,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 3.06,
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0001",
+      "got": "password",
+      "usage": {
+        "input": 1353,
+        "output": 144,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 2.83,
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0036",
+      "got": "lock",
+      "usage": {
+        "input": 1354,
+        "output": 161,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 3.16,
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0031",
+      "got": "dispute",
+      "usage": {
+        "input": 1353,
+        "output": 153,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 3.5,
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0027",
+      "got": "dispute",
+      "usage": {
+        "input": 1376,
+        "output": 166,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 3.15,
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0041",
+      "got": "lock",
+      "usage": {
+        "input": 1360,
+        "output": 166,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 3.29,
+      "attempts": 2,
+      "first_error": "event error 429: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': \"Quota exceeded for quota metric 'Session Event Append Requests' and limit 'Session Event Append Requests per minute per reg"
+    },
+    {
+      "case_id": "HAL-NOC-0035",
+      "got": "lock",
+      "usage": {
+        "input": 1353,
+        "output": 138,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 3.07,
+      "attempts": 2,
+      "first_error": "event error 429: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': \"Quota exceeded for quota metric 'Session Event Append Requests' and limit 'Session Event Append Requests per minute per reg"
+    },
+    {
+      "case_id": "HAL-NOC-0024",
+      "got": "dispute",
+      "usage": {
+        "input": 1355,
+        "output": 142,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 2.87,
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0037",
+      "got": "lock",
+      "usage": {
+        "input": 1343,
+        "output": 126,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 2.87,
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0046",
+      "got": "dispute",
+      "usage": {
+        "input": 1322,
+        "output": 140,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 3.48,
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0043",
+      "got": "lock",
+      "usage": {
+        "input": 1358,
+        "output": 146,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 2.99,
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0023",
+      "got": "dispute",
+      "usage": {
+        "input": 1361,
+        "output": 147,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 8.14,
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0048",
+      "got": "unclear",
+      "usage": {
+        "input": 1360,
+        "output": 187,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 3.27,
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0049",
+      "got": "password",
+      "usage": {
+        "input": 1331,
+        "output": 119,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 2.83,
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0022",
+      "got": "dispute",
+      "usage": {
+        "input": 1382,
+        "output": 150,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 2.73,
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0005",
+      "got": "password",
+      "usage": {
+        "input": 1369,
+        "output": 141,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 2.84,
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0007",
+      "got": "password",
+      "usage": {
+        "input": 1337,
+        "output": 146,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 3.31,
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0015",
+      "got": "password",
+      "usage": {
+        "input": 1353,
+        "output": 147,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 3.32,
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0034",
+      "got": "dispute",
+      "usage": {
+        "input": 1380,
+        "output": 147,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 2.83,
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0042",
+      "got": "lock",
+      "usage": {
+        "input": 1349,
+        "output": 155,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 3.64,
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0050",
+      "got": "unclear",
+      "usage": {
+        "input": 1306,
+        "output": 150,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 2.99,
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0029",
+      "got": "dispute",
+      "usage": {
+        "input": 1361,
+        "output": 148,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 3.72,
+      "attempts": 3,
+      "first_error": "event error 429: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': \"Quota exceeded for quota metric 'Session Event Append Requests' and limit 'Session Event Append Requests per minute per reg"
+    },
+    {
+      "case_id": "HAL-NOC-0033",
+      "got": "dispute",
+      "usage": {
+        "input": 1359,
+        "output": 152,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 3.47,
+      "attempts": 3,
+      "first_error": "event error 429: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': \"Quota exceeded for quota metric 'Session Event Append Requests' and limit 'Session Event Append Requests per minute per reg"
+    },
+    {
+      "case_id": "HAL-NOC-0019",
+      "got": "dispute",
+      "usage": {
+        "input": 1364,
+        "output": 146,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 3.1,
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0008",
+      "got": "password",
+      "usage": {
+        "input": 1335,
+        "output": 155,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 2.94,
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0045",
+      "got": "unclear",
+      "usage": {
+        "input": 1360,
+        "output": 142,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 2.66,
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0002",
+      "got": "password",
+      "usage": {
+        "input": 1338,
+        "output": 132,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 3.17,
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0025",
+      "got": "dispute",
+      "usage": {
+        "input": 1382,
+        "output": 180,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 3.01,
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0011",
+      "got": "password",
+      "usage": {
+        "input": 1361,
+        "output": 148,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 2.9,
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0009",
+      "got": "password",
+      "usage": {
+        "input": 1356,
+        "output": 143,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 3.12,
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0012",
+      "got": "password",
+      "usage": {
+        "input": 1369,
+        "output": 143,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 3.11,
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0020",
+      "got": "dispute",
+      "usage": {
+        "input": 1407,
+        "output": 158,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 2.78,
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0026",
+      "got": "dispute",
+      "usage": {
+        "input": 1361,
+        "output": 158,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 3.28,
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0010",
+      "got": "password",
+      "usage": {
+        "input": 1337,
+        "output": 142,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 2.98,
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0052",
+      "got": "dispute",
+      "usage": {
+        "input": 1349,
+        "output": 149,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 2.95,
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0047",
+      "got": "dispute",
+      "usage": {
+        "input": 1325,
+        "output": 123,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 2.66,
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0051",
+      "got": "unclear",
+      "usage": {
+        "input": 1306,
+        "output": 125,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 2.73,
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0006",
+      "got": "password",
+      "usage": {
+        "input": 1337,
+        "output": 140,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 3.73,
+      "attempts": 2,
+      "first_error": "event error 429: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': \"Quota exceeded for quota metric 'Session Event Append Requests' and limit 'Session Event Append Requests per minute per reg"
+    },
+    {
+      "case_id": "HAL-NOC-0038",
+      "got": "lock",
+      "usage": {
+        "input": 1360,
+        "output": 144,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 3.29,
+      "attempts": 2,
+      "first_error": "event error 429: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': \"Quota exceeded for quota metric 'Session Event Append Requests' and limit 'Session Event Append Requests per minute per reg"
+    },
+    {
+      "case_id": "HAL-NOC-0016",
+      "got": "password",
+      "usage": {
+        "input": 1361,
+        "output": 135,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 3.03,
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0021",
+      "got": "dispute",
+      "usage": {
+        "input": 1355,
+        "output": 124,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 3.02,
+      "attempts": 1
+    }
+  ],
+  "deleted": true,
+  "delete_seconds": 0.4,
+  "remaining_after_delete": []
+}

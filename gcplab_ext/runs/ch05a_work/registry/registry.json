@@ -1,0 +1,58 @@
+{
+  "models": {
+    "halcyon-pd-personal": {
+      "aliases": {
+        "champion": "v1"
+      },
+      "versions": [
+        {
+          "artefact": "halcyon-pd-personal-v1-e231160e0d26.pkl",
+          "history": [
+            {
+              "at": "2026-12-01T11:28:19Z",
+              "event": "registered"
+            },
+            {
+              "at": "2026-12-01T11:28:19Z",
+              "event": "promote:champion",
+              "evidence": {
+                "air": 0.842,
+                "oot_auc": 0.7646,
+                "oot_ece": 0.00813,
+                "score_psi": 0.003,
+                "skew_check": "pass",
+                "validator_signoff": false
+              },
+              "failures": [
+                "no independent validation sign-off"
+              ],
+              "signed_by": "Sarah Lindell"
+            },
+            {
+              "at": "2026-12-01T11:28:19Z",
+              "event": "promote:champion",
+              "evidence": {
+                "air": 0.842,
+                "oot_auc": 0.7646,
+                "oot_ece": 0.00813,
+                "score_psi": 0.003,
+                "skew_check": "pass",
+                "validator_signoff": true
+              },
+              "failures": [],
+              "signed_by": "Daniel Hughes (Model Risk)"
+            }
+          ],
+          "metadata": {
+            "family": "logistic",
+            "seed": 20261201,
+            "training_window": "2023-01..2024-06"
+          },
+          "sha256": "e231160e0d2681b47201f767018f9eac421abf9bbbdc972e76a42ed414ec0608",
+          "stage": "champion",
+          "version": "v1"
+        }
+      ]
+    }
+  }
+}

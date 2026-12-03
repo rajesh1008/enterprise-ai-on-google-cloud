@@ -1,0 +1,1412 @@
+{
+  "cases": [
+    {
+      "case": "eu-provider",
+      "expected": {
+        "active_rules": [
+          "ALL_INTERNAL"
+        ],
+        "decision": "LOCAL_POLICY_PASS",
+        "future_rules": [
+          "EU_CREDIT_HIGH_RISK"
+        ],
+        "required_evidence": [
+          "accessibility_review",
+          "classification_review",
+          "exit_test",
+          "readiness_plan",
+          "risk_owner",
+          "system_card"
+        ]
+      },
+      "input": {
+        "allowed_locations": [
+          "EU"
+        ],
+        "automated": false,
+        "date": "2026-12-02",
+        "deployment": "regional",
+        "disconnected_required": false,
+        "evidence": {
+          "accessibility_review": {
+            "binding": "255476c9c17a0f394bd3ec33de9cb2f31112d2c4f5c35e555bf8209f1449988d",
+            "expires": "2027-01-02",
+            "reviewer": "synthetic independent fixture",
+            "status": "approved"
+          },
+          "classification_review": {
+            "binding": "255476c9c17a0f394bd3ec33de9cb2f31112d2c4f5c35e555bf8209f1449988d",
+            "expires": "2027-01-02",
+            "reviewer": "synthetic independent fixture",
+            "status": "approved"
+          },
+          "exit_test": {
+            "binding": "255476c9c17a0f394bd3ec33de9cb2f31112d2c4f5c35e555bf8209f1449988d",
+            "expires": "2027-01-02",
+            "reviewer": "synthetic independent fixture",
+            "status": "approved"
+          },
+          "readiness_plan": {
+            "binding": "255476c9c17a0f394bd3ec33de9cb2f31112d2c4f5c35e555bf8209f1449988d",
+            "expires": "2027-01-02",
+            "reviewer": "synthetic independent fixture",
+            "status": "approved"
+          },
+          "risk_owner": {
+            "binding": "255476c9c17a0f394bd3ec33de9cb2f31112d2c4f5c35e555bf8209f1449988d",
+            "expires": "2027-01-02",
+            "reviewer": "synthetic independent fixture",
+            "status": "approved"
+          },
+          "system_card": {
+            "binding": "255476c9c17a0f394bd3ec33de9cb2f31112d2c4f5c35e555bf8209f1449988d",
+            "expires": "2027-01-02",
+            "reviewer": "synthetic independent fixture",
+            "status": "approved"
+          }
+        },
+        "external_dependencies": [],
+        "external_key_required": false,
+        "key_mode": "external",
+        "meaningful_human_review": true,
+        "paths": {
+          "backup": [
+            "EU"
+          ],
+          "evaluation": [
+            "EU"
+          ],
+          "inference": [
+            "EU"
+          ],
+          "keys": [
+            "EU"
+          ],
+          "logs": [
+            "EU"
+          ],
+          "memory": [
+            "EU"
+          ],
+          "retrieval": [
+            "EU"
+          ],
+          "support": [
+            "EU"
+          ]
+        },
+        "scope_reviewed": true,
+        "scopes": [
+          {
+            "jurisdiction": "EU",
+            "role": "provider"
+          }
+        ],
+        "significant_decision": true,
+        "use": "credit"
+      },
+      "observed": {
+        "active_rules": [
+          "ALL_INTERNAL"
+        ],
+        "case_binding": "255476c9c17a0f394bd3ec33de9cb2f31112d2c4f5c35e555bf8209f1449988d",
+        "decision": "LOCAL_POLICY_PASS",
+        "future_rules": [
+          "EU_CREDIT_HIGH_RISK"
+        ],
+        "policy_sha256": "64cd7faca1a030b13015a7a98f414f5f47659bee9e908d5e24c732424bf7a8fb",
+        "reasons": [],
+        "required_evidence": [
+          "accessibility_review",
+          "classification_review",
+          "exit_test",
+          "readiness_plan",
+          "risk_owner",
+          "system_card"
+        ]
+      }
+    },
+    {
+      "case": "eu-controller",
+      "expected": {
+        "active_rules": [
+          "ALL_INTERNAL",
+          "EU_ADM"
+        ],
+        "decision": "LOCAL_POLICY_PASS",
+        "future_rules": [],
+        "required_evidence": [
+          "accessibility_review",
+          "adm_review",
+          "contest_route",
+          "dpia_review",
+          "exit_test",
+          "lawful_basis_review",
+          "risk_owner",
+          "system_card"
+        ]
+      },
+      "input": {
+        "allowed_locations": [
+          "EU"
+        ],
+        "automated": false,
+        "date": "2026-12-02",
+        "deployment": "regional",
+        "disconnected_required": false,
+        "evidence": {
+          "accessibility_review": {
+            "binding": "8a09482ec655bd0feff50247b2cb1925e96676ff91069460aab74d0720c9658b",
+            "expires": "2027-01-02",
+            "reviewer": "synthetic independent fixture",
+            "status": "approved"
+          },
+          "adm_review": {
+            "binding": "8a09482ec655bd0feff50247b2cb1925e96676ff91069460aab74d0720c9658b",
+            "expires": "2027-01-02",
+            "reviewer": "synthetic independent fixture",
+            "status": "approved"
+          },
+          "contest_route": {
+            "binding": "8a09482ec655bd0feff50247b2cb1925e96676ff91069460aab74d0720c9658b",
+            "expires": "2027-01-02",
+            "reviewer": "synthetic independent fixture",
+            "status": "approved"
+          },
+          "dpia_review": {
+            "binding": "8a09482ec655bd0feff50247b2cb1925e96676ff91069460aab74d0720c9658b",
+            "expires": "2027-01-02",
+            "reviewer": "synthetic independent fixture",
+            "status": "approved"
+          },
+          "exit_test": {
+            "binding": "8a09482ec655bd0feff50247b2cb1925e96676ff91069460aab74d0720c9658b",
+            "expires": "2027-01-02",
+            "reviewer": "synthetic independent fixture",
+            "status": "approved"
+          },
+          "lawful_basis_review": {
+            "binding": "8a09482ec655bd0feff50247b2cb1925e96676ff91069460aab74d0720c9658b",
+            "expires": "2027-01-02",
+            "reviewer": "synthetic independent fixture",
+            "status": "approved"
+          },
+          "risk_owner": {
+            "binding": "8a09482ec655bd0feff50247b2cb1925e96676ff91069460aab74d0720c9658b",
+            "expires": "2027-01-02",
+            "reviewer": "synthetic independent fixture",
+            "status": "approved"
+          },
+          "system_card": {
+            "binding": "8a09482ec655bd0feff50247b2cb1925e96676ff91069460aab74d0720c9658b",
+            "expires": "2027-01-02",
+            "reviewer": "synthetic independent fixture",
+            "status": "approved"
+          }
+        },
+        "external_dependencies": [],
+        "external_key_required": false,
+        "key_mode": "external",
+        "meaningful_human_review": true,
+        "paths": {
+          "backup": [
+            "EU"
+          ],
+          "evaluation": [
+            "EU"
+          ],
+          "inference": [
+            "EU"
+          ],
+          "keys": [
+            "EU"
+          ],
+          "logs": [
+            "EU"
+          ],
+          "memory": [
+            "EU"
+          ],
+          "retrieval": [
+            "EU"
+          ],
+          "support": [
+            "EU"
+          ]
+        },
+        "scope_reviewed": true,
+        "scopes": [
+          {
+            "jurisdiction": "EU",
+            "role": "controller"
+          }
+        ],
+        "significant_decision": true,
+        "use": "credit"
+      },
+      "observed": {
+        "active_rules": [
+          "ALL_INTERNAL",
+          "EU_ADM"
+        ],
+        "case_binding": "8a09482ec655bd0feff50247b2cb1925e96676ff91069460aab74d0720c9658b",
+        "decision": "LOCAL_POLICY_PASS",
+        "future_rules": [],
+        "policy_sha256": "64cd7faca1a030b13015a7a98f414f5f47659bee9e908d5e24c732424bf7a8fb",
+        "reasons": [],
+        "required_evidence": [
+          "accessibility_review",
+          "adm_review",
+          "contest_route",
+          "dpia_review",
+          "exit_test",
+          "lawful_basis_review",
+          "risk_owner",
+          "system_card"
+        ]
+      }
+    },
+    {
+      "case": "uk-controller",
+      "expected": {
+        "active_rules": [
+          "ALL_INTERNAL",
+          "UK_ADM"
+        ],
+        "decision": "LOCAL_POLICY_PASS",
+        "future_rules": [],
+        "required_evidence": [
+          "accessibility_review",
+          "adm_review",
+          "contest_route",
+          "exit_test",
+          "human_intervention",
+          "lawful_basis_review",
+          "notice",
+          "risk_owner",
+          "system_card"
+        ]
+      },
+      "input": {
+        "allowed_locations": [
+          "UK"
+        ],
+        "automated": false,
+        "date": "2026-12-02",
+        "deployment": "regional",
+        "disconnected_required": false,
+        "evidence": {
+          "accessibility_review": {
+            "binding": "caffa7fcb3391423420eb4e5215ed8c04a616a4f8609194fd6b4c127175a76b5",
+            "expires": "2027-01-02",
+            "reviewer": "synthetic independent fixture",
+            "status": "approved"
+          },
+          "adm_review": {
+            "binding": "caffa7fcb3391423420eb4e5215ed8c04a616a4f8609194fd6b4c127175a76b5",
+            "expires": "2027-01-02",
+            "reviewer": "synthetic independent fixture",
+            "status": "approved"
+          },
+          "contest_route": {
+            "binding": "caffa7fcb3391423420eb4e5215ed8c04a616a4f8609194fd6b4c127175a76b5",
+            "expires": "2027-01-02",
+            "reviewer": "synthetic independent fixture",
+            "status": "approved"
+          },
+          "exit_test": {
+            "binding": "caffa7fcb3391423420eb4e5215ed8c04a616a4f8609194fd6b4c127175a76b5",
+            "expires": "2027-01-02",
+            "reviewer": "synthetic independent fixture",
+            "status": "approved"
+          },
+          "human_intervention": {
+            "binding": "caffa7fcb3391423420eb4e5215ed8c04a616a4f8609194fd6b4c127175a76b5",
+            "expires": "2027-01-02",
+            "reviewer": "synthetic independent fixture",
+            "status": "approved"
+          },
+          "lawful_basis_review": {
+            "binding": "caffa7fcb3391423420eb4e5215ed8c04a616a4f8609194fd6b4c127175a76b5",
+            "expires": "2027-01-02",
+            "reviewer": "synthetic independent fixture",
+            "status": "approved"
+          },
+          "notice": {
+            "binding": "caffa7fcb3391423420eb4e5215ed8c04a616a4f8609194fd6b4c127175a76b5",
+            "expires": "2027-01-02",
+            "reviewer": "synthetic independent fixture",
+            "status": "approved"
+          },
+          "risk_owner": {
+            "binding": "caffa7fcb3391423420eb4e5215ed8c04a616a4f8609194fd6b4c127175a76b5",
+            "expires": "2027-01-02",
+            "reviewer": "synthetic independent fixture",
+            "status": "approved"
+          },
+          "system_card": {
+            "binding": "caffa7fcb3391423420eb4e5215ed8c04a616a4f8609194fd6b4c127175a76b5",
+            "expires": "2027-01-02",
+            "reviewer": "synthetic independent fixture",
+            "status": "approved"
+          }
+        },
+        "external_dependencies": [],
+        "external_key_required": false,
+        "key_mode": "external",
+        "meaningful_human_review": true,
+        "paths": {
+          "backup": [
+            "UK"
+          ],
+          "evaluation": [
+            "UK"
+          ],
+          "inference": [
+            "UK"
+          ],
+          "keys": [
+            "UK"
+          ],
+          "logs": [
+            "UK"
+          ],
+          "memory": [
+            "UK"
+          ],
+          "retrieval": [
+            "UK"
+          ],
+          "support": [
+            "UK"
+          ]
+        },
+        "scope_reviewed": true,
+        "scopes": [
+          {
+            "jurisdiction": "UK",
+            "role": "controller"
+          }
+        ],
+        "significant_decision": true,
+        "use": "credit"
+      },
+      "observed": {
+        "active_rules": [
+          "ALL_INTERNAL",
+          "UK_ADM"
+        ],
+        "case_binding": "caffa7fcb3391423420eb4e5215ed8c04a616a4f8609194fd6b4c127175a76b5",
+        "decision": "LOCAL_POLICY_PASS",
+        "future_rules": [],
+        "policy_sha256": "64cd7faca1a030b13015a7a98f414f5f47659bee9e908d5e24c732424bf7a8fb",
+        "reasons": [],
+        "required_evidence": [
+          "accessibility_review",
+          "adm_review",
+          "contest_route",
+          "exit_test",
+          "human_intervention",
+          "lawful_basis_review",
+          "notice",
+          "risk_owner",
+          "system_card"
+        ]
+      }
+    },
+    {
+      "case": "uk-bank",
+      "expected": {
+        "active_rules": [
+          "ALL_INTERNAL",
+          "UK_MRM"
+        ],
+        "decision": "LOCAL_POLICY_PASS",
+        "future_rules": [],
+        "required_evidence": [
+          "accessibility_review",
+          "exit_test",
+          "independent_validation",
+          "model_inventory",
+          "risk_owner",
+          "system_card"
+        ]
+      },
+      "input": {
+        "allowed_locations": [
+          "UK"
+        ],
+        "automated": false,
+        "date": "2026-12-02",
+        "deployment": "regional",
+        "disconnected_required": false,
+        "evidence": {
+          "accessibility_review": {
+            "binding": "942483ffdbbfa0bef76739b77fbd7a59f2ec10726c3e2dd5cd4200698a83f66a",
+            "expires": "2027-01-02",
+            "reviewer": "synthetic independent fixture",
+            "status": "approved"
+          },
+          "exit_test": {
+            "binding": "942483ffdbbfa0bef76739b77fbd7a59f2ec10726c3e2dd5cd4200698a83f66a",
+            "expires": "2027-01-02",
+            "reviewer": "synthetic independent fixture",
+            "status": "approved"
+          },
+          "independent_validation": {
+            "binding": "942483ffdbbfa0bef76739b77fbd7a59f2ec10726c3e2dd5cd4200698a83f66a",
+            "expires": "2027-01-02",
+            "reviewer": "synthetic independent fixture",
+            "status": "approved"
+          },
+          "model_inventory": {
+            "binding": "942483ffdbbfa0bef76739b77fbd7a59f2ec10726c3e2dd5cd4200698a83f66a",
+            "expires": "2027-01-02",
+            "reviewer": "synthetic independent fixture",
+            "status": "approved"
+          },
+          "risk_owner": {
+            "binding": "942483ffdbbfa0bef76739b77fbd7a59f2ec10726c3e2dd5cd4200698a83f66a",
+            "expires": "2027-01-02",
+            "reviewer": "synthetic independent fixture",
+            "status": "approved"
+          },
+          "system_card": {
+            "binding": "942483ffdbbfa0bef76739b77fbd7a59f2ec10726c3e2dd5cd4200698a83f66a",
+            "expires": "2027-01-02",
+            "reviewer": "synthetic independent fixture",
+            "status": "approved"
+          }
+        },
+        "external_dependencies": [],
+        "external_key_required": false,
+        "key_mode": "external",
+        "meaningful_human_review": true,
+        "paths": {
+          "backup": [
+            "UK"
+          ],
+          "evaluation": [
+            "UK"
+          ],
+          "inference": [
+            "UK"
+          ],
+          "keys": [
+            "UK"
+          ],
+          "logs": [
+            "UK"
+          ],
+          "memory": [
+            "UK"
+          ],
+          "retrieval": [
+            "UK"
+          ],
+          "support": [
+            "UK"
+          ]
+        },
+        "scope_reviewed": true,
+        "scopes": [
+          {
+            "jurisdiction": "UK",
+            "role": "regulated_bank_ima"
+          }
+        ],
+        "significant_decision": true,
+        "use": "credit"
+      },
+      "observed": {
+        "active_rules": [
+          "ALL_INTERNAL",
+          "UK_MRM"
+        ],
+        "case_binding": "942483ffdbbfa0bef76739b77fbd7a59f2ec10726c3e2dd5cd4200698a83f66a",
+        "decision": "LOCAL_POLICY_PASS",
+        "future_rules": [],
+        "policy_sha256": "64cd7faca1a030b13015a7a98f414f5f47659bee9e908d5e24c732424bf7a8fb",
+        "reasons": [],
+        "required_evidence": [
+          "accessibility_review",
+          "exit_test",
+          "independent_validation",
+          "model_inventory",
+          "risk_owner",
+          "system_card"
+        ]
+      }
+    },
+    {
+      "case": "us-credit",
+      "expected": {
+        "active_rules": [
+          "ALL_INTERNAL",
+          "US_CREDIT"
+        ],
+        "decision": "LOCAL_POLICY_PASS",
+        "future_rules": [],
+        "required_evidence": [
+          "accessibility_review",
+          "adverse_action_reasons",
+          "exit_test",
+          "fair_lending_review",
+          "risk_owner",
+          "system_card"
+        ]
+      },
+      "input": {
+        "allowed_locations": [
+          "US"
+        ],
+        "automated": false,
+        "date": "2026-12-02",
+        "deployment": "regional",
+        "disconnected_required": false,
+        "evidence": {
+          "accessibility_review": {
+            "binding": "e944a317fe30d85f87636538f2ac99199504fb8dd01b5ed37a61888ec803ce1d",
+            "expires": "2027-01-02",
+            "reviewer": "synthetic independent fixture",
+            "status": "approved"
+          },
+          "adverse_action_reasons": {
+            "binding": "e944a317fe30d85f87636538f2ac99199504fb8dd01b5ed37a61888ec803ce1d",
+            "expires": "2027-01-02",
+            "reviewer": "synthetic independent fixture",
+            "status": "approved"
+          },
+          "exit_test": {
+            "binding": "e944a317fe30d85f87636538f2ac99199504fb8dd01b5ed37a61888ec803ce1d",
+            "expires": "2027-01-02",
+            "reviewer": "synthetic independent fixture",
+            "status": "approved"
+          },
+          "fair_lending_review": {
+            "binding": "e944a317fe30d85f87636538f2ac99199504fb8dd01b5ed37a61888ec803ce1d",
+            "expires": "2027-01-02",
+            "reviewer": "synthetic independent fixture",
+            "status": "approved"
+          },
+          "risk_owner": {
+            "binding": "e944a317fe30d85f87636538f2ac99199504fb8dd01b5ed37a61888ec803ce1d",
+            "expires": "2027-01-02",
+            "reviewer": "synthetic independent fixture",
+            "status": "approved"
+          },
+          "system_card": {
+            "binding": "e944a317fe30d85f87636538f2ac99199504fb8dd01b5ed37a61888ec803ce1d",
+            "expires": "2027-01-02",
+            "reviewer": "synthetic independent fixture",
+            "status": "approved"
+          }
+        },
+        "external_dependencies": [],
+        "external_key_required": false,
+        "key_mode": "external",
+        "meaningful_human_review": true,
+        "paths": {
+          "backup": [
+            "US"
+          ],
+          "evaluation": [
+            "US"
+          ],
+          "inference": [
+            "US"
+          ],
+          "keys": [
+            "US"
+          ],
+          "logs": [
+            "US"
+          ],
+          "memory": [
+            "US"
+          ],
+          "retrieval": [
+            "US"
+          ],
+          "support": [
+            "US"
+          ]
+        },
+        "scope_reviewed": true,
+        "scopes": [
+          {
+            "jurisdiction": "US",
+            "role": "creditor"
+          }
+        ],
+        "significant_decision": true,
+        "use": "credit"
+      },
+      "observed": {
+        "active_rules": [
+          "ALL_INTERNAL",
+          "US_CREDIT"
+        ],
+        "case_binding": "e944a317fe30d85f87636538f2ac99199504fb8dd01b5ed37a61888ec803ce1d",
+        "decision": "LOCAL_POLICY_PASS",
+        "future_rules": [],
+        "policy_sha256": "64cd7faca1a030b13015a7a98f414f5f47659bee9e908d5e24c732424bf7a8fb",
+        "reasons": [],
+        "required_evidence": [
+          "accessibility_review",
+          "adverse_action_reasons",
+          "exit_test",
+          "fair_lending_review",
+          "risk_owner",
+          "system_card"
+        ]
+      }
+    },
+    {
+      "case": "us-health",
+      "expected": {
+        "active_rules": [
+          "ALL_INTERNAL",
+          "US_HIPAA"
+        ],
+        "decision": "LOCAL_POLICY_PASS",
+        "future_rules": [],
+        "required_evidence": [
+          "accessibility_review",
+          "baa_scope_review",
+          "exit_test",
+          "risk_owner",
+          "security_risk_analysis",
+          "system_card"
+        ]
+      },
+      "input": {
+        "allowed_locations": [
+          "US"
+        ],
+        "automated": false,
+        "date": "2026-12-02",
+        "deployment": "regional",
+        "disconnected_required": false,
+        "evidence": {
+          "accessibility_review": {
+            "binding": "2b5eaf61590b4ba033ff26c3b367567f761121d6d6f1b57d01c434672c88a973",
+            "expires": "2027-01-02",
+            "reviewer": "synthetic independent fixture",
+            "status": "approved"
+          },
+          "baa_scope_review": {
+            "binding": "2b5eaf61590b4ba033ff26c3b367567f761121d6d6f1b57d01c434672c88a973",
+            "expires": "2027-01-02",
+            "reviewer": "synthetic independent fixture",
+            "status": "approved"
+          },
+          "exit_test": {
+            "binding": "2b5eaf61590b4ba033ff26c3b367567f761121d6d6f1b57d01c434672c88a973",
+            "expires": "2027-01-02",
+            "reviewer": "synthetic independent fixture",
+            "status": "approved"
+          },
+          "risk_owner": {
+            "binding": "2b5eaf61590b4ba033ff26c3b367567f761121d6d6f1b57d01c434672c88a973",
+            "expires": "2027-01-02",
+            "reviewer": "synthetic independent fixture",
+            "status": "approved"
+          },
+          "security_risk_analysis": {
+            "binding": "2b5eaf61590b4ba033ff26c3b367567f761121d6d6f1b57d01c434672c88a973",
+            "expires": "2027-01-02",
+            "reviewer": "synthetic independent fixture",
+            "status": "approved"
+          },
+          "system_card": {
+            "binding": "2b5eaf61590b4ba033ff26c3b367567f761121d6d6f1b57d01c434672c88a973",
+            "expires": "2027-01-02",
+            "reviewer": "synthetic independent fixture",
+            "status": "approved"
+          }
+        },
+        "external_dependencies": [],
+        "external_key_required": false,
+        "key_mode": "external",
+        "meaningful_human_review": true,
+        "paths": {
+          "backup": [
+            "US"
+          ],
+          "evaluation": [
+            "US"
+          ],
+          "inference": [
+            "US"
+          ],
+          "keys": [
+            "US"
+          ],
+          "logs": [
+            "US"
+          ],
+          "memory": [
+            "US"
+          ],
+          "retrieval": [
+            "US"
+          ],
+          "support": [
+            "US"
+          ]
+        },
+        "scope_reviewed": true,
+        "scopes": [
+          {
+            "jurisdiction": "US",
+            "role": "covered_entity"
+          }
+        ],
+        "significant_decision": false,
+        "use": "health"
+      },
+      "observed": {
+        "active_rules": [
+          "ALL_INTERNAL",
+          "US_HIPAA"
+        ],
+        "case_binding": "2b5eaf61590b4ba033ff26c3b367567f761121d6d6f1b57d01c434672c88a973",
+        "decision": "LOCAL_POLICY_PASS",
+        "future_rules": [],
+        "policy_sha256": "64cd7faca1a030b13015a7a98f414f5f47659bee9e908d5e24c732424bf7a8fb",
+        "reasons": [],
+        "required_evidence": [
+          "accessibility_review",
+          "baa_scope_review",
+          "exit_test",
+          "risk_owner",
+          "security_risk_analysis",
+          "system_card"
+        ]
+      }
+    },
+    {
+      "case": "in-lender",
+      "expected": {
+        "active_rules": [
+          "ALL_INTERNAL",
+          "IN_LENDING"
+        ],
+        "decision": "LOCAL_POLICY_PASS",
+        "future_rules": [],
+        "required_evidence": [
+          "accessibility_review",
+          "consent_audit",
+          "exit_test",
+          "grievance_route",
+          "risk_owner",
+          "storage_review",
+          "system_card"
+        ]
+      },
+      "input": {
+        "allowed_locations": [
+          "IN"
+        ],
+        "automated": false,
+        "date": "2026-12-02",
+        "deployment": "regional",
+        "disconnected_required": false,
+        "evidence": {
+          "accessibility_review": {
+            "binding": "0ab6867b10dec6cdce6700b37fc919a550b2e67001370cd5d7b3e9c47d060971",
+            "expires": "2027-01-02",
+            "reviewer": "synthetic independent fixture",
+            "status": "approved"
+          },
+          "consent_audit": {
+            "binding": "0ab6867b10dec6cdce6700b37fc919a550b2e67001370cd5d7b3e9c47d060971",
+            "expires": "2027-01-02",
+            "reviewer": "synthetic independent fixture",
+            "status": "approved"
+          },
+          "exit_test": {
+            "binding": "0ab6867b10dec6cdce6700b37fc919a550b2e67001370cd5d7b3e9c47d060971",
+            "expires": "2027-01-02",
+            "reviewer": "synthetic independent fixture",
+            "status": "approved"
+          },
+          "grievance_route": {
+            "binding": "0ab6867b10dec6cdce6700b37fc919a550b2e67001370cd5d7b3e9c47d060971",
+            "expires": "2027-01-02",
+            "reviewer": "synthetic independent fixture",
+            "status": "approved"
+          },
+          "risk_owner": {
+            "binding": "0ab6867b10dec6cdce6700b37fc919a550b2e67001370cd5d7b3e9c47d060971",
+            "expires": "2027-01-02",
+            "reviewer": "synthetic independent fixture",
+            "status": "approved"
+          },
+          "storage_review": {
+            "binding": "0ab6867b10dec6cdce6700b37fc919a550b2e67001370cd5d7b3e9c47d060971",
+            "expires": "2027-01-02",
+            "reviewer": "synthetic independent fixture",
+            "status": "approved"
+          },
+          "system_card": {
+            "binding": "0ab6867b10dec6cdce6700b37fc919a550b2e67001370cd5d7b3e9c47d060971",
+            "expires": "2027-01-02",
+            "reviewer": "synthetic independent fixture",
+            "status": "approved"
+          }
+        },
+        "external_dependencies": [],
+        "external_key_required": false,
+        "key_mode": "external",
+        "meaningful_human_review": true,
+        "paths": {
+          "backup": [
+            "IN"
+          ],
+          "evaluation": [
+            "IN"
+          ],
+          "inference": [
+            "IN"
+          ],
+          "keys": [
+            "IN"
+          ],
+          "logs": [
+            "IN"
+          ],
+          "memory": [
+            "IN"
+          ],
+          "retrieval": [
+            "IN"
+          ],
+          "support": [
+            "IN"
+          ]
+        },
+        "scope_reviewed": true,
+        "scopes": [
+          {
+            "jurisdiction": "IN",
+            "role": "regulated_lender"
+          }
+        ],
+        "significant_decision": true,
+        "use": "credit"
+      },
+      "observed": {
+        "active_rules": [
+          "ALL_INTERNAL",
+          "IN_LENDING"
+        ],
+        "case_binding": "0ab6867b10dec6cdce6700b37fc919a550b2e67001370cd5d7b3e9c47d060971",
+        "decision": "LOCAL_POLICY_PASS",
+        "future_rules": [],
+        "policy_sha256": "64cd7faca1a030b13015a7a98f414f5f47659bee9e908d5e24c732424bf7a8fb",
+        "reasons": [],
+        "required_evidence": [
+          "accessibility_review",
+          "consent_audit",
+          "exit_test",
+          "grievance_route",
+          "risk_owner",
+          "storage_review",
+          "system_card"
+        ]
+      }
+    },
+    {
+      "case": "in-fiduciary",
+      "expected": {
+        "active_rules": [
+          "ALL_INTERNAL"
+        ],
+        "decision": "LOCAL_POLICY_PASS",
+        "future_rules": [
+          "IN_DPDP_CORE"
+        ],
+        "required_evidence": [
+          "accessibility_review",
+          "dpdp_transition_plan",
+          "exit_test",
+          "risk_owner",
+          "system_card"
+        ]
+      },
+      "input": {
+        "allowed_locations": [
+          "IN"
+        ],
+        "automated": false,
+        "date": "2026-12-02",
+        "deployment": "regional",
+        "disconnected_required": false,
+        "evidence": {
+          "accessibility_review": {
+            "binding": "e0f440719b1309733f96b30f40134e4ca306c6c9d7627e499ac6aac3f3c21073",
+            "expires": "2027-01-02",
+            "reviewer": "synthetic independent fixture",
+            "status": "approved"
+          },
+          "dpdp_transition_plan": {
+            "binding": "e0f440719b1309733f96b30f40134e4ca306c6c9d7627e499ac6aac3f3c21073",
+            "expires": "2027-01-02",
+            "reviewer": "synthetic independent fixture",
+            "status": "approved"
+          },
+          "exit_test": {
+            "binding": "e0f440719b1309733f96b30f40134e4ca306c6c9d7627e499ac6aac3f3c21073",
+            "expires": "2027-01-02",
+            "reviewer": "synthetic independent fixture",
+            "status": "approved"
+          },
+          "risk_owner": {
+            "binding": "e0f440719b1309733f96b30f40134e4ca306c6c9d7627e499ac6aac3f3c21073",
+            "expires": "2027-01-02",
+            "reviewer": "synthetic independent fixture",
+            "status": "approved"
+          },
+          "system_card": {
+            "binding": "e0f440719b1309733f96b30f40134e4ca306c6c9d7627e499ac6aac3f3c21073",
+            "expires": "2027-01-02",
+            "reviewer": "synthetic independent fixture",
+            "status": "approved"
+          }
+        },
+        "external_dependencies": [],
+        "external_key_required": false,
+        "key_mode": "external",
+        "meaningful_human_review": true,
+        "paths": {
+          "backup": [
+            "IN"
+          ],
+          "evaluation": [
+            "IN"
+          ],
+          "inference": [
+            "IN"
+          ],
+          "keys": [
+            "IN"
+          ],
+          "logs": [
+            "IN"
+          ],
+          "memory": [
+            "IN"
+          ],
+          "retrieval": [
+            "IN"
+          ],
+          "support": [
+            "IN"
+          ]
+        },
+        "scope_reviewed": true,
+        "scopes": [
+          {
+            "jurisdiction": "IN",
+            "role": "data_fiduciary"
+          }
+        ],
+        "significant_decision": true,
+        "use": "credit"
+      },
+      "observed": {
+        "active_rules": [
+          "ALL_INTERNAL"
+        ],
+        "case_binding": "e0f440719b1309733f96b30f40134e4ca306c6c9d7627e499ac6aac3f3c21073",
+        "decision": "LOCAL_POLICY_PASS",
+        "future_rules": [
+          "IN_DPDP_CORE"
+        ],
+        "policy_sha256": "64cd7faca1a030b13015a7a98f414f5f47659bee9e908d5e24c732424bf7a8fb",
+        "reasons": [],
+        "required_evidence": [
+          "accessibility_review",
+          "dpdp_transition_plan",
+          "exit_test",
+          "risk_owner",
+          "system_card"
+        ]
+      }
+    },
+    {
+      "case": "foreign-eval",
+      "expected": {
+        "decision": "HOLD",
+        "reasons": [
+          "location:evaluation"
+        ]
+      },
+      "input": {
+        "allowed_locations": [
+          "IN"
+        ],
+        "automated": false,
+        "date": "2026-12-02",
+        "deployment": "regional",
+        "disconnected_required": false,
+        "evidence": {
+          "accessibility_review": {
+            "binding": "98955b473673684268940e81be990023ecb7b6cc4bfc57c02ef7786cdb1bf80a",
+            "expires": "2027-01-02",
+            "reviewer": "synthetic independent fixture",
+            "status": "approved"
+          },
+          "consent_audit": {
+            "binding": "98955b473673684268940e81be990023ecb7b6cc4bfc57c02ef7786cdb1bf80a",
+            "expires": "2027-01-02",
+            "reviewer": "synthetic independent fixture",
+            "status": "approved"
+          },
+          "exit_test": {
+            "binding": "98955b473673684268940e81be990023ecb7b6cc4bfc57c02ef7786cdb1bf80a",
+            "expires": "2027-01-02",
+            "reviewer": "synthetic independent fixture",
+            "status": "approved"
+          },
+          "grievance_route": {
+            "binding": "98955b473673684268940e81be990023ecb7b6cc4bfc57c02ef7786cdb1bf80a",
+            "expires": "2027-01-02",
+            "reviewer": "synthetic independent fixture",
+            "status": "approved"
+          },
+          "risk_owner": {
+            "binding": "98955b473673684268940e81be990023ecb7b6cc4bfc57c02ef7786cdb1bf80a",
+            "expires": "2027-01-02",
+            "reviewer": "synthetic independent fixture",
+            "status": "approved"
+          },
+          "storage_review": {
+            "binding": "98955b473673684268940e81be990023ecb7b6cc4bfc57c02ef7786cdb1bf80a",
+            "expires": "2027-01-02",
+            "reviewer": "synthetic independent fixture",
+            "status": "approved"
+          },
+          "system_card": {
+            "binding": "98955b473673684268940e81be990023ecb7b6cc4bfc57c02ef7786cdb1bf80a",
+            "expires": "2027-01-02",
+            "reviewer": "synthetic independent fixture",
+            "status": "approved"
+          }
+        },
+        "external_dependencies": [],
+        "external_key_required": false,
+        "key_mode": "external",
+        "meaningful_human_review": true,
+        "paths": {
+          "backup": [
+            "IN"
+          ],
+          "evaluation": [
+            "US"
+          ],
+          "inference": [
+            "IN"
+          ],
+          "keys": [
+            "IN"
+          ],
+          "logs": [
+            "IN"
+          ],
+          "memory": [
+            "IN"
+          ],
+          "retrieval": [
+            "IN"
+          ],
+          "support": [
+            "IN"
+          ]
+        },
+        "scope_reviewed": true,
+        "scopes": [
+          {
+            "jurisdiction": "IN",
+            "role": "regulated_lender"
+          }
+        ],
+        "significant_decision": true,
+        "use": "credit"
+      },
+      "observed": {
+        "active_rules": [
+          "ALL_INTERNAL",
+          "IN_LENDING"
+        ],
+        "case_binding": "98955b473673684268940e81be990023ecb7b6cc4bfc57c02ef7786cdb1bf80a",
+        "decision": "HOLD",
+        "future_rules": [],
+        "policy_sha256": "64cd7faca1a030b13015a7a98f414f5f47659bee9e908d5e24c732424bf7a8fb",
+        "reasons": [
+          "location:evaluation"
+        ],
+        "required_evidence": [
+          "accessibility_review",
+          "consent_audit",
+          "exit_test",
+          "grievance_route",
+          "risk_owner",
+          "storage_review",
+          "system_card"
+        ]
+      }
+    },
+    {
+      "case": "foreign-support",
+      "expected": {
+        "decision": "HOLD",
+        "reasons": [
+          "location:support"
+        ]
+      },
+      "input": {
+        "allowed_locations": [
+          "IN"
+        ],
+        "automated": false,
+        "date": "2026-12-02",
+        "deployment": "regional",
+        "disconnected_required": false,
+        "evidence": {
+          "accessibility_review": {
+            "binding": "afd36f3c3296adb6f307a1262e40fc992b3251d30024f3723a86dc8aecbd44ab",
+            "expires": "2027-01-02",
+            "reviewer": "synthetic independent fixture",
+            "status": "approved"
+          },
+          "consent_audit": {
+            "binding": "afd36f3c3296adb6f307a1262e40fc992b3251d30024f3723a86dc8aecbd44ab",
+            "expires": "2027-01-02",
+            "reviewer": "synthetic independent fixture",
+            "status": "approved"
+          },
+          "exit_test": {
+            "binding": "afd36f3c3296adb6f307a1262e40fc992b3251d30024f3723a86dc8aecbd44ab",
+            "expires": "2027-01-02",
+            "reviewer": "synthetic independent fixture",
+            "status": "approved"
+          },
+          "grievance_route": {
+            "binding": "afd36f3c3296adb6f307a1262e40fc992b3251d30024f3723a86dc8aecbd44ab",
+            "expires": "2027-01-02",
+            "reviewer": "synthetic independent fixture",
+            "status": "approved"
+          },
+          "risk_owner": {
+            "binding": "afd36f3c3296adb6f307a1262e40fc992b3251d30024f3723a86dc8aecbd44ab",
+            "expires": "2027-01-02",
+            "reviewer": "synthetic independent fixture",
+            "status": "approved"
+          },
+          "storage_review": {
+            "binding": "afd36f3c3296adb6f307a1262e40fc992b3251d30024f3723a86dc8aecbd44ab",
+            "expires": "2027-01-02",
+            "reviewer": "synthetic independent fixture",
+            "status": "approved"
+          },
+          "system_card": {
+            "binding": "afd36f3c3296adb6f307a1262e40fc992b3251d30024f3723a86dc8aecbd44ab",
+            "expires": "2027-01-02",
+            "reviewer": "synthetic independent fixture",
+            "status": "approved"
+          }
+        },
+        "external_dependencies": [],
+        "external_key_required": false,
+        "key_mode": "external",
+        "meaningful_human_review": true,
+        "paths": {
+          "backup": [
+            "IN"
+          ],
+          "evaluation": [
+            "IN"
+          ],
+          "inference": [
+            "IN"
+          ],
+          "keys": [
+            "IN"
+          ],
+          "logs": [
+            "IN"
+          ],
+          "memory": [
+            "IN"
+          ],
+          "retrieval": [
+            "IN"
+          ],
+          "support": [
+            "US"
+          ]
+        },
+        "scope_reviewed": true,
+        "scopes": [
+          {
+            "jurisdiction": "IN",
+            "role": "regulated_lender"
+          }
+        ],
+        "significant_decision": true,
+        "use": "credit"
+      },
+      "observed": {
+        "active_rules": [
+          "ALL_INTERNAL",
+          "IN_LENDING"
+        ],
+        "case_binding": "afd36f3c3296adb6f307a1262e40fc992b3251d30024f3723a86dc8aecbd44ab",
+        "decision": "HOLD",
+        "future_rules": [],
+        "policy_sha256": "64cd7faca1a030b13015a7a98f414f5f47659bee9e908d5e24c732424bf7a8fb",
+        "reasons": [
+          "location:support"
+        ],
+        "required_evidence": [
+          "accessibility_review",
+          "consent_audit",
+          "exit_test",
+          "grievance_route",
+          "risk_owner",
+          "storage_review",
+          "system_card"
+        ]
+      }
+    },
+    {
+      "case": "foreign-logs",
+      "expected": {
+        "decision": "HOLD",
+        "reasons": [
+          "location:logs"
+        ]
+      },
+      "input": {
+        "allowed_locations": [
+          "IN"
+        ],
+        "automated": false,
+        "date": "2026-12-02",
+        "deployment": "regional",
+        "disconnected_required": false,
+        "evidence": {
+          "accessibility_review": {
+            "binding": "f997511aa5fe253b96893e41728bd0e83286e1f0cc918a89029dcb22116257af",
+            "expires": "2027-01-02",
+            "reviewer": "synthetic independent fixture",
+            "status": "approved"
+          },
+          "consent_audit": {
+            "binding": "f997511aa5fe253b96893e41728bd0e83286e1f0cc918a89029dcb22116257af",
+            "expires": "2027-01-02",
+            "reviewer": "synthetic independent fixture",
+            "status": "approved"
+          },
+          "exit_test": {
+            "binding": "f997511aa5fe253b96893e41728bd0e83286e1f0cc918a89029dcb22116257af",
+            "expires": "2027-01-02",
+            "reviewer": "synthetic independent fixture",
+            "status": "approved"
+          },
+          "grievance_route": {
+            "binding": "f997511aa5fe253b96893e41728bd0e83286e1f0cc918a89029dcb22116257af",
+            "expires": "2027-01-02",
+            "reviewer": "synthetic independent fixture",
+            "status": "approved"
+          },
+          "risk_owner": {
+            "binding": "f997511aa5fe253b96893e41728bd0e83286e1f0cc918a89029dcb22116257af",
+            "expires": "2027-01-02",
+            "reviewer": "synthetic independent fixture",
+            "status": "approved"
+          },
+          "storage_review": {
+            "binding": "f997511aa5fe253b96893e41728bd0e83286e1f0cc918a89029dcb22116257af",
+            "expires": "2027-01-02",
+            "reviewer": "synthetic independent fixture",
+            "status": "approved"
+          },
+          "system_card": {
+            "binding": "f997511aa5fe253b96893e41728bd0e83286e1f0cc918a89029dcb22116257af",
+            "expires": "2027-01-02",
+            "reviewer": "synthetic independent fixture",
+            "status": "approved"
+          }
+        },
+        "external_dependencies": [],
+        "external_key_required": false,
+        "key_mode": "external",
+        "meaningful_human_review": true,
+        "paths": {
+          "backup": [
+            "IN"
+          ],
+          "evaluation": [
+            "IN"
+          ],
+          "inference": [
+            "IN"
+          ],
+          "keys": [
+            "IN"
+          ],
+          "logs": [
+            "US"
+          ],
+          "memory": [
+            "IN"
+          ],
+          "retrieval": [
+            "IN"
+          ],
+          "support": [
+            "IN"
+          ]
+        },
+        "scope_reviewed": true,
+        "scopes": [
+          {
+            "jurisdiction": "IN",
+            "role": "regulated_lender"
+          }
+        ],
+        "significant_decision": true,
+        "use": "credit"
+      },
+      "observed": {
+        "active_rules": [
+          "ALL_INTERNAL",
+          "IN_LENDING"
+        ],
+        "case_binding": "f997511aa5fe253b96893e41728bd0e83286e1f0cc918a89029dcb22116257af",
+        "decision": "HOLD",
+        "future_rules": [],
+        "policy_sha256": "64cd7faca1a030b13015a7a98f414f5f47659bee9e908d5e24c732424bf7a8fb",
+        "reasons": [
+          "location:logs"
+        ],
+        "required_evidence": [
+          "accessibility_review",
+          "consent_audit",
+          "exit_test",
+          "grievance_route",
+          "risk_owner",
+          "storage_review",
+          "system_card"
+        ]
+      }
+    }
+  ],
+  "count": 11,
+  "pass": 11,
+  "scope": "synthetic declared facts and fixture review only"
+}

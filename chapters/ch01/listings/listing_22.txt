@@ -1,0 +1,4 @@
+CPC-1 cost per case, notice_review: unknown; measured part $0.01647 (model tokens only);
+      unmeasured steps: document_extraction, noc_drafting, case_closure
+CPC-1 cost per case, kyc_refresh: unknown; measured part $0 (model tokens only);
+      unmeasured steps: intake, document_extraction, screening, risk_assessment, case_closure

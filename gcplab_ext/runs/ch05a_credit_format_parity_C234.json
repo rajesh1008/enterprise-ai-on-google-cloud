@@ -1,0 +1,29 @@
+{
+  "out_of_time_rows": 8467,
+  "max_absolute_raw_probability_difference": 0.0,
+  "max_absolute_calibrated_difference": 0.0,
+  "cutoff_disagreements": 0,
+  "reason_code_probe_rows": 500,
+  "reason_code_disagreements": 0,
+  "model_artefact_bytes": 1783,
+  "model_sha256": "274a114256db80081ed2f9feab5edba905a123bf75c3e4e514618046365ed0eb",
+  "promotion": {
+    "version": "v1",
+    "attempt_without_validation": {
+      "promoted": false,
+      "failures": [
+        "no independent validation sign-off"
+      ]
+    },
+    "attempt_with_validation": {
+      "promoted": true,
+      "failures": []
+    }
+  },
+  "versions": {
+    "python": "3.13.5",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scikit_learn": "1.8.0"
+  }
+}

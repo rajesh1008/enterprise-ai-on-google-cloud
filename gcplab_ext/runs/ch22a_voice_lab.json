@@ -1,0 +1,97 @@
+{
+  "clock": "logical milliseconds; not measured cloud latency",
+  "control_scenario": {
+    "backend_reads": 1,
+    "duplicate_same_result": true,
+    "frames_before_consent": 0,
+    "grant_after_reconnect": false,
+    "old_result_eligible": false,
+    "preauth_refused": true,
+    "raw_media_logged": false,
+    "recording_after_reconnect": false,
+    "transfer_correct_ack_accepted": true,
+    "transfer_wrong_ack_accepted": false
+  },
+  "execution": "EXECUTED-SIMULATION",
+  "scenarios": [
+    {
+      "fenced_queued_ms_discarded": 20,
+      "fenced_stale_ms_played": 0,
+      "late": 0,
+      "late_chunks_rejected": 0,
+      "queued": 1,
+      "unfenced_stale_ms_assumption": 20
+    },
+    {
+      "fenced_queued_ms_discarded": 20,
+      "fenced_stale_ms_played": 0,
+      "late": 1,
+      "late_chunks_rejected": 1,
+      "queued": 1,
+      "unfenced_stale_ms_assumption": 40
+    },
+    {
+      "fenced_queued_ms_discarded": 20,
+      "fenced_stale_ms_played": 0,
+      "late": 2,
+      "late_chunks_rejected": 2,
+      "queued": 1,
+      "unfenced_stale_ms_assumption": 60
+    },
+    {
+      "fenced_queued_ms_discarded": 60,
+      "fenced_stale_ms_played": 0,
+      "late": 0,
+      "late_chunks_rejected": 0,
+      "queued": 3,
+      "unfenced_stale_ms_assumption": 60
+    },
+    {
+      "fenced_queued_ms_discarded": 60,
+      "fenced_stale_ms_played": 0,
+      "late": 1,
+      "late_chunks_rejected": 1,
+      "queued": 3,
+      "unfenced_stale_ms_assumption": 80
+    },
+    {
+      "fenced_queued_ms_discarded": 60,
+      "fenced_stale_ms_played": 0,
+      "late": 2,
+      "late_chunks_rejected": 2,
+      "queued": 3,
+      "unfenced_stale_ms_assumption": 100
+    },
+    {
+      "fenced_queued_ms_discarded": 100,
+      "fenced_stale_ms_played": 0,
+      "late": 0,
+      "late_chunks_rejected": 0,
+      "queued": 5,
+      "unfenced_stale_ms_assumption": 100
+    },
+    {
+      "fenced_queued_ms_discarded": 100,
+      "fenced_stale_ms_played": 0,
+      "late": 1,
+      "late_chunks_rejected": 1,
+      "queued": 5,
+      "unfenced_stale_ms_assumption": 120
+    },
+    {
+      "fenced_queued_ms_discarded": 100,
+      "fenced_stale_ms_played": 0,
+      "late": 2,
+      "late_chunks_rejected": 2,
+      "queued": 5,
+      "unfenced_stale_ms_assumption": 140
+    }
+  ],
+  "speech_or_model_invoked": false,
+  "totals": {
+    "fenced_queued_ms_discarded": 540,
+    "fenced_stale_ms_played": 0,
+    "late_chunks_rejected": 9,
+    "unfenced_stale_ms_assumption": 720
+  }
+}

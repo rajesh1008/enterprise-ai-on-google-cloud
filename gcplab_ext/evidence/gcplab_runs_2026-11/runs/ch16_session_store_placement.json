@@ -1,0 +1,75 @@
+{
+  "run": "ch16_session_store_placement",
+  "executed_utc": "2026-11-14T07:51:37+00:00",
+  "model": "none",
+  "model_platform": "none (deterministic, no model called)",
+  "python": "3.13.5",
+  "status": "executed",
+  "perimeter": {
+    "name": "halcyon-agents",
+    "projects": [
+      "hal-agents-prod",
+      "hal-data-prod",
+      "hal-evidence-prod"
+    ],
+    "restricted_services": [
+      "aiplatform.googleapis.com",
+      "bigquery.googleapis.com",
+      "firestore.googleapis.com",
+      "logging.googleapis.com",
+      "run.googleapis.com",
+      "spanner.googleapis.com",
+      "storage.googleapis.com"
+    ],
+    "locations": [
+      "eu",
+      "europe-west2"
+    ]
+  },
+  "runtime": {
+    "platform": "Agent Runtime",
+    "stores": 4,
+    "findings": [],
+    "verdict": "PASS"
+  },
+  "cloud_run": {
+    "platform": "Cloud Run",
+    "stores": 3,
+    "findings": [],
+    "verdict": "PASS"
+  },
+  "runtime_injected": {
+    "platform": "Agent Runtime",
+    "stores": 4,
+    "findings": [
+      {
+        "kind": "sessions",
+        "resource": "Cloud SQL Postgres (session_service_uri in env var)",
+        "severity": "BLOCK",
+        "why": [
+          "project shared-dev-tools is outside perimeter halcyon-agents",
+          "location us-central1 is not approved",
+          "service sqladmin.googleapis.com is not restricted by the perimeter"
+        ]
+      }
+    ],
+    "verdict": "BLOCK"
+  },
+  "cloud_run_injected": {
+    "platform": "Cloud Run",
+    "stores": 3,
+    "findings": [
+      {
+        "kind": "sessions",
+        "resource": "Cloud SQL Postgres (session_service_uri in env var)",
+        "severity": "BLOCK",
+        "why": [
+          "project shared-dev-tools is outside perimeter halcyon-agents",
+          "location us-central1 is not approved",
+          "service sqladmin.googleapis.com is not restricted by the perimeter"
+        ]
+      }
+    ],
+    "verdict": "BLOCK"
+  }
+}

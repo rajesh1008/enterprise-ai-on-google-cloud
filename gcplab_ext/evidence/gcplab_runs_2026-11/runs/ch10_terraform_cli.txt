@@ -1,0 +1,19 @@
+# Chapter 10 Terraform checks with the real CLI, 2026-11-14 10:25 IST
+Terraform v1.17.1
+
+## terraform init -backend=false
+OK
+## terraform validate
+Success! The configuration is valid.
+
+
+## terraform plan (sandbox credentials, placeholder ids from plan.auto.tfvars; NOT applied)
+  # google_model_armor_floorsetting.project will be created
+      + location                         = "global"
+  # google_model_armor_template.intake_input will be created
+      + location         = "europe-west2"
+  # google_model_armor_template.intake_output will be created
+      + location         = "europe-west2"
+Plan: 3 to add, 0 to change, 0 to destroy.
+
+Not applied: the Model Armor API is disabled in the sandbox and the identity cannot enable APIs.

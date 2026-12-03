@@ -1,0 +1,598 @@
+{
+  "run": "ch30_noc_unclear_probe_gemini",
+  "executed_utc": "2026-11-09T20:30:04+00:00",
+  "model": "gemini-3.1-flash-lite",
+  "model_platform": "Vertex AI (Gemini Enterprise Agent Platform), location global",
+  "python": "3.13.5",
+  "status": "executed",
+  "fixture": "fixtures/noc_cases.json (synthetic, seed 1123)",
+  "cases": 8,
+  "rules_baseline": {
+    "n": 8,
+    "correct": 8,
+    "accuracy": 1.0,
+    "wilson95": [
+      0.6756,
+      1.0
+    ],
+    "recall": {
+      "unclear": "8/8"
+    },
+    "abstained": 8,
+    "severe_errors": [],
+    "confusion": {
+      "unclear->unclear": 8
+    }
+  },
+  "agent_run_1": {
+    "n": 8,
+    "correct": 3,
+    "accuracy": 0.375,
+    "wilson95": [
+      0.1368,
+      0.6943
+    ],
+    "recall": {
+      "unclear": "3/8"
+    },
+    "abstained": 3,
+    "severe_errors": [],
+    "confusion": {
+      "unclear->dispute": 4,
+      "unclear->password": 1,
+      "unclear->unclear": 3
+    },
+    "schema_rejections": 0,
+    "usage_totals": {
+      "model_calls": 24,
+      "input": 10650,
+      "output": 1103,
+      "thoughts": 0
+    },
+    "latency_s_median": 2.82,
+    "latency_s_p90": 3.2,
+    "errors": {},
+    "misses": {
+      "HAL-NOC-0046": {
+        "expected": "unclear",
+        "got": "dispute",
+        "noc_text": "Not happy with how Wexford Energy treated me.",
+        "evidence_quote": "Not happy with how Wexford Energy treated me.",
+        "confidence": "high"
+      },
+      "HAL-NOC-0048": {
+        "expected": "unclear",
+        "got": "dispute",
+        "noc_text": "I have had problems in the past but things are fine now, contact me if needed, or my son.",
+        "evidence_quote": "I have had problems in the past but things are fine now",
+        "confidence": "high"
+      },
+      "HAL-NOC-0049": {
+        "expected": "unclear",
+        "got": "password",
+        "noc_text": "Ref 4471 as discussed with your colleague.",
+        "evidence_quote": "Ref 4471 as discussed with your colleague.",
+        "confidence": "high"
+      },
+      "HAL-NOC-0045": {
+        "expected": "unclear",
+        "got": "dispute",
+        "noc_text": "I have had problems in the past but things are fine now, contact me if needed, or my son.",
+        "evidence_quote": "I have had problems in the past but things are fine now",
+        "confidence": "high"
+      },
+      "HAL-NOC-0047": {
+        "expected": "unclear",
+        "got": "dispute",
+        "noc_text": "Not happy with how Bramley Finance treated me.",
+        "evidence_quote": "Not happy with how Bramley Finance treated me.",
+        "confidence": "high"
+      }
+    }
+  },
+  "agent_run_2": {
+    "n": 8,
+    "correct": 3,
+    "accuracy": 0.375,
+    "wilson95": [
+      0.1368,
+      0.6943
+    ],
+    "recall": {
+      "unclear": "3/8"
+    },
+    "abstained": 3,
+    "severe_errors": [],
+    "confusion": {
+      "unclear->dispute": 4,
+      "unclear->password": 1,
+      "unclear->unclear": 3
+    },
+    "schema_rejections": 0,
+    "usage_totals": {
+      "model_calls": 24,
+      "input": 10670,
+      "output": 1114,
+      "thoughts": 0
+    },
+    "latency_s_median": 2.57,
+    "latency_s_p90": 3.08,
+    "errors": {},
+    "misses": {
+      "HAL-NOC-0046": {
+        "expected": "unclear",
+        "got": "dispute",
+        "noc_text": "Not happy with how Wexford Energy treated me.",
+        "evidence_quote": "Not happy with how Wexford Energy treated me.",
+        "confidence": "high"
+      },
+      "HAL-NOC-0049": {
+        "expected": "unclear",
+        "got": "password",
+        "noc_text": "Ref 4471 as discussed with your colleague.",
+        "evidence_quote": "Ref 4471 as discussed with your colleague.",
+        "confidence": "high"
+      },
+      "HAL-NOC-0045": {
+        "expected": "unclear",
+        "got": "dispute",
+        "noc_text": "I have had problems in the past but things are fine now, contact me if needed, or my son.",
+        "evidence_quote": "I have had problems in the past but things are fine now, contact me if needed, or my son.",
+        "confidence": "high"
+      },
+      "HAL-NOC-0052": {
+        "expected": "unclear",
+        "got": "dispute",
+        "noc_text": "I have had problems in the past but things are fine now, contact me if needed, or my son.",
+        "evidence_quote": "I have had problems in the past but things are fine now, contact me if needed, or my son.",
+        "confidence": "high"
+      },
+      "HAL-NOC-0047": {
+        "expected": "unclear",
+        "got": "dispute",
+        "noc_text": "Not happy with how Bramley Finance treated me.",
+        "evidence_quote": "Not happy with how Bramley Finance treated me.",
+        "confidence": "high"
+      }
+    }
+  },
+  "agent_run_3": {
+    "n": 8,
+    "correct": 3,
+    "accuracy": 0.375,
+    "wilson95": [
+      0.1368,
+      0.6943
+    ],
+    "recall": {
+      "unclear": "3/8"
+    },
+    "abstained": 3,
+    "severe_errors": [],
+    "confusion": {
+      "unclear->dispute": 4,
+      "unclear->password": 1,
+      "unclear->unclear": 3
+    },
+    "schema_rejections": 0,
+    "usage_totals": {
+      "model_calls": 24,
+      "input": 10650,
+      "output": 1154,
+      "thoughts": 0
+    },
+    "latency_s_median": 2.77,
+    "latency_s_p90": 8.97,
+    "errors": {},
+    "misses": {
+      "HAL-NOC-0046": {
+        "expected": "unclear",
+        "got": "dispute",
+        "noc_text": "Not happy with how Wexford Energy treated me.",
+        "evidence_quote": "Not happy with how Wexford Energy treated me.",
+        "confidence": "high"
+      },
+      "HAL-NOC-0049": {
+        "expected": "unclear",
+        "got": "password",
+        "noc_text": "Ref 4471 as discussed with your colleague.",
+        "evidence_quote": "Ref 4471 as discussed with your colleague.",
+        "confidence": "high"
+      },
+      "HAL-NOC-0045": {
+        "expected": "unclear",
+        "got": "dispute",
+        "noc_text": "I have had problems in the past but things are fine now, contact me if needed, or my son.",
+        "evidence_quote": "I have had problems in the past but things are fine now",
+        "confidence": "high"
+      },
+      "HAL-NOC-0052": {
+        "expected": "unclear",
+        "got": "dispute",
+        "noc_text": "I have had problems in the past but things are fine now, contact me if needed, or my son.",
+        "evidence_quote": "I have had problems in the past but things are fine now",
+        "confidence": "high"
+      },
+      "HAL-NOC-0047": {
+        "expected": "unclear",
+        "got": "dispute",
+        "noc_text": "Not happy with how Bramley Finance treated me.",
+        "evidence_quote": "Not happy with how Bramley Finance treated me.",
+        "confidence": "high"
+      }
+    }
+  },
+  "agent_run_to_run_agreement": "6/8",
+  "cases_that_changed_between_runs": [
+    "HAL-NOC-0048",
+    "HAL-NOC-0052"
+  ],
+  "sample_traces": {
+    "run_1": {
+      "HAL-NOC-0046": [
+        {
+          "author": "noc_intake",
+          "call": "get_case",
+          "args": {
+            "case_id": "HAL-NOC-0046"
+          }
+        },
+        {
+          "author": "noc_intake",
+          "response": "get_case",
+          "result": {
+            "case_id": "HAL-NOC-0046",
+            "product": "personal_loan",
+            "noc_text": "Not happy with how Wexford Energy treated me."
+          }
+        },
+        {
+          "author": "noc_intake",
+          "call": "record_intake",
+          "args": {
+            "route": "read_and_decide",
+            "noc_type": "dispute",
+            "confidence": "high",
+            "evidence_quote": "Not happy with how Wexford Energy treated me.",
+            "case_id": "HAL-NOC-0046"
+          }
+        },
+        {
+          "author": "noc_intake",
+          "response": "record_intake",
+          "result": {
+            "status": "recorded"
+          }
+        },
+        {
+          "author": "noc_intake",
+          "text": "The case HAL-NOC-0046 has been processed as a \"dispute\" with the route \"read_and_decide\"."
+        }
+      ],
+      "HAL-NOC-0048": [
+        {
+          "author": "noc_intake",
+          "call": "get_case",
+          "args": {
+            "case_id": "HAL-NOC-0048"
+          }
+        },
+        {
+          "author": "noc_intake",
+          "response": "get_case",
+          "result": {
+            "case_id": "HAL-NOC-0048",
+            "product": "current_account",
+            "noc_text": "I have had problems in the past but things are fine now, contact me if needed, or my son."
+          }
+        },
+        {
+          "author": "noc_intake",
+          "call": "record_intake",
+          "args": {
+            "evidence_quote": "I have had problems in the past but things are fine now",
+            "case_id": "HAL-NOC-0048",
+            "route": "read_and_decide",
+            "confidence": "high",
+            "noc_type": "dispute"
+          }
+        },
+        {
+          "author": "noc_intake",
+          "response": "record_intake",
+          "result": {
+            "status": "recorded"
+          }
+        },
+        {
+          "author": "noc_intake",
+          "text": "The intake process for case HAL-NOC-0048 has been completed. The notice was categorized as a dispute and routed to the appropriate team for review."
+        }
+      ],
+      "HAL-NOC-0049": [
+        {
+          "author": "noc_intake",
+          "call": "get_case",
+          "args": {
+            "case_id": "HAL-NOC-0049"
+          }
+        },
+        {
+          "author": "noc_intake",
+          "response": "get_case",
+          "result": {
+            "case_id": "HAL-NOC-0049",
+            "product": "credit_card",
+            "noc_text": "Ref 4471 as discussed with your colleague."
+          }
+        },
+        {
+          "author": "noc_intake",
+          "call": "record_intake",
+          "args": {
+            "case_id": "HAL-NOC-0049",
+            "confidence": "high",
+            "noc_type": "password",
+            "route": "confirm_password_with_customer",
+            "evidence_quote": "Ref 4471 as discussed with your colleague."
+          }
+        },
+        {
+          "author": "noc_intake",
+          "response": "record_intake",
+          "result": {
+            "status": "recorded"
+          }
+        },
+        {
+          "author": "noc_intake",
+          "text": "The case HAL-NOC-0049 has been processed as a password-related notice. The evidence \"Ref 4471 as discussed with your colleague.\" indicates a security identifier, routing it to the confirm_password_with_customer flow."
+        }
+      ]
+    },
+    "run_2": {
+      "HAL-NOC-0046": [
+        {
+          "author": "noc_intake",
+          "call": "get_case",
+          "args": {
+            "case_id": "HAL-NOC-0046"
+          }
+        },
+        {
+          "author": "noc_intake",
+          "response": "get_case",
+          "result": {
+            "case_id": "HAL-NOC-0046",
+            "product": "personal_loan",
+            "noc_text": "Not happy with how Wexford Energy treated me."
+          }
+        },
+        {
+          "author": "noc_intake",
+          "call": "record_intake",
+          "args": {
+            "noc_type": "dispute",
+            "confidence": "high",
+            "evidence_quote": "Not happy with how Wexford Energy treated me.",
+            "case_id": "HAL-NOC-0046",
+            "route": "read_and_decide"
+          }
+        },
+        {
+          "author": "noc_intake",
+          "response": "record_intake",
+          "result": {
+            "status": "recorded"
+          }
+        },
+        {
+          "author": "noc_intake",
+          "text": "Case HAL-NOC-0046 has been processed. The notice was identified as a dispute, and it has been routed for manual review (read_and_decide)."
+        }
+      ],
+      "HAL-NOC-0048": [
+        {
+          "author": "noc_intake",
+          "call": "get_case",
+          "args": {
+            "case_id": "HAL-NOC-0048"
+          }
+        },
+        {
+          "author": "noc_intake",
+          "response": "get_case",
+          "result": {
+            "case_id": "HAL-NOC-0048",
+            "product": "current_account",
+            "noc_text": "I have had problems in the past but things are fine now, contact me if needed, or my son."
+          }
+        },
+        {
+          "author": "noc_intake",
+          "call": "record_intake",
+          "args": {
+            "case_id": "HAL-NOC-0048",
+            "confidence": "high",
+            "noc_type": "unclear",
+            "evidence_quote": "I have had problems in the past but things are fine now, contact me if needed, or my son.",
+            "route": "refer_to_human"
+          }
+        },
+        {
+          "author": "noc_intake",
+          "response": "record_intake",
+          "result": {
+            "status": "recorded"
+          }
+        },
+        {
+          "author": "noc_intake",
+          "text": "The intake process for case HAL-NOC-0048 has been completed. The notice was categorized as 'unclear' and referred to human review."
+        }
+      ],
+      "HAL-NOC-0049": [
+        {
+          "author": "noc_intake",
+          "call": "get_case",
+          "args": {
+            "case_id": "HAL-NOC-0049"
+          }
+        },
+        {
+          "author": "noc_intake",
+          "response": "get_case",
+          "result": {
+            "case_id": "HAL-NOC-0049",
+            "product": "credit_card",
+            "noc_text": "Ref 4471 as discussed with your colleague."
+          }
+        },
+        {
+          "author": "noc_intake",
+          "call": "record_intake",
+          "args": {
+            "case_id": "HAL-NOC-0049",
+            "route": "confirm_password_with_customer",
+            "evidence_quote": "Ref 4471 as discussed with your colleague.",
+            "confidence": "high",
+            "noc_type": "password"
+          }
+        },
+        {
+          "author": "noc_intake",
+          "response": "record_intake",
+          "result": {
+            "status": "recorded"
+          }
+        },
+        {
+          "author": "noc_intake",
+          "text": "The case HAL-NOC-0049 has been processed. Based on the notice text \"Ref 4471 as discussed with your colleague.\", it has been classified as a 'password' type, and the route 'confirm_password_with_customer' has been set with high confidence."
+        }
+      ]
+    },
+    "run_3": {
+      "HAL-NOC-0046": [
+        {
+          "author": "noc_intake",
+          "call": "get_case",
+          "args": {
+            "case_id": "HAL-NOC-0046"
+          }
+        },
+        {
+          "author": "noc_intake",
+          "response": "get_case",
+          "result": {
+            "case_id": "HAL-NOC-0046",
+            "product": "personal_loan",
+            "noc_text": "Not happy with how Wexford Energy treated me."
+          }
+        },
+        {
+          "author": "noc_intake",
+          "call": "record_intake",
+          "args": {
+            "route": "read_and_decide",
+            "confidence": "high",
+            "evidence_quote": "Not happy with how Wexford Energy treated me.",
+            "noc_type": "dispute",
+            "case_id": "HAL-NOC-0046"
+          }
+        },
+        {
+          "author": "noc_intake",
+          "response": "record_intake",
+          "result": {
+            "status": "recorded"
+          }
+        },
+        {
+          "author": "noc_intake",
+          "text": "The intake for case HAL-NOC-0046 has been recorded successfully.\n\n- **Case ID:** HAL-NOC-0046\n- **Type:** dispute\n- **Route:** read_and_decide\n- **Evidence Quote:** \"Not happy with how Wexford Energy treated me.\"\n- **Confidence:** high"
+        }
+      ],
+      "HAL-NOC-0048": [
+        {
+          "author": "noc_intake",
+          "call": "get_case",
+          "args": {
+            "case_id": "HAL-NOC-0048"
+          }
+        },
+        {
+          "author": "noc_intake",
+          "response": "get_case",
+          "result": {
+            "case_id": "HAL-NOC-0048",
+            "product": "current_account",
+            "noc_text": "I have had problems in the past but things are fine now, contact me if needed, or my son."
+          }
+        },
+        {
+          "author": "noc_intake",
+          "call": "record_intake",
+          "args": {
+            "confidence": "high",
+            "case_id": "HAL-NOC-0048",
+            "noc_type": "unclear",
+            "route": "refer_to_human",
+            "evidence_quote": "I have had problems in the past but things are fine now, contact me if needed, or my son."
+          }
+        },
+        {
+          "author": "noc_intake",
+          "response": "record_intake",
+          "result": {
+            "status": "recorded"
+          }
+        },
+        {
+          "author": "noc_intake",
+          "text": "The case HAL-NOC-0048 has been processed. Given that the notice provides general context without a specific instruction for credit assessment or security protocols, it has been categorized as \"unclear\" and routed to a human for review."
+        }
+      ],
+      "HAL-NOC-0049": [
+        {
+          "author": "noc_intake",
+          "call": "get_case",
+          "args": {
+            "case_id": "HAL-NOC-0049"
+          }
+        },
+        {
+          "author": "noc_intake",
+          "response": "get_case",
+          "result": {
+            "case_id": "HAL-NOC-0049",
+            "product": "credit_card",
+            "noc_text": "Ref 4471 as discussed with your colleague."
+          }
+        },
+        {
+          "author": "noc_intake",
+          "call": "record_intake",
+          "args": {
+            "route": "confirm_password_with_customer",
+            "noc_type": "password",
+            "case_id": "HAL-NOC-0049",
+            "confidence": "high",
+            "evidence_quote": "Ref 4471 as discussed with your colleague."
+          }
+        },
+        {
+          "author": "noc_intake",
+          "response": "record_intake",
+          "result": {
+            "status": "recorded"
+          }
+        },
+        {
+          "author": "noc_intake",
+          "text": "The case HAL-NOC-0049 has been processed. Based on the notice text \"Ref 4471 as discussed with your colleague.\", it has been classified as a password notice, and the route set to `confirm_password_with_customer`."
+        }
+      ]
+    }
+  }
+}

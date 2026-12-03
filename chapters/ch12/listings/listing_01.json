@@ -1,0 +1,9 @@
+{
+  "name": "propose_case_action",
+  "description": "Propose the next action for a reviewer to approve. action is one of: update_address, investigate_dispute, lock_access, reset_credentials, close_account, refer_to_specialist. Nothing changes until a reviewer approves.",
+  "inputSchema": {"type": "object",
+                  "properties": {"case_id": {"type": "string"}, "action": {"type": "string"}, "reason": {"type": "string"}},
+                  "required": ["case_id", "action", "reason"]},
+  "annotations": {"title": "Propose case action", "readOnlyHint": false, "destructiveHint": false,
+                  "idempotentHint": true, "openWorldHint": false}
+}

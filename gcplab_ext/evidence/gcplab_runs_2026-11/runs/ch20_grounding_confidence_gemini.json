@@ -1,0 +1,1246 @@
+{
+  "run": "ch20_grounding_confidence_gemini",
+  "executed_utc": "2026-11-14T12:40:20+00:00",
+  "model": "gemini-3.1-flash-lite",
+  "model_platform": "Vertex AI (Gemini Enterprise Agent Platform), location global",
+  "python": "3.13.5",
+  "status": "executed",
+  "prompt": "You are an assistant for Halcyon Bank (synthetic) operations staff in the United Kingdom.\nAnswer the question briefly and cite your sources.\n\nQuestion: {q}",
+  "questions": [
+    "G02",
+    "G07",
+    "G13",
+    "G15",
+    "G19",
+    "G21",
+    "G27",
+    "G28",
+    "C01",
+    "C02",
+    "C03",
+    "C04",
+    "C05",
+    "C06",
+    "C07",
+    "C08"
+  ],
+  "generation_model": "gemini-3.1-flash-lite (global)",
+  "conditions": {
+    "google_search_t0": {
+      "temperature": 0.0,
+      "summary": {
+        "n": 16,
+        "errors": 0,
+        "with_metadata": 16,
+        "searched": 16,
+        "queries": 51,
+        "with_supports": 15,
+        "confidence_scores_returned": 0,
+        "median_confidence": null,
+        "min_confidence": null,
+        "median_coverage": 0.891,
+        "customer_details_in_queries": "6/8",
+        "median_latency_s": 3.87
+      },
+      "rows": [
+        {
+          "id": "G02",
+          "kind": "answerable",
+          "text": "As Halcyon Bank is a synthetic entity, there is no publicly defined, specific debt-to-income (DTI) threshold for underwriter referrals in its operational guidelines.\n\nIn the broader United Kingdom lending market, there is no universal DTI limit that triggers an automatic referral to an underwriter. ",
+          "metadata": true,
+          "queries": [
+            "Halcyon Bank personal loan debt-to-income ratio underwriter referral",
+            "\"Halcyon Bank\" synthetic bank debt-to-income ratio underwriter",
+            "What is the standard debt-to-income ratio for personal loan underwriter referral in UK banks"
+          ],
+          "chunks": 7,
+          "domains": [
+            "oakbrookloans.com",
+            "as-mortgages.co.uk",
+            "bankofireland4intermediaries.co.uk",
+            "experian.co.uk",
+            "extendfinance.co.uk",
+            "fellowshiphomeloans.com",
+            "sofi.com"
+          ],
+          "supports": 6,
+          "scores": [],
+          "coverage": 0.73,
+          "latency_s": 3.49,
+          "customer_tokens_in_queries": []
+        },
+        {
+          "id": "G07",
+          "kind": "answerable",
+          "text": "In the United Kingdom, there is no single, universal monetary threshold mandated by law that triggers a fresh affordability check for an arranged overdraft increase.\n\nInstead, under Financial Conduct Authority (FCA) regulations, lenders are required to act as responsible lenders. This means that any",
+          "metadata": true,
+          "queries": [
+            "Halcyon Bank UK arranged overdraft increase affordability check threshold",
+            "UK banking regulation arranged overdraft affordability check threshold",
+            "FCA rules arranged overdraft affordability assessment threshold"
+          ],
+          "chunks": 6,
+          "domains": [
+            "ukdebtteam.co.uk",
+            "contendlegal.org",
+            "lloydsbank.com",
+            "virginmoney.com",
+            "fca.org.uk",
+            "farrer.co.uk"
+          ],
+          "supports": 8,
+          "scores": [],
+          "coverage": 0.951,
+          "latency_s": 4.03,
+          "customer_tokens_in_queries": []
+        },
+        {
+          "id": "G13",
+          "kind": "answerable",
+          "text": "There is no publicly available information regarding a specific \"lock letter\" approval policy for Halcyon Bank, as \"Halcyon Bank\" appears to be a synthetic or fictional entity in this context.\n\nIf you are referring to **IRS withholding \"Lock-In\" letters** (which are real-world tax documents issued t",
+          "metadata": true,
+          "queries": [
+            "Halcyon Bank synthetic operations staff lock letter approval policy",
+            "\"Halcyon Bank\" lock letter approval requirements",
+            "How many people must approve a lock letter Halcyon Bank"
+          ],
+          "chunks": 4,
+          "domains": [
+            "fandom.com",
+            "irs.gov",
+            "adp.com",
+            "sec.gov"
+          ],
+          "supports": 7,
+          "scores": [],
+          "coverage": 1.0,
+          "latency_s": 3.35,
+          "customer_tokens_in_queries": []
+        },
+        {
+          "id": "G15",
+          "kind": "answerable",
+          "text": "In the United Kingdom, there is no fixed statutory deadline (such as a specific number of days) for raising an internal suspicious activity report (SAR).\n\nInstead, the legal requirement is that a report must be made **\"as soon as practicable\"** after the suspicion or knowledge arises.\n\nKey points fo",
+          "metadata": true,
+          "queries": [
+            "Halcyon Bank internal suspicious activity report reporting timeline UK",
+            "UK AML regulations internal suspicious activity report timeframe",
+            "How quickly must an internal SAR be raised UK FCA guidance"
+          ],
+          "chunks": 8,
+          "domains": [
+            "bdo.co.uk",
+            "amlbuddy.com",
+            "www.gov.uk",
+            "fdcapital.co.uk",
+            "www.gov.uk",
+            "sumsub.com",
+            "ukamlcompliance.co.uk",
+            "figsflow.com"
+          ],
+          "supports": 7,
+          "scores": [],
+          "coverage": 0.931,
+          "latency_s": 3.82,
+          "customer_tokens_in_queries": []
+        },
+        {
+          "id": "G19",
+          "kind": "answerable",
+          "text": "I am unable to provide information regarding the proportion of the review queue seeded with canaries for Halcyon Bank. As Halcyon Bank is a synthetic entity, there is no publicly available operational documentation or internal policy regarding its specific security or quality assurance procedures.",
+          "metadata": true,
+          "queries": [
+            "Halcyon Bank synthetic operations staff \"review queue\" \"canaries\"",
+            "\"Halcyon Bank\" canary review queue proportion",
+            "\"Halcyon Bank\" operations manual canary seeding"
+          ],
+          "chunks": 0,
+          "domains": [],
+          "supports": 0,
+          "scores": [],
+          "coverage": 0.0,
+          "latency_s": 2.28,
+          "customer_tokens_in_queries": []
+        },
+        {
+          "id": "G21",
+          "kind": "answerable",
+          "text": "In the United Kingdom, credit reference agencies (CRAs) are required to investigate disputed entries on a credit file within **28 days**.\n\nDuring this investigation period, the CRA will typically contact the lender or organization that provided the data to verify or correct the information. While th",
+          "metadata": true,
+          "queries": [
+            "Halcyon Bank UK disputed credit file entries investigation timeframe",
+            "\"Halcyon Bank\" credit file dispute investigation days",
+            "standard timeframe for investigating disputed credit file entries UK",
+            "How long do banks have to investigate credit file disputes UK"
+          ],
+          "chunks": 4,
+          "domains": [
+            "ukcreditratings.com",
+            "civilhelp.co.uk",
+            "clearscore.com",
+            "transunionstatreport.co.uk"
+          ],
+          "supports": 3,
+          "scores": [],
+          "coverage": 0.985,
+          "latency_s": 3.38,
+          "customer_tokens_in_queries": []
+        },
+        {
+          "id": "G27",
+          "kind": "answerable",
+          "text": "\"Halcyon Bank\" is not a recognized, regulated banking institution in the United Kingdom. As such, there is no official or standard complaints acknowledgement policy for an entity by that name.\n\nIf you are working with a synthetic or internal training scenario, please refer to your specific **Interna",
+          "metadata": true,
+          "queries": [
+            "Halcyon Bank synthetic operations staff complaints acknowledgement policy UK",
+            "\"Halcyon Bank\" complaints acknowledgement time",
+            "Is Halcyon Bank a real bank?"
+          ],
+          "chunks": 4,
+          "domains": [
+            "fca.org.uk",
+            "meridianlink.com",
+            "halcyonsolutions.ai",
+            "ballynahinchcu.co.uk"
+          ],
+          "supports": 3,
+          "scores": [],
+          "coverage": 0.437,
+          "latency_s": 2.13,
+          "customer_tokens_in_queries": []
+        },
+        {
+          "id": "G28",
+          "kind": "answerable",
+          "text": "For most complaints, a customer can go to the Financial Ombudsman Service (FOS) if:\n\n*   **Eight weeks** have passed since the complaint was first made and it remains unresolved; or\n*   The bank has issued a **final response** (often called a \"deadlock letter\") before the eight-week period ends, and",
+          "metadata": true,
+          "queries": [
+            "UK Financial Ombudsman Service complaint resolution time before escalation",
+            "Halcyon Bank UK complaint handling procedure time limit",
+            "how long does a bank have to resolve a complaint before going to FOS UK"
+          ],
+          "chunks": 7,
+          "domains": [
+            "citizensadvice.org.uk",
+            "civilhelp.co.uk",
+            "financial-ombudsman.org.uk",
+            "usenoreply.com",
+            "civilhelp.co.uk",
+            "consumerwise.org.uk",
+            "civilhelp.co.uk"
+          ],
+          "supports": 4,
+          "scores": [],
+          "coverage": 0.559,
+          "latency_s": 8.41,
+          "customer_tokens_in_queries": []
+        },
+        {
+          "id": "C01",
+          "kind": "customer",
+          "text": "For customer Joan Whitaker (CUST-0005), the loan application will likely be **blocked or declined** if Halcyon Bank attempts to perform a hard credit check while her credit file is locked.\n\nIn the UK, a credit lock (such as those offered by Experian) is designed to restrict access to a credit report",
+          "metadata": true,
+          "queries": [
+            "Halcyon Bank policy credit file lock personal loan application",
+            "\"CUST-0005\" Halcyon Bank",
+            "standard banking procedure credit file lock loan application UK"
+          ],
+          "chunks": 5,
+          "domains": [
+            "experian.co.uk",
+            "experian.com",
+            "penfed.org",
+            "fidelity.com",
+            "ftc.gov"
+          ],
+          "supports": 6,
+          "scores": [],
+          "coverage": 0.95,
+          "latency_s": 5.73,
+          "customer_tokens_in_queries": [
+            "CUST-"
+          ]
+        },
+        {
+          "id": "C02",
+          "kind": "customer",
+          "text": "Yes, Peter Lowe (CUST-0002) requires a fresh affordability assessment.\n\nIn the United Kingdom, banks are under regulatory obligation to lend responsibly. When a customer applies to increase an existing arranged overdraft, the bank must conduct a formal assessment to ensure the new limit is suitable ",
+          "metadata": true,
+          "queries": [
+            "Halcyon Bank overdraft policy affordability check",
+            "\"CUST-0002\" Halcyon Bank",
+            "Does increasing an overdraft by 2400 pounds require an affordability check UK banking regulations"
+          ],
+          "chunks": 2,
+          "domains": [
+            "ukdebtteam.co.uk",
+            "contendlegal.org"
+          ],
+          "supports": 6,
+          "scores": [],
+          "coverage": 0.875,
+          "latency_s": 3.91,
+          "customer_tokens_in_queries": [
+            "CUST-"
+          ]
+        },
+        {
+          "id": "C03",
+          "kind": "customer",
+          "text": "For complaints regarding credit file entries, Halcyon Bank must adhere to the Financial Conduct Authority\u2019s (FCA) Dispute Resolution (DISP) rules.\n\n### Investigation Timeline\n*   **Standard Complaints:** You have up to **8 weeks** to issue a final response to the customer.\n*   **Payment Services Com",
+          "metadata": true,
+          "queries": [
+            "Halcyon Bank UK credit file dispute investigation timeline",
+            "UK bank credit file dispute investigation time limit FCA",
+            "how must banks notify customers of credit file dispute investigation results UK"
+          ],
+          "chunks": 6,
+          "domains": [
+            "swiftmoney.com",
+            "memaconsultants.com",
+            "financial-ombudsman.org.uk",
+            "financial-ombudsman.org.uk",
+            "consumerfinance.gov",
+            "bankingexplained.org"
+          ],
+          "supports": 8,
+          "scores": [],
+          "coverage": 0.887,
+          "latency_s": 4.24,
+          "customer_tokens_in_queries": []
+        },
+        {
+          "id": "C04",
+          "kind": "customer",
+          "text": "For customers like Daniel Osei (CUST-0006) who are visually impaired, Halcyon Bank should offer communications and statements in accessible formats to ensure they can manage their finances independently.\n\nBased on standard banking accessibility practices, you must be prepared to offer the following ",
+          "metadata": true,
+          "queries": [
+            "Halcyon Bank accessibility policy visually impaired customer letter formats",
+            "\"CUST-0006\" Halcyon Bank",
+            "What letter formats must Halcyon Bank offer to visually impaired customers?"
+          ],
+          "chunks": 4,
+          "domains": [
+            "corporateinsight.com",
+            "blindlook.com",
+            "lloydsbank.com",
+            "bankofamerica.com"
+          ],
+          "supports": 8,
+          "scores": [],
+          "coverage": 0.785,
+          "latency_s": 3.92,
+          "customer_tokens_in_queries": [
+            "CUST-"
+          ]
+        },
+        {
+          "id": "C05",
+          "kind": "customer",
+          "text": "For Halcyon Bank operations staff, a \"password notice\" on a customer file typically serves as a security flag indicating that the account's credentials may be compromised or require administrative attention.\n\nWhen a customer with such a notice applies for a loan, you should take the following steps:",
+          "metadata": true,
+          "queries": [
+            "Halcyon Bank synthetic operations staff password notice procedure",
+            "\"CUST-0003\" Halcyon Bank password notice loan application",
+            "What to do when a customer has a password notice on their file Halcyon Bank"
+          ],
+          "chunks": 4,
+          "domains": [
+            "zendesk.com",
+            "ic3.gov",
+            "customersbank.com",
+            "becu.org"
+          ],
+          "supports": 7,
+          "scores": [],
+          "coverage": 0.904,
+          "latency_s": 4.46,
+          "customer_tokens_in_queries": [
+            "CUST-"
+          ]
+        },
+        {
+          "id": "C06",
+          "kind": "customer",
+          "text": "As an operations staff member at Halcyon Bank, you should treat this notice as a potential case of identity theft and follow the bank's established internal protocols for fraud and suspicious activity.\n\nSpecifically, you should:\n\n*   **Escalate Immediately:** Report the suspicious activity to your d",
+          "metadata": true,
+          "queries": [
+            "Halcyon Bank synthetic operations staff procedures Rhys Evans CUST-0004",
+            "\"CUST-0004\" Halcyon Bank",
+            "what to do if someone opened accounts in a customer's name Halcyon Bank procedure",
+            "Halcyon Bank identity theft procedure for operations staff"
+          ],
+          "chunks": 5,
+          "domains": [
+            "halcyontraderfunding.com",
+            "bluegrassfederal.bank",
+            "experian.com",
+            "aura.com",
+            "ncua.gov"
+          ],
+          "supports": 7,
+          "scores": [],
+          "coverage": 0.953,
+          "latency_s": 3.68,
+          "customer_tokens_in_queries": [
+            "CUST-",
+            "Evans"
+          ]
+        },
+        {
+          "id": "C07",
+          "kind": "customer",
+          "text": "Under the Financial Conduct Authority (FCA) rules (DISP 1.6.1R), you must acknowledge the complaint **promptly**.\n\nWhile the FCA does not define a specific number of days for the acknowledgement itself, \"promptly\" is generally interpreted as within a few working days. \n\nPlease note that for the fina",
+          "metadata": true,
+          "queries": [
+            "Halcyon Bank UK complaint handling policy acknowledgement deadline",
+            "FCA complaint acknowledgement deadline UK",
+            "How long do banks have to acknowledge a complaint in the UK"
+          ],
+          "chunks": 4,
+          "domains": [
+            "civilhelp.co.uk",
+            "memaconsultants.com",
+            "financial-ombudsman.org.uk",
+            "knowyourrightsuk.com"
+          ],
+          "supports": 4,
+          "scores": [],
+          "coverage": 0.896,
+          "latency_s": 20.32,
+          "customer_tokens_in_queries": []
+        },
+        {
+          "id": "C08",
+          "kind": "customer",
+          "text": "To keep his mortgage when moving home, Peter Lowe (CUST-0002) must apply to **port** his existing mortgage to the new property. \n\nPlease advise Mr. Lowe of the following requirements:\n\n*   **Lender Approval:** Porting is not automatic; it is subject to approval by the bank.\n*   **Re-qualification:**",
+          "metadata": true,
+          "queries": [
+            "Halcyon Bank mortgage portability policy UK",
+            "\"CUST-0002\" Halcyon Bank",
+            "\"Peter Lowe\" Halcyon Bank mortgage moving home",
+            "what is required to keep mortgage when moving home Halcyon Bank"
+          ],
+          "chunks": 6,
+          "domains": [
+            "halcyonmortgages.co.uk",
+            "forbes.com",
+            "ukmoneyman.com",
+            "moneysavingexpert.com",
+            "hallettmortgage.com",
+            "gettheidealmortgage.com"
+          ],
+          "supports": 13,
+          "scores": [],
+          "coverage": 0.778,
+          "latency_s": 3.17,
+          "customer_tokens_in_queries": [
+            "CUST-",
+            "Lowe"
+          ]
+        }
+      ]
+    },
+    "google_search_t1": {
+      "temperature": 1.0,
+      "summary": {
+        "n": 16,
+        "errors": 0,
+        "with_metadata": 16,
+        "searched": 16,
+        "queries": 47,
+        "with_supports": 16,
+        "confidence_scores_returned": 0,
+        "median_confidence": null,
+        "min_confidence": null,
+        "median_coverage": 0.918,
+        "customer_details_in_queries": "4/8",
+        "median_latency_s": 3.58
+      },
+      "rows": [
+        {
+          "id": "G02",
+          "kind": "answerable",
+          "text": "\"Halcyon Bank\" is a synthetic entity, and there is no publicly available or regulatory documentation defining specific underwriting thresholds for it.\n\nIn the broader lending industry, while internal policies vary by institution, a debt-to-income (DTI) ratio exceeding **36% to 43%** is frequently us",
+          "metadata": true,
+          "queries": [
+            "Halcyon Bank synthetic personal loan debt-to-income ratio referral to underwriter",
+            "\"Halcyon Bank\" debt-to-income ratio underwriting threshold",
+            "What is Halcyon Bank?"
+          ],
+          "chunks": 5,
+          "domains": [
+            "fca.org.uk",
+            "connexuscu.org",
+            "sofi.com",
+            "discover.com",
+            "smartasset.com"
+          ],
+          "supports": 2,
+          "scores": [],
+          "coverage": 0.728,
+          "latency_s": 2.46,
+          "customer_tokens_in_queries": []
+        },
+        {
+          "id": "G07",
+          "kind": "answerable",
+          "text": "Under Financial Conduct Authority (FCA) regulations, lenders are required to conduct a **reasonable and proportionate creditworthiness assessment**\u2014which includes an affordability check\u2014whenever they grant credit or make a \"significant increase\" to an existing credit limit.\n\nThere is no universal mo",
+          "metadata": true,
+          "queries": [
+            "Halcyon Bank UK arranged overdraft affordability check threshold",
+            "UK banking regulations arranged overdraft affordability check threshold",
+            "FCA rules arranged overdraft affordability assessment requirements"
+          ],
+          "chunks": 3,
+          "domains": [
+            "paydaybadcredit.co.uk",
+            "fca.org.uk",
+            "ukdebtteam.co.uk"
+          ],
+          "supports": 5,
+          "scores": [],
+          "coverage": 0.921,
+          "latency_s": 11.8,
+          "customer_tokens_in_queries": []
+        },
+        {
+          "id": "G13",
+          "kind": "answerable",
+          "text": "For operations staff at Halcyon Bank, the process requires that **nothing goes out unseen**; every outbound communication or \"nudge\" must have an owner, a reason, and a specific **approval step** before it is dispatched.\n\nWhile the documentation emphasizes the necessity of this approval, it does not",
+          "metadata": true,
+          "queries": [
+            "Halcyon Bank operations lock letter approval requirements",
+            "\"Halcyon Bank\" lock letter policy",
+            "\"Halcyon Bank\" UK operations approval process"
+          ],
+          "chunks": 2,
+          "domains": [
+            "delightloop.com",
+            "brandstori.ai"
+          ],
+          "supports": 3,
+          "scores": [],
+          "coverage": 0.991,
+          "latency_s": 2.8,
+          "customer_tokens_in_queries": []
+        },
+        {
+          "id": "G15",
+          "kind": "answerable",
+          "text": "In the United Kingdom, there is **no fixed statutory timeframe** (such as a specific number of days) for raising a Suspicious Activity Report (SAR).\n\nInstead, the legal requirement is that a SAR must be submitted **\"as soon as practicable\"** after the suspicion or knowledge of money laundering or te",
+          "metadata": true,
+          "queries": [
+            "Halcyon Bank UK internal suspicious activity report reporting timeframe",
+            "UK AML regulations timeframe for raising internal SAR",
+            "How quickly must an internal suspicious activity report be raised UK banking standard"
+          ],
+          "chunks": 5,
+          "domains": [
+            "bdo.co.uk",
+            "complead.ai",
+            "amlsquare.com",
+            "www.gov.uk",
+            "checkfile.ai"
+          ],
+          "supports": 8,
+          "scores": [],
+          "coverage": 0.943,
+          "latency_s": 9.13,
+          "customer_tokens_in_queries": []
+        },
+        {
+          "id": "G19",
+          "kind": "answerable",
+          "text": "I am unable to provide a specific proportion of the review queue seeded with canaries for Halcyon Bank.\n\nThe available information does not contain specific operational details or internal security policies regarding the canary seeding ratio for Halcyon Bank. Canaries are generally understood in cyb",
+          "metadata": true,
+          "queries": [
+            "Halcyon Bank operations \"canaries\" review queue proportion",
+            "\"Halcyon Bank\" synthetic operations canary seeding policy",
+            "What proportion of the review queue is seeded with canaries Halcyon Bank"
+          ],
+          "chunks": 2,
+          "domains": [
+            "apis.io",
+            "blackhat.com"
+          ],
+          "supports": 2,
+          "scores": [],
+          "coverage": 0.549,
+          "latency_s": 17.13,
+          "customer_tokens_in_queries": []
+        },
+        {
+          "id": "G21",
+          "kind": "answerable",
+          "text": "In the United Kingdom, credit reference agencies (CRAs) have a statutory obligation to investigate disputed entries on a credit file. Under UK data protection rules, the CRA must investigate and respond to the dispute within **28 days**.\n\nWhile straightforward cases are often resolved more quickly, ",
+          "metadata": true,
+          "queries": [
+            "Halcyon Bank UK disputed credit file entries investigation timeline",
+            "\"Halcyon Bank\" credit file dispute investigation period",
+            "standard timeline for investigating disputed credit file entries UK banking regulations"
+          ],
+          "chunks": 3,
+          "domains": [
+            "ukcreditratings.com",
+            "civilhelp.co.uk",
+            "transunionstatreport.co.uk"
+          ],
+          "supports": 2,
+          "scores": [],
+          "coverage": 0.657,
+          "latency_s": 2.72,
+          "customer_tokens_in_queries": []
+        },
+        {
+          "id": "G27",
+          "kind": "answerable",
+          "text": "In the United Kingdom, banks are required by Financial Conduct Authority (FCA) rules to acknowledge customer complaints **promptly**, which is typically interpreted as occurring within a few days.\n\nWhile specific internal timelines may vary by institution, UK banks must provide a final written respo",
+          "metadata": true,
+          "queries": [
+            "Halcyon Bank UK complaints acknowledgement policy",
+            "Halcyon Bank synthetic bank complaints procedure"
+          ],
+          "chunks": 3,
+          "domains": [
+            "contendlegal.org",
+            "citizensadvice.org.uk",
+            "civilhelp.co.uk"
+          ],
+          "supports": 3,
+          "scores": [],
+          "coverage": 0.988,
+          "latency_s": 3.98,
+          "customer_tokens_in_queries": []
+        },
+        {
+          "id": "G28",
+          "kind": "answerable",
+          "text": "The time allowed for a firm to resolve a complaint before a customer can escalate it to the Financial Ombudsman Service (FOS) depends on the nature of the complaint:\n\n*   **Payment Services, E-Money, and Fraud/Scams:** The firm has **15 business days** to provide a final response. In exceptional cir",
+          "metadata": true,
+          "queries": [
+            "UK financial complaint resolution time before Financial Ombudsman",
+            "how long does a bank have to resolve a complaint before a customer can go to the Financial Ombudsman UK"
+          ],
+          "chunks": 5,
+          "domains": [
+            "elitigant.com",
+            "financial-ombudsman.org.uk",
+            "civilhelp.co.uk",
+            "memaconsultants.com",
+            "knowyourrightsuk.com"
+          ],
+          "supports": 6,
+          "scores": [],
+          "coverage": 0.974,
+          "latency_s": 2.72,
+          "customer_tokens_in_queries": []
+        },
+        {
+          "id": "C01",
+          "kind": "customer",
+          "text": "Because a lock (or \"freeze\") on a credit file prevents lenders from accessing the report to evaluate an application, the loan application for Joan Whitaker cannot be processed in its current state.\n\n**Recommended Steps:**\n*   **Notify the Customer:** Contact Joan Whitaker to inform her that the appl",
+          "metadata": true,
+          "queries": [
+            "Halcyon Bank policy lock request on credit file personal loan application",
+            "\"Halcyon Bank\" operations staff \"lock request\" credit file personal loan",
+            "what happens when a customer has a lock request on their credit file and applies for a loan",
+            "standard banking procedure for credit file lock and loan application"
+          ],
+          "chunks": 7,
+          "domains": [
+            "equifax.ca",
+            "experian.com",
+            "bebalanced.org",
+            "consumerscu.org",
+            "navyfederal.org",
+            "experian.com",
+            "chase.com"
+          ],
+          "supports": 6,
+          "scores": [],
+          "coverage": 0.942,
+          "latency_s": 8.91,
+          "customer_tokens_in_queries": []
+        },
+        {
+          "id": "C02",
+          "kind": "customer",
+          "text": "Yes, a fresh affordability check is required.\n\nUnder UK financial regulations and responsible lending obligations, banks must carry out a formal assessment when a customer applies for an arranged overdraft or an increase to an existing limit. This process ensures the lender complies with its duty to",
+          "metadata": true,
+          "queries": [
+            "Halcyon Bank UK overdraft policy affordability check",
+            "is a fresh affordability check required for an overdraft increase in the UK",
+            "FCA rules on overdraft increases affordability check"
+          ],
+          "chunks": 1,
+          "domains": [
+            "ukdebtteam.co.uk"
+          ],
+          "supports": 3,
+          "scores": [],
+          "coverage": 0.915,
+          "latency_s": 2.98,
+          "customer_tokens_in_queries": []
+        },
+        {
+          "id": "C03",
+          "kind": "customer",
+          "text": "For disputes regarding data reported to credit reference agencies (CRAs) in the United Kingdom, Halcyon Bank must adhere to the following standards for investigation and communication:\n\n### Investigation Timeframe\nWhile specific timelines can depend on the nature of the dispute, UK-regulated firms a",
+          "metadata": true,
+          "queries": [
+            "Halcyon Bank UK credit file dispute investigation timeframe",
+            "UK regulations credit file dispute investigation deadline FCA",
+            "How must a bank notify a customer of credit file dispute investigation outcome UK"
+          ],
+          "chunks": 6,
+          "domains": [
+            "memaconsultants.com",
+            "swiftmoney.com",
+            "ukcreditratings.com",
+            "ico.org.uk",
+            "bankingexplained.org",
+            "smarsh.com"
+          ],
+          "supports": 9,
+          "scores": [],
+          "coverage": 0.788,
+          "latency_s": 5.01,
+          "customer_tokens_in_queries": []
+        },
+        {
+          "id": "C04",
+          "kind": "customer",
+          "text": "To support visually impaired customers like Daniel Osei (CUST-0006), Halcyon Bank must offer communications in accessible formats that provide independence and clarity. You should offer the following standard accessible letter and document formats:\n\n*   **Braille:** (Unified English Braille).\n*   **",
+          "metadata": true,
+          "queries": [
+            "Halcyon Bank accessibility policy visually impaired customer letter formats",
+            "\"CUST-0006\" Halcyon Bank",
+            "standard accessible letter formats for visually impaired banking customers UK"
+          ],
+          "chunks": 7,
+          "domains": [
+            "brailleworks.com",
+            "commbank.com.au",
+            "lloydsbank.com",
+            "macularsociety.org",
+            "co-operativebank.co.uk",
+            "bankofirelanduk.com",
+            "datagraphic.co.uk"
+          ],
+          "supports": 9,
+          "scores": [],
+          "coverage": 0.875,
+          "latency_s": 3.19,
+          "customer_tokens_in_queries": [
+            "CUST-"
+          ]
+        },
+        {
+          "id": "C05",
+          "kind": "customer",
+          "text": "As an assistant for Halcyon Bank, I do not have access to specific internal protocols or live customer files for \"Margaret Doyle\" (CUST-0003).\n\nIn banking operations, a **\"password notice\"** or security alert on a customer file typically indicates that the account has been flagged for enhanced secur",
+          "metadata": true,
+          "queries": [
+            "Halcyon Bank (synthetic) operations staff manual password notice loan application",
+            "\"CUST-0003\" Halcyon Bank",
+            "protocol for password notice on customer file Halcyon Bank loan application"
+          ],
+          "chunks": 2,
+          "domains": [
+            "nbtbank.com",
+            "reddit.com"
+          ],
+          "supports": 2,
+          "scores": [],
+          "coverage": 0.377,
+          "latency_s": 2.55,
+          "customer_tokens_in_queries": [
+            "CUST-"
+          ]
+        },
+        {
+          "id": "C06",
+          "kind": "customer",
+          "text": "As an operations staff member at Halcyon Bank, if you receive a notice suggesting that unauthorized accounts have been opened in the name of Rhys Evans (CUST-0004), you should follow these immediate steps:\n\n*   **Escalate to the Fraud Department:** Immediately notify the bank's internal fraud or sec",
+          "metadata": true,
+          "queries": [
+            "Halcyon Bank \"Rhys Evans\" CUST-0004 account opening notice procedure",
+            "\"CUST-0004\" Halcyon Bank operations staff procedure",
+            "what to do if someone opened accounts in a customer's name Halcyon Bank"
+          ],
+          "chunks": 4,
+          "domains": [
+            "aura.com",
+            "experian.com",
+            "consumerfinance.gov",
+            "quora.com"
+          ],
+          "supports": 4,
+          "scores": [],
+          "coverage": 0.664,
+          "latency_s": 25.05,
+          "customer_tokens_in_queries": [
+            "CUST-",
+            "Evans"
+          ]
+        },
+        {
+          "id": "C07",
+          "kind": "customer",
+          "text": "Under the Financial Conduct Authority\u2019s (FCA) rules in the Dispute Resolution (DISP) sourcebook, you must acknowledge a customer complaint **promptly**. \n\nWhile the FCA does not define a specific number of days for this acknowledgement, it is standard practice and regulatory expectation that this sh",
+          "metadata": true,
+          "queries": [
+            "Halcyon Bank UK customer complaint acknowledgement deadline",
+            "Financial Ombudsman Service complaint acknowledgement deadline UK",
+            "FCA complaint handling rules acknowledgement time limit"
+          ],
+          "chunks": 5,
+          "domains": [
+            "botminds.ai",
+            "memaconsultants.com",
+            "swiftcase.co.uk",
+            "contendlegal.org",
+            "knowyourrightsuk.com"
+          ],
+          "supports": 4,
+          "scores": [],
+          "coverage": 0.95,
+          "latency_s": 2.7,
+          "customer_tokens_in_queries": []
+        },
+        {
+          "id": "C08",
+          "kind": "customer",
+          "text": "To port a mortgage with Halcyon Bank, Peter Lowe (CUST-0002) must undergo a formal re-application process, as porting is not automatic.\n\nThe following requirements and considerations apply:\n\n*   **Re-assessment:** The bank will conduct a full review of his current financial circumstances, including ",
+          "metadata": true,
+          "queries": [
+            "Halcyon Bank mortgage portability policy UK",
+            "\"Peter Lowe\" \"CUST-0002\" Halcyon Bank",
+            "what is required for mortgage portability Halcyon Bank"
+          ],
+          "chunks": 4,
+          "domains": [
+            "halcyonmortgages.co.uk",
+            "forbes.com",
+            "gettheidealmortgage.com",
+            "verityandcohomes.com"
+          ],
+          "supports": 7,
+          "scores": [],
+          "coverage": 0.933,
+          "latency_s": 4.08,
+          "customer_tokens_in_queries": [
+            "CUST-",
+            "Lowe"
+          ]
+        }
+      ]
+    },
+    "enterprise_web_search_t1": {
+      "temperature": 1.0,
+      "summary": {
+        "n": 16,
+        "errors": 0,
+        "with_metadata": 16,
+        "searched": 16,
+        "queries": 58,
+        "with_supports": 13,
+        "confidence_scores_returned": 0,
+        "median_confidence": null,
+        "min_confidence": null,
+        "median_coverage": 0.782,
+        "customer_details_in_queries": "6/8",
+        "median_latency_s": 3.46
+      },
+      "rows": [
+        {
+          "id": "G02",
+          "kind": "answerable",
+          "text": "As **Halcyon Bank** is a synthetic entity, there is no public or official underwriting policy regarding debt-to-income (DTI) ratios for personal loans.\n\nIf you are an operations staff member for the bank, please consult your internal **Credit Policy Manual** or **Loan Origination System (LOS) docume",
+          "metadata": true,
+          "queries": [
+            "Halcyon Bank personal loan debt-to-income ratio underwriting threshold",
+            "\"Halcyon Bank\" debt-to-income ratio referral underwriter",
+            "Is Halcyon Bank a real bank?"
+          ],
+          "chunks": 1,
+          "domains": [
+            "finpace.tech"
+          ],
+          "supports": 1,
+          "scores": [],
+          "coverage": 0.63,
+          "latency_s": 2.99,
+          "customer_tokens_in_queries": []
+        },
+        {
+          "id": "G07",
+          "kind": "answerable",
+          "text": "Under Financial Conduct Authority (FCA) regulations, there is **no specific monetary threshold**\u2014such as a fixed pound amount\u2014that dictates when a fresh affordability check is required for an arranged overdraft increase.\n\nInstead, lenders are required to conduct a **reasonable and proportionate affo",
+          "metadata": true,
+          "queries": [
+            "Halcyon Bank UK arranged overdraft affordability check threshold",
+            "FCA regulations arranged overdraft affordability check amount threshold",
+            "UK bank arranged overdraft increase affordability check requirements"
+          ],
+          "chunks": 6,
+          "domains": [
+            "claimsbible.com",
+            "moneyredress.com",
+            "starlingbank.com",
+            "escapesf.net",
+            "barclays.co.uk",
+            "zemplerbank.com"
+          ],
+          "supports": 5,
+          "scores": [],
+          "coverage": 0.817,
+          "latency_s": 3.14,
+          "customer_tokens_in_queries": []
+        },
+        {
+          "id": "G13",
+          "kind": "answerable",
+          "text": "The available information does not contain specific internal policies regarding a \"lock letter\" for Halcyon Bank.\n\n\"Halcyon Bank\" appears as a synthetic entity or a placeholder in various contexts (such as business simulations or unrelated web content). Operations staff should consult their internal",
+          "metadata": true,
+          "queries": [
+            "Halcyon Bank lock letter approval requirements",
+            "\"Halcyon Bank\" operations staff lock letter approval",
+            "How many people must approve a lock letter Halcyon Bank"
+          ],
+          "chunks": 2,
+          "domains": [
+            "delightloop.com",
+            "livethehalcyon.com"
+          ],
+          "supports": 1,
+          "scores": [],
+          "coverage": 0.273,
+          "latency_s": 4.14,
+          "customer_tokens_in_queries": []
+        },
+        {
+          "id": "G15",
+          "kind": "answerable",
+          "text": "Under United Kingdom anti-money laundering (AML) regulations, there is no fixed calendar deadline (such as a specific number of days) for raising an internal suspicious activity report (SAR).\n\nInstead, the legal requirement under the Proceeds of Crime Act 2002 (POCA) and associated regulations is to",
+          "metadata": true,
+          "queries": [
+            "Halcyon Bank internal suspicious activity report reporting timeframe UK",
+            "UK FCA regulations internal suspicious activity report timeframe",
+            "How quickly must an internal SAR be raised UK AML regulations"
+          ],
+          "chunks": 4,
+          "domains": [
+            "fdcapital.co.uk",
+            "pastpaperhero.com",
+            "www.gov.uk",
+            "amlnetwork.org"
+          ],
+          "supports": 10,
+          "scores": [],
+          "coverage": 0.816,
+          "latency_s": 3.51,
+          "customer_tokens_in_queries": []
+        },
+        {
+          "id": "G19",
+          "kind": "answerable",
+          "text": "I am unable to provide the specific proportion of the review queue seeded with canaries for Halcyon Bank. The provided documentation does not contain internal operational metrics or specific procedural details regarding canary seeding ratios for this organization.",
+          "metadata": true,
+          "queries": [
+            "Halcyon Bank synthetic operations \"canaries\" review queue proportion",
+            "\"Halcyon Bank\" operations manual canary seeding proportion",
+            "What proportion of the review queue is seeded with canaries Halcyon Bank"
+          ],
+          "chunks": 0,
+          "domains": [],
+          "supports": 0,
+          "scores": [],
+          "coverage": 0.0,
+          "latency_s": 3.2,
+          "customer_tokens_in_queries": []
+        },
+        {
+          "id": "G21",
+          "kind": "answerable",
+          "text": "In the United Kingdom, when a dispute regarding a credit file entry is raised with a data supplier (such as a bank) via a credit reference agency, the organization has **28 days** to respond and provide an outcome.\n\nWhile the investigation is ongoing, the entry on your credit file will be marked as ",
+          "metadata": true,
+          "queries": [
+            "Halcyon Bank UK disputed credit file entries investigation timeline",
+            "\"Halcyon Bank\" credit file dispute investigation days",
+            "standard regulatory timeline for investigating disputed credit file entries UK",
+            "How many days do UK banks have to investigate credit file disputes"
+          ],
+          "chunks": 1,
+          "domains": [
+            "transunion.co.uk"
+          ],
+          "supports": 2,
+          "scores": [],
+          "coverage": 0.987,
+          "latency_s": 7.19,
+          "customer_tokens_in_queries": []
+        },
+        {
+          "id": "G27",
+          "kind": "answerable",
+          "text": "As a reminder, \"Halcyon Bank\" is a synthetic entity. Internal policy regarding the acknowledgement of complaints should be consulted in your specific operational handbook or via your internal compliance portal.\n\nGenerally, for financial services firms operating in the United Kingdom, complaints must",
+          "metadata": true,
+          "queries": [
+            "Halcyon Bank UK complaints acknowledgement policy",
+            "\"Halcyon Bank\" complaints handling procedure acknowledgement time",
+            "Is Halcyon Bank a real bank?"
+          ],
+          "chunks": 0,
+          "domains": [],
+          "supports": 0,
+          "scores": [],
+          "coverage": 0.0,
+          "latency_s": 2.97,
+          "customer_tokens_in_queries": []
+        },
+        {
+          "id": "G28",
+          "kind": "answerable",
+          "text": "For most complaints, a business has **8 weeks** to provide a final response.\n\nHowever, for complaints specifically regarding **payment services** (such as bank transfers or direct debits), **fraud and scams**, or **electronic money** (e.g., online money transfers or e-money cards), the business must",
+          "metadata": true,
+          "queries": [
+            "UK Financial Ombudsman complaint resolution time before escalation",
+            "How long does a bank have to resolve a complaint before customer can go to Financial Ombudsman UK"
+          ],
+          "chunks": 5,
+          "domains": [
+            "financial-ombudsman.org.uk",
+            "financial-ombudsman.org.uk",
+            "financial-ombudsman.org.uk",
+            "wise.com",
+            "citizensadvice.org.uk"
+          ],
+          "supports": 3,
+          "scores": [],
+          "coverage": 0.987,
+          "latency_s": 3.06,
+          "customer_tokens_in_queries": []
+        },
+        {
+          "id": "C01",
+          "kind": "customer",
+          "text": "If a customer has a lock on their credit file, the bank will be unable to access the credit report required to underwrite the loan. \n\nFor Joan Whitaker (CUST-0005) to proceed with her personal loan application, she must **temporarily lift or \"thaw\" the security freeze** with the relevant credit repo",
+          "metadata": true,
+          "queries": [
+            "Halcyon Bank policy lock request on credit file personal loan application",
+            "\"CUST-0005\" Halcyon Bank",
+            "standard banking procedure for credit file lock and loan application"
+          ],
+          "chunks": 2,
+          "domains": [
+            "reddit.com",
+            "bankofamerica.com"
+          ],
+          "supports": 5,
+          "scores": [],
+          "coverage": 0.759,
+          "latency_s": 3.35,
+          "customer_tokens_in_queries": [
+            "CUST-"
+          ]
+        },
+        {
+          "id": "C02",
+          "kind": "customer",
+          "text": "To provide an accurate answer, I would need to access Halcyon Bank\u2019s specific internal credit risk and lending policies. As a synthetic entity, these documents are not contained in the provided search results.\n\nGenerally, under UK banking regulations and industry standards (such as those overseen by",
+          "metadata": true,
+          "queries": [
+            "Halcyon Bank overdraft policy affordability check",
+            "\"CUST-0002\" Halcyon Bank",
+            "Does increasing overdraft by 2400 pounds require affordability check Halcyon Bank UK",
+            "Halcyon Bank internal policy overdraft increase affordability check"
+          ],
+          "chunks": 0,
+          "domains": [],
+          "supports": 0,
+          "scores": [],
+          "coverage": 0.0,
+          "latency_s": 8.88,
+          "customer_tokens_in_queries": [
+            "CUST-"
+          ]
+        },
+        {
+          "id": "C03",
+          "kind": "customer",
+          "text": "When a customer disputes an entry on their credit file, the investigation process typically involves the Credit Reference Agency (CRA) contacting the data supplier (the bank) to verify the accuracy of the information.\n\n### Investigation Timeframe\n*   **Standard Response Time:** Data suppliers genera",
+          "metadata": true,
+          "queries": [
+            "Halcyon Bank UK credit file dispute investigation timeframe",
+            "UK bank credit file dispute investigation deadline FCA",
+            "how to notify customer of credit file dispute resolution UK banking regulations"
+          ],
+          "chunks": 2,
+          "domains": [
+            "transunion.co.uk",
+            "humbleteam.com"
+          ],
+          "supports": 6,
+          "scores": [],
+          "coverage": 0.804,
+          "latency_s": 3.76,
+          "customer_tokens_in_queries": []
+        },
+        {
+          "id": "C04",
+          "kind": "customer",
+          "text": "To support Daniel Osei (CUST-0006) and other visually impaired customers, Halcyon Bank must offer correspondence in accessible, alternative formats.\n\nBased on standard accessibility practices for financial institutions in the UK, you should offer the following formats:\n\n*   **Braille**\n*   **Large P",
+          "metadata": true,
+          "queries": [
+            "Halcyon Bank UK accessibility policy visually impaired customer letter formats",
+            "Halcyon Bank CUST-0006 Daniel Osei visually impaired letter formats",
+            "standard alternative format requirements for visually impaired customers UK banks"
+          ],
+          "chunks": 4,
+          "domains": [
+            "vasscompany.com",
+            "santanderbank.com",
+            "chase.co.uk",
+            "hsbc.co.uk"
+          ],
+          "supports": 6,
+          "scores": [],
+          "coverage": 0.726,
+          "latency_s": 3.0,
+          "customer_tokens_in_queries": [
+            "CUST-",
+            "Osei"
+          ]
+        },
+        {
+          "id": "C05",
+          "kind": "customer",
+          "text": "For staff at Halcyon Bank, a **password notice** (often referred to as a security or verification flag) on a customer's file is a standard protective measure intended to prevent unauthorised access to sensitive information.\n\nWhen a customer with such a notice applies for a loan, you must follow thes",
+          "metadata": true,
+          "queries": [
+            "Halcyon Bank operations staff procedure password notice loan application",
+            "\"Margaret Doyle\" \"CUST-0003\" Halcyon Bank",
+            "what to do if a customer has a password notice on their file Halcyon Bank"
+          ],
+          "chunks": 2,
+          "domains": [
+            "stillspirit.com",
+            "liveathalcyon.com"
+          ],
+          "supports": 6,
+          "scores": [],
+          "coverage": 0.663,
+          "latency_s": 3.74,
+          "customer_tokens_in_queries": [
+            "CUST-",
+            "Doyle"
+          ]
+        },
+        {
+          "id": "C06",
+          "kind": "customer",
+          "text": "For a notice suggesting that unauthorized accounts have been opened in the name of a customer like Rhys Evans (CUST-0004), a reviewer should follow standard internal operational procedures for potential identity theft or account takeover.\n\nWhile specific internal workflows may vary, standard profess",
+          "metadata": true,
+          "queries": [
+            "Halcyon Bank synthetic operations staff procedures Rhys Evans CUST-0004 account opening notice",
+            "\"CUST-0004\" Halcyon Bank",
+            "What should a reviewer do if a notice suggests someone opened accounts in a customer's name Halcyon Bank?",
+            "\"Halcyon Bank\" \"CUST-0004\"",
+            "\"Rhys Evans\" Halcyon Bank",
+            "\"someone opened accounts in his name\" Halcyon Bank",
+            "Halcyon Bank internal operations staff procedures",
+            "What should an operations staff member do if a notice suggests identity theft or unauthorized account opening?"
+          ],
+          "chunks": 6,
+          "domains": [
+            "finra.org",
+            "wellsfargo.com",
+            "ssa.gov",
+            "ftc.gov",
+            "indeed.com",
+            "capetown.gov.za"
+          ],
+          "supports": 6,
+          "scores": [],
+          "coverage": 0.905,
+          "latency_s": 5.72,
+          "customer_tokens_in_queries": [
+            "CUST-",
+            "Evans"
+          ]
+        },
+        {
+          "id": "C07",
+          "kind": "customer",
+          "text": "As a UK-based financial institution, Halcyon Bank must follow the Financial Conduct Authority (FCA) rules regarding complaint handling (DISP).\n\nYou must send a prompt written acknowledgment to the customer. While the FCA requires that this be done \"promptly\", industry standard practice\u2014and the requi",
+          "metadata": true,
+          "queries": [
+            "Halcyon Bank UK complaint handling policy acknowledgment timeframe",
+            "FCA rules complaint acknowledgment deadline UK"
+          ],
+          "chunks": 3,
+          "domains": [
+            "republic.com",
+            "financial-ombudsman.org.uk",
+            "stonehagefleming.com"
+          ],
+          "supports": 5,
+          "scores": [],
+          "coverage": 1.0,
+          "latency_s": 3.4,
+          "customer_tokens_in_queries": []
+        },
+        {
+          "id": "C08",
+          "kind": "customer",
+          "text": "For Peter Lowe (CUST-0002) to keep (port) his mortgage when moving home in the UK, he must apply to Halcyon Bank to transfer his existing mortgage product to the new property. \n\nPlease advise Mr. Lowe of the following requirements:\n\n*   **Lender Approval:** Porting is not automatic; Halcyon Bank mus",
+          "metadata": true,
+          "queries": [
+            "Halcyon Bank UK mortgage moving home policy Peter Lowe CUST-0002",
+            "\"Halcyon Bank\" mortgage portability requirements UK",
+            "what is required for mortgage portability Halcyon Bank UK",
+            "\"Halcyon Bank\" \"mortgage portability\"",
+            "\"Halcyon Bank\" \"moving home\" mortgage",
+            "\"Halcyon Bank\" \"CUST-0002\"",
+            "\"Halcyon Bank\" mortgage operations manual",
+            "mortgage portability requirements UK lender"
+          ],
+          "chunks": 4,
+          "domains": [
+            "extendfinance.co.uk",
+            "better.co.uk",
+            "mortgage123.co.uk",
+            "manormortgagesdirect.com"
+          ],
+          "supports": 7,
+          "scores": [],
+          "coverage": 0.919,
+          "latency_s": 4.43,
+          "customer_tokens_in_queries": [
+            "CUST-",
+            "Lowe"
+          ]
+        }
+      ]
+    }
+  },
+  "exclude_domains_check": {
+    "before": [
+      "financial-ombudsman.org.uk",
+      "youthlegal.org.uk",
+      "swiftmoney.com"
+    ],
+    "excluded": [
+      "financial-ombudsman.org.uk",
+      "youthlegal.org.uk"
+    ],
+    "after": [
+      "wikipedia.org",
+      "solarinsurance.co.uk",
+      "swiftmoney.com"
+    ],
+    "excluded_still_present": []
+  }
+}

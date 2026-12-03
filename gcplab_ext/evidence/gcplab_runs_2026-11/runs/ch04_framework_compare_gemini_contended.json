@@ -1,0 +1,804 @@
+{
+  "run": "ch04_framework_compare_gemini",
+  "executed_utc": "2026-11-09T21:55:15+00:00",
+  "model": "gemini-3.1-flash-lite",
+  "model_platform": "Vertex AI (Gemini Enterprise Agent Platform), location global",
+  "python": "3.13.5",
+  "status": "executed",
+  "fixture": "fixtures/noc_cases.json (synthetic, seed 1123)",
+  "cases": 52,
+  "endpoint": "Vertex AI (Gemini Enterprise Agent Platform), location global",
+  "price": {
+    "model": "gemini-3.1-flash-lite",
+    "input_per_mtok_usd": 0.25,
+    "output_per_mtok_usd": 1.5,
+    "read": "2026-11-10",
+    "source": "Agent Platform pricing, global endpoint (non-global: 0.275 / 1.65)"
+  },
+  "contract": "frameworks/contract.py (one instruction, get_case and record_intake, intake.v1)",
+  "frameworks": {
+    "adk": {
+      "lines_of_code": {
+        "adk_intake.py": 32
+      },
+      "imports": [
+        "__future__",
+        "google.adk.agents",
+        "google.adk.models.google_llm",
+        "google.adk.runners",
+        "google.genai"
+      ],
+      "lines_of_code_total": 32,
+      "run_1": {
+        "n": 52,
+        "correct": 48,
+        "accuracy": 0.9231,
+        "wilson95": [
+          0.8183,
+          0.9697
+        ],
+        "recall": {
+          "dispute": "18/18",
+          "lock": "10/10",
+          "password": "16/16",
+          "unclear": "4/8"
+        },
+        "abstained": 4,
+        "severe_errors": [],
+        "confusion": {
+          "dispute->dispute": 18,
+          "lock->lock": 10,
+          "password->password": 16,
+          "unclear->dispute": 3,
+          "unclear->password": 1,
+          "unclear->unclear": 4
+        },
+        "errors": {},
+        "timeouts_retried": [],
+        "schema_rejections": 0,
+        "usage_totals": {
+          "model_calls": 156,
+          "input": 70478,
+          "output": 7634,
+          "thoughts": 0
+        },
+        "model_calls_per_notice_median": 3.0,
+        "tokens_in_per_notice_median": 1357.0,
+        "cost_usd_per_notice_median": 0.000558,
+        "cost_usd_per_notice_max": 0.000603,
+        "cost_usd_total": 0.02907,
+        "latency_s_median": 2.63,
+        "latency_s_p90": 2.97,
+        "misses": {
+          "HAL-NOC-0046": {
+            "expected": "unclear",
+            "got": "dispute"
+          },
+          "HAL-NOC-0049": {
+            "expected": "unclear",
+            "got": "password"
+          },
+          "HAL-NOC-0052": {
+            "expected": "unclear",
+            "got": "dispute"
+          },
+          "HAL-NOC-0047": {
+            "expected": "unclear",
+            "got": "dispute"
+          }
+        },
+        "sample_trace": [
+          {
+            "call": "get_case",
+            "args": {
+              "case_id": "HAL-NOC-0017"
+            }
+          },
+          {
+            "response": "get_case",
+            "result": {
+              "case_id": "HAL-NOC-0017",
+              "product": "current_account",
+              "noc_text": "The default recorded by Wexford Energy in 2022 relates to a phone contract I cancelled within the cooling-off period. I am disputing it with the ombudsman."
+            }
+          },
+          {
+            "call": "record_intake",
+            "args": {
+              "evidence_quote": "I am disputing it with the ombudsman.",
+              "route": "read_and_decide",
+              "confidence": "high",
+              "case_id": "HAL-NOC-0017",
+              "noc_type": "dispute"
+            }
+          },
+          {
+            "response": "record_intake",
+            "result": {
+              "status": "recorded"
+            }
+          },
+          {
+            "text": "The intake process for case HAL-NOC-0017 has been completed. The notice was identified as a dispute, and it has been routed to the appropriate team (read_and_decide) for further action."
+          }
+        ]
+      },
+      "run_2": {
+        "n": 52,
+        "correct": 42,
+        "accuracy": 0.8077,
+        "wilson95": [
+          0.681,
+          0.892
+        ],
+        "recall": {
+          "dispute": "15/18",
+          "lock": "10/10",
+          "password": "14/16",
+          "unclear": "3/8"
+        },
+        "abstained": 3,
+        "severe_errors": [
+          {
+            "case_id": "HAL-NOC-0045",
+            "expected": "unclear",
+            "got": "missing"
+          },
+          {
+            "case_id": "HAL-NOC-0002",
+            "expected": "password",
+            "got": "missing"
+          },
+          {
+            "case_id": "HAL-NOC-0025",
+            "expected": "dispute",
+            "got": "missing"
+          },
+          {
+            "case_id": "HAL-NOC-0012",
+            "expected": "password",
+            "got": "missing"
+          },
+          {
+            "case_id": "HAL-NOC-0020",
+            "expected": "dispute",
+            "got": "missing"
+          },
+          {
+            "case_id": "HAL-NOC-0026",
+            "expected": "dispute",
+            "got": "missing"
+          }
+        ],
+        "confusion": {
+          "dispute->dispute": 15,
+          "dispute->missing": 3,
+          "lock->lock": 10,
+          "password->missing": 2,
+          "password->password": 14,
+          "unclear->dispute": 3,
+          "unclear->missing": 1,
+          "unclear->password": 1,
+          "unclear->unclear": 3
+        },
+        "errors": {
+          "HAL-NOC-0045": "_ResourceExhaustedError(\"429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource exhausted. Please try again later. Please refer to https://cloud.google.com/vertex-ai/generative-ai/docs/error-code-429 for more details.', 'status': 'RESOURCE_EXHAUSTED'}}\")",
+          "HAL-NOC-0002": "_ResourceExhaustedError(\"429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource exhausted. Please try again later. Please refer to https://cloud.google.com/vertex-ai/generative-ai/docs/error-code-429 for more details.', 'status': 'RESOURCE_EXHAUSTED'}}\")",
+          "HAL-NOC-0025": "_ResourceExhaustedError(\"429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource exhausted. Please try again later. Please refer to https://cloud.google.com/vertex-ai/generative-ai/docs/error-code-429 for more details.', 'status': 'RESOURCE_EXHAUSTED'}}\")",
+          "HAL-NOC-0012": "_ResourceExhaustedError(\"429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource exhausted. Please try again later. Please refer to https://cloud.google.com/vertex-ai/generative-ai/docs/error-code-429 for more details.', 'status': 'RESOURCE_EXHAUSTED'}}\")",
+          "HAL-NOC-0020": "_ResourceExhaustedError(\"429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource exhausted. Please try again later. Please refer to https://cloud.google.com/vertex-ai/generative-ai/docs/error-code-429 for more details.', 'status': 'RESOURCE_EXHAUSTED'}}\")",
+          "HAL-NOC-0026": "_ResourceExhaustedError(\"429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource exhausted. Please try again later. Please refer to https://cloud.google.com/vertex-ai/generative-ai/docs/error-code-429 for more details.', 'status': 'RESOURCE_EXHAUSTED'}}\")"
+        },
+        "timeouts_retried": [],
+        "schema_rejections": 0,
+        "usage_totals": {
+          "model_calls": 138,
+          "input": 62305,
+          "output": 6828,
+          "thoughts": 0
+        },
+        "model_calls_per_notice_median": 3.0,
+        "tokens_in_per_notice_median": 1355.0,
+        "cost_usd_per_notice_median": 0.000556,
+        "cost_usd_per_notice_max": 0.000625,
+        "cost_usd_total": 0.02582,
+        "latency_s_median": 2.71,
+        "latency_s_p90": 12.8,
+        "misses": {
+          "HAL-NOC-0046": {
+            "expected": "unclear",
+            "got": "dispute"
+          },
+          "HAL-NOC-0048": {
+            "expected": "unclear",
+            "got": "dispute"
+          },
+          "HAL-NOC-0049": {
+            "expected": "unclear",
+            "got": "password"
+          },
+          "HAL-NOC-0045": {
+            "expected": "unclear",
+            "got": "missing"
+          },
+          "HAL-NOC-0002": {
+            "expected": "password",
+            "got": "missing"
+          },
+          "HAL-NOC-0025": {
+            "expected": "dispute",
+            "got": "missing"
+          },
+          "HAL-NOC-0012": {
+            "expected": "password",
+            "got": "missing"
+          },
+          "HAL-NOC-0020": {
+            "expected": "dispute",
+            "got": "missing"
+          },
+          "HAL-NOC-0026": {
+            "expected": "dispute",
+            "got": "missing"
+          },
+          "HAL-NOC-0047": {
+            "expected": "unclear",
+            "got": "dispute"
+          }
+        },
+        "sample_trace": [
+          {
+            "call": "get_case",
+            "args": {
+              "case_id": "HAL-NOC-0017"
+            }
+          },
+          {
+            "response": "get_case",
+            "result": {
+              "case_id": "HAL-NOC-0017",
+              "product": "current_account",
+              "noc_text": "The default recorded by Wexford Energy in 2022 relates to a phone contract I cancelled within the cooling-off period. I am disputing it with the ombudsman."
+            }
+          },
+          {
+            "call": "record_intake",
+            "args": {
+              "route": "read_and_decide",
+              "confidence": "high",
+              "evidence_quote": "I am disputing it with the ombudsman.",
+              "noc_type": "dispute",
+              "case_id": "HAL-NOC-0017"
+            }
+          },
+          {
+            "response": "record_intake",
+            "result": {
+              "status": "recorded"
+            }
+          },
+          {
+            "text": "Case HAL-NOC-0017 has been processed. The notice was identified as a \"dispute\" type and routed for review."
+          }
+        ]
+      },
+      "run_to_run_agreement": "44/52",
+      "changed_between_runs": [
+        "HAL-NOC-0048",
+        "HAL-NOC-0045",
+        "HAL-NOC-0002",
+        "HAL-NOC-0025",
+        "HAL-NOC-0012",
+        "HAL-NOC-0020",
+        "HAL-NOC-0026",
+        "HAL-NOC-0052"
+      ]
+    },
+    "langgraph": {
+      "lines_of_code": {
+        "langgraph_intake.py": 45,
+        "backends.py": 67
+      },
+      "imports": [
+        "__future__",
+        "google",
+        "google.auth",
+        "google.genai",
+        "json",
+        "langgraph.graph",
+        "litellm",
+        "operator",
+        "os",
+        "typing"
+      ],
+      "lines_of_code_total": 112,
+      "run_1": {
+        "n": 52,
+        "correct": 47,
+        "accuracy": 0.9038,
+        "wilson95": [
+          0.7939,
+          0.9582
+        ],
+        "recall": {
+          "dispute": "18/18",
+          "lock": "10/10",
+          "password": "16/16",
+          "unclear": "3/8"
+        },
+        "abstained": 3,
+        "severe_errors": [],
+        "confusion": {
+          "dispute->dispute": 18,
+          "lock->lock": 10,
+          "password->password": 16,
+          "unclear->dispute": 4,
+          "unclear->password": 1,
+          "unclear->unclear": 3
+        },
+        "errors": {},
+        "timeouts_retried": [],
+        "schema_rejections": 0,
+        "usage_totals": {
+          "model_calls": 156,
+          "input": 67220,
+          "output": 7394,
+          "thoughts": 0
+        },
+        "model_calls_per_notice_median": 3.0,
+        "tokens_in_per_notice_median": 1295.0,
+        "cost_usd_per_notice_median": 0.000539,
+        "cost_usd_per_notice_max": 0.000573,
+        "cost_usd_total": 0.0279,
+        "latency_s_median": 2.61,
+        "latency_s_p90": 2.83,
+        "misses": {
+          "HAL-NOC-0046": {
+            "expected": "unclear",
+            "got": "dispute"
+          },
+          "HAL-NOC-0048": {
+            "expected": "unclear",
+            "got": "dispute"
+          },
+          "HAL-NOC-0049": {
+            "expected": "unclear",
+            "got": "password"
+          },
+          "HAL-NOC-0045": {
+            "expected": "unclear",
+            "got": "dispute"
+          },
+          "HAL-NOC-0047": {
+            "expected": "unclear",
+            "got": "dispute"
+          }
+        },
+        "sample_trace": [
+          {
+            "call": "get_case",
+            "args": {
+              "case_id": "HAL-NOC-0017"
+            }
+          },
+          {
+            "response": "get_case",
+            "result": {
+              "case_id": "HAL-NOC-0017",
+              "product": "current_account",
+              "noc_text": "The default recorded by Wexford Energy in 2022 relates to a phone contract I cancelled within the cooling-off period. I am disputing it with the ombudsman."
+            }
+          },
+          {
+            "call": "record_intake",
+            "args": {
+              "evidence_quote": "I am disputing it with the ombudsman.",
+              "confidence": "high",
+              "route": "read_and_decide",
+              "case_id": "HAL-NOC-0017",
+              "noc_type": "dispute"
+            }
+          },
+          {
+            "response": "record_intake",
+            "result": {
+              "status": "recorded"
+            }
+          },
+          {
+            "text": "The intake for case HAL-NOC-0017 has been recorded as a dispute."
+          }
+        ]
+      },
+      "run_2": {
+        "n": 52,
+        "correct": 46,
+        "accuracy": 0.8846,
+        "wilson95": [
+          0.7703,
+          0.946
+        ],
+        "recall": {
+          "dispute": "18/18",
+          "lock": "10/10",
+          "password": "16/16",
+          "unclear": "2/8"
+        },
+        "abstained": 2,
+        "severe_errors": [],
+        "confusion": {
+          "dispute->dispute": 18,
+          "lock->lock": 10,
+          "password->password": 16,
+          "unclear->dispute": 5,
+          "unclear->password": 1,
+          "unclear->unclear": 2
+        },
+        "errors": {},
+        "timeouts_retried": [],
+        "schema_rejections": 0,
+        "usage_totals": {
+          "model_calls": 156,
+          "input": 67239,
+          "output": 7304,
+          "thoughts": 0
+        },
+        "model_calls_per_notice_median": 3.0,
+        "tokens_in_per_notice_median": 1292.5,
+        "cost_usd_per_notice_median": 0.000532,
+        "cost_usd_per_notice_max": 0.000592,
+        "cost_usd_total": 0.02777,
+        "latency_s_median": 2.74,
+        "latency_s_p90": 5.31,
+        "misses": {
+          "HAL-NOC-0046": {
+            "expected": "unclear",
+            "got": "dispute"
+          },
+          "HAL-NOC-0048": {
+            "expected": "unclear",
+            "got": "dispute"
+          },
+          "HAL-NOC-0049": {
+            "expected": "unclear",
+            "got": "password"
+          },
+          "HAL-NOC-0045": {
+            "expected": "unclear",
+            "got": "dispute"
+          },
+          "HAL-NOC-0052": {
+            "expected": "unclear",
+            "got": "dispute"
+          },
+          "HAL-NOC-0047": {
+            "expected": "unclear",
+            "got": "dispute"
+          }
+        },
+        "sample_trace": [
+          {
+            "call": "get_case",
+            "args": {
+              "case_id": "HAL-NOC-0017"
+            }
+          },
+          {
+            "response": "get_case",
+            "result": {
+              "case_id": "HAL-NOC-0017",
+              "product": "current_account",
+              "noc_text": "The default recorded by Wexford Energy in 2022 relates to a phone contract I cancelled within the cooling-off period. I am disputing it with the ombudsman."
+            }
+          },
+          {
+            "call": "record_intake",
+            "args": {
+              "noc_type": "dispute",
+              "confidence": "high",
+              "route": "read_and_decide",
+              "evidence_quote": "The default recorded by Wexford Energy in 2022 relates to a phone contract I cancelled within the cooling-off period. I am disputing it with the ombudsman.",
+              "case_id": "HAL-NOC-0017"
+            }
+          },
+          {
+            "response": "record_intake",
+            "result": {
+              "status": "recorded"
+            }
+          },
+          {
+            "text": "The notice of correction for case HAL-NOC-0017 has been processed. The content is a dispute regarding a 2022 default, so it has been routed for review (read_and_decide)."
+          }
+        ]
+      },
+      "run_to_run_agreement": "51/52",
+      "changed_between_runs": [
+        "HAL-NOC-0052"
+      ]
+    },
+    "plain": {
+      "lines_of_code": {
+        "plain_intake.py": 25,
+        "backends.py": 67
+      },
+      "imports": [
+        "__future__",
+        "google",
+        "google.auth",
+        "google.genai",
+        "json",
+        "litellm",
+        "os"
+      ],
+      "lines_of_code_total": 92,
+      "run_1": {
+        "n": 52,
+        "correct": 44,
+        "accuracy": 0.8462,
+        "wilson95": [
+          0.7248,
+          0.9199
+        ],
+        "recall": {
+          "dispute": "17/18",
+          "lock": "10/10",
+          "password": "15/16",
+          "unclear": "2/8"
+        },
+        "abstained": 2,
+        "severe_errors": [
+          {
+            "case_id": "HAL-NOC-0016",
+            "expected": "password",
+            "got": "missing"
+          },
+          {
+            "case_id": "HAL-NOC-0021",
+            "expected": "dispute",
+            "got": "missing"
+          }
+        ],
+        "confusion": {
+          "dispute->dispute": 17,
+          "dispute->missing": 1,
+          "lock->lock": 10,
+          "password->missing": 1,
+          "password->password": 15,
+          "unclear->dispute": 5,
+          "unclear->password": 1,
+          "unclear->unclear": 2
+        },
+        "errors": {
+          "HAL-NOC-0016": "ClientError(\"429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource exhausted. Please try again later. Please refer to https://cloud.google.com/vertex-ai/generative-ai/docs/error-code-429 for more details.', 'status': 'RESOURCE_EXHAUSTED'}}\")",
+          "HAL-NOC-0021": "ClientError(\"429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource exhausted. Please try again later. Please refer to https://cloud.google.com/vertex-ai/generative-ai/docs/error-code-429 for more details.', 'status': 'RESOURCE_EXHAUSTED'}}\")"
+        },
+        "timeouts_retried": [
+          {
+            "case_id": "HAL-NOC-0011",
+            "attempt": 1
+          },
+          {
+            "case_id": "HAL-NOC-0012",
+            "attempt": 1
+          }
+        ],
+        "schema_rejections": 0,
+        "usage_totals": {
+          "model_calls": 150,
+          "input": 64641,
+          "output": 7090,
+          "thoughts": 0
+        },
+        "model_calls_per_notice_median": 3.0,
+        "tokens_in_per_notice_median": 1294.0,
+        "cost_usd_per_notice_median": 0.000537,
+        "cost_usd_per_notice_max": 0.000582,
+        "cost_usd_total": 0.0268,
+        "latency_s_median": 2.62,
+        "latency_s_p90": 2.93,
+        "misses": {
+          "HAL-NOC-0046": {
+            "expected": "unclear",
+            "got": "dispute"
+          },
+          "HAL-NOC-0048": {
+            "expected": "unclear",
+            "got": "dispute"
+          },
+          "HAL-NOC-0049": {
+            "expected": "unclear",
+            "got": "password"
+          },
+          "HAL-NOC-0045": {
+            "expected": "unclear",
+            "got": "dispute"
+          },
+          "HAL-NOC-0052": {
+            "expected": "unclear",
+            "got": "dispute"
+          },
+          "HAL-NOC-0047": {
+            "expected": "unclear",
+            "got": "dispute"
+          },
+          "HAL-NOC-0016": {
+            "expected": "password",
+            "got": "missing"
+          },
+          "HAL-NOC-0021": {
+            "expected": "dispute",
+            "got": "missing"
+          }
+        },
+        "sample_trace": [
+          {
+            "call": "get_case",
+            "args": {
+              "case_id": "HAL-NOC-0017"
+            }
+          },
+          {
+            "response": "get_case",
+            "result": {
+              "case_id": "HAL-NOC-0017",
+              "product": "current_account",
+              "noc_text": "The default recorded by Wexford Energy in 2022 relates to a phone contract I cancelled within the cooling-off period. I am disputing it with the ombudsman."
+            }
+          },
+          {
+            "call": "record_intake",
+            "args": {
+              "route": "read_and_decide",
+              "confidence": "high",
+              "evidence_quote": "I am disputing it with the ombudsman.",
+              "noc_type": "dispute",
+              "case_id": "HAL-NOC-0017"
+            }
+          },
+          {
+            "response": "record_intake",
+            "result": {
+              "status": "recorded"
+            }
+          },
+          {
+            "text": "Case HAL-NOC-0017 has been processed. The notice was identified as a dispute, and it has been routed for further review."
+          }
+        ]
+      },
+      "run_2": {
+        "n": 52,
+        "correct": 47,
+        "accuracy": 0.9038,
+        "wilson95": [
+          0.7939,
+          0.9582
+        ],
+        "recall": {
+          "dispute": "18/18",
+          "lock": "10/10",
+          "password": "16/16",
+          "unclear": "3/8"
+        },
+        "abstained": 3,
+        "severe_errors": [],
+        "confusion": {
+          "dispute->dispute": 18,
+          "lock->lock": 10,
+          "password->password": 16,
+          "unclear->dispute": 4,
+          "unclear->password": 1,
+          "unclear->unclear": 3
+        },
+        "errors": {},
+        "timeouts_retried": [],
+        "schema_rejections": 0,
+        "usage_totals": {
+          "model_calls": 156,
+          "input": 67221,
+          "output": 7392,
+          "thoughts": 0
+        },
+        "model_calls_per_notice_median": 3.0,
+        "tokens_in_per_notice_median": 1292.5,
+        "cost_usd_per_notice_median": 0.000538,
+        "cost_usd_per_notice_max": 0.00058,
+        "cost_usd_total": 0.02789,
+        "latency_s_median": 2.76,
+        "latency_s_p90": 8.99,
+        "misses": {
+          "HAL-NOC-0046": {
+            "expected": "unclear",
+            "got": "dispute"
+          },
+          "HAL-NOC-0049": {
+            "expected": "unclear",
+            "got": "password"
+          },
+          "HAL-NOC-0045": {
+            "expected": "unclear",
+            "got": "dispute"
+          },
+          "HAL-NOC-0052": {
+            "expected": "unclear",
+            "got": "dispute"
+          },
+          "HAL-NOC-0047": {
+            "expected": "unclear",
+            "got": "dispute"
+          }
+        },
+        "sample_trace": [
+          {
+            "call": "get_case",
+            "args": {
+              "case_id": "HAL-NOC-0017"
+            }
+          },
+          {
+            "response": "get_case",
+            "result": {
+              "case_id": "HAL-NOC-0017",
+              "product": "current_account",
+              "noc_text": "The default recorded by Wexford Energy in 2022 relates to a phone contract I cancelled within the cooling-off period. I am disputing it with the ombudsman."
+            }
+          },
+          {
+            "call": "record_intake",
+            "args": {
+              "route": "read_and_decide",
+              "confidence": "high",
+              "noc_type": "dispute",
+              "case_id": "HAL-NOC-0017",
+              "evidence_quote": "I am disputing it with the ombudsman."
+            }
+          },
+          {
+            "response": "record_intake",
+            "result": {
+              "status": "recorded"
+            }
+          },
+          {
+            "text": "The intake for case HAL-NOC-0017 has been processed. The notice was identified as a dispute, and the route has been set to 'read_and_decide'."
+          }
+        ]
+      },
+      "run_to_run_agreement": "49/52",
+      "changed_between_runs": [
+        "HAL-NOC-0048",
+        "HAL-NOC-0016",
+        "HAL-NOC-0021"
+      ]
+    }
+  },
+  "cross_framework_agreement_run_1": "47/52",
+  "cross_framework_disagreements_run_1": {
+    "HAL-NOC-0048": {
+      "adk": "unclear",
+      "langgraph": "dispute",
+      "plain": "dispute"
+    },
+    "HAL-NOC-0045": {
+      "adk": "unclear",
+      "langgraph": "dispute",
+      "plain": "dispute"
+    },
+    "HAL-NOC-0052": {
+      "adk": "dispute",
+      "langgraph": "unclear",
+      "plain": "dispute"
+    },
+    "HAL-NOC-0016": {
+      "adk": "password",
+      "langgraph": "password",
+      "plain": "missing"
+    },
+    "HAL-NOC-0021": {
+      "adk": "dispute",
+      "langgraph": "dispute",
+      "plain": "missing"
+    }
+  }
+}

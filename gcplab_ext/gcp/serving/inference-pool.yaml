@@ -1,0 +1,47 @@
+# NEEDS GCP AND GPUs. Statically reviewed; not applied.
+# GKE Inference Gateway is GA; the v1 InferencePool API replaces v1alpha2.
+# Supported GatewayClasses: gke-l7-rilb (internal, used here) and gke-l7-regional-external-managed.
+# The endpoint picker (EPP) is installed with Google's Helm chart, as the deploy guide describes;
+# it is referenced, not defined, here.
+apiVersion: gateway.networking.k8s.io/v1
+kind: Gateway
+metadata:
+  name: halcyon-inference-gw
+spec:
+  gatewayClassName: gke-l7-rilb
+  listeners:
+  - name: http
+    protocol: HTTP
+    port: 80
+---
+apiVersion: inference.networking.k8s.io/v1
+kind: InferencePool
+metadata:
+  name: gemma4-31b-pool
+spec:
+  selector:
+    matchLabels:
+      app: gemma4-31b
+  targetPorts:
+  - number: 8000
+  endpointPickerRef:
+    name: gemma4-31b-pool-epp
+    port:
+      number: 9002
+---
+apiVersion: gateway.networking.k8s.io/v1
+kind: HTTPRoute
+metadata:
+  name: gemma4-31b-route
+spec:
+  parentRefs:
+  - name: halcyon-inference-gw
+  rules:
+  - matches:
+    - path:
+        type: PathPrefix
+        value: /
+    backendRefs:
+    - group: inference.networking.k8s.io
+      kind: InferencePool
+      name: gemma4-31b-pool

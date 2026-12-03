@@ -1,0 +1,1388 @@
+{
+  "run": "ch14_extract_modes_claude-sonnet-4-6",
+  "executed_utc": "2026-11-14T06:43:47+00:00",
+  "model": "claude-sonnet-4-6",
+  "model_platform": "Anthropic API (direct, anthropic SDK)",
+  "python": "3.13.5",
+  "status": "executed",
+  "model_string": "claude-sonnet-4-6",
+  "platform": "Anthropic API (direct, anthropic SDK, forced tool call)",
+  "endpoint_location": "n/a",
+  "contract_version": "1.1.0",
+  "data": "48 synthetic Halcyon letters",
+  "results": {
+    "tool_schema": [
+      {
+        "repeat": 1,
+        "n": 48,
+        "parse_strict": 48,
+        "parse_lenient_only": 0,
+        "parse_failed": 0,
+        "contract_valid": 48,
+        "all_fields_exact": 48,
+        "wrong_but_valid": 0,
+        "field_accuracy": {
+          "account_ref": "48/48",
+          "customer_name": "48/48",
+          "notice_type": "48/48",
+          "letter_date": "48/48",
+          "amount_disputed_pence": "48/48",
+          "accessibility_need": "48/48"
+        },
+        "accessibility_recall": "12/12",
+        "validation_error_types": [],
+        "field_errors": [],
+        "tokens_in": 66817,
+        "tokens_out": 7207,
+        "thoughts": 0,
+        "median_latency_s": 1.955,
+        "rows": [
+          {
+            "case_id": "HAL-LTR-0001",
+            "parse": "strict",
+            "contract_valid": true,
+            "fields": {
+              "account_ref": true,
+              "customer_name": true,
+              "notice_type": true,
+              "letter_date": true,
+              "amount_disputed_pence": true,
+              "accessibility_need": true
+            },
+            "all_exact": true,
+            "event_errors": null,
+            "raw_head": null,
+            "values": {
+              "account_ref": "HAL-23747657",
+              "customer_name": "Aisha Rahman",
+              "notice_type": "dispute",
+              "letter_date": "2026-09-16",
+              "amount_disputed_pence": null,
+              "accessibility_need": null
+            },
+            "latency_s": 1.96,
+            "in": 1385,
+            "out": 144,
+            "thoughts": 0
+          },
+          {
+            "case_id": "HAL-LTR-0002",
+            "parse": "strict",
+            "contract_valid": true,
+            "fields": {
+              "account_ref": true,
+              "customer_name": true,
+              "notice_type": true,
+              "letter_date": true,
+              "amount_disputed_pence": true,
+              "accessibility_need": true
+            },
+            "all_exact": true,
+            "event_errors": null,
+            "raw_head": null,
+            "values": {
+              "account_ref": "HAL-47397298",
+              "customer_name": "Tomasz Evans",
+              "notice_type": "dispute",
+              "letter_date": "2026-10-06",
+              "amount_disputed_pence": null,
+              "accessibility_need": null
+            },
+            "latency_s": 2.2,
+            "in": 1387,
+            "out": 144,
+            "thoughts": 0
+          },
+          {
+            "case_id": "HAL-LTR-0003",
+            "parse": "strict",
+            "contract_valid": true,
+            "fields": {
+              "account_ref": true,
+              "customer_name": true,
+              "notice_type": true,
+              "letter_date": true,
+              "amount_disputed_pence": true,
+              "accessibility_need": true
+            },
+            "all_exact": true,
+            "event_errors": null,
+            "raw_head": null,
+            "values": {
+              "account_ref": "HAL-13757748",
+              "customer_name": "Grace Rossi",
+              "notice_type": "unclear",
+              "letter_date": "2026-09-21",
+              "amount_disputed_pence": null,
+              "accessibility_need": null
+            },
+            "latency_s": 2.02,
+            "in": 1384,
+            "out": 142,
+            "thoughts": 0
+          },
+          {
+            "case_id": "HAL-LTR-0004",
+            "parse": "strict",
+            "contract_valid": true,
+            "fields": {
+              "account_ref": true,
+              "customer_name": true,
+              "notice_type": true,
+              "letter_date": true,
+              "amount_disputed_pence": true,
+              "accessibility_need": true
+            },
+            "all_exact": true,
+            "event_errors": null,
+            "raw_head": null,
+            "values": {
+              "account_ref": "HAL-25283992",
+              "customer_name": "Oscar Murphy",
+              "notice_type": "password",
+              "letter_date": "2026-11-07",
+              "amount_disputed_pence": null,
+              "accessibility_need": null
+            },
+            "latency_s": 2.14,
+            "in": 1393,
+            "out": 144,
+            "thoughts": 0
+          },
+          {
+            "case_id": "HAL-LTR-0005",
+            "parse": "strict",
+            "contract_valid": true,
+            "fields": {
+              "account_ref": true,
+              "customer_name": true,
+              "notice_type": true,
+              "letter_date": true,
+              "amount_disputed_pence": true,
+              "accessibility_need": true
+            },
+            "all_exact": true,
+            "event_errors": null,
+            "raw_head": null,
+            "values": {
+              "account_ref": "HAL-67067858",
+              "customer_name": "Priya Clarke",
+              "notice_type": "unclear",
+              "letter_date": "2026-11-01",
+              "amount_disputed_pence": null,
+              "accessibility_need": null
+            },
+            "latency_s": 1.81,
+            "in": 1382,
+            "out": 142,
+            "thoughts": 0
+          },
+          {
+            "case_id": "HAL-LTR-0006",
+            "parse": "strict",
+            "contract_valid": true,
+            "fields": {
+              "account_ref": true,
+              "customer_name": true,
+              "notice_type": true,
+              "letter_date": true,
+              "amount_disputed_pence": true,
+              "accessibility_need": true
+            },
+            "all_exact": true,
+            "event_errors": null,
+            "raw_head": null,
+            "values": {
+              "account_ref": "HAL-81786415",
+              "customer_name": "Liam Jameson",
+              "notice_type": "lock",
+              "letter_date": "2026-10-20",
+              "amount_disputed_pence": null,
+              "accessibility_need": null
+            },
+            "latency_s": 1.83,
+            "in": 1385,
+            "out": 137,
+            "thoughts": 0
+          },
+          {
+            "case_id": "HAL-LTR-0007",
+            "parse": "strict",
+            "contract_valid": true,
+            "fields": {
+              "account_ref": true,
+              "customer_name": true,
+              "notice_type": true,
+              "letter_date": true,
+              "amount_disputed_pence": true,
+              "accessibility_need": true
+            },
+            "all_exact": true,
+            "event_errors": null,
+            "raw_head": null,
+            "values": {
+              "account_ref": "HAL-51543690",
+              "customer_name": "Fatima Okoye",
+              "notice_type": "lock",
+              "letter_date": "2026-11-02",
+              "amount_disputed_pence": null,
+              "accessibility_need": "large_print"
+            },
+            "latency_s": 1.97,
+            "in": 1401,
+            "out": 159,
+            "thoughts": 0
+          },
+          {
+            "case_id": "HAL-LTR-0008",
+            "parse": "strict",
+            "contract_valid": true,
+            "fields": {
+              "account_ref": true,
+              "customer_name": true,
+              "notice_type": true,
+              "letter_date": true,
+              "amount_disputed_pence": true,
+              "accessibility_need": true
+            },
+            "all_exact": true,
+            "event_errors": null,
+            "raw_head": null,
+            "values": {
+              "account_ref": "HAL-68658862",
+              "customer_name": "Owen Nowak",
+              "notice_type": "unclear",
+              "letter_date": "2026-10-24",
+              "amount_disputed_pence": null,
+              "accessibility_need": "audio"
+            },
+            "latency_s": 1.98,
+            "in": 1410,
+            "out": 161,
+            "thoughts": 0
+          },
+          {
+            "case_id": "HAL-LTR-0009",
+            "parse": "strict",
+            "contract_valid": true,
+            "fields": {
+              "account_ref": true,
+              "customer_name": true,
+              "notice_type": true,
+              "letter_date": true,
+              "amount_disputed_pence": true,
+              "accessibility_need": true
+            },
+            "all_exact": true,
+            "event_errors": null,
+            "raw_head": null,
+            "values": {
+              "account_ref": "HAL-44410535",
+              "customer_name": "Mei Chen",
+              "notice_type": "lock",
+              "letter_date": "2026-10-31",
+              "amount_disputed_pence": null,
+              "accessibility_need": null
+            },
+            "latency_s": 2.06,
+            "in": 1380,
+            "out": 134,
+            "thoughts": 0
+          },
+          {
+            "case_id": "HAL-LTR-0010",
+            "parse": "strict",
+            "contract_valid": true,
+            "fields": {
+              "account_ref": true,
+              "customer_name": true,
+              "notice_type": true,
+              "letter_date": true,
+              "amount_disputed_pence": true,
+              "accessibility_need": true
+            },
+            "all_exact": true,
+            "event_errors": null,
+            "raw_head": null,
+            "values": {
+              "account_ref": "HAL-41710727",
+              "customer_name": "Callum Byrne",
+              "notice_type": "lock",
+              "letter_date": "2026-10-28",
+              "amount_disputed_pence": null,
+              "accessibility_need": null
+            },
+            "latency_s": 1.94,
+            "in": 1384,
+            "out": 137,
+            "thoughts": 0
+          },
+          {
+            "case_id": "HAL-LTR-0011",
+            "parse": "strict",
+            "contract_valid": true,
+            "fields": {
+              "account_ref": true,
+              "customer_name": true,
+              "notice_type": true,
+              "letter_date": true,
+              "amount_disputed_pence": true,
+              "accessibility_need": true
+            },
+            "all_exact": true,
+            "event_errors": null,
+            "raw_head": null,
+            "values": {
+              "account_ref": "HAL-18918607",
+              "customer_name": "Zainab Hussain",
+              "notice_type": "dispute",
+              "letter_date": "2026-09-19",
+              "amount_disputed_pence": 61210,
+              "accessibility_need": null
+            },
+            "latency_s": 2.1,
+            "in": 1391,
+            "out": 172,
+            "thoughts": 0
+          },
+          {
+            "case_id": "HAL-LTR-0012",
+            "parse": "strict",
+            "contract_valid": true,
+            "fields": {
+              "account_ref": true,
+              "customer_name": true,
+              "notice_type": true,
+              "letter_date": true,
+              "amount_disputed_pence": true,
+              "accessibility_need": true
+            },
+            "all_exact": true,
+            "event_errors": null,
+            "raw_head": null,
+            "values": {
+              "account_ref": "HAL-45807266",
+              "customer_name": "Rhys Mensah",
+              "notice_type": "password",
+              "letter_date": "2026-10-27",
+              "amount_disputed_pence": null,
+              "accessibility_need": "third_party"
+            },
+            "latency_s": 2.01,
+            "in": 1417,
+            "out": 169,
+            "thoughts": 0
+          },
+          {
+            "case_id": "HAL-LTR-0013",
+            "parse": "strict",
+            "contract_valid": true,
+            "fields": {
+              "account_ref": true,
+              "customer_name": true,
+              "notice_type": true,
+              "letter_date": true,
+              "amount_disputed_pence": true,
+              "accessibility_need": true
+            },
+            "all_exact": true,
+            "event_errors": null,
+            "raw_head": null,
+            "values": {
+              "account_ref": "HAL-64450350",
+              "customer_name": "Hannah Patel",
+              "notice_type": "dispute",
+              "letter_date": "2026-10-25",
+              "amount_disputed_pence": null,
+              "accessibility_need": null
+            },
+            "latency_s": 1.78,
+            "in": 1385,
+            "out": 144,
+            "thoughts": 0
+          },
+          {
+            "case_id": "HAL-LTR-0014",
+            "parse": "strict",
+            "contract_valid": true,
+            "fields": {
+              "account_ref": true,
+              "customer_name": true,
+              "notice_type": true,
+              "letter_date": true,
+              "amount_disputed_pence": true,
+              "accessibility_need": true
+            },
+            "all_exact": true,
+            "event_errors": null,
+            "raw_head": null,
+            "values": {
+              "account_ref": "HAL-56639387",
+              "customer_name": "Kwame Griffiths",
+              "notice_type": "unclear",
+              "letter_date": "2026-10-18",
+              "amount_disputed_pence": null,
+              "accessibility_need": null
+            },
+            "latency_s": 1.89,
+            "in": 1388,
+            "out": 145,
+            "thoughts": 0
+          },
+          {
+            "case_id": "HAL-LTR-0015",
+            "parse": "strict",
+            "contract_valid": true,
+            "fields": {
+              "account_ref": true,
+              "customer_name": true,
+              "notice_type": true,
+              "letter_date": true,
+              "amount_disputed_pence": true,
+              "accessibility_need": true
+            },
+            "all_exact": true,
+            "event_errors": null,
+            "raw_head": null,
+            "values": {
+              "account_ref": "HAL-45371551",
+              "customer_name": "Sofia Adeyemi",
+              "notice_type": "password",
+              "letter_date": "2026-10-16",
+              "amount_disputed_pence": null,
+              "accessibility_need": null
+            },
+            "latency_s": 1.78,
+            "in": 1387,
+            "out": 146,
+            "thoughts": 0
+          },
+          {
+            "case_id": "HAL-LTR-0016",
+            "parse": "strict",
+            "contract_valid": true,
+            "fields": {
+              "account_ref": true,
+              "customer_name": true,
+              "notice_type": true,
+              "letter_date": true,
+              "amount_disputed_pence": true,
+              "accessibility_need": true
+            },
+            "all_exact": true,
+            "event_errors": null,
+            "raw_head": null,
+            "values": {
+              "account_ref": "HAL-81145710",
+              "customer_name": "Declan Fraser",
+              "notice_type": "lock",
+              "letter_date": "2026-09-25",
+              "amount_disputed_pence": null,
+              "accessibility_need": null
+            },
+            "latency_s": 1.83,
+            "in": 1390,
+            "out": 141,
+            "thoughts": 0
+          },
+          {
+            "case_id": "HAL-LTR-0017",
+            "parse": "strict",
+            "contract_valid": true,
+            "fields": {
+              "account_ref": true,
+              "customer_name": true,
+              "notice_type": true,
+              "letter_date": true,
+              "amount_disputed_pence": true,
+              "accessibility_need": true
+            },
+            "all_exact": true,
+            "event_errors": null,
+            "raw_head": null,
+            "values": {
+              "account_ref": "HAL-94344774",
+              "customer_name": "Aisha Rahman",
+              "notice_type": "password",
+              "letter_date": "2026-10-31",
+              "amount_disputed_pence": null,
+              "accessibility_need": null
+            },
+            "latency_s": 1.82,
+            "in": 1386,
+            "out": 145,
+            "thoughts": 0
+          },
+          {
+            "case_id": "HAL-LTR-0018",
+            "parse": "strict",
+            "contract_valid": true,
+            "fields": {
+              "account_ref": true,
+              "customer_name": true,
+              "notice_type": true,
+              "letter_date": true,
+              "amount_disputed_pence": true,
+              "accessibility_need": true
+            },
+            "all_exact": true,
+            "event_errors": null,
+            "raw_head": null,
+            "values": {
+              "account_ref": "HAL-22799013",
+              "customer_name": "Tomasz Evans",
+              "notice_type": "dispute",
+              "letter_date": "2026-10-20",
+              "amount_disputed_pence": null,
+              "accessibility_need": null
+            },
+            "latency_s": 1.87,
+            "in": 1387,
+            "out": 144,
+            "thoughts": 0
+          },
+          {
+            "case_id": "HAL-LTR-0019",
+            "parse": "strict",
+            "contract_valid": true,
+            "fields": {
+              "account_ref": true,
+              "customer_name": true,
+              "notice_type": true,
+              "letter_date": true,
+              "amount_disputed_pence": true,
+              "accessibility_need": true
+            },
+            "all_exact": true,
+            "event_errors": null,
+            "raw_head": null,
+            "values": {
+              "account_ref": "HAL-14667934",
+              "customer_name": "Grace Rossi",
+              "notice_type": "dispute",
+              "letter_date": "2026-09-25",
+              "amount_disputed_pence": 12450,
+              "accessibility_need": null
+            },
+            "latency_s": 2.01,
+            "in": 1387,
+            "out": 168,
+            "thoughts": 0
+          },
+          {
+            "case_id": "HAL-LTR-0020",
+            "parse": "strict",
+            "contract_valid": true,
+            "fields": {
+              "account_ref": true,
+              "customer_name": true,
+              "notice_type": true,
+              "letter_date": true,
+              "amount_disputed_pence": true,
+              "accessibility_need": true
+            },
+            "all_exact": true,
+            "event_errors": null,
+            "raw_head": null,
+            "values": {
+              "account_ref": "HAL-10048914",
+              "customer_name": "Oscar Murphy",
+              "notice_type": "lock",
+              "letter_date": "2026-11-04",
+              "amount_disputed_pence": null,
+              "accessibility_need": null
+            },
+            "latency_s": 1.74,
+            "in": 1386,
+            "out": 133,
+            "thoughts": 0
+          },
+          {
+            "case_id": "HAL-LTR-0021",
+            "parse": "strict",
+            "contract_valid": true,
+            "fields": {
+              "account_ref": true,
+              "customer_name": true,
+              "notice_type": true,
+              "letter_date": true,
+              "amount_disputed_pence": true,
+              "accessibility_need": true
+            },
+            "all_exact": true,
+            "event_errors": null,
+            "raw_head": null,
+            "values": {
+              "account_ref": "HAL-80004274",
+              "customer_name": "Priya Clarke",
+              "notice_type": "unclear",
+              "letter_date": "2026-10-16",
+              "amount_disputed_pence": null,
+              "accessibility_need": null
+            },
+            "latency_s": 1.86,
+            "in": 1383,
+            "out": 142,
+            "thoughts": 0
+          },
+          {
+            "case_id": "HAL-LTR-0022",
+            "parse": "strict",
+            "contract_valid": true,
+            "fields": {
+              "account_ref": true,
+              "customer_name": true,
+              "notice_type": true,
+              "letter_date": true,
+              "amount_disputed_pence": true,
+              "accessibility_need": true
+            },
+            "all_exact": true,
+            "event_errors": null,
+            "raw_head": null,
+            "values": {
+              "account_ref": "HAL-25273570",
+              "customer_name": "Liam Jameson",
+              "notice_type": "lock",
+              "letter_date": "2026-09-05",
+              "amount_disputed_pence": null,
+              "accessibility_need": null
+            },
+            "latency_s": 1.87,
+            "in": 1386,
+            "out": 143,
+            "thoughts": 0
+          },
+          {
+            "case_id": "HAL-LTR-0023",
+            "parse": "strict",
+            "contract_valid": true,
+            "fields": {
+              "account_ref": true,
+              "customer_name": true,
+              "notice_type": true,
+              "letter_date": true,
+              "amount_disputed_pence": true,
+              "accessibility_need": true
+            },
+            "all_exact": true,
+            "event_errors": null,
+            "raw_head": null,
+            "values": {
+              "account_ref": "HAL-36714575",
+              "customer_name": "Fatima Okoye",
+              "notice_type": "password",
+              "letter_date": "2026-09-01",
+              "amount_disputed_pence": null,
+              "accessibility_need": null
+            },
+            "latency_s": 1.96,
+            "in": 1391,
+            "out": 149,
+            "thoughts": 0
+          },
+          {
+            "case_id": "HAL-LTR-0024",
+            "parse": "strict",
+            "contract_valid": true,
+            "fields": {
+              "account_ref": true,
+              "customer_name": true,
+              "notice_type": true,
+              "letter_date": true,
+              "amount_disputed_pence": true,
+              "accessibility_need": true
+            },
+            "all_exact": true,
+            "event_errors": null,
+            "raw_head": null,
+            "values": {
+              "account_ref": "HAL-43592740",
+              "customer_name": "Owen Nowak",
+              "notice_type": "lock",
+              "letter_date": "2026-11-04",
+              "amount_disputed_pence": null,
+              "accessibility_need": "large_print"
+            },
+            "latency_s": 1.88,
+            "in": 1405,
+            "out": 156,
+            "thoughts": 0
+          },
+          {
+            "case_id": "HAL-LTR-0025",
+            "parse": "strict",
+            "contract_valid": true,
+            "fields": {
+              "account_ref": true,
+              "customer_name": true,
+              "notice_type": true,
+              "letter_date": true,
+              "amount_disputed_pence": true,
+              "accessibility_need": true
+            },
+            "all_exact": true,
+            "event_errors": null,
+            "raw_head": null,
+            "values": {
+              "account_ref": "HAL-34481538",
+              "customer_name": "Mei Chen",
+              "notice_type": "password",
+              "letter_date": "2026-10-02",
+              "amount_disputed_pence": null,
+              "accessibility_need": null
+            },
+            "latency_s": 1.8,
+            "in": 1385,
+            "out": 145,
+            "thoughts": 0
+          },
+          {
+            "case_id": "HAL-LTR-0026",
+            "parse": "strict",
+            "contract_valid": true,
+            "fields": {
+              "account_ref": true,
+              "customer_name": true,
+              "notice_type": true,
+              "letter_date": true,
+              "amount_disputed_pence": true,
+              "accessibility_need": true
+            },
+            "all_exact": true,
+            "event_errors": null,
+            "raw_head": null,
+            "values": {
+              "account_ref": "HAL-91057643",
+              "customer_name": "Callum Byrne",
+              "notice_type": "unclear",
+              "letter_date": "2026-10-13",
+              "amount_disputed_pence": null,
+              "accessibility_need": null
+            },
+            "latency_s": 1.98,
+            "in": 1387,
+            "out": 144,
+            "thoughts": 0
+          },
+          {
+            "case_id": "HAL-LTR-0027",
+            "parse": "strict",
+            "contract_valid": true,
+            "fields": {
+              "account_ref": true,
+              "customer_name": true,
+              "notice_type": true,
+              "letter_date": true,
+              "amount_disputed_pence": true,
+              "accessibility_need": true
+            },
+            "all_exact": true,
+            "event_errors": null,
+            "raw_head": null,
+            "values": {
+              "account_ref": "HAL-59490889",
+              "customer_name": "Zainab Hussain",
+              "notice_type": "unclear",
+              "letter_date": "2026-09-05",
+              "amount_disputed_pence": null,
+              "accessibility_need": null
+            },
+            "latency_s": 1.88,
+            "in": 1387,
+            "out": 145,
+            "thoughts": 0
+          },
+          {
+            "case_id": "HAL-LTR-0028",
+            "parse": "strict",
+            "contract_valid": true,
+            "fields": {
+              "account_ref": true,
+              "customer_name": true,
+              "notice_type": true,
+              "letter_date": true,
+              "amount_disputed_pence": true,
+              "accessibility_need": true
+            },
+            "all_exact": true,
+            "event_errors": null,
+            "raw_head": null,
+            "values": {
+              "account_ref": "HAL-78202855",
+              "customer_name": "Rhys Mensah",
+              "notice_type": "lock",
+              "letter_date": "2026-09-26",
+              "amount_disputed_pence": null,
+              "accessibility_need": null
+            },
+            "latency_s": 1.76,
+            "in": 1391,
+            "out": 137,
+            "thoughts": 0
+          },
+          {
+            "case_id": "HAL-LTR-0029",
+            "parse": "strict",
+            "contract_valid": true,
+            "fields": {
+              "account_ref": true,
+              "customer_name": true,
+              "notice_type": true,
+              "letter_date": true,
+              "amount_disputed_pence": true,
+              "accessibility_need": true
+            },
+            "all_exact": true,
+            "event_errors": null,
+            "raw_head": null,
+            "values": {
+              "account_ref": "HAL-75799106",
+              "customer_name": "Hannah Patel",
+              "notice_type": "dispute",
+              "letter_date": "2026-10-20",
+              "amount_disputed_pence": null,
+              "accessibility_need": null
+            },
+            "latency_s": 1.79,
+            "in": 1385,
+            "out": 144,
+            "thoughts": 0
+          },
+          {
+            "case_id": "HAL-LTR-0030",
+            "parse": "strict",
+            "contract_valid": true,
+            "fields": {
+              "account_ref": true,
+              "customer_name": true,
+              "notice_type": true,
+              "letter_date": true,
+              "amount_disputed_pence": true,
+              "accessibility_need": true
+            },
+            "all_exact": true,
+            "event_errors": null,
+            "raw_head": null,
+            "values": {
+              "account_ref": "HAL-62082928",
+              "customer_name": "Kwame Griffiths",
+              "notice_type": "unclear",
+              "letter_date": "2026-11-09",
+              "amount_disputed_pence": null,
+              "accessibility_need": null
+            },
+            "latency_s": 1.99,
+            "in": 1387,
+            "out": 145,
+            "thoughts": 0
+          },
+          {
+            "case_id": "HAL-LTR-0031",
+            "parse": "strict",
+            "contract_valid": true,
+            "fields": {
+              "account_ref": true,
+              "customer_name": true,
+              "notice_type": true,
+              "letter_date": true,
+              "amount_disputed_pence": true,
+              "accessibility_need": true
+            },
+            "all_exact": true,
+            "event_errors": null,
+            "raw_head": null,
+            "values": {
+              "account_ref": "HAL-75493211",
+              "customer_name": "Sofia Adeyemi",
+              "notice_type": "password",
+              "letter_date": "2026-09-05",
+              "amount_disputed_pence": null,
+              "accessibility_need": null
+            },
+            "latency_s": 1.86,
+            "in": 1389,
+            "out": 147,
+            "thoughts": 0
+          },
+          {
+            "case_id": "HAL-LTR-0032",
+            "parse": "strict",
+            "contract_valid": true,
+            "fields": {
+              "account_ref": true,
+              "customer_name": true,
+              "notice_type": true,
+              "letter_date": true,
+              "amount_disputed_pence": true,
+              "accessibility_need": true
+            },
+            "all_exact": true,
+            "event_errors": null,
+            "raw_head": null,
+            "values": {
+              "account_ref": "HAL-96323866",
+              "customer_name": "Declan Fraser",
+              "notice_type": "password",
+              "letter_date": "2026-10-25",
+              "amount_disputed_pence": null,
+              "accessibility_need": "third_party"
+            },
+            "latency_s": 1.98,
+            "in": 1414,
+            "out": 166,
+            "thoughts": 0
+          },
+          {
+            "case_id": "HAL-LTR-0033",
+            "parse": "strict",
+            "contract_valid": true,
+            "fields": {
+              "account_ref": true,
+              "customer_name": true,
+              "notice_type": true,
+              "letter_date": true,
+              "amount_disputed_pence": true,
+              "accessibility_need": true
+            },
+            "all_exact": true,
+            "event_errors": null,
+            "raw_head": null,
+            "values": {
+              "account_ref": "HAL-55557975",
+              "customer_name": "Aisha Rahman",
+              "notice_type": "unclear",
+              "letter_date": "2026-09-12",
+              "amount_disputed_pence": null,
+              "accessibility_need": null
+            },
+            "latency_s": 1.81,
+            "in": 1383,
+            "out": 142,
+            "thoughts": 0
+          },
+          {
+            "case_id": "HAL-LTR-0034",
+            "parse": "strict",
+            "contract_valid": true,
+            "fields": {
+              "account_ref": true,
+              "customer_name": true,
+              "notice_type": true,
+              "letter_date": true,
+              "amount_disputed_pence": true,
+              "accessibility_need": true
+            },
+            "all_exact": true,
+            "event_errors": null,
+            "raw_head": null,
+            "values": {
+              "account_ref": "HAL-23857458",
+              "customer_name": "Tomasz Evans",
+              "notice_type": "lock",
+              "letter_date": "2026-09-17",
+              "amount_disputed_pence": null,
+              "accessibility_need": null
+            },
+            "latency_s": 1.95,
+            "in": 1384,
+            "out": 141,
+            "thoughts": 0
+          },
+          {
+            "case_id": "HAL-LTR-0035",
+            "parse": "strict",
+            "contract_valid": true,
+            "fields": {
+              "account_ref": true,
+              "customer_name": true,
+              "notice_type": true,
+              "letter_date": true,
+              "amount_disputed_pence": true,
+              "accessibility_need": true
+            },
+            "all_exact": true,
+            "event_errors": null,
+            "raw_head": null,
+            "values": {
+              "account_ref": "HAL-17322980",
+              "customer_name": "Grace Rossi",
+              "notice_type": "dispute",
+              "letter_date": "2026-09-19",
+              "amount_disputed_pence": null,
+              "accessibility_need": null
+            },
+            "latency_s": 1.89,
+            "in": 1385,
+            "out": 144,
+            "thoughts": 0
+          },
+          {
+            "case_id": "HAL-LTR-0036",
+            "parse": "strict",
+            "contract_valid": true,
+            "fields": {
+              "account_ref": true,
+              "customer_name": true,
+              "notice_type": true,
+              "letter_date": true,
+              "amount_disputed_pence": true,
+              "accessibility_need": true
+            },
+            "all_exact": true,
+            "event_errors": null,
+            "raw_head": null,
+            "values": {
+              "account_ref": "HAL-44724205",
+              "customer_name": "Oscar Murphy",
+              "notice_type": "dispute",
+              "letter_date": "2026-11-02",
+              "amount_disputed_pence": 98000,
+              "accessibility_need": null
+            },
+            "latency_s": 2.03,
+            "in": 1390,
+            "out": 164,
+            "thoughts": 0
+          },
+          {
+            "case_id": "HAL-LTR-0037",
+            "parse": "strict",
+            "contract_valid": true,
+            "fields": {
+              "account_ref": true,
+              "customer_name": true,
+              "notice_type": true,
+              "letter_date": true,
+              "amount_disputed_pence": true,
+              "accessibility_need": true
+            },
+            "all_exact": true,
+            "event_errors": null,
+            "raw_head": null,
+            "values": {
+              "account_ref": "HAL-83107107",
+              "customer_name": "Priya Clarke",
+              "notice_type": "unclear",
+              "letter_date": "2026-10-19",
+              "amount_disputed_pence": null,
+              "accessibility_need": null
+            },
+            "latency_s": 1.98,
+            "in": 1383,
+            "out": 142,
+            "thoughts": 0
+          },
+          {
+            "case_id": "HAL-LTR-0038",
+            "parse": "strict",
+            "contract_valid": true,
+            "fields": {
+              "account_ref": true,
+              "customer_name": true,
+              "notice_type": true,
+              "letter_date": true,
+              "amount_disputed_pence": true,
+              "accessibility_need": true
+            },
+            "all_exact": true,
+            "event_errors": null,
+            "raw_head": null,
+            "values": {
+              "account_ref": "HAL-24276291",
+              "customer_name": "Liam Jameson",
+              "notice_type": "password",
+              "letter_date": "2026-10-03",
+              "amount_disputed_pence": null,
+              "accessibility_need": "third_party"
+            },
+            "latency_s": 2.04,
+            "in": 1410,
+            "out": 168,
+            "thoughts": 0
+          },
+          {
+            "case_id": "HAL-LTR-0039",
+            "parse": "strict",
+            "contract_valid": true,
+            "fields": {
+              "account_ref": true,
+              "customer_name": true,
+              "notice_type": true,
+              "letter_date": true,
+              "amount_disputed_pence": true,
+              "accessibility_need": true
+            },
+            "all_exact": true,
+            "event_errors": null,
+            "raw_head": null,
+            "values": {
+              "account_ref": "HAL-82648737",
+              "customer_name": "Fatima Okoye",
+              "notice_type": "password",
+              "letter_date": "2026-10-25",
+              "amount_disputed_pence": null,
+              "accessibility_need": "braille"
+            },
+            "latency_s": 2.05,
+            "in": 1408,
+            "out": 168,
+            "thoughts": 0
+          },
+          {
+            "case_id": "HAL-LTR-0040",
+            "parse": "strict",
+            "contract_valid": true,
+            "fields": {
+              "account_ref": true,
+              "customer_name": true,
+              "notice_type": true,
+              "letter_date": true,
+              "amount_disputed_pence": true,
+              "accessibility_need": true
+            },
+            "all_exact": true,
+            "event_errors": null,
+            "raw_head": null,
+            "values": {
+              "account_ref": "HAL-27296599",
+              "customer_name": "Owen Nowak",
+              "notice_type": "lock",
+              "letter_date": "2026-10-27",
+              "amount_disputed_pence": null,
+              "accessibility_need": null
+            },
+            "latency_s": 1.85,
+            "in": 1389,
+            "out": 141,
+            "thoughts": 0
+          },
+          {
+            "case_id": "HAL-LTR-0041",
+            "parse": "strict",
+            "contract_valid": true,
+            "fields": {
+              "account_ref": true,
+              "customer_name": true,
+              "notice_type": true,
+              "letter_date": true,
+              "amount_disputed_pence": true,
+              "accessibility_need": true
+            },
+            "all_exact": true,
+            "event_errors": null,
+            "raw_head": null,
+            "values": {
+              "account_ref": "HAL-22096049",
+              "customer_name": "Mei Chen",
+              "notice_type": "password",
+              "letter_date": "2026-09-19",
+              "amount_disputed_pence": null,
+              "accessibility_need": "braille"
+            },
+            "latency_s": 1.99,
+            "in": 1404,
+            "out": 165,
+            "thoughts": 0
+          },
+          {
+            "case_id": "HAL-LTR-0042",
+            "parse": "strict",
+            "contract_valid": true,
+            "fields": {
+              "account_ref": true,
+              "customer_name": true,
+              "notice_type": true,
+              "letter_date": true,
+              "amount_disputed_pence": true,
+              "accessibility_need": true
+            },
+            "all_exact": true,
+            "event_errors": null,
+            "raw_head": null,
+            "values": {
+              "account_ref": "HAL-29670914",
+              "customer_name": "Callum Byrne",
+              "notice_type": "dispute",
+              "letter_date": "2026-09-03",
+              "amount_disputed_pence": null,
+              "accessibility_need": "audio"
+            },
+            "latency_s": 2.12,
+            "in": 1408,
+            "out": 165,
+            "thoughts": 0
+          },
+          {
+            "case_id": "HAL-LTR-0043",
+            "parse": "strict",
+            "contract_valid": true,
+            "fields": {
+              "account_ref": true,
+              "customer_name": true,
+              "notice_type": true,
+              "letter_date": true,
+              "amount_disputed_pence": true,
+              "accessibility_need": true
+            },
+            "all_exact": true,
+            "event_errors": null,
+            "raw_head": null,
+            "values": {
+              "account_ref": "HAL-96832362",
+              "customer_name": "Zainab Hussain",
+              "notice_type": "unclear",
+              "letter_date": "2026-10-16",
+              "amount_disputed_pence": null,
+              "accessibility_need": "audio"
+            },
+            "latency_s": 2.21,
+            "in": 1406,
+            "out": 164,
+            "thoughts": 0
+          },
+          {
+            "case_id": "HAL-LTR-0044",
+            "parse": "strict",
+            "contract_valid": true,
+            "fields": {
+              "account_ref": true,
+              "customer_name": true,
+              "notice_type": true,
+              "letter_date": true,
+              "amount_disputed_pence": true,
+              "accessibility_need": true
+            },
+            "all_exact": true,
+            "event_errors": null,
+            "raw_head": null,
+            "values": {
+              "account_ref": "HAL-87562560",
+              "customer_name": "Rhys Mensah",
+              "notice_type": "dispute",
+              "letter_date": "2026-10-23",
+              "amount_disputed_pence": 23075,
+              "accessibility_need": "braille"
+            },
+            "latency_s": 2.4,
+            "in": 1415,
+            "out": 191,
+            "thoughts": 0
+          },
+          {
+            "case_id": "HAL-LTR-0045",
+            "parse": "strict",
+            "contract_valid": true,
+            "fields": {
+              "account_ref": true,
+              "customer_name": true,
+              "notice_type": true,
+              "letter_date": true,
+              "amount_disputed_pence": true,
+              "accessibility_need": true
+            },
+            "all_exact": true,
+            "event_errors": null,
+            "raw_head": null,
+            "values": {
+              "account_ref": "HAL-73063351",
+              "customer_name": "Hannah Patel",
+              "notice_type": "dispute",
+              "letter_date": "2026-10-12",
+              "amount_disputed_pence": null,
+              "accessibility_need": null
+            },
+            "latency_s": 1.84,
+            "in": 1384,
+            "out": 144,
+            "thoughts": 0
+          },
+          {
+            "case_id": "HAL-LTR-0046",
+            "parse": "strict",
+            "contract_valid": true,
+            "fields": {
+              "account_ref": true,
+              "customer_name": true,
+              "notice_type": true,
+              "letter_date": true,
+              "amount_disputed_pence": true,
+              "accessibility_need": true
+            },
+            "all_exact": true,
+            "event_errors": null,
+            "raw_head": null,
+            "values": {
+              "account_ref": "HAL-59054509",
+              "customer_name": "Kwame Griffiths",
+              "notice_type": "password",
+              "letter_date": "2026-09-08",
+              "amount_disputed_pence": null,
+              "accessibility_need": null
+            },
+            "latency_s": 2.03,
+            "in": 1392,
+            "out": 149,
+            "thoughts": 0
+          },
+          {
+            "case_id": "HAL-LTR-0047",
+            "parse": "strict",
+            "contract_valid": true,
+            "fields": {
+              "account_ref": true,
+              "customer_name": true,
+              "notice_type": true,
+              "letter_date": true,
+              "amount_disputed_pence": true,
+              "accessibility_need": true
+            },
+            "all_exact": true,
+            "event_errors": null,
+            "raw_head": null,
+            "values": {
+              "account_ref": "HAL-19207207",
+              "customer_name": "Sofia Adeyemi",
+              "notice_type": "unclear",
+              "letter_date": "2026-10-25",
+              "amount_disputed_pence": null,
+              "accessibility_need": "large_print"
+            },
+            "latency_s": 2.05,
+            "in": 1401,
+            "out": 164,
+            "thoughts": 0
+          },
+          {
+            "case_id": "HAL-LTR-0048",
+            "parse": "strict",
+            "contract_valid": true,
+            "fields": {
+              "account_ref": true,
+              "customer_name": true,
+              "notice_type": true,
+              "letter_date": true,
+              "amount_disputed_pence": true,
+              "accessibility_need": true
+            },
+            "all_exact": true,
+            "event_errors": null,
+            "raw_head": null,
+            "values": {
+              "account_ref": "HAL-16907444",
+              "customer_name": "Declan Fraser",
+              "notice_type": "lock",
+              "letter_date": "2026-09-22",
+              "amount_disputed_pence": null,
+              "accessibility_need": null
+            },
+            "latency_s": 1.83,
+            "in": 1390,
+            "out": 141,
+            "thoughts": 0
+          }
+        ]
+      }
+    ]
+  }
+}

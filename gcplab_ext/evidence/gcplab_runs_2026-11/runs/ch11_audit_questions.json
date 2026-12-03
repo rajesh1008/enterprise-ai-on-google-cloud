@@ -1,0 +1,294 @@
+{
+  "run": "ch11_audit_questions",
+  "model": "none",
+  "status": "executed",
+  "model_platform": "none (offline; synthetic Halcyon audit evidence in the documented LogEntry shape)",
+  "executed_utc": "2026-11-14T05:09:12+00:00",
+  "corpus": {
+    "audit_entries": 1606,
+    "app_trace_steps": 1600,
+    "access_transparency_entries": 2
+  },
+  "AQ1": {
+    "changes": 6,
+    "without_ticket": [
+      {
+        "when": "2026-09-09T16:58:10.000Z",
+        "who": "[ml-engineer]@halcyon.example",
+        "what": "UpdateTemplate",
+        "resource": "noc-intake-input",
+        "ticket": null
+      }
+    ],
+    "rows": [
+      {
+        "when": "2026-09-07T10:12:03.000Z",
+        "who": "deployer@[halcyon-ci].iam.gserviceaccount.com",
+        "what": "UpdateReasoningEngine",
+        "resource": "[noc-agent]",
+        "ticket": "CHG-4411"
+      },
+      {
+        "when": "2026-09-08T14:40:51.000Z",
+        "who": "[platform-admin]@halcyon.example",
+        "what": "UpdateServicePerimeter",
+        "resource": "halcyon_ai",
+        "ticket": "CHG-4419"
+      },
+      {
+        "when": "2026-09-09T09:05:22.000Z",
+        "who": "[platform-admin]@halcyon.example",
+        "what": "SetIamPolicy",
+        "resource": "[halcyon-prod]",
+        "ticket": "CHG-4420"
+      },
+      {
+        "when": "2026-09-09T16:58:10.000Z",
+        "who": "[ml-engineer]@halcyon.example",
+        "what": "UpdateTemplate",
+        "resource": "noc-intake-input",
+        "ticket": null
+      },
+      {
+        "when": "2026-09-10T11:31:47.000Z",
+        "who": "[platform-admin]@halcyon.example",
+        "what": "UpdateBucket",
+        "resource": "ai-evidence",
+        "ticket": "CHG-4425"
+      },
+      {
+        "when": "2026-09-11T08:20:15.000Z",
+        "who": "deployer@[halcyon-ci].iam.gserviceaccount.com",
+        "what": "UpdateReasoningEngine",
+        "resource": "[noc-agent]",
+        "ticket": "CHG-4431"
+      }
+    ]
+  },
+  "AQ2": {
+    "case_id": "HAL-NOC-00217",
+    "steps_in_app_trace": 4,
+    "steps_with_audit_entry": 4,
+    "rows": [
+      {
+        "step": 0,
+        "service": "storage.googleapis.com",
+        "method": "get",
+        "location": null,
+        "audit_entries_matching": 1
+      },
+      {
+        "step": 1,
+        "service": "bigquery.googleapis.com",
+        "method": "Query",
+        "location": null,
+        "audit_entries_matching": 1
+      },
+      {
+        "step": 2,
+        "service": "aiplatform.googleapis.com",
+        "method": "GenerateContent",
+        "location": "europe-west2",
+        "audit_entries_matching": 1
+      },
+      {
+        "step": 3,
+        "service": "aiplatform.googleapis.com",
+        "method": "GenerateContent",
+        "location": "europe-west2",
+        "audit_entries_matching": 1
+      }
+    ]
+  },
+  "AQ3": [
+    {
+      "when": "2026-09-09T13:02:44.000Z",
+      "product": "Cloud Storage",
+      "reason": "CUSTOMER_INITIATED_SUPPORT",
+      "detail": "Case number: [support-case-1]",
+      "accessor_location": "GB"
+    },
+    {
+      "when": "2026-09-10T03:17:09.000Z",
+      "product": "BigQuery",
+      "reason": "GOOGLE_INITIATED_SERVICE",
+      "detail": "[maintenance reference]",
+      "accessor_location": "US"
+    }
+  ],
+  "completeness": {
+    "aiplatform.googleapis.com": {
+      "app_steps": 800,
+      "data_access_entries": 800
+    },
+    "storage.googleapis.com": {
+      "app_steps": 400,
+      "data_access_entries": 400
+    },
+    "bigquery.googleapis.com": {
+      "app_steps": 400,
+      "data_access_entries": 400
+    },
+    "secretmanager.googleapis.com": {
+      "app_steps": 0,
+      "data_access_entries": 0
+    }
+  },
+  "failure_storage_data_access_off": {
+    "AQ1": {
+      "changes": 6,
+      "without_ticket": 1
+    },
+    "AQ2": {
+      "case_id": "HAL-NOC-00217",
+      "steps_in_app_trace": 4,
+      "steps_with_audit_entry": 3,
+      "rows": [
+        {
+          "step": 0,
+          "service": "storage.googleapis.com",
+          "method": "get",
+          "location": null,
+          "audit_entries_matching": 0
+        },
+        {
+          "step": 1,
+          "service": "bigquery.googleapis.com",
+          "method": "Query",
+          "location": null,
+          "audit_entries_matching": 1
+        },
+        {
+          "step": 2,
+          "service": "aiplatform.googleapis.com",
+          "method": "GenerateContent",
+          "location": "europe-west2",
+          "audit_entries_matching": 1
+        },
+        {
+          "step": 3,
+          "service": "aiplatform.googleapis.com",
+          "method": "GenerateContent",
+          "location": "europe-west2",
+          "audit_entries_matching": 1
+        }
+      ]
+    },
+    "completeness": {
+      "aiplatform.googleapis.com": {
+        "app_steps": 800,
+        "data_access_entries": 800
+      },
+      "storage.googleapis.com": {
+        "app_steps": 400,
+        "data_access_entries": 0
+      },
+      "bigquery.googleapis.com": {
+        "app_steps": 400,
+        "data_access_entries": 400
+      },
+      "secretmanager.googleapis.com": {
+        "app_steps": 0,
+        "data_access_entries": 0
+      }
+    }
+  },
+  "attribution": [
+    {
+      "cases_per_day": 80,
+      "window_s": 0.5,
+      "model_call_entries": 800,
+      "unique": 798,
+      "ambiguous": 2,
+      "unmatched": 0,
+      "unique_share": 0.9975
+    },
+    {
+      "cases_per_day": 80,
+      "window_s": 1.0,
+      "model_call_entries": 800,
+      "unique": 797,
+      "ambiguous": 3,
+      "unmatched": 0,
+      "unique_share": 0.9962
+    },
+    {
+      "cases_per_day": 800,
+      "window_s": 0.5,
+      "model_call_entries": 8000,
+      "unique": 7897,
+      "ambiguous": 103,
+      "unmatched": 0,
+      "unique_share": 0.9871
+    },
+    {
+      "cases_per_day": 800,
+      "window_s": 1.0,
+      "model_call_entries": 8000,
+      "unique": 7797,
+      "ambiguous": 203,
+      "unmatched": 0,
+      "unique_share": 0.9746
+    },
+    {
+      "cases_per_day": 4000,
+      "window_s": 0.5,
+      "model_call_entries": 40000,
+      "unique": 37780,
+      "ambiguous": 2220,
+      "unmatched": 0,
+      "unique_share": 0.9445
+    },
+    {
+      "cases_per_day": 4000,
+      "window_s": 1.0,
+      "model_call_entries": 40000,
+      "unique": 35564,
+      "ambiguous": 4436,
+      "unmatched": 0,
+      "unique_share": 0.8891
+    },
+    {
+      "cases_per_day": 20000,
+      "window_s": 0.5,
+      "model_call_entries": 200000,
+      "unique": 146841,
+      "ambiguous": 53159,
+      "unmatched": 0,
+      "unique_share": 0.7342
+    },
+    {
+      "cases_per_day": 20000,
+      "window_s": 1.0,
+      "model_call_entries": 200000,
+      "unique": 107539,
+      "ambiguous": 92461,
+      "unmatched": 0,
+      "unique_share": 0.5377
+    }
+  ],
+  "retention_policy_days": 2555,
+  "retention": [
+    {
+      "bucket": "_Required",
+      "retention_days": 400,
+      "locked": false,
+      "note": "fixed, not configurable",
+      "meets_policy": false
+    },
+    {
+      "bucket": "_Default",
+      "retention_days": 30,
+      "locked": false,
+      "note": "configurable 1 to 3650 days",
+      "meets_policy": false
+    },
+    {
+      "bucket": "ai-evidence (user-defined, locked)",
+      "retention_days": 2555,
+      "locked": true,
+      "note": "configured in Terraform",
+      "meets_policy": true
+    }
+  ]
+}

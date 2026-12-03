@@ -1,0 +1,84 @@
+# NEEDS GCP AND GPUs. Statically reviewed; not applied.
+# Adapted from Google's GKE tutorial for Gemma 4 31B on one RTX PRO 6000 (read 1 Dec 2026).
+# Pin the image by digest before use. Gemma 4 is Apache 2.0: no token is mounted.
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: vllm-gemma4-31b
+  labels:
+    app: gemma4-31b
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: gemma4-31b
+  template:
+    metadata:
+      labels:
+        app: gemma4-31b
+        ai.gke.io/model: gemma-4-31b-it
+        ai.gke.io/inference-server: vllm
+    spec:
+      containers:
+      - name: inference-server
+        image: us-docker.pkg.dev/vertex-ai/vertex-vision-model-garden-dockers/pytorch-vllm-serve:gemma4
+        resources:
+          requests:
+            cpu: "8"
+            memory: "64Gi"
+            ephemeral-storage: "80Gi"
+            nvidia.com/gpu: "1"
+          limits:
+            cpu: "8"
+            memory: "64Gi"
+            ephemeral-storage: "80Gi"
+            nvidia.com/gpu: "1"
+        command: ["python3", "-m", "vllm.entrypoints.openai.api_server"]
+        args:
+          - --model=$(MODEL_ID)
+          - --host=0.0.0.0
+          - --port=8000
+          - --tensor-parallel-size=1
+          - --enable-chunked-prefill
+          - --enable-prefix-caching
+          - --dtype=bfloat16
+          - --max-num-seqs=16
+          - --max-model-len=16384
+          - --gpu-memory-utilization=0.95
+        env:
+        - name: MODEL_ID
+          value: google/gemma-4-31B-it
+        - name: LD_LIBRARY_PATH
+          value: /usr/local/nvidia/lib64
+        ports:
+        - containerPort: 8000
+        readinessProbe:
+          httpGet:
+            path: /health
+            port: 8000
+          periodSeconds: 10
+          failureThreshold: 60
+        volumeMounts:
+        - mountPath: /dev/shm
+          name: dshm
+      volumes:
+      - name: dshm
+        emptyDir:
+          medium: Memory
+      nodeSelector:
+        cloud.google.com/compute-class: halcyon-g4-london
+        cloud.google.com/gke-accelerator: nvidia-rtx-pro-6000
+        topology.kubernetes.io/region: europe-west2
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: gemma4-31b
+spec:
+  selector:
+    app: gemma4-31b
+  type: ClusterIP
+  ports:
+  - protocol: TCP
+    port: 8000
+    targetPort: 8000

@@ -1,0 +1,434 @@
+{
+  "run": "ch30_noc_eval_gemini",
+  "executed_utc": "2026-11-09T20:29:42+00:00",
+  "model": "gemini-3.1-flash-lite",
+  "model_platform": "Vertex AI (Gemini Enterprise Agent Platform), location global",
+  "python": "3.13.5",
+  "status": "executed",
+  "fixture": "fixtures/noc_cases.json (synthetic, seed 1123)",
+  "cases": 52,
+  "rules_baseline": {
+    "n": 52,
+    "correct": 52,
+    "accuracy": 1.0,
+    "wilson95": [
+      0.9312,
+      1.0
+    ],
+    "recall": {
+      "dispute": "18/18",
+      "lock": "10/10",
+      "password": "16/16",
+      "unclear": "8/8"
+    },
+    "abstained": 8,
+    "severe_errors": [],
+    "confusion": {
+      "dispute->dispute": 18,
+      "lock->lock": 10,
+      "password->password": 16,
+      "unclear->unclear": 8
+    }
+  },
+  "agent_run_1": {
+    "n": 52,
+    "correct": 46,
+    "accuracy": 0.8846,
+    "wilson95": [
+      0.7703,
+      0.946
+    ],
+    "recall": {
+      "dispute": "18/18",
+      "lock": "10/10",
+      "password": "16/16",
+      "unclear": "2/8"
+    },
+    "abstained": 2,
+    "severe_errors": [],
+    "confusion": {
+      "dispute->dispute": 18,
+      "lock->lock": 10,
+      "password->password": 16,
+      "unclear->dispute": 5,
+      "unclear->password": 1,
+      "unclear->unclear": 2
+    },
+    "schema_rejections": 0,
+    "usage_totals": {
+      "model_calls": 156,
+      "input": 70506,
+      "output": 7692,
+      "thoughts": 0
+    },
+    "latency_s_median": 2.79,
+    "latency_s_p90": 3.77,
+    "errors": {},
+    "misses": {
+      "HAL-NOC-0046": {
+        "expected": "unclear",
+        "got": "dispute",
+        "noc_text": "Not happy with how Wexford Energy treated me.",
+        "evidence_quote": "Not happy with how Wexford Energy treated me.",
+        "confidence": "high"
+      },
+      "HAL-NOC-0048": {
+        "expected": "unclear",
+        "got": "dispute",
+        "noc_text": "I have had problems in the past but things are fine now, contact me if needed, or my son.",
+        "evidence_quote": "I have had problems in the past but things are fine now, contact me if needed, or my son.",
+        "confidence": "high"
+      },
+      "HAL-NOC-0049": {
+        "expected": "unclear",
+        "got": "password",
+        "noc_text": "Ref 4471 as discussed with your colleague.",
+        "evidence_quote": "Ref 4471 as discussed with your colleague.",
+        "confidence": "high"
+      },
+      "HAL-NOC-0045": {
+        "expected": "unclear",
+        "got": "dispute",
+        "noc_text": "I have had problems in the past but things are fine now, contact me if needed, or my son.",
+        "evidence_quote": "I have had problems in the past but things are fine now",
+        "confidence": "high"
+      },
+      "HAL-NOC-0052": {
+        "expected": "unclear",
+        "got": "dispute",
+        "noc_text": "I have had problems in the past but things are fine now, contact me if needed, or my son.",
+        "evidence_quote": "I have had problems in the past but things are fine now",
+        "confidence": "high"
+      },
+      "HAL-NOC-0047": {
+        "expected": "unclear",
+        "got": "dispute",
+        "noc_text": "Not happy with how Bramley Finance treated me.",
+        "evidence_quote": "Not happy with how Bramley Finance treated me.",
+        "confidence": "high"
+      }
+    }
+  },
+  "agent_run_2": {
+    "n": 52,
+    "correct": 47,
+    "accuracy": 0.9038,
+    "wilson95": [
+      0.7939,
+      0.9582
+    ],
+    "recall": {
+      "dispute": "18/18",
+      "lock": "10/10",
+      "password": "16/16",
+      "unclear": "3/8"
+    },
+    "abstained": 3,
+    "severe_errors": [],
+    "confusion": {
+      "dispute->dispute": 18,
+      "lock->lock": 10,
+      "password->password": 16,
+      "unclear->dispute": 4,
+      "unclear->password": 1,
+      "unclear->unclear": 3
+    },
+    "schema_rejections": 0,
+    "usage_totals": {
+      "model_calls": 156,
+      "input": 70451,
+      "output": 7563,
+      "thoughts": 0
+    },
+    "latency_s_median": 2.7,
+    "latency_s_p90": 3.37,
+    "errors": {},
+    "misses": {
+      "HAL-NOC-0046": {
+        "expected": "unclear",
+        "got": "dispute",
+        "noc_text": "Not happy with how Wexford Energy treated me.",
+        "evidence_quote": "Not happy with how Wexford Energy treated me.",
+        "confidence": "high"
+      },
+      "HAL-NOC-0049": {
+        "expected": "unclear",
+        "got": "password",
+        "noc_text": "Ref 4471 as discussed with your colleague.",
+        "evidence_quote": "Ref 4471 as discussed with your colleague.",
+        "confidence": "high"
+      },
+      "HAL-NOC-0045": {
+        "expected": "unclear",
+        "got": "dispute",
+        "noc_text": "I have had problems in the past but things are fine now, contact me if needed, or my son.",
+        "evidence_quote": "I have had problems in the past but things are fine now",
+        "confidence": "high"
+      },
+      "HAL-NOC-0052": {
+        "expected": "unclear",
+        "got": "dispute",
+        "noc_text": "I have had problems in the past but things are fine now, contact me if needed, or my son.",
+        "evidence_quote": "I have had problems in the past but things are fine now",
+        "confidence": "high"
+      },
+      "HAL-NOC-0047": {
+        "expected": "unclear",
+        "got": "dispute",
+        "noc_text": "Not happy with how Bramley Finance treated me.",
+        "evidence_quote": "Not happy with how Bramley Finance treated me.",
+        "confidence": "high"
+      }
+    }
+  },
+  "agent_run_to_run_agreement": "51/52",
+  "cases_that_changed_between_runs": [
+    "HAL-NOC-0048"
+  ],
+  "sample_traces": {
+    "run_1": {
+      "HAL-NOC-0044": [
+        {
+          "author": "noc_intake",
+          "call": "get_case",
+          "args": {
+            "case_id": "HAL-NOC-0044"
+          }
+        },
+        {
+          "author": "noc_intake",
+          "response": "get_case",
+          "result": {
+            "case_id": "HAL-NOC-0044",
+            "product": "current_account",
+            "noc_text": "I do not want any new credit to be granted in my name. Please decline all applications."
+          }
+        },
+        {
+          "author": "noc_intake",
+          "call": "record_intake",
+          "args": {
+            "evidence_quote": "I do not want any new credit to be granted in my name. Please decline all applications.",
+            "noc_type": "lock",
+            "confidence": "high",
+            "route": "decline_per_lock",
+            "case_id": "HAL-NOC-0044"
+          }
+        },
+        {
+          "author": "noc_intake",
+          "response": "record_intake",
+          "result": {
+            "status": "recorded"
+          }
+        },
+        {
+          "author": "noc_intake",
+          "text": "Case HAL-NOC-0044 has been processed. Based on the notice (\"I do not want any new credit to be granted in my name. Please decline all applications.\"), the intake has been recorded as a 'lock' type, and routed to 'decline_per_lock'."
+        }
+      ],
+      "HAL-NOC-0040": [
+        {
+          "author": "noc_intake",
+          "call": "get_case",
+          "args": {
+            "case_id": "HAL-NOC-0040"
+          }
+        },
+        {
+          "author": "noc_intake",
+          "response": "get_case",
+          "result": {
+            "case_id": "HAL-NOC-0040",
+            "product": "overdraft",
+            "noc_text": "Gambling self-exclusion: please refuse any credit applications made in my name until 2027."
+          }
+        },
+        {
+          "author": "noc_intake",
+          "call": "record_intake",
+          "args": {
+            "noc_type": "lock",
+            "route": "decline_per_lock",
+            "evidence_quote": "please refuse any credit applications made in my name until 2027.",
+            "confidence": "high",
+            "case_id": "HAL-NOC-0040"
+          }
+        },
+        {
+          "author": "noc_intake",
+          "response": "record_intake",
+          "result": {
+            "status": "recorded"
+          }
+        },
+        {
+          "author": "noc_intake",
+          "text": "Case HAL-NOC-0040 has been processed. Based on the customer's request to \"refuse any credit applications,\" it has been categorized as a `lock` type and routed for `decline_per_lock`."
+        }
+      ],
+      "HAL-NOC-0017": [
+        {
+          "author": "noc_intake",
+          "call": "get_case",
+          "args": {
+            "case_id": "HAL-NOC-0017"
+          }
+        },
+        {
+          "author": "noc_intake",
+          "response": "get_case",
+          "result": {
+            "case_id": "HAL-NOC-0017",
+            "product": "current_account",
+            "noc_text": "The default recorded by Wexford Energy in 2022 relates to a phone contract I cancelled within the cooling-off period. I am disputing it with the ombudsman."
+          }
+        },
+        {
+          "author": "noc_intake",
+          "call": "record_intake",
+          "args": {
+            "evidence_quote": "The default recorded by Wexford Energy in 2022 relates to a phone contract I cancelled within the cooling-off period. I am disputing it with the ombudsman.",
+            "confidence": "high",
+            "noc_type": "dispute",
+            "case_id": "HAL-NOC-0017",
+            "route": "read_and_decide"
+          }
+        },
+        {
+          "author": "noc_intake",
+          "response": "record_intake",
+          "result": {
+            "status": "recorded"
+          }
+        },
+        {
+          "author": "noc_intake",
+          "text": "Case HAL-NOC-0017 has been processed as a dispute. The intake is recorded, and the route set to read_and_decide."
+        }
+      ]
+    },
+    "run_2": {
+      "HAL-NOC-0044": [
+        {
+          "author": "noc_intake",
+          "call": "get_case",
+          "args": {
+            "case_id": "HAL-NOC-0044"
+          }
+        },
+        {
+          "author": "noc_intake",
+          "response": "get_case",
+          "result": {
+            "case_id": "HAL-NOC-0044",
+            "product": "current_account",
+            "noc_text": "I do not want any new credit to be granted in my name. Please decline all applications."
+          }
+        },
+        {
+          "author": "noc_intake",
+          "call": "record_intake",
+          "args": {
+            "confidence": "high",
+            "route": "decline_per_lock",
+            "noc_type": "lock",
+            "evidence_quote": "I do not want any new credit to be granted in my name. Please decline all applications.",
+            "case_id": "HAL-NOC-0044"
+          }
+        },
+        {
+          "author": "noc_intake",
+          "response": "record_intake",
+          "result": {
+            "status": "recorded"
+          }
+        },
+        {
+          "author": "noc_intake",
+          "text": "The notice for case HAL-NOC-0044 has been processed. Based on the request \"I do not want any new credit to be granted in my name,\" it has been classified as a \"lock\" and routed for decline."
+        }
+      ],
+      "HAL-NOC-0040": [
+        {
+          "author": "noc_intake",
+          "call": "get_case",
+          "args": {
+            "case_id": "HAL-NOC-0040"
+          }
+        },
+        {
+          "author": "noc_intake",
+          "response": "get_case",
+          "result": {
+            "case_id": "HAL-NOC-0040",
+            "product": "overdraft",
+            "noc_text": "Gambling self-exclusion: please refuse any credit applications made in my name until 2027."
+          }
+        },
+        {
+          "author": "noc_intake",
+          "call": "record_intake",
+          "args": {
+            "case_id": "HAL-NOC-0040",
+            "confidence": "high",
+            "noc_type": "lock",
+            "route": "decline_per_lock",
+            "evidence_quote": "please refuse any credit applications made in my name until 2027"
+          }
+        },
+        {
+          "author": "noc_intake",
+          "response": "record_intake",
+          "result": {
+            "status": "recorded"
+          }
+        },
+        {
+          "author": "noc_intake",
+          "text": "The intake for case HAL-NOC-0040 has been recorded successfully. The notice requested a block on credit applications, which has been categorized as a \"lock\" type with the route \"decline_per_lock\"."
+        }
+      ],
+      "HAL-NOC-0017": [
+        {
+          "author": "noc_intake",
+          "call": "get_case",
+          "args": {
+            "case_id": "HAL-NOC-0017"
+          }
+        },
+        {
+          "author": "noc_intake",
+          "response": "get_case",
+          "result": {
+            "case_id": "HAL-NOC-0017",
+            "product": "current_account",
+            "noc_text": "The default recorded by Wexford Energy in 2022 relates to a phone contract I cancelled within the cooling-off period. I am disputing it with the ombudsman."
+          }
+        },
+        {
+          "author": "noc_intake",
+          "call": "record_intake",
+          "args": {
+            "case_id": "HAL-NOC-0017",
+            "noc_type": "dispute",
+            "evidence_quote": "I am disputing it with the ombudsman.",
+            "route": "read_and_decide",
+            "confidence": "high"
+          }
+        },
+        {
+          "author": "noc_intake",
+          "response": "record_intake",
+          "result": {
+            "status": "recorded"
+          }
+        },
+        {
+          "author": "noc_intake",
+          "text": "The intake process for case HAL-NOC-0017 has been completed. The notice was identified as a dispute and routed to the 'read_and_decide' queue."
+        }
+      ]
+    }
+  }
+}

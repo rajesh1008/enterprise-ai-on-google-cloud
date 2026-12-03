@@ -1,0 +1,194 @@
+# Synthetic data contract for the Chapter 3A lab, written to ODCS v3.2.0.
+apiVersion: v3.2.0
+kind: DataContract
+id: halcyon-hcb-custrec-account-state
+version: 3.0.0
+name: HCB account state (CUSTREC)
+status: active
+domain: core-banking
+description:
+  purpose: Current state of every Halcyon core-banking account, decoded from HCB change events, for analytics, credit features
+    and agent tools.
+  limitations: Synthetic teaching data. Balances are in pence. Canary accounts (HALTEST*) are excluded from the published
+    table.
+  usage: Consumers must not infer customer status from the raw one-byte code; use the logical status column.
+team:
+  name: Core Banking Data
+  members:
+  - username: core-banking-data-owner@halcyon.example
+    name: Head of Core Banking Platforms
+    role: owner
+  - username: data-steward-accounts@halcyon.example
+    name: Accounts Data Steward
+    role: data steward
+schema:
+- name: account_state
+  physicalName: silver.hcb_account_state
+  physicalType: table
+  logicalType: object
+  description: One row per open account, latest committed state as at the end-of-day control point.
+  properties:
+  - name: account_ref
+    logicalType: string
+    physicalType: STRING
+    description: HCB account number (ACCT_NO).
+    required: true
+    classification: confidential
+    customProperties:
+    - property: policyTag
+      value: hcb.pii.indirect
+    primaryKey: true
+    primaryKeyPosition: 1
+    unique: true
+    logicalTypeOptions:
+      pattern: ^[0-9A-Z]{12}$
+    criticalDataElement: true
+    quality:
+    - type: library
+      metric: duplicateValues
+      mustBe: 0
+      dimension: uniqueness
+      severity: error
+  - name: customer_id
+    logicalType: string
+    physicalType: STRING
+    description: HCB customer identifier (CUST_ID).
+    required: true
+    classification: confidential
+    customProperties:
+    - property: policyTag
+      value: hcb.pii.indirect
+  - name: surname
+    logicalType: string
+    physicalType: STRING
+    description: Customer surname (SURNAME). Direct identifier.
+    required: true
+    classification: restricted
+    customProperties:
+    - property: policyTag
+      value: hcb.pii.direct
+  - name: status_code
+    logicalType: string
+    physicalType: STRING
+    description: Raw one-byte status code as emitted by HCB release v3.
+    required: true
+    classification: internal
+    customProperties:
+    - property: policyTag
+      value: hcb.internal
+    enum:
+    - value: A
+      description: active
+    - value: D
+      description: dormant
+    - value: B
+      description: deceased
+    - value: F
+      description: frozen
+  - name: status
+    logicalType: string
+    physicalType: STRING
+    description: Logical account status derived from status_code under this contract version.
+    required: true
+    classification: internal
+    customProperties:
+    - property: policyTag
+      value: hcb.internal
+    enum:
+    - value: active
+    - value: dormant
+    - value: deceased
+    - value: frozen
+    criticalDataElement: true
+  - name: in_arrears
+    logicalType: boolean
+    physicalType: BOOL
+    description: ARR_IND is Y.
+    required: true
+    classification: confidential
+    customProperties:
+    - property: policyTag
+      value: hcb.financial
+  - name: balance_pence
+    logicalType: integer
+    physicalType: INT64
+    description: Signed balance in pence (BAL, zoned decimal with overpunch sign).
+    required: true
+    classification: confidential
+    customProperties:
+    - property: policyTag
+      value: hcb.financial
+    criticalDataElement: true
+    quality:
+    - type: library
+      metric: nullValues
+      mustBe: 0
+      dimension: completeness
+      severity: error
+  - name: last_updated
+    logicalType: date
+    physicalType: DATE
+    description: LAST_UPD (Julian YYDDD).
+    required: true
+    classification: internal
+    customProperties:
+    - property: policyTag
+      value: hcb.internal
+  - name: vulnerable
+    logicalType: boolean
+    physicalType: BOOL
+    description: 'VULN flag. Special-category-adjacent: vulnerability is recorded with consent.'
+    required: true
+    classification: restricted
+    customProperties:
+    - property: policyTag
+      value: hcb.special.vulnerability
+  - name: commit_seq
+    logicalType: integer
+    physicalType: INT64
+    description: Source commit sequence of the state held.
+    required: true
+    classification: internal
+    customProperties:
+    - property: policyTag
+      value: hcb.internal
+  - name: event_id
+    logicalType: string
+    physicalType: STRING
+    description: Identifier of the source change event that produced this state (lineage pointer).
+    required: true
+    classification: internal
+    customProperties:
+    - property: policyTag
+      value: hcb.internal
+  quality:
+  - type: sql
+    name: reconciles_to_hcb_control_totals
+    dimension: accuracy
+    method: reconciliation
+    description: Open-account count and balance by product equal HCB's end-of-day control file.
+    query: SELECT COUNT(*) FROM ${object} WHERE recon_break = TRUE
+    mustBe: 0
+    severity: error
+    businessImpact: regulatory
+slaProperties:
+- property: latency
+  value: 60
+  unit: m
+  element: account_state.commit_seq
+  driver: operational
+  description: A committed change in HCB is visible in the table within 60 minutes.
+- property: frequency
+  value: 1
+  unit: d
+  driver: regulatory
+  description: Reconciled to HCB control totals each business day.
+customProperties:
+- property: sourceCopybook
+  value: CUSTREC
+- property: sourceRelease
+  value: v3
+- property: sourceHeader
+  value: CUSTREC-03
+- property: compatibility
+  value: backward

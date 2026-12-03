@@ -1,0 +1,318 @@
+{
+  "agents": 12,
+  "allocated_total": {
+    "commercial": 54,
+    "engineering": 55,
+    "finance": 55,
+    "retail": 55,
+    "risk": 55,
+    "service": 54
+  },
+  "allocation_conservation": 328,
+  "classification": "EXECUTED-LOCAL: actual SQLite/Ed25519; synthetic contracts, signed fixture evidence, no provider or external effects",
+  "credit_allocation": {
+    "commercial": -3,
+    "engineering": -2,
+    "finance": -2,
+    "retail": -2,
+    "risk": -2,
+    "service": -2
+  },
+  "credit_pool": -13,
+  "delegations": 18,
+  "departments": [
+    "retail",
+    "commercial",
+    "finance",
+    "risk",
+    "service",
+    "engineering"
+  ],
+  "direct_micro_gbp": {
+    "commercial": 40,
+    "engineering": 40,
+    "finance": 40,
+    "retail": 40,
+    "risk": 40,
+    "service": 40
+  },
+  "drr_saturated_prefix_60": {
+    "a": 84,
+    "b": 160
+  },
+  "expected_denials": [
+    {
+      "case": "stale worker",
+      "reason": "stale worker"
+    },
+    {
+      "case": "unknown cannot be reclaimed",
+      "reason": "not reclaimable"
+    },
+    {
+      "case": "closed admission",
+      "reason": "period not open"
+    },
+    {
+      "case": "cancelled result",
+      "reason": "cancelled delivery"
+    },
+    {
+      "case": "conflicting receipt",
+      "reason": "conflicting receipt"
+    }
+  ],
+  "limitations": [
+    "actual authenticated identities absent; controller/worker input trusted",
+    "evaluation and workload digests are synthetic; public fixture signing seeds",
+    "single SQLite database; no sink fencing or external call",
+    "scheduler uses estimated scalar capacity and fixed finite queues",
+    "no real provider, SDK, MCP/A2A transport, network or billing export"
+  ],
+  "order": [
+    [
+      "commercial",
+      "model",
+      3
+    ],
+    [
+      "commercial",
+      "mcp",
+      5
+    ],
+    [
+      "engineering",
+      "model",
+      3
+    ],
+    [
+      "engineering",
+      "mcp",
+      5
+    ],
+    [
+      "finance",
+      "model",
+      3
+    ],
+    [
+      "retail",
+      "model",
+      3
+    ],
+    [
+      "risk",
+      "model",
+      3
+    ],
+    [
+      "risk",
+      "mcp",
+      5
+    ],
+    [
+      "service",
+      "model",
+      3
+    ],
+    [
+      "commercial",
+      "a2a",
+      7
+    ],
+    [
+      "engineering",
+      "a2a",
+      7
+    ],
+    [
+      "finance",
+      "mcp",
+      5
+    ],
+    [
+      "retail",
+      "mcp",
+      5
+    ],
+    [
+      "risk",
+      "a2a",
+      7
+    ],
+    [
+      "service",
+      "mcp",
+      5
+    ],
+    [
+      "finance",
+      "a2a",
+      7
+    ],
+    [
+      "retail",
+      "a2a",
+      7
+    ],
+    [
+      "service",
+      "a2a",
+      7
+    ]
+  ],
+  "release_documents": 12,
+  "rollover": {
+    "P2": {
+      "reserved": 30,
+      "spent": 0
+    },
+    "after": {
+      "reserved": 0,
+      "spent": 54
+    },
+    "before": {
+      "reserved": 20,
+      "spent": 40
+    },
+    "new_fence": 2,
+    "old_fence": 1
+  },
+  "settled_jobs": [
+    {
+      "actual_units": 2,
+      "micro_gbp": 4,
+      "predicted_units": 3,
+      "route": "model",
+      "tenant": "commercial"
+    },
+    {
+      "actual_units": 4,
+      "micro_gbp": 12,
+      "predicted_units": 5,
+      "route": "mcp",
+      "tenant": "commercial"
+    },
+    {
+      "actual_units": 2,
+      "micro_gbp": 4,
+      "predicted_units": 3,
+      "route": "model",
+      "tenant": "engineering"
+    },
+    {
+      "actual_units": 4,
+      "micro_gbp": 12,
+      "predicted_units": 5,
+      "route": "mcp",
+      "tenant": "engineering"
+    },
+    {
+      "actual_units": 2,
+      "micro_gbp": 4,
+      "predicted_units": 3,
+      "route": "model",
+      "tenant": "finance"
+    },
+    {
+      "actual_units": 2,
+      "micro_gbp": 4,
+      "predicted_units": 3,
+      "route": "model",
+      "tenant": "retail"
+    },
+    {
+      "actual_units": 2,
+      "micro_gbp": 4,
+      "predicted_units": 3,
+      "route": "model",
+      "tenant": "risk"
+    },
+    {
+      "actual_units": 4,
+      "micro_gbp": 12,
+      "predicted_units": 5,
+      "route": "mcp",
+      "tenant": "risk"
+    },
+    {
+      "actual_units": 2,
+      "micro_gbp": 4,
+      "predicted_units": 3,
+      "route": "model",
+      "tenant": "service"
+    },
+    {
+      "actual_units": 6,
+      "micro_gbp": 24,
+      "predicted_units": 7,
+      "route": "a2a",
+      "tenant": "commercial"
+    },
+    {
+      "actual_units": 6,
+      "micro_gbp": 24,
+      "predicted_units": 7,
+      "route": "a2a",
+      "tenant": "engineering"
+    },
+    {
+      "actual_units": 4,
+      "micro_gbp": 12,
+      "predicted_units": 5,
+      "route": "mcp",
+      "tenant": "finance"
+    },
+    {
+      "actual_units": 4,
+      "micro_gbp": 12,
+      "predicted_units": 5,
+      "route": "mcp",
+      "tenant": "retail"
+    },
+    {
+      "actual_units": 6,
+      "micro_gbp": 24,
+      "predicted_units": 7,
+      "route": "a2a",
+      "tenant": "risk"
+    },
+    {
+      "actual_units": 4,
+      "micro_gbp": 12,
+      "predicted_units": 5,
+      "route": "mcp",
+      "tenant": "service"
+    },
+    {
+      "actual_units": 6,
+      "micro_gbp": 24,
+      "predicted_units": 7,
+      "route": "a2a",
+      "tenant": "finance"
+    },
+    {
+      "actual_units": 6,
+      "micro_gbp": 24,
+      "predicted_units": 7,
+      "route": "a2a",
+      "tenant": "retail"
+    },
+    {
+      "actual_units": 6,
+      "micro_gbp": 24,
+      "predicted_units": 7,
+      "route": "a2a",
+      "tenant": "service"
+    }
+  ],
+  "shared_allocation": {
+    "commercial": 17,
+    "engineering": 17,
+    "finance": 17,
+    "retail": 17,
+    "risk": 17,
+    "service": 16
+  },
+  "shared_pool": 101
+}

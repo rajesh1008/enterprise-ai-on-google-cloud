@@ -1,0 +1,10 @@
+- name: status_code
+  logicalType: string
+  physicalType: STRING
+  description: Raw one-byte status code as emitted by HCB release v3.
+  classification: internal
+  enum:
+  - {value: A, description: active}
+  - {value: D, description: dormant}
+  - {value: B, description: deceased}
+  - {value: F, description: frozen}

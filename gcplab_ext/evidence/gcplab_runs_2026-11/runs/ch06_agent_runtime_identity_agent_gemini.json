@@ -1,0 +1,76 @@
+{
+  "run": "ch06_agent_runtime_identity_agent_gemini",
+  "executed_utc": "2026-11-10T00:40:39+00:00",
+  "model": "gemini-3.1-flash-lite",
+  "model_platform": "Vertex AI (Gemini Enterprise Agent Platform), location global",
+  "python": "3.13.5",
+  "status": "executed",
+  "identity_requested": "AGENT_IDENTITY",
+  "location": "us-central1",
+  "api_version": "v1beta1",
+  "deploy_mode": "source_packages (inline tarball, no staging bucket)",
+  "create_seconds": 137.1,
+  "resource_name": "projects/[project-number]/locations/us-central1/reasoningEngines/5642554310647611392",
+  "spec_identity_type": "IdentityType.AGENT_IDENTITY",
+  "effective_identity": "agents.global.proj-[project-number].system.id.goog/resources/aiplatform/projects/[project-number]/locations/us-central1/reasoningEngines/5642554310647611392",
+  "service_account_field_set": false,
+  "probes": {
+    "whoami": {
+      "metadata_identity": {
+        "local_part_class": "named",
+        "http": 200,
+        "domain": "appspot.gserviceaccount.com"
+      },
+      "credential_class": "google.auth.compute_engine.credentials.Credentials",
+      "token": {
+        "tokeninfo_http": 400,
+        "expires_in_s": 0,
+        "scopes": []
+      },
+      "runtime": "Agent Runtime",
+      "project_known": true
+    },
+    "whoami_seconds": 0.5,
+    "model": {
+      "model_version": "gemini-3.1-flash-lite",
+      "latency_s": 0.88,
+      "ok": true,
+      "text": "Ok."
+    },
+    "model_seconds": 1.8,
+    "perms": {
+      "held": {
+        "storage.objects.get": false,
+        "iam.serviceAccountKeys.create": false,
+        "bigquery.tables.getData": false,
+        "aiplatform.endpoints.predict": false,
+        "aiplatform.reasoningEngines.query": false,
+        "resourcemanager.projects.getIamPolicy": false,
+        "iam.serviceAccounts.getAccessToken": false
+      },
+      "http": 401
+    },
+    "perms_seconds": 0.3,
+    "egress": {
+      "third_party_model_api": {
+        "seconds": 0.09,
+        "http": 401,
+        "reached": true
+      },
+      "example_com": {
+        "http": 200,
+        "reached": true,
+        "seconds": 0.08
+      },
+      "google_204": {
+        "seconds": 0.03,
+        "reached": true,
+        "http": 204
+      }
+    },
+    "egress_seconds": 0.4
+  },
+  "deleted": true,
+  "delete_seconds": 0.2,
+  "remaining_after_delete": []
+}

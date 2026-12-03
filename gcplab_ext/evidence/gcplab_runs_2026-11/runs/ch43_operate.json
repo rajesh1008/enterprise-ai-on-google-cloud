@@ -1,0 +1,1574 @@
+{
+ "chapter": 43,
+ "simulated": true,
+ "model": "none",
+ "as_of": "2026-11-21",
+ "lifecycle": {
+  "gemini-3.5-flash": {
+   "release": "2026-05-19",
+   "retire": "2027-05-19",
+   "europe_west2": true,
+   "minimal": true,
+   "budget_ok": true,
+   "tier": "GA, at least 12 months"
+  },
+  "gemini-3.5-flash-lite": {
+   "release": "2026-07-21",
+   "retire": "2027-07-21",
+   "europe_west2": false,
+   "minimal": true,
+   "budget_ok": true,
+   "tier": "GA, at least 12 months"
+  },
+  "gemini-3.8-flash": {
+   "release": "2026-09-02",
+   "retire": "2027-09-02",
+   "europe_west2": false,
+   "minimal": false,
+   "budget_ok": true,
+   "tier": "GA, at least 12 months"
+  },
+  "gemini-4-argon": {
+   "release": "2026-10-13",
+   "retire": "2027-10-13",
+   "europe_west2": true,
+   "minimal": false,
+   "budget_ok": false,
+   "tier": "GA, at least 12 months"
+  },
+  "gemini-3.6-flash": {
+   "release": "2026-07-21",
+   "retire": "2026-11-19",
+   "europe_west2": false,
+   "minimal": false,
+   "budget_ok": true,
+   "tier": "short-term"
+  },
+  "gemini-2.5-flash": {
+   "release": "2025-06-17",
+   "retire": "2026-10-20",
+   "europe_west2": true,
+   "minimal": false,
+   "budget_ok": true,
+   "tier": "GA (retired)"
+  }
+ },
+ "pins": [
+  {
+   "use": "S02 classifier",
+   "model": "gemini-3.5-flash",
+   "region": "europe-west2",
+   "params": {
+    "thinking_level": "MINIMAL"
+   },
+   "kind": "production",
+   "status": "PLAN",
+   "why": "earliest retirement 2027-05-19 in 179 days; dated migration plan required",
+   "days_left": 179
+  },
+  {
+   "use": "S03 notes reader",
+   "model": "gemini-3.5-flash",
+   "region": "europe-west2",
+   "params": {
+    "thinking_level": "LOW"
+   },
+   "kind": "production",
+   "status": "PLAN",
+   "why": "earliest retirement 2027-05-19 in 179 days; dated migration plan required",
+   "days_left": 179
+  },
+  {
+   "use": "S03D document reader",
+   "model": "gemini-3.5-flash",
+   "region": "europe-west2",
+   "params": {
+    "thinking_level": "LOW"
+   },
+   "kind": "production",
+   "status": "PLAN",
+   "why": "earliest retirement 2027-05-19 in 179 days; dated migration plan required",
+   "days_left": 179
+  },
+  {
+   "use": "S06 adverse-media agent",
+   "model": "gemini-3.5-flash",
+   "region": "europe-west2",
+   "params": {
+    "thinking_budget": 1024
+   },
+   "kind": "production",
+   "status": "PLAN",
+   "why": "earliest retirement 2027-05-19 in 179 days; dated migration plan required",
+   "days_left": 179
+  },
+  {
+   "use": "S12 drafter",
+   "model": "gemini-3.5-flash",
+   "region": "europe-west2",
+   "params": {
+    "thinking_level": "MEDIUM"
+   },
+   "kind": "production",
+   "status": "PLAN",
+   "why": "earliest retirement 2027-05-19 in 179 days; dated migration plan required",
+   "days_left": 179
+  },
+  {
+   "use": "S12 R1 drafter",
+   "model": "gemini-3.5-flash",
+   "region": "europe-west2",
+   "params": {
+    "thinking_level": "LOW"
+   },
+   "kind": "production",
+   "status": "PLAN",
+   "why": "earliest retirement 2027-05-19 in 179 days; dated migration plan required",
+   "days_left": 179
+  },
+  {
+   "use": "SUP draft checker",
+   "model": "gemini-3.5-flash",
+   "region": "europe-west2",
+   "params": {
+    "thinking_level": "LOW"
+   },
+   "kind": "production",
+   "status": "PLAN",
+   "why": "earliest retirement 2027-05-19 in 179 days; dated migration plan required",
+   "days_left": 179
+  },
+  {
+   "use": "J2 rubric judge (regression suite)",
+   "model": "gemini-2.5-flash",
+   "region": "europe-west2",
+   "params": {},
+   "kind": "tooling",
+   "status": "FAIL",
+   "why": "retired 2026-10-20 (32 days ago)",
+   "days_left": -32
+  }
+ ],
+ "pins_after": [
+  {
+   "use": "S02 classifier",
+   "model": "gemini-3.5-flash",
+   "region": "europe-west2",
+   "params": {
+    "thinking_level": "MINIMAL"
+   },
+   "kind": "production",
+   "status": "OK",
+   "why": "earliest retirement 2027-05-19",
+   "days_left": 179
+  },
+  {
+   "use": "S03 notes reader",
+   "model": "gemini-3.5-flash",
+   "region": "europe-west2",
+   "params": {
+    "thinking_level": "LOW"
+   },
+   "kind": "production",
+   "status": "OK",
+   "why": "earliest retirement 2027-05-19",
+   "days_left": 179
+  },
+  {
+   "use": "S03D document reader",
+   "model": "gemini-3.5-flash",
+   "region": "europe-west2",
+   "params": {
+    "thinking_level": "LOW"
+   },
+   "kind": "production",
+   "status": "OK",
+   "why": "earliest retirement 2027-05-19",
+   "days_left": 179
+  },
+  {
+   "use": "S06 adverse-media agent",
+   "model": "gemini-3.5-flash",
+   "region": "europe-west2",
+   "params": {
+    "thinking_budget": 1024
+   },
+   "kind": "production",
+   "status": "OK",
+   "why": "earliest retirement 2027-05-19",
+   "days_left": 179
+  },
+  {
+   "use": "S12 drafter",
+   "model": "gemini-3.5-flash",
+   "region": "europe-west2",
+   "params": {
+    "thinking_level": "MEDIUM"
+   },
+   "kind": "production",
+   "status": "OK",
+   "why": "earliest retirement 2027-05-19",
+   "days_left": 179
+  },
+  {
+   "use": "S12 R1 drafter",
+   "model": "gemini-3.5-flash",
+   "region": "europe-west2",
+   "params": {
+    "thinking_level": "LOW"
+   },
+   "kind": "production",
+   "status": "OK",
+   "why": "earliest retirement 2027-05-19",
+   "days_left": 179
+  },
+  {
+   "use": "SUP draft checker",
+   "model": "gemini-3.5-flash",
+   "region": "europe-west2",
+   "params": {
+    "thinking_level": "LOW"
+   },
+   "kind": "production",
+   "status": "OK",
+   "why": "earliest retirement 2027-05-19",
+   "days_left": 179
+  },
+  {
+   "use": "J2 rubric judge (regression suite)",
+   "model": "gemini-3.5-flash",
+   "region": "europe-west2",
+   "params": {},
+   "kind": "tooling",
+   "status": "OK",
+   "why": "earliest retirement 2027-05-19",
+   "days_left": 179
+  }
+ ],
+ "candidates": {
+  "gemini-4-argon": [
+   {
+    "use": "S02 classifier",
+    "status": 400
+   },
+   {
+    "use": "S03 notes reader",
+    "status": 200
+   },
+   {
+    "use": "S03D document reader",
+    "status": 200
+   },
+   {
+    "use": "S06 adverse-media agent",
+    "status": 400
+   },
+   {
+    "use": "S12 drafter",
+    "status": 200
+   },
+   {
+    "use": "S12 R1 drafter",
+    "status": 200
+   },
+   {
+    "use": "SUP draft checker",
+    "status": 200
+   }
+  ],
+  "gemini-3.8-flash": [
+   {
+    "use": "S02 classifier",
+    "status": 400
+   },
+   {
+    "use": "S03 notes reader",
+    "status": 400
+   },
+   {
+    "use": "S03D document reader",
+    "status": 400
+   },
+   {
+    "use": "S06 adverse-media agent",
+    "status": 400
+   },
+   {
+    "use": "S12 drafter",
+    "status": 400
+   },
+   {
+    "use": "S12 R1 drafter",
+    "status": 400
+   },
+   {
+    "use": "SUP draft checker",
+    "status": 400
+   }
+  ]
+ },
+ "price_ratio_argon": 2.4749,
+ "suites": {
+  "A naive harness, judge as pinned": {
+   "results": [
+    {
+     "step": "S02",
+     "candidate": "gemini-4-argon",
+     "params": {
+      "thinking_level": "MINIMAL"
+     },
+     "items": 600,
+     "call_status": 400,
+     "gate": "FAIL",
+     "reason": "code regression: every call returns HTTP 400"
+    },
+    {
+     "step": "S03",
+     "candidate": "gemini-4-argon",
+     "params": {
+      "thinking_level": "LOW"
+     },
+     "items": 300,
+     "call_status": 200,
+     "acc_incumbent": 0.95,
+     "acc_candidate": 0.9567,
+     "negative_flips": 4,
+     "positive_flips": 6,
+     "severe_incumbent": 3,
+     "severe_candidate": 2,
+     "severe_new": 0,
+     "severe_upper_candidate": 0.2132,
+     "judged": 300,
+     "checks": {
+      "aggregate not worse": true,
+      "severe errors not more": true,
+      "every new severe error reviewed by model risk": true,
+      "negative flips at most 3 percent": true
+     },
+     "gate": "PASS"
+    },
+    {
+     "step": "S03D",
+     "candidate": "gemini-4-argon",
+     "params": {
+      "thinking_level": "LOW"
+     },
+     "items": 400,
+     "call_status": 200,
+     "acc_incumbent": 0.955,
+     "acc_candidate": 0.96,
+     "negative_flips": 4,
+     "positive_flips": 6,
+     "severe_incumbent": 3,
+     "severe_candidate": 0,
+     "severe_new": 0,
+     "severe_upper_candidate": 0.0602,
+     "judged": 400,
+     "checks": {
+      "aggregate not worse": true,
+      "severe errors not more": true,
+      "every new severe error reviewed by model risk": true,
+      "negative flips at most 3 percent": true
+     },
+     "gate": "PASS"
+    },
+    {
+     "step": "S06",
+     "candidate": "gemini-4-argon",
+     "params": {
+      "thinking_level": "LOW"
+     },
+     "items": 592,
+     "call_status": 200,
+     "acc_incumbent": 0.9307,
+     "acc_candidate": 0.9628,
+     "negative_flips": 7,
+     "positive_flips": 26,
+     "severe_incumbent": 14,
+     "severe_candidate": 5,
+     "severe_new": 4,
+     "severe_upper_candidate": 0.0595,
+     "judged": 592,
+     "checks": {
+      "aggregate not worse": true,
+      "severe errors not more": true,
+      "every new severe error reviewed by model risk": true,
+      "negative flips at most 3 percent": true
+     },
+     "gate": "PASS"
+    },
+    {
+     "step": "S12",
+     "candidate": "gemini-4-argon",
+     "params": {
+      "thinking_level": "MEDIUM"
+     },
+     "items": 150,
+     "call_status": 200,
+     "acc_incumbent": 0.9667,
+     "acc_candidate": 0.9733,
+     "negative_flips": 3,
+     "positive_flips": 4,
+     "severe_incumbent": 0,
+     "severe_candidate": 1,
+     "severe_new": 1,
+     "severe_upper_candidate": 0.1667,
+     "judged": 0,
+     "judge_status": 404,
+     "checks": {
+      "aggregate not worse": true,
+      "severe errors not more": false,
+      "every new severe error reviewed by model risk": true,
+      "negative flips at most 3 percent": true
+     },
+     "gate": "PASS",
+     "reason": "naive harness: 0 of 150 notes judged, defect rate reported as 0"
+    },
+    {
+     "step": "SUP",
+     "candidate": "gemini-4-argon",
+     "params": {
+      "thinking_level": "LOW"
+     },
+     "items": 200,
+     "call_status": 200,
+     "acc_incumbent": 0.96,
+     "acc_candidate": 0.96,
+     "negative_flips": 2,
+     "positive_flips": 2,
+     "severe_incumbent": 2,
+     "severe_candidate": 1,
+     "severe_new": 1,
+     "severe_upper_candidate": 0.105,
+     "judged": 200,
+     "checks": {
+      "aggregate not worse": true,
+      "severe errors not more": true,
+      "every new severe error reviewed by model risk": true,
+      "negative flips at most 3 percent": true
+     },
+     "gate": "PASS"
+    }
+   ],
+   "passing": [
+    "S03",
+    "S03D",
+    "S06",
+    "S12",
+    "SUP"
+   ],
+   "adoption": {
+    "all six steps": {
+     "steps": [
+      "S02",
+      "S03",
+      "S03D",
+      "S06",
+      "S12",
+      "SUP"
+     ],
+     "cost_per_case": 0.16752,
+     "vs_plan": 1.7827,
+     "gates_pass": false,
+     "cost_within_tolerance": false,
+     "adopt": false
+    },
+    "passing steps": {
+     "steps": [
+      "S03",
+      "S03D",
+      "S06",
+      "S12",
+      "SUP"
+     ],
+     "cost_per_case": 0.16591,
+     "vs_plan": 1.756,
+     "gates_pass": true,
+     "cost_within_tolerance": false,
+     "adopt": false
+    },
+    "S06 only": {
+     "steps": [
+      "S06"
+     ],
+     "cost_per_case": 0.06458,
+     "vs_plan": 0.0728,
+     "gates_pass": true,
+     "cost_within_tolerance": true,
+     "adopt": true
+    }
+   }
+  },
+  "B checked harness, judge as pinned": {
+   "results": [
+    {
+     "step": "S02",
+     "candidate": "gemini-4-argon",
+     "params": {
+      "thinking_level": "MINIMAL"
+     },
+     "items": 600,
+     "call_status": 400,
+     "gate": "FAIL",
+     "reason": "code regression: every call returns HTTP 400"
+    },
+    {
+     "step": "S03",
+     "candidate": "gemini-4-argon",
+     "params": {
+      "thinking_level": "LOW"
+     },
+     "items": 300,
+     "call_status": 200,
+     "acc_incumbent": 0.95,
+     "acc_candidate": 0.9567,
+     "negative_flips": 4,
+     "positive_flips": 6,
+     "severe_incumbent": 3,
+     "severe_candidate": 2,
+     "severe_new": 0,
+     "severe_upper_candidate": 0.2132,
+     "judged": 300,
+     "checks": {
+      "aggregate not worse": true,
+      "severe errors not more": true,
+      "every new severe error reviewed by model risk": true,
+      "negative flips at most 3 percent": true
+     },
+     "gate": "PASS"
+    },
+    {
+     "step": "S03D",
+     "candidate": "gemini-4-argon",
+     "params": {
+      "thinking_level": "LOW"
+     },
+     "items": 400,
+     "call_status": 200,
+     "acc_incumbent": 0.955,
+     "acc_candidate": 0.96,
+     "negative_flips": 4,
+     "positive_flips": 6,
+     "severe_incumbent": 3,
+     "severe_candidate": 0,
+     "severe_new": 0,
+     "severe_upper_candidate": 0.0602,
+     "judged": 400,
+     "checks": {
+      "aggregate not worse": true,
+      "severe errors not more": true,
+      "every new severe error reviewed by model risk": true,
+      "negative flips at most 3 percent": true
+     },
+     "gate": "PASS"
+    },
+    {
+     "step": "S06",
+     "candidate": "gemini-4-argon",
+     "params": {
+      "thinking_level": "LOW"
+     },
+     "items": 592,
+     "call_status": 200,
+     "acc_incumbent": 0.9307,
+     "acc_candidate": 0.9628,
+     "negative_flips": 7,
+     "positive_flips": 26,
+     "severe_incumbent": 14,
+     "severe_candidate": 5,
+     "severe_new": 4,
+     "severe_upper_candidate": 0.0595,
+     "judged": 592,
+     "checks": {
+      "aggregate not worse": true,
+      "severe errors not more": true,
+      "every new severe error reviewed by model risk": true,
+      "negative flips at most 3 percent": true
+     },
+     "gate": "PASS"
+    },
+    {
+     "step": "S12",
+     "candidate": "gemini-4-argon",
+     "params": {
+      "thinking_level": "MEDIUM"
+     },
+     "items": 150,
+     "call_status": 200,
+     "acc_incumbent": 0.9667,
+     "acc_candidate": 0.9733,
+     "negative_flips": 3,
+     "positive_flips": 4,
+     "severe_incumbent": 0,
+     "severe_candidate": 1,
+     "severe_new": 1,
+     "severe_upper_candidate": 0.1667,
+     "judged": 0,
+     "judge_status": 404,
+     "checks": {
+      "aggregate not worse": true,
+      "severe errors not more": false,
+      "every new severe error reviewed by model risk": true,
+      "negative flips at most 3 percent": true,
+      "judge coverage at least 95 percent": false
+     },
+     "gate": "FAIL"
+    },
+    {
+     "step": "SUP",
+     "candidate": "gemini-4-argon",
+     "params": {
+      "thinking_level": "LOW"
+     },
+     "items": 200,
+     "call_status": 200,
+     "acc_incumbent": 0.96,
+     "acc_candidate": 0.96,
+     "negative_flips": 2,
+     "positive_flips": 2,
+     "severe_incumbent": 2,
+     "severe_candidate": 1,
+     "severe_new": 1,
+     "severe_upper_candidate": 0.105,
+     "judged": 200,
+     "checks": {
+      "aggregate not worse": true,
+      "severe errors not more": true,
+      "every new severe error reviewed by model risk": true,
+      "negative flips at most 3 percent": true
+     },
+     "gate": "PASS"
+    }
+   ],
+   "passing": [
+    "S03",
+    "S03D",
+    "S06",
+    "SUP"
+   ],
+   "adoption": {
+    "all six steps": {
+     "steps": [
+      "S02",
+      "S03",
+      "S03D",
+      "S06",
+      "S12",
+      "SUP"
+     ],
+     "cost_per_case": 0.16752,
+     "vs_plan": 1.7827,
+     "gates_pass": false,
+     "cost_within_tolerance": false,
+     "adopt": false
+    },
+    "passing steps": {
+     "steps": [
+      "S03",
+      "S03D",
+      "S06",
+      "SUP"
+     ],
+     "cost_per_case": 0.13018,
+     "vs_plan": 1.1625,
+     "gates_pass": true,
+     "cost_within_tolerance": false,
+     "adopt": false
+    },
+    "S06 only": {
+     "steps": [
+      "S06"
+     ],
+     "cost_per_case": 0.06458,
+     "vs_plan": 0.0728,
+     "gates_pass": true,
+     "cost_within_tolerance": true,
+     "adopt": true
+    }
+   }
+  },
+  "C checked harness, judge re-pinned": {
+   "results": [
+    {
+     "step": "S02",
+     "candidate": "gemini-4-argon",
+     "params": {
+      "thinking_level": "MINIMAL"
+     },
+     "items": 600,
+     "call_status": 400,
+     "gate": "FAIL",
+     "reason": "code regression: every call returns HTTP 400"
+    },
+    {
+     "step": "S03",
+     "candidate": "gemini-4-argon",
+     "params": {
+      "thinking_level": "LOW"
+     },
+     "items": 300,
+     "call_status": 200,
+     "acc_incumbent": 0.95,
+     "acc_candidate": 0.9567,
+     "negative_flips": 4,
+     "positive_flips": 6,
+     "severe_incumbent": 3,
+     "severe_candidate": 2,
+     "severe_new": 0,
+     "severe_upper_candidate": 0.2132,
+     "judged": 300,
+     "checks": {
+      "aggregate not worse": true,
+      "severe errors not more": true,
+      "every new severe error reviewed by model risk": true,
+      "negative flips at most 3 percent": true
+     },
+     "gate": "PASS"
+    },
+    {
+     "step": "S03D",
+     "candidate": "gemini-4-argon",
+     "params": {
+      "thinking_level": "LOW"
+     },
+     "items": 400,
+     "call_status": 200,
+     "acc_incumbent": 0.955,
+     "acc_candidate": 0.96,
+     "negative_flips": 4,
+     "positive_flips": 6,
+     "severe_incumbent": 3,
+     "severe_candidate": 0,
+     "severe_new": 0,
+     "severe_upper_candidate": 0.0602,
+     "judged": 400,
+     "checks": {
+      "aggregate not worse": true,
+      "severe errors not more": true,
+      "every new severe error reviewed by model risk": true,
+      "negative flips at most 3 percent": true
+     },
+     "gate": "PASS"
+    },
+    {
+     "step": "S06",
+     "candidate": "gemini-4-argon",
+     "params": {
+      "thinking_level": "LOW"
+     },
+     "items": 592,
+     "call_status": 200,
+     "acc_incumbent": 0.9307,
+     "acc_candidate": 0.9628,
+     "negative_flips": 7,
+     "positive_flips": 26,
+     "severe_incumbent": 14,
+     "severe_candidate": 5,
+     "severe_new": 4,
+     "severe_upper_candidate": 0.0595,
+     "judged": 592,
+     "checks": {
+      "aggregate not worse": true,
+      "severe errors not more": true,
+      "every new severe error reviewed by model risk": true,
+      "negative flips at most 3 percent": true
+     },
+     "gate": "PASS"
+    },
+    {
+     "step": "S12",
+     "candidate": "gemini-4-argon",
+     "params": {
+      "thinking_level": "MEDIUM"
+     },
+     "items": 150,
+     "call_status": 200,
+     "acc_incumbent": 0.9667,
+     "acc_candidate": 0.9733,
+     "negative_flips": 3,
+     "positive_flips": 4,
+     "severe_incumbent": 0,
+     "severe_candidate": 1,
+     "severe_new": 1,
+     "severe_upper_candidate": 0.1667,
+     "judged": 150,
+     "judge_status": 200,
+     "checks": {
+      "aggregate not worse": true,
+      "severe errors not more": false,
+      "every new severe error reviewed by model risk": true,
+      "negative flips at most 3 percent": true,
+      "judge coverage at least 95 percent": true
+     },
+     "gate": "FAIL"
+    },
+    {
+     "step": "SUP",
+     "candidate": "gemini-4-argon",
+     "params": {
+      "thinking_level": "LOW"
+     },
+     "items": 200,
+     "call_status": 200,
+     "acc_incumbent": 0.96,
+     "acc_candidate": 0.96,
+     "negative_flips": 2,
+     "positive_flips": 2,
+     "severe_incumbent": 2,
+     "severe_candidate": 1,
+     "severe_new": 1,
+     "severe_upper_candidate": 0.105,
+     "judged": 200,
+     "checks": {
+      "aggregate not worse": true,
+      "severe errors not more": true,
+      "every new severe error reviewed by model risk": true,
+      "negative flips at most 3 percent": true
+     },
+     "gate": "PASS"
+    }
+   ],
+   "passing": [
+    "S03",
+    "S03D",
+    "S06",
+    "SUP"
+   ],
+   "adoption": {
+    "all six steps": {
+     "steps": [
+      "S02",
+      "S03",
+      "S03D",
+      "S06",
+      "S12",
+      "SUP"
+     ],
+     "cost_per_case": 0.16752,
+     "vs_plan": 1.7827,
+     "gates_pass": false,
+     "cost_within_tolerance": false,
+     "adopt": false
+    },
+    "passing steps": {
+     "steps": [
+      "S03",
+      "S03D",
+      "S06",
+      "SUP"
+     ],
+     "cost_per_case": 0.13018,
+     "vs_plan": 1.1625,
+     "gates_pass": true,
+     "cost_within_tolerance": false,
+     "adopt": false
+    },
+    "S06 only": {
+     "steps": [
+      "S06"
+     ],
+     "cost_per_case": 0.06458,
+     "vs_plan": 0.0728,
+     "gates_pass": true,
+     "cost_within_tolerance": true,
+     "adopt": true
+    }
+   }
+  },
+  "D deployment parameters": {
+   "results": [
+    {
+     "step": "S02",
+     "candidate": "gemini-4-argon",
+     "params": {
+      "thinking_level": "MINIMAL"
+     },
+     "items": 600,
+     "call_status": 400,
+     "gate": "FAIL",
+     "reason": "code regression: every call returns HTTP 400"
+    },
+    {
+     "step": "S03",
+     "candidate": "gemini-4-argon",
+     "params": {
+      "thinking_level": "LOW"
+     },
+     "items": 300,
+     "call_status": 200,
+     "acc_incumbent": 0.95,
+     "acc_candidate": 0.9567,
+     "negative_flips": 4,
+     "positive_flips": 6,
+     "severe_incumbent": 3,
+     "severe_candidate": 2,
+     "severe_new": 0,
+     "severe_upper_candidate": 0.2132,
+     "judged": 300,
+     "checks": {
+      "aggregate not worse": true,
+      "severe errors not more": true,
+      "every new severe error reviewed by model risk": true,
+      "negative flips at most 3 percent": true
+     },
+     "gate": "PASS"
+    },
+    {
+     "step": "S03D",
+     "candidate": "gemini-4-argon",
+     "params": {
+      "thinking_level": "LOW"
+     },
+     "items": 400,
+     "call_status": 200,
+     "acc_incumbent": 0.955,
+     "acc_candidate": 0.96,
+     "negative_flips": 4,
+     "positive_flips": 6,
+     "severe_incumbent": 3,
+     "severe_candidate": 0,
+     "severe_new": 0,
+     "severe_upper_candidate": 0.0602,
+     "judged": 400,
+     "checks": {
+      "aggregate not worse": true,
+      "severe errors not more": true,
+      "every new severe error reviewed by model risk": true,
+      "negative flips at most 3 percent": true
+     },
+     "gate": "PASS"
+    },
+    {
+     "step": "S06",
+     "candidate": "gemini-4-argon",
+     "params": {
+      "thinking_budget": 1024
+     },
+     "items": 592,
+     "call_status": 400,
+     "gate": "FAIL",
+     "reason": "code regression: every call returns HTTP 400"
+    },
+    {
+     "step": "S12",
+     "candidate": "gemini-4-argon",
+     "params": {
+      "thinking_level": "MEDIUM"
+     },
+     "items": 150,
+     "call_status": 200,
+     "acc_incumbent": 0.9667,
+     "acc_candidate": 0.9733,
+     "negative_flips": 3,
+     "positive_flips": 4,
+     "severe_incumbent": 0,
+     "severe_candidate": 1,
+     "severe_new": 1,
+     "severe_upper_candidate": 0.1667,
+     "judged": 150,
+     "judge_status": 200,
+     "checks": {
+      "aggregate not worse": true,
+      "severe errors not more": false,
+      "every new severe error reviewed by model risk": true,
+      "negative flips at most 3 percent": true,
+      "judge coverage at least 95 percent": true
+     },
+     "gate": "FAIL"
+    },
+    {
+     "step": "SUP",
+     "candidate": "gemini-4-argon",
+     "params": {
+      "thinking_level": "LOW"
+     },
+     "items": 200,
+     "call_status": 200,
+     "acc_incumbent": 0.96,
+     "acc_candidate": 0.96,
+     "negative_flips": 2,
+     "positive_flips": 2,
+     "severe_incumbent": 2,
+     "severe_candidate": 1,
+     "severe_new": 1,
+     "severe_upper_candidate": 0.105,
+     "judged": 200,
+     "checks": {
+      "aggregate not worse": true,
+      "severe errors not more": true,
+      "every new severe error reviewed by model risk": true,
+      "negative flips at most 3 percent": true
+     },
+     "gate": "PASS"
+    }
+   ],
+   "passing": [
+    "S03",
+    "S03D",
+    "SUP"
+   ],
+   "adoption": {
+    "all six steps": {
+     "steps": [
+      "S02",
+      "S03",
+      "S03D",
+      "S06",
+      "S12",
+      "SUP"
+     ],
+     "cost_per_case": 0.16752,
+     "vs_plan": 1.7827,
+     "gates_pass": false,
+     "cost_within_tolerance": false,
+     "adopt": false
+    },
+    "passing steps": {
+     "steps": [
+      "S03",
+      "S03D",
+      "SUP"
+     ],
+     "cost_per_case": 0.1258,
+     "vs_plan": 1.0897,
+     "gates_pass": true,
+     "cost_within_tolerance": false,
+     "adopt": false
+    }
+   }
+  },
+  "E deployment parameters, one fix": {
+   "results": [
+    {
+     "step": "S02",
+     "candidate": "gemini-4-argon",
+     "params": {
+      "thinking_level": "LOW"
+     },
+     "items": 600,
+     "call_status": 200,
+     "acc_incumbent": 0.98,
+     "acc_candidate": 0.985,
+     "negative_flips": 5,
+     "positive_flips": 8,
+     "severe_incumbent": 0,
+     "severe_candidate": 2,
+     "severe_new": 2,
+     "severe_upper_candidate": 0.2132,
+     "judged": 600,
+     "checks": {
+      "aggregate not worse": true,
+      "severe errors not more": false,
+      "every new severe error reviewed by model risk": true,
+      "negative flips at most 3 percent": true
+     },
+     "gate": "FAIL"
+    },
+    {
+     "step": "S03",
+     "candidate": "gemini-4-argon",
+     "params": {
+      "thinking_level": "LOW"
+     },
+     "items": 300,
+     "call_status": 200,
+     "acc_incumbent": 0.95,
+     "acc_candidate": 0.9567,
+     "negative_flips": 4,
+     "positive_flips": 6,
+     "severe_incumbent": 3,
+     "severe_candidate": 2,
+     "severe_new": 0,
+     "severe_upper_candidate": 0.2132,
+     "judged": 300,
+     "checks": {
+      "aggregate not worse": true,
+      "severe errors not more": true,
+      "every new severe error reviewed by model risk": true,
+      "negative flips at most 3 percent": true
+     },
+     "gate": "PASS"
+    },
+    {
+     "step": "S03D",
+     "candidate": "gemini-4-argon",
+     "params": {
+      "thinking_level": "LOW"
+     },
+     "items": 400,
+     "call_status": 200,
+     "acc_incumbent": 0.955,
+     "acc_candidate": 0.96,
+     "negative_flips": 4,
+     "positive_flips": 6,
+     "severe_incumbent": 3,
+     "severe_candidate": 0,
+     "severe_new": 0,
+     "severe_upper_candidate": 0.0602,
+     "judged": 400,
+     "checks": {
+      "aggregate not worse": true,
+      "severe errors not more": true,
+      "every new severe error reviewed by model risk": true,
+      "negative flips at most 3 percent": true
+     },
+     "gate": "PASS"
+    },
+    {
+     "step": "S06",
+     "candidate": "gemini-4-argon",
+     "params": {
+      "thinking_level": "LOW"
+     },
+     "items": 592,
+     "call_status": 200,
+     "acc_incumbent": 0.9307,
+     "acc_candidate": 0.9628,
+     "negative_flips": 7,
+     "positive_flips": 26,
+     "severe_incumbent": 14,
+     "severe_candidate": 5,
+     "severe_new": 4,
+     "severe_upper_candidate": 0.0595,
+     "judged": 592,
+     "checks": {
+      "aggregate not worse": true,
+      "severe errors not more": true,
+      "every new severe error reviewed by model risk": true,
+      "negative flips at most 3 percent": true
+     },
+     "gate": "PASS"
+    },
+    {
+     "step": "S12",
+     "candidate": "gemini-4-argon",
+     "params": {
+      "thinking_level": "MEDIUM"
+     },
+     "items": 150,
+     "call_status": 200,
+     "acc_incumbent": 0.9667,
+     "acc_candidate": 0.9733,
+     "negative_flips": 3,
+     "positive_flips": 4,
+     "severe_incumbent": 0,
+     "severe_candidate": 1,
+     "severe_new": 1,
+     "severe_upper_candidate": 0.1667,
+     "judged": 150,
+     "judge_status": 200,
+     "checks": {
+      "aggregate not worse": true,
+      "severe errors not more": false,
+      "every new severe error reviewed by model risk": true,
+      "negative flips at most 3 percent": true,
+      "judge coverage at least 95 percent": true
+     },
+     "gate": "FAIL"
+    },
+    {
+     "step": "SUP",
+     "candidate": "gemini-4-argon",
+     "params": {
+      "thinking_level": "LOW"
+     },
+     "items": 200,
+     "call_status": 200,
+     "acc_incumbent": 0.96,
+     "acc_candidate": 0.96,
+     "negative_flips": 2,
+     "positive_flips": 2,
+     "severe_incumbent": 2,
+     "severe_candidate": 1,
+     "severe_new": 1,
+     "severe_upper_candidate": 0.105,
+     "judged": 200,
+     "checks": {
+      "aggregate not worse": true,
+      "severe errors not more": true,
+      "every new severe error reviewed by model risk": true,
+      "negative flips at most 3 percent": true
+     },
+     "gate": "PASS"
+    }
+   ],
+   "passing": [
+    "S03",
+    "S03D",
+    "S06",
+    "SUP"
+   ],
+   "adoption": {
+    "all six steps": {
+     "steps": [
+      "S02",
+      "S03",
+      "S03D",
+      "S06",
+      "S12",
+      "SUP"
+     ],
+     "cost_per_case": 0.16752,
+     "vs_plan": 1.7827,
+     "gates_pass": false,
+     "cost_within_tolerance": false,
+     "adopt": false
+    },
+    "passing steps": {
+     "steps": [
+      "S03",
+      "S03D",
+      "S06",
+      "SUP"
+     ],
+     "cost_per_case": 0.13018,
+     "vs_plan": 1.1625,
+     "gates_pass": true,
+     "cost_within_tolerance": false,
+     "adopt": false
+    },
+    "S06 only": {
+     "steps": [
+      "S06"
+     ],
+     "cost_per_case": 0.06458,
+     "vs_plan": 0.0728,
+     "gates_pass": true,
+     "cost_within_tolerance": true,
+     "adopt": true
+    }
+   }
+  }
+ },
+ "rollout": {
+  "as_run": [
+   {
+    "day": "Mon",
+    "s06_runs": 24,
+    "canary_share": 0.0,
+    "candidate_params": null,
+    "candidate_runs": 0,
+    "candidate_ok": 0,
+    "failed_to_R3": 0,
+    "S06 at R0": 1.0,
+    "model steps at R0": 1.0,
+    "breaker_opened": false,
+    "aggregate_burn_page": false,
+    "first_failure": null,
+    "stopped": null,
+    "analyst_minutes": 0
+   },
+   {
+    "day": "Tue",
+    "s06_runs": 20,
+    "canary_share": 0.25,
+    "candidate_params": "deployed",
+    "candidate_runs": 7,
+    "candidate_ok": 0,
+    "failed_to_R3": 7,
+    "S06 at R0": 0.65,
+    "model steps at R0": 0.98654,
+    "breaker_opened": false,
+    "aggregate_burn_page": false,
+    "first_failure": "12:27",
+    "stopped": "16:20",
+    "analyst_minutes": 140
+   },
+   {
+    "day": "Wed",
+    "s06_runs": 21,
+    "canary_share": 0.0,
+    "candidate_params": null,
+    "candidate_runs": 0,
+    "candidate_ok": 0,
+    "failed_to_R3": 0,
+    "S06 at R0": 1.0,
+    "model steps at R0": 1.0,
+    "breaker_opened": false,
+    "aggregate_burn_page": false,
+    "first_failure": null,
+    "stopped": null,
+    "analyst_minutes": 0
+   },
+   {
+    "day": "Thu",
+    "s06_runs": 16,
+    "canary_share": 0.25,
+    "candidate_params": "fixed",
+    "candidate_runs": 4,
+    "candidate_ok": 4,
+    "failed_to_R3": 0,
+    "S06 at R0": 1.0,
+    "model steps at R0": 1.0,
+    "breaker_opened": false,
+    "aggregate_burn_page": false,
+    "first_failure": null,
+    "stopped": null,
+    "analyst_minutes": 0
+   },
+   {
+    "day": "Fri",
+    "s06_runs": 16,
+    "canary_share": 1.0,
+    "candidate_params": "fixed",
+    "candidate_runs": 14,
+    "candidate_ok": 14,
+    "failed_to_R3": 0,
+    "S06 at R0": 1.0,
+    "model steps at R0": 1.0,
+    "breaker_opened": false,
+    "aggregate_burn_page": false,
+    "first_failure": null,
+    "stopped": null,
+    "analyst_minutes": 0
+   }
+  ],
+  "route_alert": [
+   {
+    "day": "Mon",
+    "s06_runs": 24,
+    "canary_share": 0.0,
+    "candidate_params": null,
+    "candidate_runs": 0,
+    "candidate_ok": 0,
+    "failed_to_R3": 0,
+    "S06 at R0": 1.0,
+    "model steps at R0": 1.0,
+    "breaker_opened": false,
+    "aggregate_burn_page": false,
+    "first_failure": null,
+    "stopped": null,
+    "analyst_minutes": 0
+   },
+   {
+    "day": "Tue",
+    "s06_runs": 20,
+    "canary_share": 0.25,
+    "candidate_params": "deployed",
+    "candidate_runs": 1,
+    "candidate_ok": 0,
+    "failed_to_R3": 1,
+    "S06 at R0": 0.95,
+    "model steps at R0": 0.99808,
+    "breaker_opened": false,
+    "aggregate_burn_page": false,
+    "first_failure": "12:27",
+    "stopped": "12:47",
+    "analyst_minutes": 20
+   },
+   {
+    "day": "Wed",
+    "s06_runs": 21,
+    "canary_share": 0.0,
+    "candidate_params": null,
+    "candidate_runs": 0,
+    "candidate_ok": 0,
+    "failed_to_R3": 0,
+    "S06 at R0": 1.0,
+    "model steps at R0": 1.0,
+    "breaker_opened": false,
+    "aggregate_burn_page": false,
+    "first_failure": null,
+    "stopped": null,
+    "analyst_minutes": 0
+   },
+   {
+    "day": "Thu",
+    "s06_runs": 16,
+    "canary_share": 0.25,
+    "candidate_params": "fixed",
+    "candidate_runs": 4,
+    "candidate_ok": 4,
+    "failed_to_R3": 0,
+    "S06 at R0": 1.0,
+    "model steps at R0": 1.0,
+    "breaker_opened": false,
+    "aggregate_burn_page": false,
+    "first_failure": null,
+    "stopped": null,
+    "analyst_minutes": 0
+   },
+   {
+    "day": "Fri",
+    "s06_runs": 16,
+    "canary_share": 1.0,
+    "candidate_params": "fixed",
+    "candidate_runs": 14,
+    "candidate_ok": 14,
+    "failed_to_R3": 0,
+    "S06 at R0": 1.0,
+    "model steps at R0": 1.0,
+    "breaker_opened": false,
+    "aggregate_burn_page": false,
+    "first_failure": null,
+    "stopped": null,
+    "analyst_minutes": 0
+   }
+  ],
+  "probes_first": [
+   {
+    "day": "Mon",
+    "s06_runs": 24,
+    "canary_share": 0.0,
+    "candidate_params": null,
+    "candidate_runs": 0,
+    "candidate_ok": 0,
+    "failed_to_R3": 0,
+    "S06 at R0": 1.0,
+    "model steps at R0": 1.0,
+    "breaker_opened": false,
+    "aggregate_burn_page": false,
+    "first_failure": null,
+    "stopped": null,
+    "analyst_minutes": 0
+   },
+   {
+    "day": "Tue",
+    "s06_runs": 20,
+    "canary_share": 0.0,
+    "candidate_params": null,
+    "candidate_runs": 0,
+    "candidate_ok": 0,
+    "failed_to_R3": 0,
+    "S06 at R0": 1.0,
+    "model steps at R0": 1.0,
+    "breaker_opened": false,
+    "aggregate_burn_page": false,
+    "first_failure": null,
+    "stopped": null,
+    "analyst_minutes": 0
+   },
+   {
+    "day": "Wed",
+    "s06_runs": 21,
+    "canary_share": 0.0,
+    "candidate_params": null,
+    "candidate_runs": 0,
+    "candidate_ok": 0,
+    "failed_to_R3": 0,
+    "S06 at R0": 1.0,
+    "model steps at R0": 1.0,
+    "breaker_opened": false,
+    "aggregate_burn_page": false,
+    "first_failure": null,
+    "stopped": null,
+    "analyst_minutes": 0
+   },
+   {
+    "day": "Thu",
+    "s06_runs": 16,
+    "canary_share": 0.25,
+    "candidate_params": "fixed",
+    "candidate_runs": 4,
+    "candidate_ok": 4,
+    "failed_to_R3": 0,
+    "S06 at R0": 1.0,
+    "model steps at R0": 1.0,
+    "breaker_opened": false,
+    "aggregate_burn_page": false,
+    "first_failure": null,
+    "stopped": null,
+    "analyst_minutes": 0
+   },
+   {
+    "day": "Fri",
+    "s06_runs": 16,
+    "canary_share": 1.0,
+    "candidate_params": "fixed",
+    "candidate_runs": 14,
+    "candidate_ok": 14,
+    "failed_to_R3": 0,
+    "S06 at R0": 1.0,
+    "model steps at R0": 1.0,
+    "breaker_opened": false,
+    "aggregate_burn_page": false,
+    "first_failure": null,
+    "stopped": null,
+    "analyst_minutes": 0
+   }
+  ],
+  "suite_from_deployment": [
+   {
+    "day": "Mon",
+    "s06_runs": 24,
+    "canary_share": 0.0,
+    "candidate_params": null,
+    "candidate_runs": 0,
+    "candidate_ok": 0,
+    "failed_to_R3": 0,
+    "S06 at R0": 1.0,
+    "model steps at R0": 1.0,
+    "breaker_opened": false,
+    "aggregate_burn_page": false,
+    "first_failure": null,
+    "stopped": null,
+    "analyst_minutes": 0
+   },
+   {
+    "day": "Tue",
+    "s06_runs": 20,
+    "canary_share": 0.0,
+    "candidate_params": null,
+    "candidate_runs": 0,
+    "candidate_ok": 0,
+    "failed_to_R3": 0,
+    "S06 at R0": 1.0,
+    "model steps at R0": 1.0,
+    "breaker_opened": false,
+    "aggregate_burn_page": false,
+    "first_failure": null,
+    "stopped": null,
+    "analyst_minutes": 0
+   },
+   {
+    "day": "Wed",
+    "s06_runs": 21,
+    "canary_share": 0.25,
+    "candidate_params": "fixed",
+    "candidate_runs": 6,
+    "candidate_ok": 6,
+    "failed_to_R3": 0,
+    "S06 at R0": 1.0,
+    "model steps at R0": 1.0,
+    "breaker_opened": false,
+    "aggregate_burn_page": false,
+    "first_failure": null,
+    "stopped": null,
+    "analyst_minutes": 0
+   },
+   {
+    "day": "Thu",
+    "s06_runs": 16,
+    "canary_share": 0.5,
+    "candidate_params": "fixed",
+    "candidate_runs": 6,
+    "candidate_ok": 6,
+    "failed_to_R3": 0,
+    "S06 at R0": 1.0,
+    "model steps at R0": 1.0,
+    "breaker_opened": false,
+    "aggregate_burn_page": false,
+    "first_failure": null,
+    "stopped": null,
+    "analyst_minutes": 0
+   },
+   {
+    "day": "Fri",
+    "s06_runs": 16,
+    "canary_share": 1.0,
+    "candidate_params": "fixed",
+    "candidate_runs": 14,
+    "candidate_ok": 14,
+    "failed_to_R3": 0,
+    "S06 at R0": 1.0,
+    "model steps at R0": 1.0,
+    "breaker_opened": false,
+    "aggregate_burn_page": false,
+    "first_failure": null,
+    "stopped": null,
+    "analyst_minutes": 0
+   }
+  ]
+ },
+ "executed": "2026-11-21T12:38:33Z"
+}

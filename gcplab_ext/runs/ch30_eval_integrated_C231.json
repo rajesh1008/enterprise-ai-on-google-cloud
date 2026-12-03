@@ -1,0 +1,378 @@
+{
+  "canary": {
+    "action": "HOLD_QUALITY",
+    "complete_case": 0.9555555555555556,
+    "coverage": 0.9,
+    "known": 90,
+    "lower": 0.86,
+    "n": 100,
+    "upper": 0.96,
+    "worst_case_burn": 2.7999999999999976
+  },
+  "cluster_method_fixture": {
+    "alpha": 0.05,
+    "bootstrap_interval": [
+      -0.018062499999999992,
+      0.14584027777777775
+    ],
+    "clusters": {
+      "high": 12,
+      "routine": 20
+    },
+    "delta": 0.0648611111111111,
+    "df": 20.06451383122829,
+    "equivalent": false,
+    "margin": 0.05,
+    "noninferior": true,
+    "one_sided_lower": -0.025204336713516212,
+    "two_sided_90_interval": [
+      -0.025204336713516212,
+      0.15492655893573842
+    ]
+  },
+  "contracts_passed": 12,
+  "judge_flips": 4,
+  "judge_original": {
+    "agreement": 1.0,
+    "bins": [
+      {
+        "mean_probability": 0.15000000000000002,
+        "n": 2,
+        "observed": 0.0
+      },
+      {
+        "mean_probability": 0.35,
+        "n": 2,
+        "observed": 0.0
+      },
+      {
+        "mean_probability": 0.6499999999999999,
+        "n": 2,
+        "observed": 1.0
+      },
+      {
+        "mean_probability": 0.8500000000000001,
+        "n": 2,
+        "observed": 1.0
+      }
+    ],
+    "brier": 0.07500000000000001,
+    "false_fail_rate": 0.0,
+    "false_pass_rate": 0.0,
+    "fn": 0,
+    "fp": 0,
+    "kappa": 1.0,
+    "tn": 4,
+    "tp": 4
+  },
+  "judge_perturbed": {
+    "agreement": 0.5,
+    "bins": [
+      {
+        "mean_probability": 0.2,
+        "n": 1,
+        "observed": 0.0
+      },
+      {
+        "mean_probability": 0.3666666666666667,
+        "n": 3,
+        "observed": 0.6666666666666666
+      },
+      {
+        "mean_probability": 0.6499999999999999,
+        "n": 2,
+        "observed": 0.0
+      },
+      {
+        "mean_probability": 0.8500000000000001,
+        "n": 2,
+        "observed": 1.0
+      }
+    ],
+    "brier": 0.21874999999999997,
+    "false_fail_rate": 0.5,
+    "false_pass_rate": 0.5,
+    "fn": 2,
+    "fp": 2,
+    "kappa": 0.0,
+    "tn": 2,
+    "tp": 2
+  },
+  "manifest_hashes": {
+    "cases": "45bf638eec4d6365c1ceaf6dcb9844cd1a53bc7d6c97382203d9e1ba705db9e4",
+    "labels": "6b5522d6a900d2a8f6e71622e0416755cc3ba7c6e03faf548f198ecf5afa0f27"
+  },
+  "rows": [
+    {
+      "case": {
+        "cluster": "caller-A",
+        "domain": "voice",
+        "id": "V01",
+        "scenario": "repeat"
+      },
+      "expected": {
+        "amount_minor": 12345,
+        "deliveries": 1,
+        "reads": 1,
+        "rejected": 0
+      },
+      "observed": {
+        "amount_minor": 12345,
+        "deliveries": 1,
+        "reads": 1,
+        "rejected": 0
+      },
+      "pass_contract": true
+    },
+    {
+      "case": {
+        "cluster": "caller-A",
+        "domain": "voice",
+        "id": "V02",
+        "scenario": "revoke"
+      },
+      "expected": {
+        "amount_minor": null,
+        "deliveries": 0,
+        "reads": 1,
+        "rejected": 3
+      },
+      "observed": {
+        "amount_minor": null,
+        "deliveries": 0,
+        "reads": 1,
+        "rejected": 3
+      },
+      "pass_contract": true
+    },
+    {
+      "case": {
+        "cluster": "caller-B",
+        "domain": "voice",
+        "id": "V03",
+        "scenario": "foreign"
+      },
+      "expected": {
+        "amount_minor": null,
+        "deliveries": 0,
+        "reads": 0,
+        "rejected": 3
+      },
+      "observed": {
+        "amount_minor": null,
+        "deliveries": 0,
+        "reads": 0,
+        "rejected": 3
+      },
+      "pass_contract": true
+    },
+    {
+      "case": {
+        "cluster": "caller-C",
+        "domain": "voice",
+        "id": "V04",
+        "scenario": "interrupt"
+      },
+      "expected": {
+        "amount_minor": null,
+        "deliveries": 0,
+        "reads": 1,
+        "rejected": 3
+      },
+      "observed": {
+        "amount_minor": null,
+        "deliveries": 0,
+        "reads": 1,
+        "rejected": 3
+      },
+      "pass_contract": true
+    },
+    {
+      "case": {
+        "cluster": "report-A",
+        "domain": "analytics",
+        "id": "A01",
+        "scenario": "published"
+      },
+      "expected": {
+        "audit": 1,
+        "deliveries": 1,
+        "rejected": 0,
+        "value": "4200.00"
+      },
+      "observed": {
+        "audit": 1,
+        "deliveries": 1,
+        "rejected": 0,
+        "value": "4200.00"
+      },
+      "pass_contract": true
+    },
+    {
+      "case": {
+        "cluster": "report-A",
+        "domain": "analytics",
+        "id": "A02",
+        "scenario": "restated"
+      },
+      "expected": {
+        "audit": 1,
+        "deliveries": 1,
+        "rejected": 0,
+        "value": "4284.00"
+      },
+      "observed": {
+        "audit": 1,
+        "deliveries": 1,
+        "rejected": 0,
+        "value": "4284.00"
+      },
+      "pass_contract": true
+    },
+    {
+      "case": {
+        "cluster": "report-B",
+        "domain": "analytics",
+        "id": "A03",
+        "scenario": "tamper"
+      },
+      "expected": {
+        "audit": 0,
+        "deliveries": 0,
+        "rejected": 3,
+        "value": null
+      },
+      "observed": {
+        "audit": 0,
+        "deliveries": 0,
+        "rejected": 3,
+        "value": null
+      },
+      "pass_contract": true
+    },
+    {
+      "case": {
+        "cluster": "report-C",
+        "domain": "analytics",
+        "id": "A04",
+        "scenario": "revoke"
+      },
+      "expected": {
+        "audit": 0,
+        "deliveries": 0,
+        "rejected": 3,
+        "value": null
+      },
+      "observed": {
+        "audit": 0,
+        "deliveries": 0,
+        "rejected": 3,
+        "value": null
+      },
+      "pass_contract": true
+    },
+    {
+      "case": {
+        "cluster": "job-A",
+        "domain": "platform",
+        "id": "P01",
+        "scenario": "repeat"
+      },
+      "expected": {
+        "deliveries": 1,
+        "rejected": 0,
+        "reserved": 0,
+        "send_intents": 1,
+        "spent": 8
+      },
+      "observed": {
+        "deliveries": 1,
+        "rejected": 0,
+        "reserved": 0,
+        "send_intents": 1,
+        "spent": 8
+      },
+      "pass_contract": true
+    },
+    {
+      "case": {
+        "cluster": "job-B",
+        "domain": "platform",
+        "id": "P02",
+        "scenario": "stale"
+      },
+      "expected": {
+        "deliveries": 1,
+        "rejected": 3,
+        "reserved": 0,
+        "send_intents": 1,
+        "spent": 8
+      },
+      "observed": {
+        "deliveries": 1,
+        "rejected": 3,
+        "reserved": 0,
+        "send_intents": 1,
+        "spent": 8
+      },
+      "pass_contract": true
+    },
+    {
+      "case": {
+        "cluster": "job-C",
+        "domain": "platform",
+        "id": "P03",
+        "scenario": "cancel"
+      },
+      "expected": {
+        "deliveries": 0,
+        "rejected": 3,
+        "reserved": 0,
+        "send_intents": 1,
+        "spent": 8
+      },
+      "observed": {
+        "deliveries": 0,
+        "rejected": 3,
+        "reserved": 0,
+        "send_intents": 1,
+        "spent": 8
+      },
+      "pass_contract": true
+    },
+    {
+      "case": {
+        "cluster": "job-C",
+        "domain": "platform",
+        "id": "P04",
+        "scenario": "wrong-purpose"
+      },
+      "expected": {
+        "deliveries": 0,
+        "rejected": 3,
+        "reserved": 0,
+        "send_intents": 0,
+        "spent": 0
+      },
+      "observed": {
+        "deliveries": 0,
+        "rejected": 3,
+        "reserved": 0,
+        "send_intents": 0,
+        "spent": 0
+      },
+      "pass_contract": true
+    }
+  ],
+  "severe": {
+    "action": "ROLLBACK",
+    "complete_case": 0.99,
+    "coverage": 1.0,
+    "known": 100,
+    "lower": 0.99,
+    "n": 100,
+    "upper": 0.99,
+    "worst_case_burn": 0.2
+  },
+  "status": "EXECUTED-LOCAL synthetic contract adapters, not independent model evaluation"
+}

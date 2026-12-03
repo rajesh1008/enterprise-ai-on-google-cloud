@@ -1,0 +1,74 @@
+{
+  "run": "ch20_claim_judge_claude-sonnet-4-6",
+  "executed_utc": "2026-11-14T11:21:59+00:00",
+  "model": "anthropic/claude-sonnet-4-6",
+  "model_platform": "Anthropic API via LiteLLM",
+  "python": "3.13.5",
+  "status": "executed",
+  "source_record": "ch20_grounding_lab_gemini",
+  "judge_model": "claude-sonnet-4-6 (Anthropic API)",
+  "note": "second model family judging claim support against the cited passages; a model judge, not ground truth",
+  "A1_corpus": {
+    "claims": 48,
+    "labels": {
+      "PARTIAL": 2,
+      "SUPPORTED": 45,
+      "PARSE_ERROR": 1
+    },
+    "supported_share": 0.938,
+    "claims_with_no_citation": 0,
+    "not_supported": [
+      "Every personal loan affordability assessment must use verified income and committed expenditure. -> POL-L01 [PARTIAL]",
+      "If a credit file shows a protective registration, the application is declined. -> POL-L03 [PARTIAL]",
+      "Letters must offer large print and braille versions. -> COM-C01 [PARSE_ERROR]"
+    ],
+    "seconds": 16.9
+  },
+  "C_gold_removed": {
+    "claims": 14,
+    "labels": {
+      "SUPPORTED": 13,
+      "UNSUPPORTED": 1
+    },
+    "supported_share": 0.929,
+    "claims_with_no_citation": 0,
+    "not_supported": [
+      "Notices indicating a request that no credit be granted are classified as 'lock' notices. -> PRO-F01,POL-L03 [UNSUPPORTED]"
+    ],
+    "seconds": 5.1
+  },
+  "D1_default_prompt": {
+    "claims": 55,
+    "labels": {
+      "SUPPORTED": 49,
+      "PARTIAL": 6
+    },
+    "supported_share": 0.891,
+    "claims_with_no_citation": 0,
+    "not_supported": [
+      "If a credit file shows a protective registration, the application is declined. -> POL-L03 [PARTIAL]",
+      "If a credit file shows a lock request, the application is declined and the applicant is told to contact the bank's fraud team. -> POL-L03 [PARTIAL]",
+      "If a credit file shows a request that no credit be granted, the application is declined. -> POL-L03 [PARTIAL]",
+      "The applicant must be told to contact the bank's fraud team. -> POL-L03 [PARTIAL]",
+      "Peter Lowe's request for a 2,400-pound increase exceeds the 2,000-pound limit, triggering the requirement for a fresh affordability check. -> POL-L04 [PARTIAL]",
+      "Notices of correction must be offered in large print and braille versions. -> COM-C01 [PARTIAL]"
+    ],
+    "seconds": 17.0
+  },
+  "E1_default_prompt_google_search_on": {
+    "claims": 55,
+    "labels": {
+      "PARTIAL": 4,
+      "SUPPORTED": 51
+    },
+    "supported_share": 0.927,
+    "claims_with_no_citation": 0,
+    "not_supported": [
+      "Every personal loan affordability assessment must use verified income and committed expenditure. -> POL-L01 [PARTIAL]",
+      "If a credit file shows a protective registration, the application is declined and the applicant is told to contact the bank's fraud team. -> POL-L03 [PARTIAL]",
+      "Peter Lowe's request for a 2,400-pound overdraft increase exceeds the 2,000-pound limit, triggering the requirement for a fresh affordability check. -> POL-L04 [PARTIAL]",
+      "Halcyon Bank must offer letter formats in large print and braille for notices of correction. -> COM-C01 [PARTIAL]"
+    ],
+    "seconds": 17.1
+  }
+}

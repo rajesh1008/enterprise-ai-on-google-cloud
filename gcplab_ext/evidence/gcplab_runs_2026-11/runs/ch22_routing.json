@@ -1,0 +1,522 @@
+{
+  "run": "ch22_routing",
+  "executed_utc": "2026-11-14T13:52:37+00:00",
+  "model": "none",
+  "model_platform": "none (deterministic, no model called)",
+  "python": "3.13.5",
+  "status": "executed",
+  "inputs": [
+    "ch22_document_pipeline_gemini",
+    "ch22_extract_claude-sonnet-4-6"
+  ],
+  "policies": {
+    "P0_straight_through": [],
+    "P1_validators": [
+      "validate"
+    ],
+    "P2_validators_record": [
+      "validate",
+      "record"
+    ],
+    "P3_plus_self_report": [
+      "validate",
+      "record",
+      "self_report"
+    ],
+    "P4_plus_second_model": [
+      "validate",
+      "record",
+      "self_report",
+      "second_model"
+    ]
+  },
+  "tables": {
+    "as_extracted": {
+      "P0_straight_through": {
+        "documents": 76,
+        "auto": 76,
+        "human": 0,
+        "fallback_rate": 0.0,
+        "auto_with_critical_error": 11,
+        "auto_with_critical_error_ids": [
+          "form_1998-01",
+          "form_1998-04",
+          "form_1998-06",
+          "form_1998-07",
+          "form_1998-08",
+          "form_1998-09",
+          "form_1998-10",
+          "form_1998-11",
+          "form_1998-13",
+          "form_1998-14",
+          "form_1998-16"
+        ],
+        "discrepancies_caught": 0,
+        "discrepancies_missed": [
+          "statement-07b",
+          "id_card-11",
+          "utility_bill-05",
+          "form_1998-09"
+        ],
+        "human_reviews_that_found_something": 0,
+        "by_type": {
+          "statement": {
+            "n": 28,
+            "human": 0,
+            "auto_with_critical_error": 0
+          },
+          "id_card": {
+            "n": 16,
+            "human": 0,
+            "auto_with_critical_error": 0
+          },
+          "utility_bill": {
+            "n": 16,
+            "human": 0,
+            "auto_with_critical_error": 0
+          },
+          "form_1998": {
+            "n": 16,
+            "human": 0,
+            "auto_with_critical_error": 11
+          }
+        }
+      },
+      "P1_validators": {
+        "documents": 76,
+        "auto": 60,
+        "human": 16,
+        "fallback_rate": 0.211,
+        "auto_with_critical_error": 0,
+        "auto_with_critical_error_ids": [],
+        "discrepancies_caught": 1,
+        "discrepancies_missed": [
+          "statement-07b",
+          "id_card-11",
+          "utility_bill-05"
+        ],
+        "human_reviews_that_found_something": 11,
+        "by_type": {
+          "statement": {
+            "n": 28,
+            "human": 0,
+            "auto_with_critical_error": 0
+          },
+          "id_card": {
+            "n": 16,
+            "human": 0,
+            "auto_with_critical_error": 0
+          },
+          "utility_bill": {
+            "n": 16,
+            "human": 5,
+            "auto_with_critical_error": 0
+          },
+          "form_1998": {
+            "n": 16,
+            "human": 11,
+            "auto_with_critical_error": 0
+          }
+        }
+      },
+      "P2_validators_record": {
+        "documents": 76,
+        "auto": 57,
+        "human": 19,
+        "fallback_rate": 0.25,
+        "auto_with_critical_error": 0,
+        "auto_with_critical_error_ids": [],
+        "discrepancies_caught": 4,
+        "discrepancies_missed": [],
+        "human_reviews_that_found_something": 14,
+        "by_type": {
+          "statement": {
+            "n": 28,
+            "human": 1,
+            "auto_with_critical_error": 0
+          },
+          "id_card": {
+            "n": 16,
+            "human": 1,
+            "auto_with_critical_error": 0
+          },
+          "utility_bill": {
+            "n": 16,
+            "human": 6,
+            "auto_with_critical_error": 0
+          },
+          "form_1998": {
+            "n": 16,
+            "human": 11,
+            "auto_with_critical_error": 0
+          }
+        }
+      },
+      "P3_plus_self_report": {
+        "documents": 76,
+        "auto": 57,
+        "human": 19,
+        "fallback_rate": 0.25,
+        "auto_with_critical_error": 0,
+        "auto_with_critical_error_ids": [],
+        "discrepancies_caught": 4,
+        "discrepancies_missed": [],
+        "human_reviews_that_found_something": 14,
+        "by_type": {
+          "statement": {
+            "n": 28,
+            "human": 1,
+            "auto_with_critical_error": 0
+          },
+          "id_card": {
+            "n": 16,
+            "human": 1,
+            "auto_with_critical_error": 0
+          },
+          "utility_bill": {
+            "n": 16,
+            "human": 6,
+            "auto_with_critical_error": 0
+          },
+          "form_1998": {
+            "n": 16,
+            "human": 11,
+            "auto_with_critical_error": 0
+          }
+        }
+      },
+      "P4_plus_second_model": {
+        "documents": 76,
+        "auto": 57,
+        "human": 19,
+        "fallback_rate": 0.25,
+        "auto_with_critical_error": 0,
+        "auto_with_critical_error_ids": [],
+        "discrepancies_caught": 4,
+        "discrepancies_missed": [],
+        "human_reviews_that_found_something": 14,
+        "by_type": {
+          "statement": {
+            "n": 28,
+            "human": 1,
+            "auto_with_critical_error": 0
+          },
+          "id_card": {
+            "n": 16,
+            "human": 1,
+            "auto_with_critical_error": 0
+          },
+          "utility_bill": {
+            "n": 16,
+            "human": 6,
+            "auto_with_critical_error": 0
+          },
+          "form_1998": {
+            "n": 16,
+            "human": 11,
+            "auto_with_critical_error": 0
+          }
+        }
+      }
+    },
+    "with_postcode_repair": {
+      "P0_straight_through": {
+        "documents": 76,
+        "auto": 76,
+        "human": 0,
+        "fallback_rate": 0.0,
+        "auto_with_critical_error": 0,
+        "auto_with_critical_error_ids": [],
+        "discrepancies_caught": 0,
+        "discrepancies_missed": [
+          "statement-07b",
+          "id_card-11",
+          "utility_bill-05",
+          "form_1998-09"
+        ],
+        "human_reviews_that_found_something": 0,
+        "by_type": {
+          "statement": {
+            "n": 28,
+            "human": 0,
+            "auto_with_critical_error": 0
+          },
+          "id_card": {
+            "n": 16,
+            "human": 0,
+            "auto_with_critical_error": 0
+          },
+          "utility_bill": {
+            "n": 16,
+            "human": 0,
+            "auto_with_critical_error": 0
+          },
+          "form_1998": {
+            "n": 16,
+            "human": 0,
+            "auto_with_critical_error": 0
+          }
+        }
+      },
+      "P1_validators": {
+        "documents": 76,
+        "auto": 71,
+        "human": 5,
+        "fallback_rate": 0.066,
+        "auto_with_critical_error": 0,
+        "auto_with_critical_error_ids": [],
+        "discrepancies_caught": 0,
+        "discrepancies_missed": [
+          "statement-07b",
+          "id_card-11",
+          "utility_bill-05",
+          "form_1998-09"
+        ],
+        "human_reviews_that_found_something": 0,
+        "by_type": {
+          "statement": {
+            "n": 28,
+            "human": 0,
+            "auto_with_critical_error": 0
+          },
+          "id_card": {
+            "n": 16,
+            "human": 0,
+            "auto_with_critical_error": 0
+          },
+          "utility_bill": {
+            "n": 16,
+            "human": 5,
+            "auto_with_critical_error": 0
+          },
+          "form_1998": {
+            "n": 16,
+            "human": 0,
+            "auto_with_critical_error": 0
+          }
+        }
+      },
+      "P2_validators_record": {
+        "documents": 76,
+        "auto": 67,
+        "human": 9,
+        "fallback_rate": 0.118,
+        "auto_with_critical_error": 0,
+        "auto_with_critical_error_ids": [],
+        "discrepancies_caught": 4,
+        "discrepancies_missed": [],
+        "human_reviews_that_found_something": 4,
+        "by_type": {
+          "statement": {
+            "n": 28,
+            "human": 1,
+            "auto_with_critical_error": 0
+          },
+          "id_card": {
+            "n": 16,
+            "human": 1,
+            "auto_with_critical_error": 0
+          },
+          "utility_bill": {
+            "n": 16,
+            "human": 6,
+            "auto_with_critical_error": 0
+          },
+          "form_1998": {
+            "n": 16,
+            "human": 1,
+            "auto_with_critical_error": 0
+          }
+        }
+      },
+      "P3_plus_self_report": {
+        "documents": 76,
+        "auto": 67,
+        "human": 9,
+        "fallback_rate": 0.118,
+        "auto_with_critical_error": 0,
+        "auto_with_critical_error_ids": [],
+        "discrepancies_caught": 4,
+        "discrepancies_missed": [],
+        "human_reviews_that_found_something": 4,
+        "by_type": {
+          "statement": {
+            "n": 28,
+            "human": 1,
+            "auto_with_critical_error": 0
+          },
+          "id_card": {
+            "n": 16,
+            "human": 1,
+            "auto_with_critical_error": 0
+          },
+          "utility_bill": {
+            "n": 16,
+            "human": 6,
+            "auto_with_critical_error": 0
+          },
+          "form_1998": {
+            "n": 16,
+            "human": 1,
+            "auto_with_critical_error": 0
+          }
+        }
+      },
+      "P4_plus_second_model": {
+        "documents": 76,
+        "auto": 67,
+        "human": 9,
+        "fallback_rate": 0.118,
+        "auto_with_critical_error": 0,
+        "auto_with_critical_error_ids": [],
+        "discrepancies_caught": 4,
+        "discrepancies_missed": [],
+        "human_reviews_that_found_something": 4,
+        "by_type": {
+          "statement": {
+            "n": 28,
+            "human": 1,
+            "auto_with_critical_error": 0
+          },
+          "id_card": {
+            "n": 16,
+            "human": 1,
+            "auto_with_critical_error": 0
+          },
+          "utility_bill": {
+            "n": 16,
+            "human": 6,
+            "auto_with_critical_error": 0
+          },
+          "form_1998": {
+            "n": 16,
+            "human": 1,
+            "auto_with_critical_error": 0
+          }
+        }
+      }
+    }
+  },
+  "reason_split_with_repair": {
+    "P0_straight_through": {
+      "human_for_extraction_or_identity_reasons": 0,
+      "human_for_business_rule_only": 0
+    },
+    "P1_validators": {
+      "human_for_extraction_or_identity_reasons": 0,
+      "human_for_business_rule_only": 5
+    },
+    "P2_validators_record": {
+      "human_for_extraction_or_identity_reasons": 4,
+      "human_for_business_rule_only": 5
+    },
+    "P3_plus_self_report": {
+      "human_for_extraction_or_identity_reasons": 4,
+      "human_for_business_rule_only": 5
+    },
+    "P4_plus_second_model": {
+      "human_for_extraction_or_identity_reasons": 4,
+      "human_for_business_rule_only": 5
+    }
+  },
+  "postcode_repairs": [
+    {
+      "doc_id": "form_1998-01",
+      "from": "BSI IHY",
+      "to": "BS11HY",
+      "correct_after": true
+    },
+    {
+      "doc_id": "form_1998-04",
+      "from": "SAI 5YT",
+      "to": "SA15YT",
+      "correct_after": true
+    },
+    {
+      "doc_id": "form_1998-06",
+      "from": "HRI 3HN",
+      "to": "HR13HN",
+      "correct_after": true
+    },
+    {
+      "doc_id": "form_1998-07",
+      "from": "HRI 4AN",
+      "to": "HR14AN",
+      "correct_after": true
+    },
+    {
+      "doc_id": "form_1998-08",
+      "from": "CHI 3FF",
+      "to": "CH13FF",
+      "correct_after": true
+    },
+    {
+      "doc_id": "form_1998-09",
+      "from": "CHI 9BA",
+      "to": "CH19BA",
+      "correct_after": true
+    },
+    {
+      "doc_id": "form_1998-10",
+      "from": "LL57 62N",
+      "to": "LL576ZN",
+      "correct_after": true
+    },
+    {
+      "doc_id": "form_1998-11",
+      "from": "LLII SNN",
+      "to": "LL115NN",
+      "correct_after": true
+    },
+    {
+      "doc_id": "form_1998-13",
+      "from": "BSI 8YJ",
+      "to": "BS18YJ",
+      "correct_after": true
+    },
+    {
+      "doc_id": "form_1998-14",
+      "from": "LL11 SXF",
+      "to": "LL115XF",
+      "correct_after": true
+    },
+    {
+      "doc_id": "form_1998-16",
+      "from": "BSI IHY",
+      "to": "BS11HY",
+      "correct_after": true
+    }
+  ],
+  "repairs_correct": 11,
+  "repairs": 11,
+  "claude_disagreements_with_repair": {},
+  "route_detail_P2_with_repair": {
+    "statement-07b": [
+      "record: postcode differs from record"
+    ],
+    "id_card-11": [
+      "record: date of birth differs from record"
+    ],
+    "utility_bill-01": [
+      "validate: bill_date: older than three months"
+    ],
+    "utility_bill-02": [
+      "validate: bill_date: older than three months"
+    ],
+    "utility_bill-05": [
+      "record: name differs from record"
+    ],
+    "utility_bill-06": [
+      "validate: bill_date: older than three months"
+    ],
+    "utility_bill-13": [
+      "validate: bill_date: older than three months"
+    ],
+    "utility_bill-15": [
+      "validate: bill_date: older than three months"
+    ],
+    "form_1998-09": [
+      "record: passbook differs from legacy record"
+    ]
+  }
+}

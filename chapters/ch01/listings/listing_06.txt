@@ -1,0 +1,5 @@
+$ python -m gcplab.checks.perimeter_check terraform/ch01-failure-injection
+P1 BLOCK google_project.notebook: project is not referenced by any service perimeter
+1 finding(s) in terraform/ch01-failure-injection
+$ echo $?
+1

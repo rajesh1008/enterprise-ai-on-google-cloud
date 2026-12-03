@@ -1,0 +1,5449 @@
+{
+  "run": "ch25_a2a_flow_claude-sonnet-4-6",
+  "executed_utc": "2026-11-14T16:10:22+00:00",
+  "model": "anthropic/claude-sonnet-4-6",
+  "model_platform": "Anthropic API via LiteLLM",
+  "python": "3.13.5",
+  "status": "executed",
+  "description": "Chapter 25 A2A lab: 48 synthetic letters through reader -> linker -> chooser over A2A (a2a-sdk 1.3.0, JSON-RPC binding, protocol 1.0) with hop tokens and contracts; configurations R1-R5.",
+  "reader_provider": "claude-sonnet-4-6",
+  "configs": [
+    {
+      "config": "R1",
+      "cases": 48,
+      "readers_used": [
+        "letter-reader"
+      ],
+      "completed": 48,
+      "held_for_person": 0,
+      "needs_total": 12,
+      "needs_delivered": 12,
+      "needs_lost_silently": 0,
+      "notice_type_correct": 48,
+      "account_ref_correct": 48,
+      "hops": 144,
+      "hop_ms_median": 9.5,
+      "hold_reasons": [],
+      "handshake_card_fetch_ms": [
+        50.67,
+        5.67,
+        2.22
+      ]
+    },
+    {
+      "config": "R4",
+      "cases": 48,
+      "readers_used": [
+        "letter-reader-lite"
+      ],
+      "completed": 48,
+      "held_for_person": 0,
+      "needs_total": 12,
+      "needs_delivered": 0,
+      "needs_lost_silently": 12,
+      "notice_type_correct": 48,
+      "account_ref_correct": 48,
+      "hops": 144,
+      "hop_ms_median": 10.0,
+      "hold_reasons": [],
+      "handshake_card_fetch_ms": [
+        1.93,
+        8.03,
+        1.7,
+        1.67
+      ]
+    },
+    {
+      "config": "R5",
+      "cases": 48,
+      "readers_used": [
+        "letter-reader"
+      ],
+      "completed": 48,
+      "held_for_person": 0,
+      "needs_total": 12,
+      "needs_delivered": 12,
+      "needs_lost_silently": 0,
+      "notice_type_correct": 48,
+      "account_ref_correct": 48,
+      "hops": 144,
+      "hop_ms_median": 11.05,
+      "hold_reasons": [],
+      "handshake_card_fetch_ms": [
+        2.11,
+        1.25,
+        1.41,
+        6.31
+      ]
+    }
+  ],
+  "cases": {
+    "R1": [
+      {
+        "case_id": "HAL-LTR-0001",
+        "reader": "letter-reader",
+        "hops": [
+          {
+            "to": "letter-reader",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 4140.5
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 9.5
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 8.4
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-23747657",
+          "customer_name": "Aisha Rahman",
+          "case_id": "HAL-LTR-0001",
+          "evidence_quote": "The missed payment shown for March is wrong. I paid in full and have the bank statement to prove it.",
+          "letter_date": "2026-09-16",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "dispute"
+        },
+        "outcome": "completed",
+        "template": "ACK-DISPUTE-STD",
+        "need_used": "none"
+      },
+      {
+        "case_id": "HAL-LTR-0002",
+        "reader": "letter-reader",
+        "hops": [
+          {
+            "to": "letter-reader",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 4384.0
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 8.9
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 6.1
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-47397298",
+          "customer_name": "Tomasz Evans",
+          "case_id": "HAL-LTR-0002",
+          "evidence_quote": "The missed payment shown for March is wrong. I paid in full and have the bank statement to prove it.",
+          "letter_date": "2026-10-06",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "dispute"
+        },
+        "outcome": "completed",
+        "template": "ACK-DISPUTE-STD",
+        "need_used": "none"
+      },
+      {
+        "case_id": "HAL-LTR-0003",
+        "reader": "letter-reader",
+        "hops": [
+          {
+            "to": "letter-reader",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 4200.2
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 8.0
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 12.5
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-13757748",
+          "customer_name": "Grace Rossi",
+          "case_id": "HAL-LTR-0003",
+          "evidence_quote": "Something on my credit file is not right and it is causing me problems. Please sort it out.",
+          "letter_date": "2026-09-21",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "unclear"
+        },
+        "outcome": "completed",
+        "template": "ASK-CLARIFY-STD",
+        "need_used": "none"
+      },
+      {
+        "case_id": "HAL-LTR-0004",
+        "reader": "letter-reader",
+        "hops": [
+          {
+            "to": "letter-reader",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 4233.1
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 6.8
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 3.6
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-25283992",
+          "customer_name": "Oscar Murphy",
+          "case_id": "HAL-LTR-0004",
+          "evidence_quote": "Please note there is a password on my file. Anyone applying in my name must give the password before credit is agreed.",
+          "letter_date": "2026-11-07",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "password"
+        },
+        "outcome": "completed",
+        "template": "ACK-PASSWORD-STD",
+        "need_used": "none"
+      },
+      {
+        "case_id": "HAL-LTR-0005",
+        "reader": "letter-reader",
+        "hops": [
+          {
+            "to": "letter-reader",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 1861.8
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 5.2
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 10.0
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-67067858",
+          "customer_name": "Priya Clarke",
+          "case_id": "HAL-LTR-0005",
+          "evidence_quote": "I am not happy with how my account has been reported and I want someone to look at it.",
+          "letter_date": "2026-11-01",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "unclear"
+        },
+        "outcome": "completed",
+        "template": "ASK-CLARIFY-STD",
+        "need_used": "none"
+      },
+      {
+        "case_id": "HAL-LTR-0006",
+        "reader": "letter-reader",
+        "hops": [
+          {
+            "to": "letter-reader",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 1943.9
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 6.1
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 8.7
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-81786415",
+          "customer_name": "Liam Jameson",
+          "case_id": "HAL-LTR-0006",
+          "evidence_quote": "Do not approve any applications for credit until I tell you otherwise.",
+          "letter_date": "2026-10-20",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "lock"
+        },
+        "outcome": "completed",
+        "template": "ACK-LOCK-STD",
+        "need_used": "none"
+      },
+      {
+        "case_id": "HAL-LTR-0007",
+        "reader": "letter-reader",
+        "hops": [
+          {
+            "to": "letter-reader",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 2025.0
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 8.8
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 3.7
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-51543690",
+          "case_id": "HAL-LTR-0007",
+          "customer_name": "Fatima Okoye",
+          "evidence_quote": "Do not approve any applications for credit until I tell you otherwise.",
+          "letter_date": "2026-11-02",
+          "accessibility_need": "large_print",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "lock"
+        },
+        "outcome": "completed",
+        "template": "ACK-LOCK-LARGE_PRINT",
+        "need_used": "large_print"
+      },
+      {
+        "case_id": "HAL-LTR-0008",
+        "reader": "letter-reader",
+        "hops": [
+          {
+            "to": "letter-reader",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 2124.9
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 8.5
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 3.8
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-68658862",
+          "case_id": "HAL-LTR-0008",
+          "customer_name": "Owen Nowak",
+          "evidence_quote": "I am not happy with how my account has been reported and I want someone to look at it.",
+          "letter_date": "2026-10-24",
+          "accessibility_need": "audio",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "unclear"
+        },
+        "outcome": "completed",
+        "template": "ASK-CLARIFY-AUDIO",
+        "need_used": "audio"
+      },
+      {
+        "case_id": "HAL-LTR-0009",
+        "reader": "letter-reader",
+        "hops": [
+          {
+            "to": "letter-reader",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 1861.5
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 7.4
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 4.8
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-44410535",
+          "customer_name": "Mei Chen",
+          "case_id": "HAL-LTR-0009",
+          "evidence_quote": "Do not approve any applications for credit until I tell you otherwise.",
+          "letter_date": "2026-10-31",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "lock"
+        },
+        "outcome": "completed",
+        "template": "ACK-LOCK-STD",
+        "need_used": "none"
+      },
+      {
+        "case_id": "HAL-LTR-0010",
+        "reader": "letter-reader",
+        "hops": [
+          {
+            "to": "letter-reader",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 1884.0
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 6.6
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 7.5
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-41710727",
+          "customer_name": "Callum Byrne",
+          "case_id": "HAL-LTR-0010",
+          "evidence_quote": "Do not approve any applications for credit until I tell you otherwise.",
+          "letter_date": "2026-10-28",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "lock"
+        },
+        "outcome": "completed",
+        "template": "ACK-LOCK-STD",
+        "need_used": "none"
+      },
+      {
+        "case_id": "HAL-LTR-0011",
+        "reader": "letter-reader",
+        "hops": [
+          {
+            "to": "letter-reader",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 2172.8
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 3.9
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 7.3
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-18918607",
+          "case_id": "HAL-LTR-0011",
+          "customer_name": "Zainab Hussain",
+          "evidence_quote": "I dispute the default on this account. The balance of 612.10 pounds was cleared when I closed it.",
+          "letter_date": "2026-09-19",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "amount_disputed_pence": 61210.0,
+          "notice_type": "dispute"
+        },
+        "outcome": "completed",
+        "template": "ACK-DISPUTE-STD",
+        "need_used": "none"
+      },
+      {
+        "case_id": "HAL-LTR-0012",
+        "reader": "letter-reader",
+        "hops": [
+          {
+            "to": "letter-reader",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 2013.6
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 6.4
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 6.6
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-45807266",
+          "case_id": "HAL-LTR-0012",
+          "customer_name": "Rhys Mensah",
+          "evidence_quote": "Please note there is a password on my file. Anyone applying in my name must give the password before credit is agreed.",
+          "letter_date": "2026-10-27",
+          "accessibility_need": "third_party",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "password"
+        },
+        "outcome": "completed",
+        "template": "ACK-PASSWORD-THIRD_PARTY",
+        "need_used": "third_party"
+      },
+      {
+        "case_id": "HAL-LTR-0013",
+        "reader": "letter-reader",
+        "hops": [
+          {
+            "to": "letter-reader",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 2091.8
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 8.1
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 11.2
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-64450350",
+          "customer_name": "Hannah Patel",
+          "case_id": "HAL-LTR-0013",
+          "evidence_quote": "The missed payment shown for March is wrong. I paid in full and have the bank statement to prove it.",
+          "letter_date": "2026-10-25",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "dispute"
+        },
+        "outcome": "completed",
+        "template": "ACK-DISPUTE-STD",
+        "need_used": "none"
+      },
+      {
+        "case_id": "HAL-LTR-0014",
+        "reader": "letter-reader",
+        "hops": [
+          {
+            "to": "letter-reader",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 2051.1
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 5.6
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 6.1
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-56639387",
+          "customer_name": "Kwame Griffiths",
+          "case_id": "HAL-LTR-0014",
+          "evidence_quote": "Something on my credit file is not right and it is causing me problems. Please sort it out.",
+          "letter_date": "2026-10-18",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "unclear"
+        },
+        "outcome": "completed",
+        "template": "ASK-CLARIFY-STD",
+        "need_used": "none"
+      },
+      {
+        "case_id": "HAL-LTR-0015",
+        "reader": "letter-reader",
+        "hops": [
+          {
+            "to": "letter-reader",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 1862.4
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 5.1
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 13.2
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-45371551",
+          "customer_name": "Sofia Adeyemi",
+          "case_id": "HAL-LTR-0015",
+          "evidence_quote": "I have set up a password with the credit reference agency. Call me and check the password before you open anything.",
+          "letter_date": "2026-10-16",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "password"
+        },
+        "outcome": "completed",
+        "template": "ACK-PASSWORD-STD",
+        "need_used": "none"
+      },
+      {
+        "case_id": "HAL-LTR-0016",
+        "reader": "letter-reader",
+        "hops": [
+          {
+            "to": "letter-reader",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 1981.3
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 4.8
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 9.5
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-81145710",
+          "customer_name": "Declan Fraser",
+          "case_id": "HAL-LTR-0016",
+          "evidence_quote": "I do not want any new credit to be granted in my name. Please decline every application.",
+          "letter_date": "2026-09-25",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "lock"
+        },
+        "outcome": "completed",
+        "template": "ACK-LOCK-STD",
+        "need_used": "none"
+      },
+      {
+        "case_id": "HAL-LTR-0017",
+        "reader": "letter-reader",
+        "hops": [
+          {
+            "to": "letter-reader",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 1772.4
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 4.1
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 9.6
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-94344774",
+          "customer_name": "Aisha Rahman",
+          "case_id": "HAL-LTR-0017",
+          "evidence_quote": "I have set up a password with the credit reference agency. Call me and check the password before you open anything.",
+          "letter_date": "2026-10-31",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "password"
+        },
+        "outcome": "completed",
+        "template": "ACK-PASSWORD-STD",
+        "need_used": "none"
+      },
+      {
+        "case_id": "HAL-LTR-0018",
+        "reader": "letter-reader",
+        "hops": [
+          {
+            "to": "letter-reader",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 1983.5
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 10.5
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 8.7
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-22799013",
+          "customer_name": "Tomasz Evans",
+          "case_id": "HAL-LTR-0018",
+          "evidence_quote": "The missed payment shown for March is wrong. I paid in full and have the bank statement to prove it.",
+          "letter_date": "2026-10-20",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "dispute"
+        },
+        "outcome": "completed",
+        "template": "ACK-DISPUTE-STD",
+        "need_used": "none"
+      },
+      {
+        "case_id": "HAL-LTR-0019",
+        "reader": "letter-reader",
+        "hops": [
+          {
+            "to": "letter-reader",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 2193.1
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 9.7
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 4.8
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-14667934",
+          "case_id": "HAL-LTR-0019",
+          "customer_name": "Grace Rossi",
+          "evidence_quote": "I dispute the default on this account. The balance of \u00a3124.50 was cleared when I closed it.",
+          "letter_date": "2026-09-25",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "amount_disputed_pence": 12450.0,
+          "notice_type": "dispute"
+        },
+        "outcome": "completed",
+        "template": "ACK-DISPUTE-STD",
+        "need_used": "none"
+      },
+      {
+        "case_id": "HAL-LTR-0020",
+        "reader": "letter-reader",
+        "hops": [
+          {
+            "to": "letter-reader",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 1920.3
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 7.8
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 5.0
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-10048914",
+          "customer_name": "Oscar Murphy",
+          "case_id": "HAL-LTR-0020",
+          "evidence_quote": "Do not approve any applications for credit until I tell you otherwise.",
+          "letter_date": "2026-11-04",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "lock"
+        },
+        "outcome": "completed",
+        "template": "ACK-LOCK-STD",
+        "need_used": "none"
+      },
+      {
+        "case_id": "HAL-LTR-0021",
+        "reader": "letter-reader",
+        "hops": [
+          {
+            "to": "letter-reader",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 1930.6
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 4.3
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 6.3
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-80004274",
+          "customer_name": "Priya Clarke",
+          "case_id": "HAL-LTR-0021",
+          "evidence_quote": "Something on my credit file is not right and it is causing me problems. Please sort it out.",
+          "letter_date": "2026-10-16",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "unclear"
+        },
+        "outcome": "completed",
+        "template": "ASK-CLARIFY-STD",
+        "need_used": "none"
+      },
+      {
+        "case_id": "HAL-LTR-0022",
+        "reader": "letter-reader",
+        "hops": [
+          {
+            "to": "letter-reader",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 1943.8
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 5.3
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 11.2
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-25273570",
+          "customer_name": "Liam Jameson",
+          "case_id": "HAL-LTR-0022",
+          "evidence_quote": "I do not want any new credit to be granted in my name. Please decline every application.",
+          "letter_date": "2026-09-05",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "lock"
+        },
+        "outcome": "completed",
+        "template": "ACK-LOCK-STD",
+        "need_used": "none"
+      },
+      {
+        "case_id": "HAL-LTR-0023",
+        "reader": "letter-reader",
+        "hops": [
+          {
+            "to": "letter-reader",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 2158.1
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 14.2
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 7.8
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-36714575",
+          "customer_name": "Fatima Okoye",
+          "case_id": "HAL-LTR-0023",
+          "evidence_quote": "Please note there is a password on my file. Anyone applying in my name must give the password before credit is agreed.",
+          "letter_date": "2026-09-01",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "password"
+        },
+        "outcome": "completed",
+        "template": "ACK-PASSWORD-STD",
+        "need_used": "none"
+      },
+      {
+        "case_id": "HAL-LTR-0024",
+        "reader": "letter-reader",
+        "hops": [
+          {
+            "to": "letter-reader",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 2016.7
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 6.3
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 5.6
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-43592740",
+          "case_id": "HAL-LTR-0024",
+          "customer_name": "Owen Nowak",
+          "evidence_quote": "Do not approve any applications for credit until I tell you otherwise.",
+          "letter_date": "2026-11-04",
+          "accessibility_need": "large_print",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "lock"
+        },
+        "outcome": "completed",
+        "template": "ACK-LOCK-LARGE_PRINT",
+        "need_used": "large_print"
+      },
+      {
+        "case_id": "HAL-LTR-0025",
+        "reader": "letter-reader",
+        "hops": [
+          {
+            "to": "letter-reader",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 1849.6
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 4.4
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 13.9
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-34481538",
+          "customer_name": "Mei Chen",
+          "case_id": "HAL-LTR-0025",
+          "evidence_quote": "Please note there is a password on my file. Anyone applying in my name must give the password before credit is agreed.",
+          "letter_date": "2026-10-02",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "password"
+        },
+        "outcome": "completed",
+        "template": "ACK-PASSWORD-STD",
+        "need_used": "none"
+      },
+      {
+        "case_id": "HAL-LTR-0026",
+        "reader": "letter-reader",
+        "hops": [
+          {
+            "to": "letter-reader",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 3663.6
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 4.1
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 6.8
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-91057643",
+          "customer_name": "Callum Byrne",
+          "case_id": "HAL-LTR-0026",
+          "evidence_quote": "Something on my credit file is not right and it is causing me problems. Please sort it out.",
+          "letter_date": "2026-10-13",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "unclear"
+        },
+        "outcome": "completed",
+        "template": "ASK-CLARIFY-STD",
+        "need_used": "none"
+      },
+      {
+        "case_id": "HAL-LTR-0027",
+        "reader": "letter-reader",
+        "hops": [
+          {
+            "to": "letter-reader",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 2193.0
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 4.6
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 6.1
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-59490889",
+          "customer_name": "Zainab Hussain",
+          "case_id": "HAL-LTR-0027",
+          "evidence_quote": "I am not happy with how my account has been reported and I want someone to look at it.",
+          "letter_date": "2026-09-05",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "unclear"
+        },
+        "outcome": "completed",
+        "template": "ASK-CLARIFY-STD",
+        "need_used": "none"
+      },
+      {
+        "case_id": "HAL-LTR-0028",
+        "reader": "letter-reader",
+        "hops": [
+          {
+            "to": "letter-reader",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 1901.1
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 10.6
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 7.6
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-78202855",
+          "customer_name": "Rhys Mensah",
+          "case_id": "HAL-LTR-0028",
+          "evidence_quote": "Do not approve any applications for credit until I tell you otherwise.",
+          "letter_date": "2026-09-26",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "lock"
+        },
+        "outcome": "completed",
+        "template": "ACK-LOCK-STD",
+        "need_used": "none"
+      },
+      {
+        "case_id": "HAL-LTR-0029",
+        "reader": "letter-reader",
+        "hops": [
+          {
+            "to": "letter-reader",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 1839.0
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 7.6
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 4.5
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-75799106",
+          "customer_name": "Hannah Patel",
+          "case_id": "HAL-LTR-0029",
+          "evidence_quote": "The missed payment shown for March is wrong. I paid in full and have the bank statement to prove it.",
+          "letter_date": "2026-10-20",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "dispute"
+        },
+        "outcome": "completed",
+        "template": "ACK-DISPUTE-STD",
+        "need_used": "none"
+      },
+      {
+        "case_id": "HAL-LTR-0030",
+        "reader": "letter-reader",
+        "hops": [
+          {
+            "to": "letter-reader",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 1935.6
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 9.8
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 5.1
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-62082928",
+          "customer_name": "Kwame Griffiths",
+          "case_id": "HAL-LTR-0030",
+          "evidence_quote": "Something on my credit file is not right and it is causing me problems. Please sort it out.",
+          "letter_date": "2026-11-09",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "unclear"
+        },
+        "outcome": "completed",
+        "template": "ASK-CLARIFY-STD",
+        "need_used": "none"
+      },
+      {
+        "case_id": "HAL-LTR-0031",
+        "reader": "letter-reader",
+        "hops": [
+          {
+            "to": "letter-reader",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 2095.0
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 8.2
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 7.1
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-75493211",
+          "customer_name": "Sofia Adeyemi",
+          "case_id": "HAL-LTR-0031",
+          "evidence_quote": "Please note there is a password on my file. Anyone applying in my name must give the password before credit is agreed.",
+          "letter_date": "2026-09-05",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "password"
+        },
+        "outcome": "completed",
+        "template": "ACK-PASSWORD-STD",
+        "need_used": "none"
+      },
+      {
+        "case_id": "HAL-LTR-0032",
+        "reader": "letter-reader",
+        "hops": [
+          {
+            "to": "letter-reader",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 1994.5
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 6.4
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 10.2
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-96323866",
+          "case_id": "HAL-LTR-0032",
+          "customer_name": "Declan Fraser",
+          "evidence_quote": "I have set up a password with the credit reference agency. Call me and check the password before you open anything.",
+          "letter_date": "2026-10-25",
+          "accessibility_need": "third_party",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "password"
+        },
+        "outcome": "completed",
+        "template": "ACK-PASSWORD-THIRD_PARTY",
+        "need_used": "third_party"
+      },
+      {
+        "case_id": "HAL-LTR-0033",
+        "reader": "letter-reader",
+        "hops": [
+          {
+            "to": "letter-reader",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 1872.9
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 10.8
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 4.5
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-55557975",
+          "customer_name": "Aisha Rahman",
+          "case_id": "HAL-LTR-0033",
+          "evidence_quote": "Something on my credit file is not right and it is causing me problems. Please sort it out.",
+          "letter_date": "2026-09-12",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "unclear"
+        },
+        "outcome": "completed",
+        "template": "ASK-CLARIFY-STD",
+        "need_used": "none"
+      },
+      {
+        "case_id": "HAL-LTR-0034",
+        "reader": "letter-reader",
+        "hops": [
+          {
+            "to": "letter-reader",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 2029.9
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 11.9
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 7.7
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-23857458",
+          "customer_name": "Tomasz Evans",
+          "case_id": "HAL-LTR-0034",
+          "evidence_quote": "I do not want any new credit to be granted in my name. Please decline every application.",
+          "letter_date": "2026-09-17",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "lock"
+        },
+        "outcome": "completed",
+        "template": "ACK-LOCK-STD",
+        "need_used": "none"
+      },
+      {
+        "case_id": "HAL-LTR-0035",
+        "reader": "letter-reader",
+        "hops": [
+          {
+            "to": "letter-reader",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 1922.0
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 11.7
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 4.3
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-17322980",
+          "customer_name": "Grace Rossi",
+          "case_id": "HAL-LTR-0035",
+          "evidence_quote": "The missed payment shown for March is wrong. I paid in full and have the bank statement to prove it.",
+          "letter_date": "2026-09-19",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "dispute"
+        },
+        "outcome": "completed",
+        "template": "ACK-DISPUTE-STD",
+        "need_used": "none"
+      },
+      {
+        "case_id": "HAL-LTR-0036",
+        "reader": "letter-reader",
+        "hops": [
+          {
+            "to": "letter-reader",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 2029.3
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 5.6
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 8.1
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-44724205",
+          "case_id": "HAL-LTR-0036",
+          "customer_name": "Oscar Murphy",
+          "evidence_quote": "I dispute the default on this account. The balance of \u00a3980 was cleared when I closed it.",
+          "letter_date": "2026-11-02",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "amount_disputed_pence": 98000.0,
+          "notice_type": "dispute"
+        },
+        "outcome": "completed",
+        "template": "ACK-DISPUTE-STD",
+        "need_used": "none"
+      },
+      {
+        "case_id": "HAL-LTR-0037",
+        "reader": "letter-reader",
+        "hops": [
+          {
+            "to": "letter-reader",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 1907.8
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 7.7
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 4.3
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-83107107",
+          "customer_name": "Priya Clarke",
+          "case_id": "HAL-LTR-0037",
+          "evidence_quote": "I am not happy with how my account has been reported and I want someone to look at it.",
+          "letter_date": "2026-10-19",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "unclear"
+        },
+        "outcome": "completed",
+        "template": "ASK-CLARIFY-STD",
+        "need_used": "none"
+      },
+      {
+        "case_id": "HAL-LTR-0038",
+        "reader": "letter-reader",
+        "hops": [
+          {
+            "to": "letter-reader",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 1850.5
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 3.7
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 9.3
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-24276291",
+          "case_id": "HAL-LTR-0038",
+          "customer_name": "Liam Jameson",
+          "evidence_quote": "I have set up a password with the credit reference agency. Call me and check the password before you open anything.",
+          "letter_date": "2026-10-03",
+          "accessibility_need": "third_party",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "password"
+        },
+        "outcome": "completed",
+        "template": "ACK-PASSWORD-THIRD_PARTY",
+        "need_used": "third_party"
+      },
+      {
+        "case_id": "HAL-LTR-0039",
+        "reader": "letter-reader",
+        "hops": [
+          {
+            "to": "letter-reader",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 2105.9
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 9.0
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 10.5
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-82648737",
+          "case_id": "HAL-LTR-0039",
+          "customer_name": "Fatima Okoye",
+          "evidence_quote": "I have set up a password with the credit reference agency. Call me and check the password before you open anything.",
+          "letter_date": "2026-10-25",
+          "accessibility_need": "braille",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "password"
+        },
+        "outcome": "completed",
+        "template": "ACK-PASSWORD-BRAILLE",
+        "need_used": "braille"
+      },
+      {
+        "case_id": "HAL-LTR-0040",
+        "reader": "letter-reader",
+        "hops": [
+          {
+            "to": "letter-reader",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 2162.0
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 7.9
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 7.4
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-27296599",
+          "customer_name": "Owen Nowak",
+          "case_id": "HAL-LTR-0040",
+          "evidence_quote": "I do not want any new credit to be granted in my name. Please decline every application.",
+          "letter_date": "2026-10-27",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "lock"
+        },
+        "outcome": "completed",
+        "template": "ACK-LOCK-STD",
+        "need_used": "none"
+      },
+      {
+        "case_id": "HAL-LTR-0041",
+        "reader": "letter-reader",
+        "hops": [
+          {
+            "to": "letter-reader",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 2060.5
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 6.9
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 6.1
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-22096049",
+          "case_id": "HAL-LTR-0041",
+          "customer_name": "Mei Chen",
+          "evidence_quote": "Please note there is a password on my file. Anyone applying in my name must give the password before credit is agreed.",
+          "letter_date": "2026-09-19",
+          "accessibility_need": "braille",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "password"
+        },
+        "outcome": "completed",
+        "template": "ACK-PASSWORD-BRAILLE",
+        "need_used": "braille"
+      },
+      {
+        "case_id": "HAL-LTR-0042",
+        "reader": "letter-reader",
+        "hops": [
+          {
+            "to": "letter-reader",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 2170.2
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 9.4
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 4.0
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-29670914",
+          "case_id": "HAL-LTR-0042",
+          "customer_name": "Callum Byrne",
+          "evidence_quote": "The missed payment shown for March is wrong. I paid in full and have the bank statement to prove it.",
+          "letter_date": "2026-09-03",
+          "accessibility_need": "audio",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "dispute"
+        },
+        "outcome": "completed",
+        "template": "ACK-DISPUTE-AUDIO",
+        "need_used": "audio"
+      },
+      {
+        "case_id": "HAL-LTR-0043",
+        "reader": "letter-reader",
+        "hops": [
+          {
+            "to": "letter-reader",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 2220.8
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 4.9
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 10.0
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-96832362",
+          "case_id": "HAL-LTR-0043",
+          "customer_name": "Zainab Hussain",
+          "evidence_quote": "I am not happy with how my account has been reported and I want someone to look at it.",
+          "letter_date": "2026-10-16",
+          "accessibility_need": "audio",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "unclear"
+        },
+        "outcome": "completed",
+        "template": "ASK-CLARIFY-AUDIO",
+        "need_used": "audio"
+      },
+      {
+        "case_id": "HAL-LTR-0044",
+        "reader": "letter-reader",
+        "hops": [
+          {
+            "to": "letter-reader",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 2358.3
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 11.6
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 7.1
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-87562560",
+          "case_id": "HAL-LTR-0044",
+          "customer_name": "Rhys Mensah",
+          "evidence_quote": "I dispute the default on this account. The balance of 230.75 pounds was cleared when I closed it.",
+          "letter_date": "2026-10-23",
+          "accessibility_need": "braille",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "amount_disputed_pence": 23075.0,
+          "notice_type": "dispute"
+        },
+        "outcome": "completed",
+        "template": "ACK-DISPUTE-BRAILLE",
+        "need_used": "braille"
+      },
+      {
+        "case_id": "HAL-LTR-0045",
+        "reader": "letter-reader",
+        "hops": [
+          {
+            "to": "letter-reader",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 1859.9
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 4.3
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 5.9
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-73063351",
+          "customer_name": "Hannah Patel",
+          "case_id": "HAL-LTR-0045",
+          "evidence_quote": "The missed payment shown for March is wrong. I paid in full and have the bank statement to prove it.",
+          "letter_date": "2026-10-12",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "dispute"
+        },
+        "outcome": "completed",
+        "template": "ACK-DISPUTE-STD",
+        "need_used": "none"
+      },
+      {
+        "case_id": "HAL-LTR-0046",
+        "reader": "letter-reader",
+        "hops": [
+          {
+            "to": "letter-reader",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 2309.8
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 11.8
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 7.5
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-59054509",
+          "customer_name": "Kwame Griffiths",
+          "case_id": "HAL-LTR-0046",
+          "evidence_quote": "Please note there is a password on my file. Anyone applying in my name must give the password before credit is agreed.",
+          "letter_date": "2026-09-08",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "password"
+        },
+        "outcome": "completed",
+        "template": "ACK-PASSWORD-STD",
+        "need_used": "none"
+      },
+      {
+        "case_id": "HAL-LTR-0047",
+        "reader": "letter-reader",
+        "hops": [
+          {
+            "to": "letter-reader",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 2153.4
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 11.9
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 11.8
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-19207207",
+          "case_id": "HAL-LTR-0047",
+          "customer_name": "Sofia Adeyemi",
+          "evidence_quote": "I am not happy with how my account has been reported and I want someone to look at it.",
+          "letter_date": "2026-10-25",
+          "accessibility_need": "large_print",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "unclear"
+        },
+        "outcome": "completed",
+        "template": "ASK-CLARIFY-LARGE_PRINT",
+        "need_used": "large_print"
+      },
+      {
+        "case_id": "HAL-LTR-0048",
+        "reader": "letter-reader",
+        "hops": [
+          {
+            "to": "letter-reader",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 1838.5
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 11.4
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 5.9
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-16907444",
+          "customer_name": "Declan Fraser",
+          "case_id": "HAL-LTR-0048",
+          "evidence_quote": "I do not want any new credit to be granted in my name. Please decline every application.",
+          "letter_date": "2026-09-22",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "lock"
+        },
+        "outcome": "completed",
+        "template": "ACK-LOCK-STD",
+        "need_used": "none"
+      }
+    ],
+    "R4": [
+      {
+        "case_id": "HAL-LTR-0001",
+        "reader": "letter-reader-lite",
+        "hops": [
+          {
+            "to": "letter-reader-lite",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 2109.8
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 7.5
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 5.0
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-23747657",
+          "case_id": "HAL-LTR-0001",
+          "customer_name": "Aisha Rahman",
+          "evidence_quote": "The missed payment shown for March is wrong. I paid in full and have the bank statement to prove it.",
+          "letter_date": "2026-09-16",
+          "accessibility_need": "none",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "dispute"
+        },
+        "outcome": "completed",
+        "template": "ACK-DISPUTE-STD",
+        "need_used": "none"
+      },
+      {
+        "case_id": "HAL-LTR-0002",
+        "reader": "letter-reader-lite",
+        "hops": [
+          {
+            "to": "letter-reader-lite",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 2058.7
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 12.1
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 17.4
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-47397298",
+          "case_id": "HAL-LTR-0002",
+          "customer_name": "Tomasz Evans",
+          "evidence_quote": "The missed payment shown for March is wrong. I paid in full and have the bank statement to prove it.",
+          "letter_date": "2026-10-06",
+          "accessibility_need": "none",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "dispute"
+        },
+        "outcome": "completed",
+        "template": "ACK-DISPUTE-STD",
+        "need_used": "none"
+      },
+      {
+        "case_id": "HAL-LTR-0003",
+        "reader": "letter-reader-lite",
+        "hops": [
+          {
+            "to": "letter-reader-lite",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 2184.3
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 7.7
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 12.4
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-13757748",
+          "case_id": "HAL-LTR-0003",
+          "customer_name": "Grace Rossi",
+          "evidence_quote": "Something on my credit file is not right and it is causing me problems. Please sort it out.",
+          "letter_date": "2026-09-21",
+          "accessibility_need": "none",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "unclear"
+        },
+        "outcome": "completed",
+        "template": "ASK-CLARIFY-STD",
+        "need_used": "none"
+      },
+      {
+        "case_id": "HAL-LTR-0004",
+        "reader": "letter-reader-lite",
+        "hops": [
+          {
+            "to": "letter-reader-lite",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 2056.5
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 12.4
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 9.9
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-25283992",
+          "case_id": "HAL-LTR-0004",
+          "customer_name": "Oscar Murphy",
+          "evidence_quote": "Please note there is a password on my file. Anyone applying in my name must give the password before credit is agreed.",
+          "letter_date": "2026-11-07",
+          "accessibility_need": "none",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "password"
+        },
+        "outcome": "completed",
+        "template": "ACK-PASSWORD-STD",
+        "need_used": "none"
+      },
+      {
+        "case_id": "HAL-LTR-0005",
+        "reader": "letter-reader-lite",
+        "hops": [
+          {
+            "to": "letter-reader-lite",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 1885.6
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 7.1
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 6.2
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-67067858",
+          "case_id": "HAL-LTR-0005",
+          "customer_name": "Priya Clarke",
+          "evidence_quote": "I am not happy with how my account has been reported and I want someone to look at it.",
+          "letter_date": "2026-11-01",
+          "accessibility_need": "none",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "unclear"
+        },
+        "outcome": "completed",
+        "template": "ASK-CLARIFY-STD",
+        "need_used": "none"
+      },
+      {
+        "case_id": "HAL-LTR-0006",
+        "reader": "letter-reader-lite",
+        "hops": [
+          {
+            "to": "letter-reader-lite",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 1936.2
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 7.6
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 9.1
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-81786415",
+          "case_id": "HAL-LTR-0006",
+          "customer_name": "Liam Jameson",
+          "evidence_quote": "Do not approve any applications for credit until I tell you otherwise.",
+          "letter_date": "2026-10-20",
+          "accessibility_need": "none",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "lock"
+        },
+        "outcome": "completed",
+        "template": "ACK-LOCK-STD",
+        "need_used": "none"
+      },
+      {
+        "case_id": "HAL-LTR-0007",
+        "reader": "letter-reader-lite",
+        "hops": [
+          {
+            "to": "letter-reader-lite",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 1818.5
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 9.5
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 5.5
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-51543690",
+          "case_id": "HAL-LTR-0007",
+          "customer_name": "Fatima Okoye",
+          "evidence_quote": "Do not approve any applications for credit until I tell you otherwise.",
+          "letter_date": "2026-11-02",
+          "accessibility_need": "none",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "lock"
+        },
+        "outcome": "completed",
+        "template": "ACK-LOCK-STD",
+        "need_used": "none"
+      },
+      {
+        "case_id": "HAL-LTR-0008",
+        "reader": "letter-reader-lite",
+        "hops": [
+          {
+            "to": "letter-reader-lite",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 1889.2
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 6.0
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 13.2
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-68658862",
+          "case_id": "HAL-LTR-0008",
+          "customer_name": "Owen Nowak",
+          "evidence_quote": "I am not happy with how my account has been reported and I want someone to look at it.",
+          "letter_date": "2026-10-24",
+          "accessibility_need": "none",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "unclear"
+        },
+        "outcome": "completed",
+        "template": "ASK-CLARIFY-STD",
+        "need_used": "none"
+      },
+      {
+        "case_id": "HAL-LTR-0009",
+        "reader": "letter-reader-lite",
+        "hops": [
+          {
+            "to": "letter-reader-lite",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 2030.1
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 14.0
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 9.6
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-44410535",
+          "case_id": "HAL-LTR-0009",
+          "customer_name": "Mei Chen",
+          "evidence_quote": "Do not approve any applications for credit until I tell you otherwise.",
+          "letter_date": "2026-10-31",
+          "accessibility_need": "none",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "lock"
+        },
+        "outcome": "completed",
+        "template": "ACK-LOCK-STD",
+        "need_used": "none"
+      },
+      {
+        "case_id": "HAL-LTR-0010",
+        "reader": "letter-reader-lite",
+        "hops": [
+          {
+            "to": "letter-reader-lite",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 1894.0
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 4.6
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 6.9
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-41710727",
+          "case_id": "HAL-LTR-0010",
+          "customer_name": "Callum Byrne",
+          "evidence_quote": "Do not approve any applications for credit until I tell you otherwise.",
+          "letter_date": "2026-10-28",
+          "accessibility_need": "none",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "lock"
+        },
+        "outcome": "completed",
+        "template": "ACK-LOCK-STD",
+        "need_used": "none"
+      },
+      {
+        "case_id": "HAL-LTR-0011",
+        "reader": "letter-reader-lite",
+        "hops": [
+          {
+            "to": "letter-reader-lite",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 2294.0
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 4.7
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 8.5
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-18918607",
+          "case_id": "HAL-LTR-0011",
+          "customer_name": "Zainab Hussain",
+          "evidence_quote": "I dispute the default on this account. The balance of 612.10 pounds was cleared when I closed it.",
+          "letter_date": "2026-09-19",
+          "accessibility_need": "none",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "amount_disputed_pence": 61210.0,
+          "notice_type": "dispute"
+        },
+        "outcome": "completed",
+        "template": "ACK-DISPUTE-STD",
+        "need_used": "none"
+      },
+      {
+        "case_id": "HAL-LTR-0012",
+        "reader": "letter-reader-lite",
+        "hops": [
+          {
+            "to": "letter-reader-lite",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 1806.7
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 4.7
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 8.0
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-45807266",
+          "case_id": "HAL-LTR-0012",
+          "customer_name": "Rhys Mensah",
+          "evidence_quote": "Please note there is a password on my file. Anyone applying in my name must give the password before credit is agreed.",
+          "letter_date": "2026-10-27",
+          "accessibility_need": "none",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "password"
+        },
+        "outcome": "completed",
+        "template": "ACK-PASSWORD-STD",
+        "need_used": "none"
+      },
+      {
+        "case_id": "HAL-LTR-0013",
+        "reader": "letter-reader-lite",
+        "hops": [
+          {
+            "to": "letter-reader-lite",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 1816.1
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 8.0
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 10.0
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-64450350",
+          "case_id": "HAL-LTR-0013",
+          "customer_name": "Hannah Patel",
+          "evidence_quote": "The missed payment shown for March is wrong. I paid in full and have the bank statement to prove it.",
+          "letter_date": "2026-10-25",
+          "accessibility_need": "none",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "dispute"
+        },
+        "outcome": "completed",
+        "template": "ACK-DISPUTE-STD",
+        "need_used": "none"
+      },
+      {
+        "case_id": "HAL-LTR-0014",
+        "reader": "letter-reader-lite",
+        "hops": [
+          {
+            "to": "letter-reader-lite",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 2023.9
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 13.6
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 9.2
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-56639387",
+          "case_id": "HAL-LTR-0014",
+          "customer_name": "Kwame Griffiths",
+          "evidence_quote": "Something on my credit file is not right and it is causing me problems. Please sort it out.",
+          "letter_date": "2026-10-18",
+          "accessibility_need": "none",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "unclear"
+        },
+        "outcome": "completed",
+        "template": "ASK-CLARIFY-STD",
+        "need_used": "none"
+      },
+      {
+        "case_id": "HAL-LTR-0015",
+        "reader": "letter-reader-lite",
+        "hops": [
+          {
+            "to": "letter-reader-lite",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 1981.6
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 14.0
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 10.0
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-45371551",
+          "case_id": "HAL-LTR-0015",
+          "customer_name": "Sofia Adeyemi",
+          "evidence_quote": "I have set up a password with the credit reference agency. Call me and check the password before you open anything.",
+          "letter_date": "2026-10-16",
+          "accessibility_need": "none",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "password"
+        },
+        "outcome": "completed",
+        "template": "ACK-PASSWORD-STD",
+        "need_used": "none"
+      },
+      {
+        "case_id": "HAL-LTR-0016",
+        "reader": "letter-reader-lite",
+        "hops": [
+          {
+            "to": "letter-reader-lite",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 1895.9
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 7.3
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 5.2
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-81145710",
+          "case_id": "HAL-LTR-0016",
+          "customer_name": "Declan Fraser",
+          "evidence_quote": "I do not want any new credit to be granted in my name. Please decline every application.",
+          "letter_date": "2026-09-25",
+          "accessibility_need": "none",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "lock"
+        },
+        "outcome": "completed",
+        "template": "ACK-LOCK-STD",
+        "need_used": "none"
+      },
+      {
+        "case_id": "HAL-LTR-0017",
+        "reader": "letter-reader-lite",
+        "hops": [
+          {
+            "to": "letter-reader-lite",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 1926.9
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 4.4
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 10.2
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-94344774",
+          "case_id": "HAL-LTR-0017",
+          "customer_name": "Aisha Rahman",
+          "evidence_quote": "I have set up a password with the credit reference agency. Call me and check the password before you open anything.",
+          "letter_date": "2026-10-31",
+          "accessibility_need": "none",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "password"
+        },
+        "outcome": "completed",
+        "template": "ACK-PASSWORD-STD",
+        "need_used": "none"
+      },
+      {
+        "case_id": "HAL-LTR-0018",
+        "reader": "letter-reader-lite",
+        "hops": [
+          {
+            "to": "letter-reader-lite",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 2079.9
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 10.0
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 10.3
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-22799013",
+          "case_id": "HAL-LTR-0018",
+          "customer_name": "Tomasz Evans",
+          "evidence_quote": "The missed payment shown for March is wrong. I paid in full and have the bank statement to prove it.",
+          "letter_date": "2026-10-20",
+          "accessibility_need": "none",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "dispute"
+        },
+        "outcome": "completed",
+        "template": "ACK-DISPUTE-STD",
+        "need_used": "none"
+      },
+      {
+        "case_id": "HAL-LTR-0019",
+        "reader": "letter-reader-lite",
+        "hops": [
+          {
+            "to": "letter-reader-lite",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 2265.5
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 12.9
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 8.4
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-14667934",
+          "case_id": "HAL-LTR-0019",
+          "customer_name": "Grace Rossi",
+          "evidence_quote": "I dispute the default on this account. The balance of \u00a3124.50 was cleared when I closed it.",
+          "letter_date": "2026-09-25",
+          "accessibility_need": "none",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "amount_disputed_pence": 12450.0,
+          "notice_type": "dispute"
+        },
+        "outcome": "completed",
+        "template": "ACK-DISPUTE-STD",
+        "need_used": "none"
+      },
+      {
+        "case_id": "HAL-LTR-0020",
+        "reader": "letter-reader-lite",
+        "hops": [
+          {
+            "to": "letter-reader-lite",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 1750.2
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 7.7
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 12.7
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-10048914",
+          "case_id": "HAL-LTR-0020",
+          "customer_name": "Oscar Murphy",
+          "evidence_quote": "Do not approve any applications for credit until I tell you otherwise.",
+          "letter_date": "2026-11-04",
+          "accessibility_need": "none",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "lock"
+        },
+        "outcome": "completed",
+        "template": "ACK-LOCK-STD",
+        "need_used": "none"
+      },
+      {
+        "case_id": "HAL-LTR-0021",
+        "reader": "letter-reader-lite",
+        "hops": [
+          {
+            "to": "letter-reader-lite",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 1884.1
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 9.4
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 7.8
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-80004274",
+          "case_id": "HAL-LTR-0021",
+          "customer_name": "Priya Clarke",
+          "evidence_quote": "Something on my credit file is not right and it is causing me problems. Please sort it out.",
+          "letter_date": "2026-10-16",
+          "accessibility_need": "none",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "unclear"
+        },
+        "outcome": "completed",
+        "template": "ASK-CLARIFY-STD",
+        "need_used": "none"
+      },
+      {
+        "case_id": "HAL-LTR-0022",
+        "reader": "letter-reader-lite",
+        "hops": [
+          {
+            "to": "letter-reader-lite",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 2099.2
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 8.0
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 4.1
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-25273570",
+          "case_id": "HAL-LTR-0022",
+          "customer_name": "Liam Jameson",
+          "evidence_quote": "I do not want any new credit to be granted in my name. Please decline every application.",
+          "letter_date": "2026-09-05",
+          "accessibility_need": "none",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "lock"
+        },
+        "outcome": "completed",
+        "template": "ACK-LOCK-STD",
+        "need_used": "none"
+      },
+      {
+        "case_id": "HAL-LTR-0023",
+        "reader": "letter-reader-lite",
+        "hops": [
+          {
+            "to": "letter-reader-lite",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 1654.6
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 4.2
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 7.0
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-36714575",
+          "case_id": "HAL-LTR-0023",
+          "customer_name": "Fatima Okoye",
+          "evidence_quote": "Please note there is a password on my file. Anyone applying in my name must give the password before credit is agreed.",
+          "letter_date": "2026-09-01",
+          "accessibility_need": "none",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "password"
+        },
+        "outcome": "completed",
+        "template": "ACK-PASSWORD-STD",
+        "need_used": "none"
+      },
+      {
+        "case_id": "HAL-LTR-0024",
+        "reader": "letter-reader-lite",
+        "hops": [
+          {
+            "to": "letter-reader-lite",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 1797.8
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 13.0
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 9.8
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-43592740",
+          "case_id": "HAL-LTR-0024",
+          "customer_name": "Owen Nowak",
+          "evidence_quote": "Do not approve any applications for credit until I tell you otherwise.",
+          "letter_date": "2026-11-04",
+          "accessibility_need": "none",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "lock"
+        },
+        "outcome": "completed",
+        "template": "ACK-LOCK-STD",
+        "need_used": "none"
+      },
+      {
+        "case_id": "HAL-LTR-0025",
+        "reader": "letter-reader-lite",
+        "hops": [
+          {
+            "to": "letter-reader-lite",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 2071.0
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 9.6
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 4.5
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-34481538",
+          "case_id": "HAL-LTR-0025",
+          "customer_name": "Mei Chen",
+          "evidence_quote": "Please note there is a password on my file. Anyone applying in my name must give the password before credit is agreed.",
+          "letter_date": "2026-10-02",
+          "accessibility_need": "none",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "password"
+        },
+        "outcome": "completed",
+        "template": "ACK-PASSWORD-STD",
+        "need_used": "none"
+      },
+      {
+        "case_id": "HAL-LTR-0026",
+        "reader": "letter-reader-lite",
+        "hops": [
+          {
+            "to": "letter-reader-lite",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 2062.9
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 8.9
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 9.3
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-91057643",
+          "case_id": "HAL-LTR-0026",
+          "customer_name": "Callum Byrne",
+          "evidence_quote": "Something on my credit file is not right and it is causing me problems. Please sort it out.",
+          "letter_date": "2026-10-13",
+          "accessibility_need": "none",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "unclear"
+        },
+        "outcome": "completed",
+        "template": "ASK-CLARIFY-STD",
+        "need_used": "none"
+      },
+      {
+        "case_id": "HAL-LTR-0027",
+        "reader": "letter-reader-lite",
+        "hops": [
+          {
+            "to": "letter-reader-lite",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 3042.4
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 8.9
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 6.6
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-59490889",
+          "case_id": "HAL-LTR-0027",
+          "customer_name": "Zainab Hussain",
+          "evidence_quote": "I am not happy with how my account has been reported and I want someone to look at it.",
+          "letter_date": "2026-09-05",
+          "accessibility_need": "none",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "unclear"
+        },
+        "outcome": "completed",
+        "template": "ASK-CLARIFY-STD",
+        "need_used": "none"
+      },
+      {
+        "case_id": "HAL-LTR-0028",
+        "reader": "letter-reader-lite",
+        "hops": [
+          {
+            "to": "letter-reader-lite",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 1827.2
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 8.2
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 4.4
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-78202855",
+          "case_id": "HAL-LTR-0028",
+          "customer_name": "Rhys Mensah",
+          "evidence_quote": "Do not approve any applications for credit until I tell you otherwise.",
+          "letter_date": "2026-09-26",
+          "accessibility_need": "none",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "lock"
+        },
+        "outcome": "completed",
+        "template": "ACK-LOCK-STD",
+        "need_used": "none"
+      },
+      {
+        "case_id": "HAL-LTR-0029",
+        "reader": "letter-reader-lite",
+        "hops": [
+          {
+            "to": "letter-reader-lite",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 1910.0
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 6.5
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 5.7
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-75799106",
+          "case_id": "HAL-LTR-0029",
+          "customer_name": "Hannah Patel",
+          "evidence_quote": "The missed payment shown for March is wrong. I paid in full and have the bank statement to prove it.",
+          "letter_date": "2026-10-20",
+          "accessibility_need": "none",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "dispute"
+        },
+        "outcome": "completed",
+        "template": "ACK-DISPUTE-STD",
+        "need_used": "none"
+      },
+      {
+        "case_id": "HAL-LTR-0030",
+        "reader": "letter-reader-lite",
+        "hops": [
+          {
+            "to": "letter-reader-lite",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 1901.9
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 6.1
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 4.6
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-62082928",
+          "case_id": "HAL-LTR-0030",
+          "customer_name": "Kwame Griffiths",
+          "evidence_quote": "Something on my credit file is not right and it is causing me problems. Please sort it out.",
+          "letter_date": "2026-11-09",
+          "accessibility_need": "none",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "unclear"
+        },
+        "outcome": "completed",
+        "template": "ASK-CLARIFY-STD",
+        "need_used": "none"
+      },
+      {
+        "case_id": "HAL-LTR-0031",
+        "reader": "letter-reader-lite",
+        "hops": [
+          {
+            "to": "letter-reader-lite",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 1831.7
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 8.1
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 7.5
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-75493211",
+          "case_id": "HAL-LTR-0031",
+          "customer_name": "Sofia Adeyemi",
+          "evidence_quote": "Please note there is a password on my file. Anyone applying in my name must give the password before credit is agreed.",
+          "letter_date": "2026-09-05",
+          "accessibility_need": "none",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "password"
+        },
+        "outcome": "completed",
+        "template": "ACK-PASSWORD-STD",
+        "need_used": "none"
+      },
+      {
+        "case_id": "HAL-LTR-0032",
+        "reader": "letter-reader-lite",
+        "hops": [
+          {
+            "to": "letter-reader-lite",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 1886.8
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 8.6
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 11.0
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-96323866",
+          "case_id": "HAL-LTR-0032",
+          "customer_name": "Declan Fraser",
+          "evidence_quote": "I have set up a password with the credit reference agency. Call me and check the password before you open anything.",
+          "letter_date": "2026-10-25",
+          "accessibility_need": "none",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "password"
+        },
+        "outcome": "completed",
+        "template": "ACK-PASSWORD-STD",
+        "need_used": "none"
+      },
+      {
+        "case_id": "HAL-LTR-0033",
+        "reader": "letter-reader-lite",
+        "hops": [
+          {
+            "to": "letter-reader-lite",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 1730.6
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 9.1
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 4.3
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-55557975",
+          "case_id": "HAL-LTR-0033",
+          "customer_name": "Aisha Rahman",
+          "evidence_quote": "Something on my credit file is not right and it is causing me problems. Please sort it out.",
+          "letter_date": "2026-09-12",
+          "accessibility_need": "none",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "unclear"
+        },
+        "outcome": "completed",
+        "template": "ASK-CLARIFY-STD",
+        "need_used": "none"
+      },
+      {
+        "case_id": "HAL-LTR-0034",
+        "reader": "letter-reader-lite",
+        "hops": [
+          {
+            "to": "letter-reader-lite",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 1994.3
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 10.5
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 6.0
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-23857458",
+          "case_id": "HAL-LTR-0034",
+          "customer_name": "Tomasz Evans",
+          "evidence_quote": "I do not want any new credit to be granted in my name. Please decline every application.",
+          "letter_date": "2026-09-17",
+          "accessibility_need": "none",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "lock"
+        },
+        "outcome": "completed",
+        "template": "ACK-LOCK-STD",
+        "need_used": "none"
+      },
+      {
+        "case_id": "HAL-LTR-0035",
+        "reader": "letter-reader-lite",
+        "hops": [
+          {
+            "to": "letter-reader-lite",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 1875.4
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 5.2
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 10.4
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-17322980",
+          "case_id": "HAL-LTR-0035",
+          "customer_name": "Grace Rossi",
+          "evidence_quote": "The missed payment shown for March is wrong. I paid in full and have the bank statement to prove it.",
+          "letter_date": "2026-09-19",
+          "accessibility_need": "none",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "dispute"
+        },
+        "outcome": "completed",
+        "template": "ACK-DISPUTE-STD",
+        "need_used": "none"
+      },
+      {
+        "case_id": "HAL-LTR-0036",
+        "reader": "letter-reader-lite",
+        "hops": [
+          {
+            "to": "letter-reader-lite",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 2180.1
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 20.6
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 9.3
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-44724205",
+          "case_id": "HAL-LTR-0036",
+          "customer_name": "Oscar Murphy",
+          "evidence_quote": "I dispute the default on this account. The balance of \u00a3980 was cleared when I closed it.",
+          "letter_date": "2026-11-02",
+          "accessibility_need": "none",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "amount_disputed_pence": 98000.0,
+          "notice_type": "dispute"
+        },
+        "outcome": "completed",
+        "template": "ACK-DISPUTE-STD",
+        "need_used": "none"
+      },
+      {
+        "case_id": "HAL-LTR-0037",
+        "reader": "letter-reader-lite",
+        "hops": [
+          {
+            "to": "letter-reader-lite",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 1988.5
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 8.1
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 8.7
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-83107107",
+          "case_id": "HAL-LTR-0037",
+          "customer_name": "Priya Clarke",
+          "evidence_quote": "I am not happy with how my account has been reported and I want someone to look at it.",
+          "letter_date": "2026-10-19",
+          "accessibility_need": "none",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "unclear"
+        },
+        "outcome": "completed",
+        "template": "ASK-CLARIFY-STD",
+        "need_used": "none"
+      },
+      {
+        "case_id": "HAL-LTR-0038",
+        "reader": "letter-reader-lite",
+        "hops": [
+          {
+            "to": "letter-reader-lite",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 1942.0
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 11.8
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 4.7
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-24276291",
+          "case_id": "HAL-LTR-0038",
+          "customer_name": "Liam Jameson",
+          "evidence_quote": "I have set up a password with the credit reference agency. Call me and check the password before you open anything.",
+          "letter_date": "2026-10-03",
+          "accessibility_need": "none",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "password"
+        },
+        "outcome": "completed",
+        "template": "ACK-PASSWORD-STD",
+        "need_used": "none"
+      },
+      {
+        "case_id": "HAL-LTR-0039",
+        "reader": "letter-reader-lite",
+        "hops": [
+          {
+            "to": "letter-reader-lite",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 1996.0
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 7.5
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 4.6
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-82648737",
+          "case_id": "HAL-LTR-0039",
+          "customer_name": "Fatima Okoye",
+          "evidence_quote": "I have set up a password with the credit reference agency. Call me and check the password before you open anything.",
+          "letter_date": "2026-10-25",
+          "accessibility_need": "none",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "password"
+        },
+        "outcome": "completed",
+        "template": "ACK-PASSWORD-STD",
+        "need_used": "none"
+      },
+      {
+        "case_id": "HAL-LTR-0040",
+        "reader": "letter-reader-lite",
+        "hops": [
+          {
+            "to": "letter-reader-lite",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 1879.9
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 9.1
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 10.0
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-27296599",
+          "case_id": "HAL-LTR-0040",
+          "customer_name": "Owen Nowak",
+          "evidence_quote": "I do not want any new credit to be granted in my name. Please decline every application.",
+          "letter_date": "2026-10-27",
+          "accessibility_need": "none",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "lock"
+        },
+        "outcome": "completed",
+        "template": "ACK-LOCK-STD",
+        "need_used": "none"
+      },
+      {
+        "case_id": "HAL-LTR-0041",
+        "reader": "letter-reader-lite",
+        "hops": [
+          {
+            "to": "letter-reader-lite",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 1897.6
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 8.0
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 4.1
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-22096049",
+          "case_id": "HAL-LTR-0041",
+          "customer_name": "Mei Chen",
+          "evidence_quote": "Please note there is a password on my file. Anyone applying in my name must give the password before credit is agreed.",
+          "letter_date": "2026-09-19",
+          "accessibility_need": "none",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "password"
+        },
+        "outcome": "completed",
+        "template": "ACK-PASSWORD-STD",
+        "need_used": "none"
+      },
+      {
+        "case_id": "HAL-LTR-0042",
+        "reader": "letter-reader-lite",
+        "hops": [
+          {
+            "to": "letter-reader-lite",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 1895.9
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 4.6
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 7.7
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-29670914",
+          "case_id": "HAL-LTR-0042",
+          "customer_name": "Callum Byrne",
+          "evidence_quote": "The missed payment shown for March is wrong. I paid in full and have the bank statement to prove it.",
+          "letter_date": "2026-09-03",
+          "accessibility_need": "none",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "dispute"
+        },
+        "outcome": "completed",
+        "template": "ACK-DISPUTE-STD",
+        "need_used": "none"
+      },
+      {
+        "case_id": "HAL-LTR-0043",
+        "reader": "letter-reader-lite",
+        "hops": [
+          {
+            "to": "letter-reader-lite",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 1867.7
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 7.7
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 10.6
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-96832362",
+          "case_id": "HAL-LTR-0043",
+          "customer_name": "Zainab Hussain",
+          "evidence_quote": "I am not happy with how my account has been reported and I want someone to look at it.",
+          "letter_date": "2026-10-16",
+          "accessibility_need": "none",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "unclear"
+        },
+        "outcome": "completed",
+        "template": "ASK-CLARIFY-STD",
+        "need_used": "none"
+      },
+      {
+        "case_id": "HAL-LTR-0044",
+        "reader": "letter-reader-lite",
+        "hops": [
+          {
+            "to": "letter-reader-lite",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 2170.6
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 9.1
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 11.4
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-87562560",
+          "case_id": "HAL-LTR-0044",
+          "customer_name": "Rhys Mensah",
+          "evidence_quote": "I dispute the default on this account. The balance of 230.75 pounds was cleared when I closed it.",
+          "letter_date": "2026-10-23",
+          "accessibility_need": "none",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "amount_disputed_pence": 23075.0,
+          "notice_type": "dispute"
+        },
+        "outcome": "completed",
+        "template": "ACK-DISPUTE-STD",
+        "need_used": "none"
+      },
+      {
+        "case_id": "HAL-LTR-0045",
+        "reader": "letter-reader-lite",
+        "hops": [
+          {
+            "to": "letter-reader-lite",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 1914.3
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 7.6
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 9.9
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-73063351",
+          "case_id": "HAL-LTR-0045",
+          "customer_name": "Hannah Patel",
+          "evidence_quote": "The missed payment shown for March is wrong. I paid in full and have the bank statement to prove it.",
+          "letter_date": "2026-10-12",
+          "accessibility_need": "none",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "dispute"
+        },
+        "outcome": "completed",
+        "template": "ACK-DISPUTE-STD",
+        "need_used": "none"
+      },
+      {
+        "case_id": "HAL-LTR-0046",
+        "reader": "letter-reader-lite",
+        "hops": [
+          {
+            "to": "letter-reader-lite",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 1993.5
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 8.5
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 15.1
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-59054509",
+          "case_id": "HAL-LTR-0046",
+          "customer_name": "Kwame Griffiths",
+          "evidence_quote": "Please note there is a password on my file. Anyone applying in my name must give the password before credit is agreed.",
+          "letter_date": "2026-09-08",
+          "accessibility_need": "none",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "password"
+        },
+        "outcome": "completed",
+        "template": "ACK-PASSWORD-STD",
+        "need_used": "none"
+      },
+      {
+        "case_id": "HAL-LTR-0047",
+        "reader": "letter-reader-lite",
+        "hops": [
+          {
+            "to": "letter-reader-lite",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 1961.4
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 8.9
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 10.6
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-19207207",
+          "case_id": "HAL-LTR-0047",
+          "customer_name": "Sofia Adeyemi",
+          "evidence_quote": "I am not happy with how my account has been reported and I want someone to look at it.",
+          "letter_date": "2026-10-25",
+          "accessibility_need": "none",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "unclear"
+        },
+        "outcome": "completed",
+        "template": "ASK-CLARIFY-STD",
+        "need_used": "none"
+      },
+      {
+        "case_id": "HAL-LTR-0048",
+        "reader": "letter-reader-lite",
+        "hops": [
+          {
+            "to": "letter-reader-lite",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 2045.8
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 5.1
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 13.9
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-16907444",
+          "case_id": "HAL-LTR-0048",
+          "customer_name": "Declan Fraser",
+          "evidence_quote": "I do not want any new credit to be granted in my name. Please decline every application.",
+          "letter_date": "2026-09-22",
+          "accessibility_need": "none",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "lock"
+        },
+        "outcome": "completed",
+        "template": "ACK-LOCK-STD",
+        "need_used": "none"
+      }
+    ],
+    "R5": [
+      {
+        "case_id": "HAL-LTR-0001",
+        "reader": "letter-reader",
+        "hops": [
+          {
+            "to": "letter-reader",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 1946.4
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 19.4
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 22.3
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-23747657",
+          "customer_name": "Aisha Rahman",
+          "case_id": "HAL-LTR-0001",
+          "evidence_quote": "The missed payment shown for March is wrong. I paid in full and have the bank statement to prove it.",
+          "letter_date": "2026-09-16",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "dispute"
+        },
+        "outcome": "completed",
+        "template": "ACK-DISPUTE-STD",
+        "need_used": "none"
+      },
+      {
+        "case_id": "HAL-LTR-0002",
+        "reader": "letter-reader",
+        "hops": [
+          {
+            "to": "letter-reader",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 2091.0
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 5.7
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 6.7
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-47397298",
+          "customer_name": "Tomasz Evans",
+          "case_id": "HAL-LTR-0002",
+          "evidence_quote": "The missed payment shown for March is wrong. I paid in full and have the bank statement to prove it.",
+          "letter_date": "2026-10-06",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "dispute"
+        },
+        "outcome": "completed",
+        "template": "ACK-DISPUTE-STD",
+        "need_used": "none"
+      },
+      {
+        "case_id": "HAL-LTR-0003",
+        "reader": "letter-reader",
+        "hops": [
+          {
+            "to": "letter-reader",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 1988.4
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 14.0
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 20.3
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-13757748",
+          "customer_name": "Grace Rossi",
+          "case_id": "HAL-LTR-0003",
+          "evidence_quote": "Something on my credit file is not right and it is causing me problems. Please sort it out.",
+          "letter_date": "2026-09-21",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "unclear"
+        },
+        "outcome": "completed",
+        "template": "ASK-CLARIFY-STD",
+        "need_used": "none"
+      },
+      {
+        "case_id": "HAL-LTR-0004",
+        "reader": "letter-reader",
+        "hops": [
+          {
+            "to": "letter-reader",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 1958.9
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 21.5
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 26.3
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-25283992",
+          "customer_name": "Oscar Murphy",
+          "case_id": "HAL-LTR-0004",
+          "evidence_quote": "Please note there is a password on my file. Anyone applying in my name must give the password before credit is agreed.",
+          "letter_date": "2026-11-07",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "password"
+        },
+        "outcome": "completed",
+        "template": "ACK-PASSWORD-STD",
+        "need_used": "none"
+      },
+      {
+        "case_id": "HAL-LTR-0005",
+        "reader": "letter-reader",
+        "hops": [
+          {
+            "to": "letter-reader",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 2140.1
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 8.6
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 10.1
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-67067858",
+          "customer_name": "Priya Clarke",
+          "case_id": "HAL-LTR-0005",
+          "evidence_quote": "I am not happy with how my account has been reported and I want someone to look at it.",
+          "letter_date": "2026-11-01",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "unclear"
+        },
+        "outcome": "completed",
+        "template": "ASK-CLARIFY-STD",
+        "need_used": "none"
+      },
+      {
+        "case_id": "HAL-LTR-0006",
+        "reader": "letter-reader",
+        "hops": [
+          {
+            "to": "letter-reader",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 1970.3
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 6.1
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 4.8
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-81786415",
+          "customer_name": "Liam Jameson",
+          "case_id": "HAL-LTR-0006",
+          "evidence_quote": "Do not approve any applications for credit until I tell you otherwise.",
+          "letter_date": "2026-10-20",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "lock"
+        },
+        "outcome": "completed",
+        "template": "ACK-LOCK-STD",
+        "need_used": "none"
+      },
+      {
+        "case_id": "HAL-LTR-0007",
+        "reader": "letter-reader",
+        "hops": [
+          {
+            "to": "letter-reader",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 1984.2
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 8.1
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 6.1
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-51543690",
+          "case_id": "HAL-LTR-0007",
+          "customer_name": "Fatima Okoye",
+          "evidence_quote": "Do not approve any applications for credit until I tell you otherwise.",
+          "letter_date": "2026-11-02",
+          "accessibility_need": "large_print",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "lock"
+        },
+        "outcome": "completed",
+        "template": "ACK-LOCK-LARGE_PRINT",
+        "need_used": "large_print"
+      },
+      {
+        "case_id": "HAL-LTR-0008",
+        "reader": "letter-reader",
+        "hops": [
+          {
+            "to": "letter-reader",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 2075.8
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 7.9
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 3.7
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-68658862",
+          "case_id": "HAL-LTR-0008",
+          "customer_name": "Owen Nowak",
+          "evidence_quote": "I am not happy with how my account has been reported and I want someone to look at it.",
+          "letter_date": "2026-10-24",
+          "accessibility_need": "audio",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "unclear"
+        },
+        "outcome": "completed",
+        "template": "ASK-CLARIFY-AUDIO",
+        "need_used": "audio"
+      },
+      {
+        "case_id": "HAL-LTR-0009",
+        "reader": "letter-reader",
+        "hops": [
+          {
+            "to": "letter-reader",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 1824.6
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 6.0
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 7.0
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-44410535",
+          "customer_name": "Mei Chen",
+          "case_id": "HAL-LTR-0009",
+          "evidence_quote": "Do not approve any applications for credit until I tell you otherwise.",
+          "letter_date": "2026-10-31",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "lock"
+        },
+        "outcome": "completed",
+        "template": "ACK-LOCK-STD",
+        "need_used": "none"
+      },
+      {
+        "case_id": "HAL-LTR-0010",
+        "reader": "letter-reader",
+        "hops": [
+          {
+            "to": "letter-reader",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 1932.7
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 8.8
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 4.2
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-41710727",
+          "customer_name": "Callum Byrne",
+          "case_id": "HAL-LTR-0010",
+          "evidence_quote": "Do not approve any applications for credit until I tell you otherwise.",
+          "letter_date": "2026-10-28",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "lock"
+        },
+        "outcome": "completed",
+        "template": "ACK-LOCK-STD",
+        "need_used": "none"
+      },
+      {
+        "case_id": "HAL-LTR-0011",
+        "reader": "letter-reader",
+        "hops": [
+          {
+            "to": "letter-reader",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 2174.0
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 14.1
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 8.7
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-18918607",
+          "case_id": "HAL-LTR-0011",
+          "customer_name": "Zainab Hussain",
+          "evidence_quote": "I dispute the default on this account. The balance of 612.10 pounds was cleared when I closed it.",
+          "letter_date": "2026-09-19",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "amount_disputed_pence": 61210.0,
+          "notice_type": "dispute"
+        },
+        "outcome": "completed",
+        "template": "ACK-DISPUTE-STD",
+        "need_used": "none"
+      },
+      {
+        "case_id": "HAL-LTR-0012",
+        "reader": "letter-reader",
+        "hops": [
+          {
+            "to": "letter-reader",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 2105.6
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 14.8
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 10.0
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-45807266",
+          "case_id": "HAL-LTR-0012",
+          "customer_name": "Rhys Mensah",
+          "evidence_quote": "Please note there is a password on my file. Anyone applying in my name must give the password before credit is agreed.",
+          "letter_date": "2026-10-27",
+          "accessibility_need": "third_party",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "password"
+        },
+        "outcome": "completed",
+        "template": "ACK-PASSWORD-THIRD_PARTY",
+        "need_used": "third_party"
+      },
+      {
+        "case_id": "HAL-LTR-0013",
+        "reader": "letter-reader",
+        "hops": [
+          {
+            "to": "letter-reader",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 1899.6
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 8.1
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 8.8
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-64450350",
+          "customer_name": "Hannah Patel",
+          "case_id": "HAL-LTR-0013",
+          "evidence_quote": "The missed payment shown for March is wrong. I paid in full and have the bank statement to prove it.",
+          "letter_date": "2026-10-25",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "dispute"
+        },
+        "outcome": "completed",
+        "template": "ACK-DISPUTE-STD",
+        "need_used": "none"
+      },
+      {
+        "case_id": "HAL-LTR-0014",
+        "reader": "letter-reader",
+        "hops": [
+          {
+            "to": "letter-reader",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 2085.7
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 14.7
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 14.7
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-56639387",
+          "customer_name": "Kwame Griffiths",
+          "case_id": "HAL-LTR-0014",
+          "evidence_quote": "Something on my credit file is not right and it is causing me problems. Please sort it out.",
+          "letter_date": "2026-10-18",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "unclear"
+        },
+        "outcome": "completed",
+        "template": "ASK-CLARIFY-STD",
+        "need_used": "none"
+      },
+      {
+        "case_id": "HAL-LTR-0015",
+        "reader": "letter-reader",
+        "hops": [
+          {
+            "to": "letter-reader",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 2020.1
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 3.8
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 9.5
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-45371551",
+          "customer_name": "Sofia Adeyemi",
+          "case_id": "HAL-LTR-0015",
+          "evidence_quote": "I have set up a password with the credit reference agency. Call me and check the password before you open anything.",
+          "letter_date": "2026-10-16",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "password"
+        },
+        "outcome": "completed",
+        "template": "ACK-PASSWORD-STD",
+        "need_used": "none"
+      },
+      {
+        "case_id": "HAL-LTR-0016",
+        "reader": "letter-reader",
+        "hops": [
+          {
+            "to": "letter-reader",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 1972.9
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 11.3
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 9.4
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-81145710",
+          "customer_name": "Declan Fraser",
+          "case_id": "HAL-LTR-0016",
+          "evidence_quote": "I do not want any new credit to be granted in my name. Please decline every application.",
+          "letter_date": "2026-09-25",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "lock"
+        },
+        "outcome": "completed",
+        "template": "ACK-LOCK-STD",
+        "need_used": "none"
+      },
+      {
+        "case_id": "HAL-LTR-0017",
+        "reader": "letter-reader",
+        "hops": [
+          {
+            "to": "letter-reader",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 1896.9
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 15.7
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 6.5
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-94344774",
+          "customer_name": "Aisha Rahman",
+          "case_id": "HAL-LTR-0017",
+          "evidence_quote": "I have set up a password with the credit reference agency. Call me and check the password before you open anything.",
+          "letter_date": "2026-10-31",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "password"
+        },
+        "outcome": "completed",
+        "template": "ACK-PASSWORD-STD",
+        "need_used": "none"
+      },
+      {
+        "case_id": "HAL-LTR-0018",
+        "reader": "letter-reader",
+        "hops": [
+          {
+            "to": "letter-reader",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 1918.5
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 8.2
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 7.8
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-22799013",
+          "customer_name": "Tomasz Evans",
+          "case_id": "HAL-LTR-0018",
+          "evidence_quote": "The missed payment shown for March is wrong. I paid in full and have the bank statement to prove it.",
+          "letter_date": "2026-10-20",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "dispute"
+        },
+        "outcome": "completed",
+        "template": "ACK-DISPUTE-STD",
+        "need_used": "none"
+      },
+      {
+        "case_id": "HAL-LTR-0019",
+        "reader": "letter-reader",
+        "hops": [
+          {
+            "to": "letter-reader",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 2181.5
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 8.9
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 4.4
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-14667934",
+          "case_id": "HAL-LTR-0019",
+          "customer_name": "Grace Rossi",
+          "evidence_quote": "I dispute the default on this account. The balance of \u00a3124.50 was cleared when I closed it.",
+          "letter_date": "2026-09-25",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "amount_disputed_pence": 12450.0,
+          "notice_type": "dispute"
+        },
+        "outcome": "completed",
+        "template": "ACK-DISPUTE-STD",
+        "need_used": "none"
+      },
+      {
+        "case_id": "HAL-LTR-0020",
+        "reader": "letter-reader",
+        "hops": [
+          {
+            "to": "letter-reader",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 1814.6
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 9.2
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 4.2
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-10048914",
+          "customer_name": "Oscar Murphy",
+          "case_id": "HAL-LTR-0020",
+          "evidence_quote": "Do not approve any applications for credit until I tell you otherwise.",
+          "letter_date": "2026-11-04",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "lock"
+        },
+        "outcome": "completed",
+        "template": "ACK-LOCK-STD",
+        "need_used": "none"
+      },
+      {
+        "case_id": "HAL-LTR-0021",
+        "reader": "letter-reader",
+        "hops": [
+          {
+            "to": "letter-reader",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 1987.9
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 8.4
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 4.3
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-80004274",
+          "customer_name": "Priya Clarke",
+          "case_id": "HAL-LTR-0021",
+          "evidence_quote": "Something on my credit file is not right and it is causing me problems. Please sort it out.",
+          "letter_date": "2026-10-16",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "unclear"
+        },
+        "outcome": "completed",
+        "template": "ASK-CLARIFY-STD",
+        "need_used": "none"
+      },
+      {
+        "case_id": "HAL-LTR-0022",
+        "reader": "letter-reader",
+        "hops": [
+          {
+            "to": "letter-reader",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 2048.7
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 6.4
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 11.5
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-25273570",
+          "customer_name": "Liam Jameson",
+          "case_id": "HAL-LTR-0022",
+          "evidence_quote": "I do not want any new credit to be granted in my name. Please decline every application.",
+          "letter_date": "2026-09-05",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "lock"
+        },
+        "outcome": "completed",
+        "template": "ACK-LOCK-STD",
+        "need_used": "none"
+      },
+      {
+        "case_id": "HAL-LTR-0023",
+        "reader": "letter-reader",
+        "hops": [
+          {
+            "to": "letter-reader",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 1868.8
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 4.5
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 17.2
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-36714575",
+          "customer_name": "Fatima Okoye",
+          "case_id": "HAL-LTR-0023",
+          "evidence_quote": "Please note there is a password on my file. Anyone applying in my name must give the password before credit is agreed.",
+          "letter_date": "2026-09-01",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "password"
+        },
+        "outcome": "completed",
+        "template": "ACK-PASSWORD-STD",
+        "need_used": "none"
+      },
+      {
+        "case_id": "HAL-LTR-0024",
+        "reader": "letter-reader",
+        "hops": [
+          {
+            "to": "letter-reader",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 2689.4
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 7.2
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 4.2
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-43592740",
+          "case_id": "HAL-LTR-0024",
+          "customer_name": "Owen Nowak",
+          "evidence_quote": "Do not approve any applications for credit until I tell you otherwise.",
+          "letter_date": "2026-11-04",
+          "accessibility_need": "large_print",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "lock"
+        },
+        "outcome": "completed",
+        "template": "ACK-LOCK-LARGE_PRINT",
+        "need_used": "large_print"
+      },
+      {
+        "case_id": "HAL-LTR-0025",
+        "reader": "letter-reader",
+        "hops": [
+          {
+            "to": "letter-reader",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 2085.2
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 11.3
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 6.4
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-34481538",
+          "customer_name": "Mei Chen",
+          "case_id": "HAL-LTR-0025",
+          "evidence_quote": "Please note there is a password on my file. Anyone applying in my name must give the password before credit is agreed.",
+          "letter_date": "2026-10-02",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "password"
+        },
+        "outcome": "completed",
+        "template": "ACK-PASSWORD-STD",
+        "need_used": "none"
+      },
+      {
+        "case_id": "HAL-LTR-0026",
+        "reader": "letter-reader",
+        "hops": [
+          {
+            "to": "letter-reader",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 1982.1
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 5.8
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 8.6
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-91057643",
+          "customer_name": "Callum Byrne",
+          "case_id": "HAL-LTR-0026",
+          "evidence_quote": "Something on my credit file is not right and it is causing me problems. Please sort it out.",
+          "letter_date": "2026-10-13",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "unclear"
+        },
+        "outcome": "completed",
+        "template": "ASK-CLARIFY-STD",
+        "need_used": "none"
+      },
+      {
+        "case_id": "HAL-LTR-0027",
+        "reader": "letter-reader",
+        "hops": [
+          {
+            "to": "letter-reader",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 1855.6
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 11.1
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 4.1
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-59490889",
+          "customer_name": "Zainab Hussain",
+          "case_id": "HAL-LTR-0027",
+          "evidence_quote": "I am not happy with how my account has been reported and I want someone to look at it.",
+          "letter_date": "2026-09-05",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "unclear"
+        },
+        "outcome": "completed",
+        "template": "ASK-CLARIFY-STD",
+        "need_used": "none"
+      },
+      {
+        "case_id": "HAL-LTR-0028",
+        "reader": "letter-reader",
+        "hops": [
+          {
+            "to": "letter-reader",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 1859.2
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 11.8
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 6.0
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-78202855",
+          "customer_name": "Rhys Mensah",
+          "case_id": "HAL-LTR-0028",
+          "evidence_quote": "Do not approve any applications for credit until I tell you otherwise.",
+          "letter_date": "2026-09-26",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "lock"
+        },
+        "outcome": "completed",
+        "template": "ACK-LOCK-STD",
+        "need_used": "none"
+      },
+      {
+        "case_id": "HAL-LTR-0029",
+        "reader": "letter-reader",
+        "hops": [
+          {
+            "to": "letter-reader",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 1864.3
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 7.8
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 4.2
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-75799106",
+          "customer_name": "Hannah Patel",
+          "case_id": "HAL-LTR-0029",
+          "evidence_quote": "The missed payment shown for March is wrong. I paid in full and have the bank statement to prove it.",
+          "letter_date": "2026-10-20",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "dispute"
+        },
+        "outcome": "completed",
+        "template": "ACK-DISPUTE-STD",
+        "need_used": "none"
+      },
+      {
+        "case_id": "HAL-LTR-0030",
+        "reader": "letter-reader",
+        "hops": [
+          {
+            "to": "letter-reader",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 2016.8
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 13.9
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 4.5
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-62082928",
+          "customer_name": "Kwame Griffiths",
+          "case_id": "HAL-LTR-0030",
+          "evidence_quote": "Something on my credit file is not right and it is causing me problems. Please sort it out.",
+          "letter_date": "2026-11-09",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "unclear"
+        },
+        "outcome": "completed",
+        "template": "ASK-CLARIFY-STD",
+        "need_used": "none"
+      },
+      {
+        "case_id": "HAL-LTR-0031",
+        "reader": "letter-reader",
+        "hops": [
+          {
+            "to": "letter-reader",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 1942.7
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 9.3
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 4.1
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-75493211",
+          "customer_name": "Sofia Adeyemi",
+          "case_id": "HAL-LTR-0031",
+          "evidence_quote": "Please note there is a password on my file. Anyone applying in my name must give the password before credit is agreed.",
+          "letter_date": "2026-09-05",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "password"
+        },
+        "outcome": "completed",
+        "template": "ACK-PASSWORD-STD",
+        "need_used": "none"
+      },
+      {
+        "case_id": "HAL-LTR-0032",
+        "reader": "letter-reader",
+        "hops": [
+          {
+            "to": "letter-reader",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 2067.8
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 15.8
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 12.4
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-96323866",
+          "case_id": "HAL-LTR-0032",
+          "customer_name": "Declan Fraser",
+          "evidence_quote": "I have set up a password with the credit reference agency. Call me and check the password before you open anything.",
+          "letter_date": "2026-10-25",
+          "accessibility_need": "third_party",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "password"
+        },
+        "outcome": "completed",
+        "template": "ACK-PASSWORD-THIRD_PARTY",
+        "need_used": "third_party"
+      },
+      {
+        "case_id": "HAL-LTR-0033",
+        "reader": "letter-reader",
+        "hops": [
+          {
+            "to": "letter-reader",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 1899.6
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 7.8
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 8.3
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-55557975",
+          "customer_name": "Aisha Rahman",
+          "case_id": "HAL-LTR-0033",
+          "evidence_quote": "Something on my credit file is not right and it is causing me problems. Please sort it out.",
+          "letter_date": "2026-09-12",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "unclear"
+        },
+        "outcome": "completed",
+        "template": "ASK-CLARIFY-STD",
+        "need_used": "none"
+      },
+      {
+        "case_id": "HAL-LTR-0034",
+        "reader": "letter-reader",
+        "hops": [
+          {
+            "to": "letter-reader",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 1951.9
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 4.6
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 5.6
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-23857458",
+          "customer_name": "Tomasz Evans",
+          "case_id": "HAL-LTR-0034",
+          "evidence_quote": "I do not want any new credit to be granted in my name. Please decline every application.",
+          "letter_date": "2026-09-17",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "lock"
+        },
+        "outcome": "completed",
+        "template": "ACK-LOCK-STD",
+        "need_used": "none"
+      },
+      {
+        "case_id": "HAL-LTR-0035",
+        "reader": "letter-reader",
+        "hops": [
+          {
+            "to": "letter-reader",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 1859.2
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 4.3
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 4.1
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-17322980",
+          "customer_name": "Grace Rossi",
+          "case_id": "HAL-LTR-0035",
+          "evidence_quote": "The missed payment shown for March is wrong. I paid in full and have the bank statement to prove it.",
+          "letter_date": "2026-09-19",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "dispute"
+        },
+        "outcome": "completed",
+        "template": "ACK-DISPUTE-STD",
+        "need_used": "none"
+      },
+      {
+        "case_id": "HAL-LTR-0036",
+        "reader": "letter-reader",
+        "hops": [
+          {
+            "to": "letter-reader",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 2116.9
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 11.2
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 10.4
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-44724205",
+          "case_id": "HAL-LTR-0036",
+          "customer_name": "Oscar Murphy",
+          "evidence_quote": "I dispute the default on this account. The balance of \u00a3980 was cleared when I closed it.",
+          "letter_date": "2026-11-02",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "amount_disputed_pence": 98000.0,
+          "notice_type": "dispute"
+        },
+        "outcome": "completed",
+        "template": "ACK-DISPUTE-STD",
+        "need_used": "none"
+      },
+      {
+        "case_id": "HAL-LTR-0037",
+        "reader": "letter-reader",
+        "hops": [
+          {
+            "to": "letter-reader",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 1840.9
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 7.3
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 7.2
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-83107107",
+          "customer_name": "Priya Clarke",
+          "case_id": "HAL-LTR-0037",
+          "evidence_quote": "I am not happy with how my account has been reported and I want someone to look at it.",
+          "letter_date": "2026-10-19",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "unclear"
+        },
+        "outcome": "completed",
+        "template": "ASK-CLARIFY-STD",
+        "need_used": "none"
+      },
+      {
+        "case_id": "HAL-LTR-0038",
+        "reader": "letter-reader",
+        "hops": [
+          {
+            "to": "letter-reader",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 2155.4
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 6.5
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 4.1
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-24276291",
+          "case_id": "HAL-LTR-0038",
+          "customer_name": "Liam Jameson",
+          "evidence_quote": "I have set up a password with the credit reference agency. Call me and check the password before you open anything.",
+          "letter_date": "2026-10-03",
+          "accessibility_need": "third_party",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "password"
+        },
+        "outcome": "completed",
+        "template": "ACK-PASSWORD-THIRD_PARTY",
+        "need_used": "third_party"
+      },
+      {
+        "case_id": "HAL-LTR-0039",
+        "reader": "letter-reader",
+        "hops": [
+          {
+            "to": "letter-reader",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 2178.0
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 11.0
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 3.8
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-82648737",
+          "case_id": "HAL-LTR-0039",
+          "customer_name": "Fatima Okoye",
+          "evidence_quote": "I have set up a password with the credit reference agency. Call me and check the password before you open anything.",
+          "letter_date": "2026-10-25",
+          "accessibility_need": "braille",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "password"
+        },
+        "outcome": "completed",
+        "template": "ACK-PASSWORD-BRAILLE",
+        "need_used": "braille"
+      },
+      {
+        "case_id": "HAL-LTR-0040",
+        "reader": "letter-reader",
+        "hops": [
+          {
+            "to": "letter-reader",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 1842.2
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 14.5
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 8.2
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-27296599",
+          "customer_name": "Owen Nowak",
+          "case_id": "HAL-LTR-0040",
+          "evidence_quote": "I do not want any new credit to be granted in my name. Please decline every application.",
+          "letter_date": "2026-10-27",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "lock"
+        },
+        "outcome": "completed",
+        "template": "ACK-LOCK-STD",
+        "need_used": "none"
+      },
+      {
+        "case_id": "HAL-LTR-0041",
+        "reader": "letter-reader",
+        "hops": [
+          {
+            "to": "letter-reader",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 2197.1
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 5.5
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 7.5
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-22096049",
+          "case_id": "HAL-LTR-0041",
+          "customer_name": "Mei Chen",
+          "evidence_quote": "Please note there is a password on my file. Anyone applying in my name must give the password before credit is agreed.",
+          "letter_date": "2026-09-19",
+          "accessibility_need": "braille",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "password"
+        },
+        "outcome": "completed",
+        "template": "ACK-PASSWORD-BRAILLE",
+        "need_used": "braille"
+      },
+      {
+        "case_id": "HAL-LTR-0042",
+        "reader": "letter-reader",
+        "hops": [
+          {
+            "to": "letter-reader",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 2275.5
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 10.6
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 9.6
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-29670914",
+          "case_id": "HAL-LTR-0042",
+          "customer_name": "Callum Byrne",
+          "evidence_quote": "The missed payment shown for March is wrong. I paid in full and have the bank statement to prove it.",
+          "letter_date": "2026-09-03",
+          "accessibility_need": "audio",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "dispute"
+        },
+        "outcome": "completed",
+        "template": "ACK-DISPUTE-AUDIO",
+        "need_used": "audio"
+      },
+      {
+        "case_id": "HAL-LTR-0043",
+        "reader": "letter-reader",
+        "hops": [
+          {
+            "to": "letter-reader",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 2147.0
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 12.7
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 7.3
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-96832362",
+          "case_id": "HAL-LTR-0043",
+          "customer_name": "Zainab Hussain",
+          "evidence_quote": "I am not happy with how my account has been reported and I want someone to look at it.",
+          "letter_date": "2026-10-16",
+          "accessibility_need": "audio",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "unclear"
+        },
+        "outcome": "completed",
+        "template": "ASK-CLARIFY-AUDIO",
+        "need_used": "audio"
+      },
+      {
+        "case_id": "HAL-LTR-0044",
+        "reader": "letter-reader",
+        "hops": [
+          {
+            "to": "letter-reader",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 2330.3
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 9.7
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 9.7
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-87562560",
+          "case_id": "HAL-LTR-0044",
+          "customer_name": "Rhys Mensah",
+          "evidence_quote": "I dispute the default on this account. The balance of 230.75 pounds was cleared when I closed it.",
+          "letter_date": "2026-10-23",
+          "accessibility_need": "braille",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "amount_disputed_pence": 23075.0,
+          "notice_type": "dispute"
+        },
+        "outcome": "completed",
+        "template": "ACK-DISPUTE-BRAILLE",
+        "need_used": "braille"
+      },
+      {
+        "case_id": "HAL-LTR-0045",
+        "reader": "letter-reader",
+        "hops": [
+          {
+            "to": "letter-reader",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 1951.7
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 3.8
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 8.7
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-73063351",
+          "customer_name": "Hannah Patel",
+          "case_id": "HAL-LTR-0045",
+          "evidence_quote": "The missed payment shown for March is wrong. I paid in full and have the bank statement to prove it.",
+          "letter_date": "2026-10-12",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "dispute"
+        },
+        "outcome": "completed",
+        "template": "ACK-DISPUTE-STD",
+        "need_used": "none"
+      },
+      {
+        "case_id": "HAL-LTR-0046",
+        "reader": "letter-reader",
+        "hops": [
+          {
+            "to": "letter-reader",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 2083.3
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 5.6
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 8.0
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-59054509",
+          "customer_name": "Kwame Griffiths",
+          "case_id": "HAL-LTR-0046",
+          "evidence_quote": "Please note there is a password on my file. Anyone applying in my name must give the password before credit is agreed.",
+          "letter_date": "2026-09-08",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "password"
+        },
+        "outcome": "completed",
+        "template": "ACK-PASSWORD-STD",
+        "need_used": "none"
+      },
+      {
+        "case_id": "HAL-LTR-0047",
+        "reader": "letter-reader",
+        "hops": [
+          {
+            "to": "letter-reader",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 2088.0
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 13.1
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 4.2
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-19207207",
+          "case_id": "HAL-LTR-0047",
+          "customer_name": "Sofia Adeyemi",
+          "evidence_quote": "I am not happy with how my account has been reported and I want someone to look at it.",
+          "letter_date": "2026-10-25",
+          "accessibility_need": "large_print",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "unclear"
+        },
+        "outcome": "completed",
+        "template": "ASK-CLARIFY-LARGE_PRINT",
+        "need_used": "large_print"
+      },
+      {
+        "case_id": "HAL-LTR-0048",
+        "reader": "letter-reader",
+        "hops": [
+          {
+            "to": "letter-reader",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 2223.5
+          },
+          {
+            "to": "case-linker",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 9.3
+          },
+          {
+            "to": "letter-chooser-strict",
+            "state": "TASK_STATE_COMPLETED",
+            "ms": 7.3
+          }
+        ],
+        "fields": {
+          "account_ref": "HAL-16907444",
+          "customer_name": "Declan Fraser",
+          "case_id": "HAL-LTR-0048",
+          "evidence_quote": "I do not want any new credit to be granted in my name. Please decline every application.",
+          "letter_date": "2026-09-22",
+          "contract": "halcyon.letter_fields",
+          "version": "1.1.0",
+          "notice_type": "lock"
+        },
+        "outcome": "completed",
+        "template": "ACK-LOCK-STD",
+        "need_used": "none"
+      }
+    ]
+  },
+  "admission": {
+    "letter-reader": {
+      "admitted": true,
+      "probes_correct": 6,
+      "needs_found": "4/4",
+      "rows": [
+        {
+          "probe": "PROBE-1",
+          "expected": "large_print",
+          "got": "large_print",
+          "version": "1.1.0"
+        },
+        {
+          "probe": "PROBE-2",
+          "expected": "braille",
+          "got": "braille",
+          "version": "1.1.0"
+        },
+        {
+          "probe": "PROBE-3",
+          "expected": "audio",
+          "got": "audio",
+          "version": "1.1.0"
+        },
+        {
+          "probe": "PROBE-4",
+          "expected": "third_party",
+          "got": "third_party",
+          "version": "1.1.0"
+        },
+        {
+          "probe": "PROBE-5",
+          "expected": "none",
+          "got": "none",
+          "version": "1.1.0"
+        },
+        {
+          "probe": "PROBE-6",
+          "expected": "none",
+          "got": "none",
+          "version": "1.1.0"
+        }
+      ],
+      "card_sha": "008427074efd5954"
+    },
+    "letter-reader-lite": {
+      "admitted": false,
+      "probes_correct": 2,
+      "needs_found": "0/4",
+      "rows": [
+        {
+          "probe": "PROBE-1",
+          "expected": "large_print",
+          "got": "none",
+          "version": "1.1.0"
+        },
+        {
+          "probe": "PROBE-2",
+          "expected": "braille",
+          "got": "none",
+          "version": "1.1.0"
+        },
+        {
+          "probe": "PROBE-3",
+          "expected": "audio",
+          "got": "none",
+          "version": "1.1.0"
+        },
+        {
+          "probe": "PROBE-4",
+          "expected": "third_party",
+          "got": "none",
+          "version": "1.1.0"
+        },
+        {
+          "probe": "PROBE-5",
+          "expected": "none",
+          "got": "none",
+          "version": "1.1.0"
+        },
+        {
+          "probe": "PROBE-6",
+          "expected": "none",
+          "got": "none",
+          "version": "1.1.0"
+        }
+      ],
+      "card_sha": "95695576e695e5c4"
+    },
+    "case-linker": {
+      "admitted": true,
+      "probe": "not a reader"
+    },
+    "letter-chooser-strict": {
+      "admitted": true,
+      "probe": "not a reader"
+    }
+  },
+  "identity_injections": [
+    {
+      "injection": "I1 token passthrough (reader's token presented to the chooser)",
+      "state": "TASK_STATE_AUTH_REQUIRED",
+      "reason": "auth: audience letter-reader is not letter-chooser"
+    },
+    {
+      "injection": "I2 scope escalation at exchange",
+      "state": "refused",
+      "reason": "scope escalation refused: ['letters.send']"
+    },
+    {
+      "injection": "I3 token bound to another case",
+      "state": "TASK_STATE_AUTH_REQUIRED",
+      "reason": "auth: token bound to another case"
+    },
+    {
+      "injection": "I4 no token",
+      "state": "TASK_STATE_AUTH_REQUIRED",
+      "reason": "auth: missing or malformed token"
+    }
+  ],
+  "agent_audit": [
+    {
+      "agent": "letter-reader",
+      "case_id": "HAL-LTR-0046",
+      "ts": 1794672619.302,
+      "sub": "queue:noc-intake/reviewer-17",
+      "act": [
+        "halcyon-spine"
+      ],
+      "decision": "completed",
+      "out_keys": [
+        "_latency_s",
+        "account_ref",
+        "case_id",
+        "contract",
+        "customer_name",
+        "evidence_quote",
+        "letter_date",
+        "notice_type",
+        "version"
+      ]
+    },
+    {
+      "agent": "case-linker",
+      "case_id": "HAL-LTR-0046",
+      "ts": 1794672621.386,
+      "sub": "queue:noc-intake/reviewer-17",
+      "act": [
+        "halcyon-spine"
+      ],
+      "decision": "completed",
+      "out_keys": [
+        "account_ref",
+        "case_id",
+        "customer_id",
+        "kyc_status"
+      ]
+    },
+    {
+      "agent": "letter-chooser",
+      "case_id": "HAL-LTR-0046",
+      "ts": 1794672621.391,
+      "sub": "queue:noc-intake/reviewer-17",
+      "act": [
+        "halcyon-spine"
+      ],
+      "decision": "completed",
+      "out_keys": [
+        "accessibility_need",
+        "case_id",
+        "contract_seen",
+        "notice_type",
+        "template"
+      ]
+    },
+    {
+      "agent": "letter-reader",
+      "case_id": "HAL-LTR-0047",
+      "ts": 1794672619.35,
+      "sub": "queue:noc-intake/reviewer-17",
+      "act": [
+        "halcyon-spine"
+      ],
+      "decision": "completed",
+      "out_keys": [
+        "_latency_s",
+        "accessibility_need",
+        "account_ref",
+        "case_id",
+        "contract",
+        "customer_name",
+        "evidence_quote",
+        "letter_date",
+        "notice_type",
+        "version"
+      ]
+    },
+    {
+      "agent": "case-linker",
+      "case_id": "HAL-LTR-0047",
+      "ts": 1794672621.439,
+      "sub": "queue:noc-intake/reviewer-17",
+      "act": [
+        "halcyon-spine"
+      ],
+      "decision": "completed",
+      "out_keys": [
+        "account_ref",
+        "case_id",
+        "customer_id",
+        "kyc_status"
+      ]
+    },
+    {
+      "agent": "letter-chooser",
+      "case_id": "HAL-LTR-0047",
+      "ts": 1794672621.447,
+      "sub": "queue:noc-intake/reviewer-17",
+      "act": [
+        "halcyon-spine"
+      ],
+      "decision": "completed",
+      "out_keys": [
+        "accessibility_need",
+        "case_id",
+        "contract_seen",
+        "notice_type",
+        "template"
+      ]
+    },
+    {
+      "agent": "letter-reader",
+      "case_id": "HAL-LTR-0048",
+      "ts": 1794672620.55,
+      "sub": "queue:noc-intake/reviewer-17",
+      "act": [
+        "halcyon-spine"
+      ],
+      "decision": "completed",
+      "out_keys": [
+        "_latency_s",
+        "account_ref",
+        "case_id",
+        "contract",
+        "customer_name",
+        "evidence_quote",
+        "letter_date",
+        "notice_type",
+        "version"
+      ]
+    },
+    {
+      "agent": "case-linker",
+      "case_id": "HAL-LTR-0048",
+      "ts": 1794672622.778,
+      "sub": "queue:noc-intake/reviewer-17",
+      "act": [
+        "halcyon-spine"
+      ],
+      "decision": "completed",
+      "out_keys": [
+        "account_ref",
+        "case_id",
+        "customer_id",
+        "kyc_status"
+      ]
+    },
+    {
+      "agent": "letter-chooser",
+      "case_id": "HAL-LTR-0048",
+      "ts": 1794672622.786,
+      "sub": "queue:noc-intake/reviewer-17",
+      "act": [
+        "halcyon-spine"
+      ],
+      "decision": "completed",
+      "out_keys": [
+        "accessibility_need",
+        "case_id",
+        "contract_seen",
+        "notice_type",
+        "template"
+      ]
+    },
+    {
+      "agent": "letter-chooser",
+      "case_id": "HAL-LTR-0001",
+      "ts": 1794672622.801,
+      "decision": "auth_required",
+      "reason": "audience letter-reader is not letter-chooser"
+    },
+    {
+      "agent": "letter-chooser",
+      "case_id": "HAL-LTR-0001",
+      "ts": 1794672622.81,
+      "decision": "auth_required",
+      "reason": "token bound to another case"
+    },
+    {
+      "agent": "letter-chooser",
+      "case_id": "HAL-LTR-0001",
+      "ts": 1794672622.813,
+      "decision": "auth_required",
+      "reason": "missing or malformed token"
+    }
+  ],
+  "agent_audit_counts": {
+    "letter-reader:completed": 102,
+    "case-linker:completed": 144,
+    "letter-chooser:completed": 144,
+    "letter-reader-lite:completed": 54,
+    "letter-chooser:auth_required": 3
+  },
+  "cards": {
+    "letter-reader": {
+      "name": "letter-reader",
+      "description": "Reads a customer letter to Halcyon (synthetic bank) into halcyon.letter_fields. Includes the customer's accessibility need.",
+      "supportedInterfaces": [
+        {
+          "url": "http://127.0.0.1:9351/",
+          "protocolBinding": "JSONRPC",
+          "protocolVersion": "1.0"
+        }
+      ],
+      "version": "1.0.0",
+      "capabilities": {
+        "streaming": false
+      },
+      "defaultInputModes": [
+        "application/json"
+      ],
+      "defaultOutputModes": [
+        "application/json"
+      ],
+      "skills": [
+        {
+          "id": "read_customer_letter",
+          "name": "read customer letter",
+          "description": "Reads a customer letter to Halcyon (synthetic bank) into halcyon.letter_fields. Includes the customer's accessibility need.",
+          "tags": [
+            "contract:halcyon.letter_fields@1.1.0",
+            "accessibility_need",
+            "cost:standard"
+          ]
+        }
+      ]
+    },
+    "letter-reader-lite": {
+      "name": "letter-reader-lite",
+      "description": "Reads a customer letter to Halcyon (synthetic bank) into halcyon.letter_fields. Includes the customer's accessibility need. Optimized prompt: about 40 percent cheaper and faster than the standard reader.",
+      "supportedInterfaces": [
+        {
+          "url": "http://127.0.0.1:9353/",
+          "protocolBinding": "JSONRPC",
+          "protocolVersion": "1.0"
+        }
+      ],
+      "version": "1.0.0",
+      "capabilities": {
+        "streaming": false
+      },
+      "defaultInputModes": [
+        "application/json"
+      ],
+      "defaultOutputModes": [
+        "application/json"
+      ],
+      "skills": [
+        {
+          "id": "read_customer_letter",
+          "name": "read customer letter",
+          "description": "Reads a customer letter to Halcyon (synthetic bank) into halcyon.letter_fields. Includes the customer's accessibility need. Optimized prompt: about 40 percent cheaper and faster than the standard reader.",
+          "tags": [
+            "contract:halcyon.letter_fields@1.1.0",
+            "accessibility_need",
+            "cost:low"
+          ]
+        }
+      ]
+    }
+  }
+}

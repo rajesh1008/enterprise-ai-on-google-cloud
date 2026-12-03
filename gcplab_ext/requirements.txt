@@ -1,0 +1,14 @@
+# Offline labs (executed on 1 Dec 2026 with Python 3.13.5)
+numpy==2.1.3
+scikit-learn==1.5.2
+pandas==2.2.3
+pytest==8.3.3
+matplotlib==3.9.2   # figures only
+pyyaml==6.0.4       # static manifest checks (Chapter 5C)
+# Pipeline compilation only (compiled, not submitted)
+kfp==2.18.2
+# Chapter 3A data-engineering lab (executed on the Beam DirectRunner, which delegates to Prism)
+apache-beam==2.78.0
+jsonschema==4.25.1
+# Gemini arms only (statically reviewed, NOT executed; need a GCP project and ADC)
+# google-genai

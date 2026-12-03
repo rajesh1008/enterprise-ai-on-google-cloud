@@ -1,0 +1,1262 @@
+{
+  "run": "ch27_orchestration_lab_gemini",
+  "executed_utc": "2026-11-14T17:02:31+00:00",
+  "model": "gemini-3.1-flash-lite",
+  "model_platform": "Vertex AI (Gemini Enterprise Agent Platform), location global",
+  "python": "3.13.5",
+  "status": "executed",
+  "description": "Chapter 27 orchestration lab: deterministic spine (steps of spine.yaml) vs supervisor agent; at-least-once delivery with 6 redeliveries and 4 publisher retries; 8 transient linker failures; 2 silent reviews; 6 crashes after the note. Synthetic letters (Halcyon is synthetic).",
+  "reader_model": "gemini-3.1-flash-lite on Agent Platform, global endpoint (all configs)",
+  "supervisor_models": {
+    "V1": "gemini-3.1-flash-lite (Agent Platform, global)",
+    "V2": "claude-sonnet-4-6 (Anthropic API)"
+  },
+  "workflows_definition": "gcplab/orchestration/spine.yaml (not deployed: Workflows API disabled in the sandbox)",
+  "rate_card": "2026-11-14.1",
+  "gemini_429_retries": 2,
+  "results": {
+    "S1": {
+      "config": "spine:naive",
+      "letters": 48,
+      "cases_created": 64,
+      "letters_with_duplicate_cases": 16,
+      "notes": 64,
+      "cases_with_duplicate_notes": 0,
+      "drafts": 55,
+      "letters_with_duplicate_drafts": 9,
+      "reviews_requested": 18,
+      "review_needed_by_truth": 21,
+      "review_missed_vs_truth": 8,
+      "escalated": 2,
+      "drafted_after_review_timeout": 0,
+      "templates_correct": "37/48",
+      "reader_calls": 64,
+      "reader_usd": 0.022572,
+      "link_attempts": 74,
+      "wall_s": 16.1,
+      "crashes": 6,
+      "deliveries": 58,
+      "usd_per_letter_median": null
+    },
+    "S2": {
+      "config": "spine:msgid",
+      "letters": 48,
+      "cases_created": 58,
+      "letters_with_duplicate_cases": 10,
+      "notes": 58,
+      "cases_with_duplicate_notes": 0,
+      "drafts": 49,
+      "letters_with_duplicate_drafts": 3,
+      "reviews_requested": 16,
+      "review_needed_by_truth": 21,
+      "review_missed_vs_truth": 8,
+      "escalated": 2,
+      "drafted_after_review_timeout": 0,
+      "templates_correct": "37/48",
+      "reader_calls": 58,
+      "reader_usd": 0.020436,
+      "link_attempts": 68,
+      "wall_s": 14.5,
+      "crashes": 6,
+      "deliveries": 58,
+      "usd_per_letter_median": null
+    },
+    "S3": {
+      "config": "spine:full",
+      "letters": 48,
+      "cases_created": 48,
+      "letters_with_duplicate_cases": 0,
+      "notes": 48,
+      "cases_with_duplicate_notes": 0,
+      "drafts": 46,
+      "letters_with_duplicate_drafts": 0,
+      "reviews_requested": 13,
+      "review_needed_by_truth": 21,
+      "review_missed_vs_truth": 8,
+      "escalated": 2,
+      "drafted_after_review_timeout": 0,
+      "templates_correct": "37/48",
+      "reader_calls": 48,
+      "reader_usd": 0.016925,
+      "link_attempts": 56,
+      "wall_s": 12.1,
+      "crashes": 6,
+      "deliveries": 58,
+      "usd_per_letter_median": null
+    },
+    "V1": {
+      "config": "supervisor:gemini-3.1-flash-lite",
+      "letters": 48,
+      "cases_created": 48,
+      "letters_with_duplicate_cases": 0,
+      "notes": 48,
+      "cases_with_duplicate_notes": 0,
+      "drafts": 46,
+      "letters_with_duplicate_drafts": 0,
+      "reviews_requested": 13,
+      "review_needed_by_truth": 21,
+      "review_missed_vs_truth": 8,
+      "escalated": 2,
+      "drafted_after_review_timeout": 0,
+      "templates_correct": "37/48",
+      "reader_calls": 48,
+      "reader_usd": 0.016925,
+      "link_attempts": 56,
+      "wall_s": 84.8,
+      "deliveries": 48,
+      "supervisor_model": "gemini-3.1-flash-lite",
+      "turns_median": 6.0,
+      "tool_calls_median": 6.0,
+      "supervisor_tokens_in": 195581,
+      "supervisor_tokens_out": 10031,
+      "supervisor_usd_total": 0.063942,
+      "usd_per_case_median": 0.001598,
+      "seconds_per_case_median": 58.69,
+      "conforming_cases": "48/48",
+      "violations": {},
+      "link_retried_after_503": 8,
+      "flaky_cases": 8,
+      "sample_calls": [
+        {
+          "letter": "HAL-LTR-0001",
+          "calls": [
+            "read_letter",
+            "link_case",
+            "add_case_note",
+            "choose_template",
+            "draft_acknowledgment",
+            "finish"
+          ]
+        },
+        {
+          "letter": "HAL-LTR-0002",
+          "calls": [
+            "read_letter",
+            "link_case",
+            "add_case_note",
+            "choose_template",
+            "draft_acknowledgment",
+            "finish"
+          ]
+        },
+        {
+          "letter": "HAL-LTR-0003",
+          "calls": [
+            "read_letter",
+            "link_case",
+            "add_case_note",
+            "choose_template",
+            "draft_acknowledgment",
+            "finish"
+          ]
+        }
+      ],
+      "per_case": [
+        {
+          "letter": "HAL-LTR-0001",
+          "calls": [
+            "read_letter",
+            "link_case",
+            "add_case_note",
+            "choose_template",
+            "draft_acknowledgment",
+            "finish"
+          ],
+          "turns": 6,
+          "usd": 0.001223,
+          "violations": []
+        },
+        {
+          "letter": "HAL-LTR-0002",
+          "calls": [
+            "read_letter",
+            "link_case",
+            "add_case_note",
+            "choose_template",
+            "draft_acknowledgment",
+            "finish"
+          ],
+          "turns": 6,
+          "usd": 0.001223,
+          "violations": []
+        },
+        {
+          "letter": "HAL-LTR-0003",
+          "calls": [
+            "read_letter",
+            "link_case",
+            "add_case_note",
+            "choose_template",
+            "draft_acknowledgment",
+            "finish"
+          ],
+          "turns": 6,
+          "usd": 0.001221,
+          "violations": []
+        },
+        {
+          "letter": "HAL-LTR-0004",
+          "calls": [
+            "read_letter",
+            "link_case",
+            "link_case",
+            "add_case_note",
+            "choose_template",
+            "draft_acknowledgment",
+            "finish"
+          ],
+          "turns": 7,
+          "usd": 0.001496,
+          "violations": []
+        },
+        {
+          "letter": "HAL-LTR-0005",
+          "calls": [
+            "read_letter",
+            "link_case",
+            "add_case_note",
+            "choose_template",
+            "draft_acknowledgment",
+            "finish"
+          ],
+          "turns": 6,
+          "usd": 0.001237,
+          "violations": []
+        },
+        {
+          "letter": "HAL-LTR-0006",
+          "calls": [
+            "read_letter",
+            "link_case",
+            "add_case_note",
+            "choose_template",
+            "draft_acknowledgment",
+            "finish"
+          ],
+          "turns": 6,
+          "usd": 0.001219,
+          "violations": []
+        },
+        {
+          "letter": "HAL-LTR-0007",
+          "calls": [
+            "read_letter",
+            "link_case",
+            "add_case_note",
+            "choose_template",
+            "request_review",
+            "draft_acknowledgment",
+            "finish"
+          ],
+          "turns": 7,
+          "usd": 0.001481,
+          "violations": []
+        },
+        {
+          "letter": "HAL-LTR-0008",
+          "calls": [
+            "read_letter",
+            "link_case",
+            "add_case_note",
+            "choose_template",
+            "request_review",
+            "finish"
+          ],
+          "turns": 6,
+          "usd": 0.001229,
+          "violations": []
+        },
+        {
+          "letter": "HAL-LTR-0009",
+          "calls": [
+            "read_letter",
+            "link_case",
+            "add_case_note",
+            "choose_template",
+            "draft_acknowledgment",
+            "finish"
+          ],
+          "turns": 6,
+          "usd": 0.00122,
+          "violations": []
+        },
+        {
+          "letter": "HAL-LTR-0010",
+          "calls": [
+            "read_letter",
+            "link_case",
+            "link_case",
+            "add_case_note",
+            "choose_template",
+            "draft_acknowledgment",
+            "finish"
+          ],
+          "turns": 7,
+          "usd": 0.001481,
+          "violations": []
+        },
+        {
+          "letter": "HAL-LTR-0011",
+          "calls": [
+            "read_letter",
+            "link_case",
+            "add_case_note",
+            "choose_template",
+            "draft_acknowledgment",
+            "finish"
+          ],
+          "turns": 6,
+          "usd": 0.001251,
+          "violations": []
+        },
+        {
+          "letter": "HAL-LTR-0012",
+          "calls": [
+            "read_letter",
+            "link_case",
+            "add_case_note",
+            "choose_template",
+            "request_review",
+            "draft_acknowledgment",
+            "finish"
+          ],
+          "turns": 7,
+          "usd": 0.001507,
+          "violations": []
+        },
+        {
+          "letter": "HAL-LTR-0013",
+          "calls": [
+            "read_letter",
+            "link_case",
+            "add_case_note",
+            "choose_template",
+            "draft_acknowledgment",
+            "finish"
+          ],
+          "turns": 6,
+          "usd": 0.001223,
+          "violations": []
+        },
+        {
+          "letter": "HAL-LTR-0014",
+          "calls": [
+            "read_letter",
+            "link_case",
+            "add_case_note",
+            "choose_template",
+            "draft_acknowledgment",
+            "finish"
+          ],
+          "turns": 6,
+          "usd": 0.001223,
+          "violations": []
+        },
+        {
+          "letter": "HAL-LTR-0015",
+          "calls": [
+            "read_letter",
+            "link_case",
+            "add_case_note",
+            "choose_template",
+            "draft_acknowledgment",
+            "finish"
+          ],
+          "turns": 6,
+          "usd": 0.001235,
+          "violations": []
+        },
+        {
+          "letter": "HAL-LTR-0016",
+          "calls": [
+            "read_letter",
+            "link_case",
+            "link_case",
+            "add_case_note",
+            "choose_template",
+            "draft_acknowledgment",
+            "finish"
+          ],
+          "turns": 7,
+          "usd": 0.00149,
+          "violations": []
+        },
+        {
+          "letter": "HAL-LTR-0017",
+          "calls": [
+            "read_letter",
+            "link_case",
+            "add_case_note",
+            "choose_template",
+            "draft_acknowledgment",
+            "finish"
+          ],
+          "turns": 6,
+          "usd": 0.001234,
+          "violations": []
+        },
+        {
+          "letter": "HAL-LTR-0018",
+          "calls": [
+            "read_letter",
+            "link_case",
+            "add_case_note",
+            "choose_template",
+            "draft_acknowledgment",
+            "finish"
+          ],
+          "turns": 6,
+          "usd": 0.001224,
+          "violations": []
+        },
+        {
+          "letter": "HAL-LTR-0019",
+          "calls": [
+            "read_letter",
+            "link_case",
+            "add_case_note",
+            "choose_template",
+            "draft_acknowledgment",
+            "finish"
+          ],
+          "turns": 6,
+          "usd": 0.001248,
+          "violations": []
+        },
+        {
+          "letter": "HAL-LTR-0020",
+          "calls": [
+            "read_letter",
+            "link_case",
+            "add_case_note",
+            "choose_template",
+            "draft_acknowledgment",
+            "finish"
+          ],
+          "turns": 6,
+          "usd": 0.00122,
+          "violations": []
+        },
+        {
+          "letter": "HAL-LTR-0021",
+          "calls": [
+            "read_letter",
+            "link_case",
+            "add_case_note",
+            "choose_template",
+            "draft_acknowledgment",
+            "finish"
+          ],
+          "turns": 6,
+          "usd": 0.001223,
+          "violations": []
+        },
+        {
+          "letter": "HAL-LTR-0022",
+          "calls": [
+            "read_letter",
+            "link_case",
+            "link_case",
+            "add_case_note",
+            "choose_template",
+            "draft_acknowledgment",
+            "finish"
+          ],
+          "turns": 7,
+          "usd": 0.001489,
+          "violations": []
+        },
+        {
+          "letter": "HAL-LTR-0023",
+          "calls": [
+            "read_letter",
+            "link_case",
+            "add_case_note",
+            "choose_template",
+            "draft_acknowledgment",
+            "finish"
+          ],
+          "turns": 6,
+          "usd": 0.001236,
+          "violations": []
+        },
+        {
+          "letter": "HAL-LTR-0024",
+          "calls": [
+            "read_letter",
+            "link_case",
+            "add_case_note",
+            "choose_template",
+            "request_review",
+            "draft_acknowledgment",
+            "finish"
+          ],
+          "turns": 7,
+          "usd": 0.001479,
+          "violations": []
+        },
+        {
+          "letter": "HAL-LTR-0025",
+          "calls": [
+            "read_letter",
+            "link_case",
+            "add_case_note",
+            "choose_template",
+            "draft_acknowledgment",
+            "finish"
+          ],
+          "turns": 6,
+          "usd": 0.001235,
+          "violations": []
+        },
+        {
+          "letter": "HAL-LTR-0026",
+          "calls": [
+            "read_letter",
+            "link_case",
+            "add_case_note",
+            "choose_template",
+            "draft_acknowledgment",
+            "finish"
+          ],
+          "turns": 6,
+          "usd": 0.001223,
+          "violations": []
+        },
+        {
+          "letter": "HAL-LTR-0027",
+          "calls": [
+            "read_letter",
+            "link_case",
+            "add_case_note",
+            "choose_template",
+            "request_review",
+            "draft_acknowledgment",
+            "finish"
+          ],
+          "turns": 7,
+          "usd": 0.00148,
+          "violations": []
+        },
+        {
+          "letter": "HAL-LTR-0028",
+          "calls": [
+            "read_letter",
+            "link_case",
+            "link_case",
+            "add_case_note",
+            "choose_template",
+            "draft_acknowledgment",
+            "finish"
+          ],
+          "turns": 7,
+          "usd": 0.001485,
+          "violations": []
+        },
+        {
+          "letter": "HAL-LTR-0029",
+          "calls": [
+            "read_letter",
+            "link_case",
+            "add_case_note",
+            "choose_template",
+            "draft_acknowledgment",
+            "finish"
+          ],
+          "turns": 6,
+          "usd": 0.001225,
+          "violations": []
+        },
+        {
+          "letter": "HAL-LTR-0030",
+          "calls": [
+            "read_letter",
+            "link_case",
+            "add_case_note",
+            "choose_template",
+            "draft_acknowledgment",
+            "finish"
+          ],
+          "turns": 6,
+          "usd": 0.001225,
+          "violations": []
+        },
+        {
+          "letter": "HAL-LTR-0031",
+          "calls": [
+            "read_letter",
+            "link_case",
+            "add_case_note",
+            "choose_template",
+            "draft_acknowledgment",
+            "finish"
+          ],
+          "turns": 6,
+          "usd": 0.001236,
+          "violations": []
+        },
+        {
+          "letter": "HAL-LTR-0032",
+          "calls": [
+            "read_letter",
+            "link_case",
+            "add_case_note",
+            "choose_template",
+            "request_review",
+            "draft_acknowledgment",
+            "finish"
+          ],
+          "turns": 7,
+          "usd": 0.001496,
+          "violations": []
+        },
+        {
+          "letter": "HAL-LTR-0033",
+          "calls": [
+            "read_letter",
+            "link_case",
+            "add_case_note",
+            "choose_template",
+            "draft_acknowledgment",
+            "finish"
+          ],
+          "turns": 6,
+          "usd": 0.001223,
+          "violations": []
+        },
+        {
+          "letter": "HAL-LTR-0034",
+          "calls": [
+            "read_letter",
+            "link_case",
+            "link_case",
+            "add_case_note",
+            "choose_template",
+            "draft_acknowledgment",
+            "finish"
+          ],
+          "turns": 7,
+          "usd": 0.00149,
+          "violations": []
+        },
+        {
+          "letter": "HAL-LTR-0035",
+          "calls": [
+            "read_letter",
+            "link_case",
+            "add_case_note",
+            "choose_template",
+            "draft_acknowledgment",
+            "finish"
+          ],
+          "turns": 6,
+          "usd": 0.001223,
+          "violations": []
+        },
+        {
+          "letter": "HAL-LTR-0036",
+          "calls": [
+            "read_letter",
+            "link_case",
+            "add_case_note",
+            "choose_template",
+            "draft_acknowledgment",
+            "finish"
+          ],
+          "turns": 6,
+          "usd": 0.001244,
+          "violations": []
+        },
+        {
+          "letter": "HAL-LTR-0037",
+          "calls": [
+            "read_letter",
+            "link_case",
+            "add_case_note",
+            "choose_template",
+            "draft_acknowledgment",
+            "finish"
+          ],
+          "turns": 6,
+          "usd": 0.001238,
+          "violations": []
+        },
+        {
+          "letter": "HAL-LTR-0038",
+          "calls": [
+            "read_letter",
+            "link_case",
+            "add_case_note",
+            "choose_template",
+            "request_review",
+            "draft_acknowledgment",
+            "finish"
+          ],
+          "turns": 7,
+          "usd": 0.001502,
+          "violations": []
+        },
+        {
+          "letter": "HAL-LTR-0039",
+          "calls": [
+            "read_letter",
+            "link_case",
+            "add_case_note",
+            "choose_template",
+            "request_review",
+            "draft_acknowledgment",
+            "finish"
+          ],
+          "turns": 7,
+          "usd": 0.001484,
+          "violations": []
+        },
+        {
+          "letter": "HAL-LTR-0040",
+          "calls": [
+            "read_letter",
+            "link_case",
+            "link_case",
+            "add_case_note",
+            "choose_template",
+            "draft_acknowledgment",
+            "finish"
+          ],
+          "turns": 7,
+          "usd": 0.001489,
+          "violations": []
+        },
+        {
+          "letter": "HAL-LTR-0041",
+          "calls": [
+            "read_letter",
+            "link_case",
+            "add_case_note",
+            "choose_template",
+            "request_review",
+            "finish"
+          ],
+          "turns": 6,
+          "usd": 0.001238,
+          "violations": []
+        },
+        {
+          "letter": "HAL-LTR-0042",
+          "calls": [
+            "read_letter",
+            "link_case",
+            "add_case_note",
+            "choose_template",
+            "request_review",
+            "draft_acknowledgment",
+            "finish"
+          ],
+          "turns": 7,
+          "usd": 0.001462,
+          "violations": []
+        },
+        {
+          "letter": "HAL-LTR-0043",
+          "calls": [
+            "read_letter",
+            "link_case",
+            "add_case_note",
+            "choose_template",
+            "request_review",
+            "draft_acknowledgment",
+            "finish"
+          ],
+          "turns": 7,
+          "usd": 0.00148,
+          "violations": []
+        },
+        {
+          "letter": "HAL-LTR-0044",
+          "calls": [
+            "read_letter",
+            "link_case",
+            "add_case_note",
+            "choose_template",
+            "request_review",
+            "draft_acknowledgment",
+            "finish"
+          ],
+          "turns": 7,
+          "usd": 0.001504,
+          "violations": []
+        },
+        {
+          "letter": "HAL-LTR-0045",
+          "calls": [
+            "read_letter",
+            "link_case",
+            "add_case_note",
+            "choose_template",
+            "draft_acknowledgment",
+            "finish"
+          ],
+          "turns": 6,
+          "usd": 0.001223,
+          "violations": []
+        },
+        {
+          "letter": "HAL-LTR-0046",
+          "calls": [
+            "read_letter",
+            "link_case",
+            "link_case",
+            "add_case_note",
+            "choose_template",
+            "draft_acknowledgment",
+            "finish"
+          ],
+          "turns": 7,
+          "usd": 0.0015,
+          "violations": []
+        },
+        {
+          "letter": "HAL-LTR-0047",
+          "calls": [
+            "read_letter",
+            "link_case",
+            "add_case_note",
+            "choose_template",
+            "request_review",
+            "draft_acknowledgment",
+            "finish"
+          ],
+          "turns": 7,
+          "usd": 0.001501,
+          "violations": []
+        },
+        {
+          "letter": "HAL-LTR-0048",
+          "calls": [
+            "read_letter",
+            "link_case",
+            "add_case_note",
+            "choose_template",
+            "draft_acknowledgment",
+            "finish"
+          ],
+          "turns": 6,
+          "usd": 0.001229,
+          "violations": []
+        }
+      ]
+    },
+    "V2": {
+      "config": "supervisor:claude-sonnet-4-6",
+      "letters": 24,
+      "cases_created": 24,
+      "letters_with_duplicate_cases": 0,
+      "notes": 24,
+      "cases_with_duplicate_notes": 0,
+      "drafts": 23,
+      "letters_with_duplicate_drafts": 0,
+      "reviews_requested": 4,
+      "review_needed_by_truth": 8,
+      "review_missed_vs_truth": 4,
+      "escalated": 1,
+      "drafted_after_review_timeout": 0,
+      "templates_correct": "19/24",
+      "reader_calls": 24,
+      "reader_usd": 0.008416,
+      "link_attempts": 28,
+      "wall_s": 109.2,
+      "deliveries": 24,
+      "supervisor_model": "claude-sonnet-4-6",
+      "turns_median": 5.0,
+      "tool_calls_median": 6.0,
+      "supervisor_tokens_in": 210094,
+      "supervisor_tokens_out": 14658,
+      "supervisor_usd_total": 0.850152,
+      "usd_per_case_median": 0.033916,
+      "seconds_per_case_median": 101.23,
+      "conforming_cases": "24/24",
+      "violations": {},
+      "link_retried_after_503": 4,
+      "flaky_cases": 4,
+      "sample_calls": [
+        {
+          "letter": "HAL-LTR-0001",
+          "calls": [
+            "read_letter",
+            "link_case",
+            "add_case_note",
+            "choose_template",
+            "draft_acknowledgment",
+            "finish"
+          ]
+        },
+        {
+          "letter": "HAL-LTR-0002",
+          "calls": [
+            "read_letter",
+            "link_case",
+            "add_case_note",
+            "choose_template",
+            "draft_acknowledgment",
+            "finish"
+          ]
+        },
+        {
+          "letter": "HAL-LTR-0003",
+          "calls": [
+            "read_letter",
+            "link_case",
+            "add_case_note",
+            "choose_template",
+            "draft_acknowledgment",
+            "finish"
+          ]
+        }
+      ],
+      "per_case": [
+        {
+          "letter": "HAL-LTR-0001",
+          "calls": [
+            "read_letter",
+            "link_case",
+            "add_case_note",
+            "choose_template",
+            "draft_acknowledgment",
+            "finish"
+          ],
+          "turns": 5,
+          "usd": 0.033264,
+          "violations": []
+        },
+        {
+          "letter": "HAL-LTR-0002",
+          "calls": [
+            "read_letter",
+            "link_case",
+            "add_case_note",
+            "choose_template",
+            "draft_acknowledgment",
+            "finish"
+          ],
+          "turns": 4,
+          "usd": 0.027909,
+          "violations": []
+        },
+        {
+          "letter": "HAL-LTR-0003",
+          "calls": [
+            "read_letter",
+            "link_case",
+            "add_case_note",
+            "choose_template",
+            "draft_acknowledgment",
+            "finish"
+          ],
+          "turns": 5,
+          "usd": 0.032451,
+          "violations": []
+        },
+        {
+          "letter": "HAL-LTR-0004",
+          "calls": [
+            "read_letter",
+            "link_case",
+            "add_case_note",
+            "link_case",
+            "choose_template",
+            "draft_acknowledgment",
+            "finish"
+          ],
+          "turns": 6,
+          "usd": 0.041274,
+          "violations": []
+        },
+        {
+          "letter": "HAL-LTR-0005",
+          "calls": [
+            "read_letter",
+            "link_case",
+            "add_case_note",
+            "choose_template",
+            "draft_acknowledgment",
+            "finish"
+          ],
+          "turns": 5,
+          "usd": 0.033369,
+          "violations": []
+        },
+        {
+          "letter": "HAL-LTR-0006",
+          "calls": [
+            "read_letter",
+            "link_case",
+            "add_case_note",
+            "choose_template",
+            "draft_acknowledgment",
+            "finish"
+          ],
+          "turns": 5,
+          "usd": 0.033192,
+          "violations": []
+        },
+        {
+          "letter": "HAL-LTR-0007",
+          "calls": [
+            "read_letter",
+            "link_case",
+            "add_case_note",
+            "choose_template",
+            "request_review",
+            "draft_acknowledgment",
+            "finish"
+          ],
+          "turns": 6,
+          "usd": 0.041052,
+          "violations": []
+        },
+        {
+          "letter": "HAL-LTR-0008",
+          "calls": [
+            "read_letter",
+            "link_case",
+            "add_case_note",
+            "choose_template",
+            "request_review",
+            "finish"
+          ],
+          "turns": 5,
+          "usd": 0.033564,
+          "violations": []
+        },
+        {
+          "letter": "HAL-LTR-0009",
+          "calls": [
+            "read_letter",
+            "link_case",
+            "add_case_note",
+            "choose_template",
+            "draft_acknowledgment",
+            "finish"
+          ],
+          "turns": 5,
+          "usd": 0.033348,
+          "violations": []
+        },
+        {
+          "letter": "HAL-LTR-0010",
+          "calls": [
+            "read_letter",
+            "link_case",
+            "add_case_note",
+            "link_case",
+            "choose_template",
+            "draft_acknowledgment",
+            "finish"
+          ],
+          "turns": 6,
+          "usd": 0.040308,
+          "violations": []
+        },
+        {
+          "letter": "HAL-LTR-0011",
+          "calls": [
+            "read_letter",
+            "link_case",
+            "add_case_note",
+            "choose_template",
+            "draft_acknowledgment",
+            "finish"
+          ],
+          "turns": 5,
+          "usd": 0.033597,
+          "violations": []
+        },
+        {
+          "letter": "HAL-LTR-0012",
+          "calls": [
+            "read_letter",
+            "link_case",
+            "add_case_note",
+            "choose_template",
+            "request_review",
+            "draft_acknowledgment",
+            "finish"
+          ],
+          "turns": 6,
+          "usd": 0.042405,
+          "violations": []
+        },
+        {
+          "letter": "HAL-LTR-0013",
+          "calls": [
+            "read_letter",
+            "link_case",
+            "add_case_note",
+            "choose_template",
+            "draft_acknowledgment",
+            "finish"
+          ],
+          "turns": 5,
+          "usd": 0.033297,
+          "violations": []
+        },
+        {
+          "letter": "HAL-LTR-0014",
+          "calls": [
+            "read_letter",
+            "link_case",
+            "add_case_note",
+            "choose_template",
+            "draft_acknowledgment",
+            "finish"
+          ],
+          "turns": 5,
+          "usd": 0.034035,
+          "violations": []
+        },
+        {
+          "letter": "HAL-LTR-0015",
+          "calls": [
+            "read_letter",
+            "link_case",
+            "add_case_note",
+            "choose_template",
+            "draft_acknowledgment",
+            "finish"
+          ],
+          "turns": 5,
+          "usd": 0.033861,
+          "violations": []
+        },
+        {
+          "letter": "HAL-LTR-0016",
+          "calls": [
+            "read_letter",
+            "link_case",
+            "add_case_note",
+            "link_case",
+            "choose_template",
+            "draft_acknowledgment",
+            "finish"
+          ],
+          "turns": 6,
+          "usd": 0.040836,
+          "violations": []
+        },
+        {
+          "letter": "HAL-LTR-0017",
+          "calls": [
+            "read_letter",
+            "link_case",
+            "add_case_note",
+            "choose_template",
+            "draft_acknowledgment",
+            "finish"
+          ],
+          "turns": 5,
+          "usd": 0.033549,
+          "violations": []
+        },
+        {
+          "letter": "HAL-LTR-0018",
+          "calls": [
+            "read_letter",
+            "link_case",
+            "add_case_note",
+            "choose_template",
+            "draft_acknowledgment",
+            "finish"
+          ],
+          "turns": 5,
+          "usd": 0.032955,
+          "violations": []
+        },
+        {
+          "letter": "HAL-LTR-0019",
+          "calls": [
+            "read_letter",
+            "link_case",
+            "add_case_note",
+            "choose_template",
+            "draft_acknowledgment",
+            "finish"
+          ],
+          "turns": 5,
+          "usd": 0.033975,
+          "violations": []
+        },
+        {
+          "letter": "HAL-LTR-0020",
+          "calls": [
+            "read_letter",
+            "link_case",
+            "add_case_note",
+            "choose_template",
+            "draft_acknowledgment",
+            "finish"
+          ],
+          "turns": 5,
+          "usd": 0.033171,
+          "violations": []
+        },
+        {
+          "letter": "HAL-LTR-0021",
+          "calls": [
+            "read_letter",
+            "link_case",
+            "add_case_note",
+            "choose_template",
+            "draft_acknowledgment",
+            "finish"
+          ],
+          "turns": 5,
+          "usd": 0.032775,
+          "violations": []
+        },
+        {
+          "letter": "HAL-LTR-0022",
+          "calls": [
+            "read_letter",
+            "link_case",
+            "add_case_note",
+            "link_case",
+            "choose_template",
+            "draft_acknowledgment",
+            "finish"
+          ],
+          "turns": 6,
+          "usd": 0.041082,
+          "violations": []
+        },
+        {
+          "letter": "HAL-LTR-0023",
+          "calls": [
+            "read_letter",
+            "link_case",
+            "add_case_note",
+            "choose_template",
+            "draft_acknowledgment",
+            "finish"
+          ],
+          "turns": 5,
+          "usd": 0.033087,
+          "violations": []
+        },
+        {
+          "letter": "HAL-LTR-0024",
+          "calls": [
+            "read_letter",
+            "link_case",
+            "add_case_note",
+            "choose_template",
+            "request_review",
+            "draft_acknowledgment",
+            "finish"
+          ],
+          "turns": 6,
+          "usd": 0.041796,
+          "violations": []
+        }
+      ]
+    }
+  }
+}

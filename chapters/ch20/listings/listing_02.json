@@ -1,0 +1,4 @@
+{"case": "HAL-LTR-0019", "principal": "letter-reader", "sub": "queue:noc-intake/reviewer-17",
+ "route": "gemini-3.1-flash-lite@global", "model_id": "gemini-3.1-flash-lite",
+ "tokens_in": 741, "tokens_out": 123, "thoughts": 0, "usd": 0.00036975,
+ "rate_card": "2026-11-14.1", "upstream_ms": ...}

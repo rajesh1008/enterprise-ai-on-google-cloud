@@ -1,0 +1,9 @@
+from opentelemetry.sdk.metrics import MeterProvider
+from opentelemetry.sdk.metrics.view import View
+from opentelemetry.sdk.metrics.export import InMemoryMetricReader
+
+reader = InMemoryMetricReader()
+provider = MeterProvider(metric_readers=[reader], views=[
+    View(instrument_name='bounded',
+         attribute_keys={'dependency', 'outcome'})
+])

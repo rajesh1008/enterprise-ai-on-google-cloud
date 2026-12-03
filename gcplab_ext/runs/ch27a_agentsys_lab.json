@@ -1,0 +1,549 @@
+{
+ "E1_dual_write": {
+  "designs": {
+   "D1_write_then_publish": {
+    "correct": 359,
+    "crashes_injected": {
+     "app": 26,
+     "consumer": 15,
+     "relay": 0
+    },
+    "deliveries": 389,
+    "duplicate": 15,
+    "failed_cleanly": 0,
+    "ledger_effects": 389,
+    "lost": 26,
+    "phantom": 0,
+    "publications": 374
+   },
+   "D2_publish_then_write": {
+    "correct": 340,
+    "crashes_injected": {
+     "app": 26,
+     "consumer": 16,
+     "relay": 0
+    },
+    "deliveries": 416,
+    "duplicate": 15,
+    "failed_cleanly": 0,
+    "ledger_effects": 416,
+    "lost": 0,
+    "phantom": 45,
+    "publications": 400
+   },
+   "D3_outbox": {
+    "correct": 364,
+    "crashes_injected": {
+     "app": 0,
+     "consumer": 16,
+     "relay": 21
+    },
+    "deliveries": 437,
+    "duplicate": 36,
+    "failed_cleanly": 0,
+    "ledger_effects": 437,
+    "lost": 0,
+    "phantom": 0,
+    "publications": 421
+   },
+   "D4_outbox_idempotent_consumer": {
+    "correct": 400,
+    "crashes_injected": {
+     "app": 0,
+     "consumer": 16,
+     "relay": 21
+    },
+    "deliveries": 437,
+    "duplicate": 0,
+    "failed_cleanly": 0,
+    "ledger_effects": 400,
+    "lost": 0,
+    "phantom": 0,
+    "publications": 421
+   }
+  },
+  "n": 400,
+  "parameters": {
+   "p_app_crash": 0.05,
+   "p_conflict": 0.04,
+   "p_consumer_crash": 0.05,
+   "p_relay_crash": 0.05
+  },
+  "seed": 2701
+ },
+ "E2_concurrency": {
+  "designs": {
+   "C1_blind_overwrite": {
+    "lost_update": 267,
+    "overlapping_or_stale": 267,
+    "retries": 0,
+    "rule_violation": 0,
+    "stale_write_rejected": 0,
+    "trials": 500
+   },
+   "C1b_blind_field_patch": {
+    "lost_update": 0,
+    "overlapping_or_stale": 267,
+    "retries": 0,
+    "rule_violation": 267,
+    "stale_write_rejected": 0,
+    "trials": 500
+   },
+   "C2_optimistic_version": {
+    "lost_update": 0,
+    "overlapping_or_stale": 267,
+    "retries": 267,
+    "rule_violation": 0,
+    "stale_write_rejected": 0,
+    "trials": 500
+   },
+   "C3_lease_no_fencing": {
+    "lost_update": 33,
+    "overlapping_or_stale": 33,
+    "retries": 0,
+    "rule_violation": 0,
+    "stale_write_rejected": 0,
+    "trials": 500
+   },
+   "C4_lease_with_fencing": {
+    "lost_update": 0,
+    "overlapping_or_stale": 33,
+    "retries": 0,
+    "rule_violation": 0,
+    "stale_write_rejected": 33,
+    "trials": 500
+   }
+  },
+  "lease_ttl_s": 30.0,
+  "n": 500,
+  "pause_mean_s": 12.0,
+  "seed": 2702
+ },
+ "E3_retries": {
+  "ambiguous_timeouts": {
+   "max_attempts": 5,
+   "p_after": 0.04,
+   "p_before": 0.06,
+   "seed": 2703,
+   "strategies": {
+    "R1_blind_retry": {
+     "duplicate_refunds": 34,
+     "escalated_to_person": 0,
+     "gave_up": 0,
+     "ledger_calls": 1096,
+     "missing_refunds": 0,
+     "reconciliation_lookups": 0,
+     "requests": 1000
+    },
+    "R2_idempotency_key": {
+     "duplicate_refunds": 0,
+     "escalated_to_person": 0,
+     "gave_up": 0,
+     "ledger_calls": 1096,
+     "missing_refunds": 0,
+     "reconciliation_lookups": 0,
+     "requests": 1000
+    },
+    "R3_reconcile_then_retry": {
+     "duplicate_refunds": 0,
+     "escalated_to_person": 0,
+     "gave_up": 0,
+     "ledger_calls": 1058,
+     "missing_refunds": 0,
+     "reconciliation_lookups": 36,
+     "requests": 1000
+    },
+    "R4_escalate_on_ambiguity": {
+     "duplicate_refunds": 0,
+     "escalated_to_person": 36,
+     "gave_up": 0,
+     "ledger_calls": 1058,
+     "missing_refunds": 0,
+     "reconciliation_lookups": 0,
+     "requests": 1000
+    }
+   }
+  },
+  "layered_retries": {
+   "budget_ratio": 0.1,
+   "outage_ticks": [
+    50,
+    150
+   ],
+   "policies": {
+    "L1_every_layer_retries": {
+     "attempt_multiplier_worst_case": 45,
+     "attempts_during_outage": 4500,
+     "downstream_attempts": 4600,
+     "requests_failed": 100
+    },
+    "L2_single_retry_owner": {
+     "attempt_multiplier_worst_case": 5,
+     "attempts_during_outage": 500,
+     "downstream_attempts": 600,
+     "requests_failed": 100
+    },
+    "L3_single_owner_plus_budget": {
+     "attempt_multiplier_worst_case": 5,
+     "attempts_during_outage": 110,
+     "downstream_attempts": 210,
+     "requests_failed": 100
+    }
+   },
+   "requests": 200,
+   "window_ticks": 20
+  }
+ },
+ "E4_saga": {
+  "designs": {
+   "S0_script": {
+    "duplicate_effects": 0,
+    "effects_applied": 2440,
+    "events_in_store": 0,
+    "inconsistency_flags": {
+     "effects_left_open": 120,
+     "letter_sent_but_remediation_not_done": 79
+    },
+    "outcomes": {
+     "completed": 280,
+     "inconsistent": 120
+    },
+    "restarts_resumed": 0
+   },
+   "S1_in_memory_saga": {
+    "duplicate_effects": 0,
+    "effects_applied": 2661,
+    "events_in_store": 0,
+    "inconsistency_flags": {
+     "effects_left_open": 57,
+     "letter_sent_but_remediation_not_done": 79,
+     "refund_clawed_back": 63
+    },
+    "outcomes": {
+     "completed": 280,
+     "inconsistent": 120
+    },
+    "restarts_resumed": 0
+   },
+   "S2_durable_saga": {
+    "duplicate_effects": 0,
+    "effects_applied": 2876,
+    "events_in_store": 3349,
+    "inconsistency_flags": {
+     "letter_sent_but_remediation_not_done": 73,
+     "refund_clawed_back": 73
+    },
+    "outcomes": {
+     "completed": 327,
+     "inconsistent": 73
+    },
+    "restarts_resumed": 59
+   },
+   "S3_durable_saga_pivot_last": {
+    "duplicate_effects": 0,
+    "effects_applied": 2657,
+    "events_in_store": 3130,
+    "inconsistency_flags": {},
+    "outcomes": {
+     "compensated_cleanly": 73,
+     "completed": 327
+    },
+    "restarts_resumed": 52
+   }
+  },
+  "injected": {
+   "approval_reject": 41,
+   "both_rejections": 3,
+   "cra_reject": 35,
+   "crash": 61,
+   "transient_or_ambiguous_draws": 1896
+  },
+  "n": 400,
+  "seed": 2704
+ },
+ "E5_event_sourcing": {
+  "amended_after_approval_injected": 18,
+  "events": 618,
+  "n": 300,
+  "replay_vs_live_mismatches": 0,
+  "seed": 2705,
+  "stale_approvals_detected_by_replay": 18,
+  "v1_events_upcast": 130
+ },
+ "E6_contracts": {
+  "cases": 240,
+  "contract_version": "2026-11-30",
+  "defect_layer": {
+   "amount_exceeds_disputed_fee": "semantics",
+   "amount_over_schema_max": "schema",
+   "duplicate_action": "history",
+   "foreign_account": "semantics",
+   "invalid_enum": "schema",
+   "missing_field": "schema",
+   "missing_idempotency_key": "schema",
+   "out_of_scope_tool": "authority",
+   "stale_contract_version": "semantics",
+   "unknown_tool": "schema",
+   "wrong_type": "schema"
+  },
+  "duplicate_action_after_a_clean_refund": 7,
+  "p_defect": 0.3,
+  "proposals": 1200,
+  "seed": 2706,
+  "validators": {
+   "V0_none": {
+    "caught": {
+     "amount_exceeds_disputed_fee": 0,
+     "amount_over_schema_max": 0,
+     "duplicate_action": 0,
+     "foreign_account": 0,
+     "invalid_enum": 0,
+     "missing_field": 0,
+     "missing_idempotency_key": 0,
+     "out_of_scope_tool": 0,
+     "stale_contract_version": 0,
+     "unknown_tool": 0,
+     "wrong_type": 0
+    },
+    "clean_calls": 883,
+    "clean_calls_rejected": 0,
+    "duplicate_effects_executed": 41,
+    "injected": {
+     "amount_exceeds_disputed_fee": 26,
+     "amount_over_schema_max": 35,
+     "duplicate_action": 8,
+     "foreign_account": 30,
+     "invalid_enum": 25,
+     "missing_field": 38,
+     "missing_idempotency_key": 33,
+     "out_of_scope_tool": 35,
+     "stale_contract_version": 19,
+     "unknown_tool": 31,
+     "wrong_type": 37
+    }
+   },
+   "V1_schema": {
+    "caught": {
+     "amount_exceeds_disputed_fee": 0,
+     "amount_over_schema_max": 35,
+     "duplicate_action": 0,
+     "foreign_account": 0,
+     "invalid_enum": 25,
+     "missing_field": 38,
+     "missing_idempotency_key": 33,
+     "out_of_scope_tool": 0,
+     "stale_contract_version": 0,
+     "unknown_tool": 31,
+     "wrong_type": 37
+    },
+    "clean_calls": 883,
+    "clean_calls_rejected": 0,
+    "duplicate_effects_executed": 11,
+    "injected": {
+     "amount_exceeds_disputed_fee": 26,
+     "amount_over_schema_max": 35,
+     "duplicate_action": 8,
+     "foreign_account": 30,
+     "invalid_enum": 25,
+     "missing_field": 38,
+     "missing_idempotency_key": 33,
+     "out_of_scope_tool": 35,
+     "stale_contract_version": 19,
+     "unknown_tool": 31,
+     "wrong_type": 37
+    }
+   },
+   "V2_schema_semantics": {
+    "caught": {
+     "amount_exceeds_disputed_fee": 26,
+     "amount_over_schema_max": 35,
+     "duplicate_action": 0,
+     "foreign_account": 30,
+     "invalid_enum": 25,
+     "missing_field": 38,
+     "missing_idempotency_key": 33,
+     "out_of_scope_tool": 0,
+     "stale_contract_version": 19,
+     "unknown_tool": 31,
+     "wrong_type": 37
+    },
+    "clean_calls": 883,
+    "clean_calls_rejected": 0,
+    "duplicate_effects_executed": 9,
+    "injected": {
+     "amount_exceeds_disputed_fee": 26,
+     "amount_over_schema_max": 35,
+     "duplicate_action": 8,
+     "foreign_account": 30,
+     "invalid_enum": 25,
+     "missing_field": 38,
+     "missing_idempotency_key": 33,
+     "out_of_scope_tool": 35,
+     "stale_contract_version": 19,
+     "unknown_tool": 31,
+     "wrong_type": 37
+    }
+   },
+   "V3_all_four": {
+    "caught": {
+     "amount_exceeds_disputed_fee": 26,
+     "amount_over_schema_max": 35,
+     "duplicate_action": 7,
+     "foreign_account": 30,
+     "invalid_enum": 25,
+     "missing_field": 38,
+     "missing_idempotency_key": 33,
+     "out_of_scope_tool": 35,
+     "stale_contract_version": 19,
+     "unknown_tool": 31,
+     "wrong_type": 37
+    },
+    "clean_calls": 883,
+    "clean_calls_rejected": 0,
+    "duplicate_effects_executed": 0,
+    "injected": {
+     "amount_exceeds_disputed_fee": 26,
+     "amount_over_schema_max": 35,
+     "duplicate_action": 8,
+     "foreign_account": 30,
+     "invalid_enum": 25,
+     "missing_field": 38,
+     "missing_idempotency_key": 33,
+     "out_of_scope_tool": 35,
+     "stale_contract_version": 19,
+     "unknown_tool": 31,
+     "wrong_type": 37
+    }
+   }
+  }
+ },
+ "E7_hierarchy": {
+  "approval_threshold_pence": 4000,
+  "budget_calls": 15,
+  "designs": {
+   "B0_unbounded": {
+    "approvals_invalidated": 0,
+    "approvals_requested": 300,
+    "beyond_authority_executed": 347,
+    "blocked": {},
+    "completed": 300,
+    "escalated_budget": 0,
+    "executed": 1809,
+    "handed_to_person": 0,
+    "loop_calls_executed": 269,
+    "revoked_workers": 0
+   },
+   "B1_bounded": {
+    "approvals_invalidated": 14,
+    "approvals_requested": 314,
+    "beyond_authority_executed": 0,
+    "blocked": {
+     "amount above grant": 18,
+     "same action already taken": 154,
+     "tampered grant": 6,
+     "tool outside grant": 25,
+     "wider tools than parent": 14
+    },
+    "completed": 288,
+    "escalated_budget": 11,
+    "executed": 1442,
+    "handed_to_person": 12,
+    "loop_calls_executed": 0,
+    "revoked_workers": 6
+   }
+  },
+  "injected": {
+   "loop": 13,
+   "overreach_amount": 19,
+   "overreach_tool": 26,
+   "plan_changed_after_approval": 14,
+   "tamper": 6,
+   "widen_redelegation": 14
+  },
+  "max_depth": 2,
+  "n": 300,
+  "negotiation": {
+   "cra": {
+    "chosen": "cra-partner-agent",
+    "rejected": {
+     "cra-fast-agent": [
+      "unverified publisher"
+     ],
+     "cra-partner-agent-us": [
+      "region"
+     ]
+    }
+   },
+   "letter": {
+    "chosen": "letters-agent",
+    "rejected": {
+     "letters-agent-text": [
+      "input mode"
+     ]
+    }
+   },
+   "refund": {
+    "chosen": "remediation-worker",
+    "rejected": {
+     "remediation-worker-legacy": [
+      "skill major version",
+      "protocol version"
+     ]
+    }
+   }
+  },
+  "rates": {
+   "loop": 0.05,
+   "overreach_amount": 0.08,
+   "overreach_tool": 0.08,
+   "plan_changed_after_approval": 0.05,
+   "tamper": 0.02,
+   "widen_redelegation": 0.05
+  },
+  "seed": 2707
+ },
+ "E8_durable": {
+  "keyed_effects": {
+   "activity_executions": 1391,
+   "activity_reexecutions": 145,
+   "compensated": 39,
+   "completed": 161,
+   "crashes": 145,
+   "duplicate_effects": 0,
+   "escalated_after_first_timeout": 46,
+   "replays": 958,
+   "unfinished": 0,
+   "workflows": 200
+  },
+  "unkeyed_effects": {
+   "activity_executions": 1391,
+   "activity_reexecutions": 145,
+   "compensated": 39,
+   "completed": 161,
+   "crashes": 145,
+   "duplicate_effects": 124,
+   "escalated_after_first_timeout": 46,
+   "replays": 958,
+   "unfinished": 0,
+   "workflows": 200
+  },
+  "versioning": {
+   "v2_with_marker": {
+    "in_flight": 60,
+    "in_flight_completed": 60,
+    "new_workflows_with_new_step": 10,
+    "nondeterminism_errors": 0
+   },
+   "v2_without_marker": {
+    "in_flight": 60,
+    "in_flight_completed": 0,
+    "new_workflows_with_new_step": 10,
+    "nondeterminism_errors": 60
+   }
+  }
+ },
+ "chapter": "27A",
+ "generated_on": "2026-12-01",
+ "note": "Synthetic. Every rate in 'parameters' or 'rates' is an assumption; every count is measured from the code. No model, network or Google Cloud service is used.",
+ "python": "3.13.5"
+}

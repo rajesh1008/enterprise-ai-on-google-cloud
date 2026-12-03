@@ -1,0 +1,32 @@
+{
+  "run": "ch06_identity_model_sandbox",
+  "executed_utc": "2026-11-10T00:43:25+00:00",
+  "model": "gcplab sandbox (real probe record)",
+  "model_platform": "none",
+  "python": "3.13.5",
+  "status": "executed",
+  "actors": 1,
+  "by_kind": {
+    "workload": 1
+  },
+  "principal_types": {
+    "service_account": 1
+  },
+  "findings": [
+    {
+      "rule": "I2",
+      "severity": "BLOCK",
+      "actor": "gcplab.runner",
+      "finding": "authenticates with a long-lived credential (key_file)"
+    },
+    {
+      "rule": "I2",
+      "severity": "BLOCK",
+      "actor": "org_policy",
+      "finding": "service account key creation is not blocked by organization policy"
+    }
+  ],
+  "block": 2,
+  "warn": 0,
+  "exit_code": 1
+}

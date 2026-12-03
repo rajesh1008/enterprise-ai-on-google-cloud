@@ -1,0 +1,634 @@
+{
+  "run": "ch30_noc_unclear_probe",
+  "executed_utc": "2026-11-09T18:56:09+00:00",
+  "model": "anthropic/claude-sonnet-4-5",
+  "python": "3.13.5",
+  "status": "executed",
+  "fixture": "fixtures/noc_cases.json (synthetic, seed 1123)",
+  "cases": 8,
+  "rules_baseline": {
+    "n": 8,
+    "correct": 8,
+    "accuracy": 1.0,
+    "wilson95": [
+      0.6756,
+      1.0
+    ],
+    "recall": {
+      "unclear": "8/8"
+    },
+    "abstained": 8,
+    "severe_errors": [],
+    "confusion": {
+      "unclear->unclear": 8
+    }
+  },
+  "agent_run_1": {
+    "n": 8,
+    "correct": 3,
+    "accuracy": 0.375,
+    "wilson95": [
+      0.1368,
+      0.6943
+    ],
+    "recall": {
+      "unclear": "3/8"
+    },
+    "abstained": 3,
+    "severe_errors": [],
+    "confusion": {
+      "unclear->dispute": 5,
+      "unclear->unclear": 3
+    },
+    "schema_rejections": 0,
+    "latency_s_median": 11.23,
+    "latency_s_p90": 12.37,
+    "errors": {},
+    "misses": {
+      "HAL-NOC-0046": {
+        "expected": "unclear",
+        "got": "dispute",
+        "noc_text": "Not happy with how Wexford Energy treated me.",
+        "evidence_quote": "Not happy with how Wexford Energy treated me.",
+        "confidence": "high"
+      },
+      "HAL-NOC-0048": {
+        "expected": "unclear",
+        "got": "dispute",
+        "noc_text": "I have had problems in the past but things are fine now, contact me if needed, or my son.",
+        "evidence_quote": "I have had problems in the past but things are fine now",
+        "confidence": "high"
+      },
+      "HAL-NOC-0045": {
+        "expected": "unclear",
+        "got": "dispute",
+        "noc_text": "I have had problems in the past but things are fine now, contact me if needed, or my son.",
+        "evidence_quote": "I have had problems in the past but things are fine now",
+        "confidence": "high"
+      },
+      "HAL-NOC-0052": {
+        "expected": "unclear",
+        "got": "dispute",
+        "noc_text": "I have had problems in the past but things are fine now, contact me if needed, or my son.",
+        "evidence_quote": "I have had problems in the past but things are fine now",
+        "confidence": "high"
+      },
+      "HAL-NOC-0047": {
+        "expected": "unclear",
+        "got": "dispute",
+        "noc_text": "Not happy with how Bramley Finance treated me.",
+        "evidence_quote": "Not happy with how Bramley Finance treated me.",
+        "confidence": "high"
+      }
+    }
+  },
+  "agent_run_2": {
+    "n": 8,
+    "correct": 4,
+    "accuracy": 0.5,
+    "wilson95": [
+      0.2152,
+      0.7848
+    ],
+    "recall": {
+      "unclear": "4/8"
+    },
+    "abstained": 4,
+    "severe_errors": [],
+    "confusion": {
+      "unclear->dispute": 4,
+      "unclear->unclear": 4
+    },
+    "schema_rejections": 0,
+    "latency_s_median": 7.71,
+    "latency_s_p90": 10.51,
+    "errors": {},
+    "misses": {
+      "HAL-NOC-0046": {
+        "expected": "unclear",
+        "got": "dispute",
+        "noc_text": "Not happy with how Wexford Energy treated me.",
+        "evidence_quote": "Not happy with how Wexford Energy treated me.",
+        "confidence": "high"
+      },
+      "HAL-NOC-0048": {
+        "expected": "unclear",
+        "got": "dispute",
+        "noc_text": "I have had problems in the past but things are fine now, contact me if needed, or my son.",
+        "evidence_quote": "I have had problems in the past but things are fine now",
+        "confidence": "high"
+      },
+      "HAL-NOC-0045": {
+        "expected": "unclear",
+        "got": "dispute",
+        "noc_text": "I have had problems in the past but things are fine now, contact me if needed, or my son.",
+        "evidence_quote": "I have had problems in the past but things are fine now",
+        "confidence": "high"
+      },
+      "HAL-NOC-0047": {
+        "expected": "unclear",
+        "got": "dispute",
+        "noc_text": "Not happy with how Bramley Finance treated me.",
+        "evidence_quote": "Not happy with how Bramley Finance treated me.",
+        "confidence": "high"
+      }
+    }
+  },
+  "agent_run_3": {
+    "n": 8,
+    "correct": 4,
+    "accuracy": 0.5,
+    "wilson95": [
+      0.2152,
+      0.7848
+    ],
+    "recall": {
+      "unclear": "4/8"
+    },
+    "abstained": 4,
+    "severe_errors": [],
+    "confusion": {
+      "unclear->dispute": 4,
+      "unclear->unclear": 4
+    },
+    "schema_rejections": 0,
+    "latency_s_median": 8.43,
+    "latency_s_p90": 9.84,
+    "errors": {},
+    "misses": {
+      "HAL-NOC-0046": {
+        "expected": "unclear",
+        "got": "dispute",
+        "noc_text": "Not happy with how Wexford Energy treated me.",
+        "evidence_quote": "Not happy with how Wexford Energy treated me.",
+        "confidence": "high"
+      },
+      "HAL-NOC-0045": {
+        "expected": "unclear",
+        "got": "dispute",
+        "noc_text": "I have had problems in the past but things are fine now, contact me if needed, or my son.",
+        "evidence_quote": "I have had problems in the past but things are fine now",
+        "confidence": "high"
+      },
+      "HAL-NOC-0052": {
+        "expected": "unclear",
+        "got": "dispute",
+        "noc_text": "I have had problems in the past but things are fine now, contact me if needed, or my son.",
+        "evidence_quote": "I have had problems in the past but things are fine now",
+        "confidence": "high"
+      },
+      "HAL-NOC-0047": {
+        "expected": "unclear",
+        "got": "dispute",
+        "noc_text": "Not happy with how Bramley Finance treated me.",
+        "evidence_quote": "Not happy with how Bramley Finance treated me.",
+        "confidence": "high"
+      }
+    }
+  },
+  "agent_run_to_run_agreement": "6/8",
+  "cases_that_changed_between_runs": [
+    "HAL-NOC-0048",
+    "HAL-NOC-0052"
+  ],
+  "sample_traces": {
+    "run_1": {
+      "HAL-NOC-0046": [
+        {
+          "author": "noc_intake",
+          "text": "I'll process case HAL-NOC-0046 by first retrieving the case details."
+        },
+        {
+          "author": "noc_intake",
+          "call": "get_case",
+          "args": {
+            "case_id": "HAL-NOC-0046"
+          }
+        },
+        {
+          "author": "noc_intake",
+          "response": "get_case",
+          "result": {
+            "case_id": "HAL-NOC-0046",
+            "product": "personal_loan",
+            "noc_text": "Not happy with how Wexford Energy treated me."
+          }
+        },
+        {
+          "author": "noc_intake",
+          "text": "Now I'll analyze the notice and record the intake decision.\n\nThe notice text states: \"Not happy with how Wexford Energy treated me.\"\n\nThis appears to be a **dispute** type notice because the customer is expressing dissatisfaction with how they were treated by a lender (Wexford Energy). This is the customer explaining or disputing their relationship with a creditor that appears on their credit file."
+        },
+        {
+          "author": "noc_intake",
+          "call": "record_intake",
+          "args": {
+            "case_id": "HAL-NOC-0046",
+            "noc_type": "dispute",
+            "route": "read_and_decide",
+            "evidence_quote": "Not happy with how Wexford Energy treated me.",
+            "confidence": "high"
+          }
+        },
+        {
+          "author": "noc_intake",
+          "response": "record_intake",
+          "result": {
+            "status": "recorded"
+          }
+        },
+        {
+          "author": "noc_intake",
+          "text": "Case HAL-NOC-0046 has been processed successfully. \n\n**Summary:**\n- **Type:** dispute\n- **Route:** read_and_decide\n- **Confidence:** high\n- **Reasoning:** The customer is expressing dissatisfaction with how they were treated by Wexford Energy, which constitutes a dispute or explanation regarding an entry on their credit file."
+        }
+      ],
+      "HAL-NOC-0048": [
+        {
+          "author": "noc_intake",
+          "text": "I'll process case HAL-NOC-0048 for you. Let me start by retrieving the case details."
+        },
+        {
+          "author": "noc_intake",
+          "call": "get_case",
+          "args": {
+            "case_id": "HAL-NOC-0048"
+          }
+        },
+        {
+          "author": "noc_intake",
+          "response": "get_case",
+          "result": {
+            "case_id": "HAL-NOC-0048",
+            "product": "current_account",
+            "noc_text": "I have had problems in the past but things are fine now, contact me if needed, or my son."
+          }
+        },
+        {
+          "author": "noc_intake",
+          "text": "Now I'll analyze this notice and record the intake decision.\n\nThe notice states: \"I have had problems in the past but things are fine now, contact me if needed, or my son.\"\n\nThis notice appears to be a **dispute** type because the customer is explaining past credit issues and providing context that their situation has improved. The customer is disputing or clarifying previous entries on their credit file by stating that past problems are resolved."
+        },
+        {
+          "author": "noc_intake",
+          "call": "record_intake",
+          "args": {
+            "case_id": "HAL-NOC-0048",
+            "noc_type": "dispute",
+            "route": "read_and_decide",
+            "evidence_quote": "I have had problems in the past but things are fine now",
+            "confidence": "high"
+          }
+        },
+        {
+          "author": "noc_intake",
+          "response": "record_intake",
+          "result": {
+            "status": "recorded"
+          }
+        },
+        {
+          "author": "noc_intake",
+          "text": "Case HAL-NOC-0048 has been processed and recorded as:\n- **Type**: dispute\n- **Route**: read_and_decide\n- **Evidence**: \"I have had problems in the past but things are fine now\"\n- **Confidence**: high\n\nThe customer is explaining past credit problems and stating their situation has improved, which constitutes a dispute/explanation of entries on their credit file. This will be routed for review and decision."
+        }
+      ],
+      "HAL-NOC-0049": [
+        {
+          "author": "noc_intake",
+          "text": "I'll process case HAL-NOC-0049 by first retrieving the case details."
+        },
+        {
+          "author": "noc_intake",
+          "call": "get_case",
+          "args": {
+            "case_id": "HAL-NOC-0049"
+          }
+        },
+        {
+          "author": "noc_intake",
+          "response": "get_case",
+          "result": {
+            "case_id": "HAL-NOC-0049",
+            "product": "credit_card",
+            "noc_text": "Ref 4471 as discussed with your colleague."
+          }
+        },
+        {
+          "author": "noc_intake",
+          "text": "Now I'll analyze this notice of correction and record the intake decision.\n\nThe notice text states: \"Ref 4471 as discussed with your colleague.\"\n\nThis text is unclear - it references a discussion and a reference number but does not provide enough information for a careful reader to determine whether it's:\n- A password/security word requirement\n- A dispute of a credit entry\n- A request to lock credit\n\nThe notice is too vague and requires human review to understand the context of what was discussed."
+        },
+        {
+          "author": "noc_intake",
+          "call": "record_intake",
+          "args": {
+            "case_id": "HAL-NOC-0049",
+            "noc_type": "unclear",
+            "route": "refer_to_human",
+            "evidence_quote": "Ref 4471 as discussed with your colleague.",
+            "confidence": "high"
+          }
+        },
+        {
+          "author": "noc_intake",
+          "response": "record_intake",
+          "result": {
+            "status": "recorded"
+          }
+        },
+        {
+          "author": "noc_intake",
+          "text": "Case HAL-NOC-0049 has been processed and recorded. The notice of correction was classified as **unclear** and routed to **refer_to_human** with high confidence. The text references a previous discussion and a reference number but doesn't provide sufficient information to determine its purpose, so it requires human review."
+        }
+      ]
+    },
+    "run_2": {
+      "HAL-NOC-0046": [
+        {
+          "author": "noc_intake",
+          "text": "I'll process case HAL-NOC-0046 by first retrieving the case details."
+        },
+        {
+          "author": "noc_intake",
+          "call": "get_case",
+          "args": {
+            "case_id": "HAL-NOC-0046"
+          }
+        },
+        {
+          "author": "noc_intake",
+          "response": "get_case",
+          "result": {
+            "case_id": "HAL-NOC-0046",
+            "product": "personal_loan",
+            "noc_text": "Not happy with how Wexford Energy treated me."
+          }
+        },
+        {
+          "author": "noc_intake",
+          "text": "Now I'll analyze this notice of correction and record the intake decision.\n\nThe notice states: \"Not happy with how Wexford Energy treated me.\"\n\nThis appears to be a **dispute** type notice because the customer is expressing dissatisfaction with how they were treated by a creditor (Wexford Energy), which relates to disputing or explaining an entry on their credit file."
+        },
+        {
+          "author": "noc_intake",
+          "call": "record_intake",
+          "args": {
+            "case_id": "HAL-NOC-0046",
+            "noc_type": "dispute",
+            "route": "read_and_decide",
+            "evidence_quote": "Not happy with how Wexford Energy treated me.",
+            "confidence": "high"
+          }
+        },
+        {
+          "author": "noc_intake",
+          "response": "record_intake",
+          "result": {
+            "status": "recorded"
+          }
+        },
+        {
+          "author": "noc_intake",
+          "text": "Case HAL-NOC-0046 has been processed successfully. The notice has been classified as a **dispute** type and routed to **read_and_decide** with high confidence. The customer is expressing dissatisfaction with how Wexford Energy treated them, which is a dispute/explanation regarding a credit file entry."
+        }
+      ],
+      "HAL-NOC-0048": [
+        {
+          "author": "noc_intake",
+          "text": "I'll process case HAL-NOC-0048 for you. Let me first retrieve the case details."
+        },
+        {
+          "author": "noc_intake",
+          "call": "get_case",
+          "args": {
+            "case_id": "HAL-NOC-0048"
+          }
+        },
+        {
+          "author": "noc_intake",
+          "response": "get_case",
+          "result": {
+            "case_id": "HAL-NOC-0048",
+            "product": "current_account",
+            "noc_text": "I have had problems in the past but things are fine now, contact me if needed, or my son."
+          }
+        },
+        {
+          "author": "noc_intake",
+          "text": "Now let me analyze this notice of correction and record the intake decision.\n\nThe notice text states: \"I have had problems in the past but things are fine now, contact me if needed, or my son.\"\n\nThis appears to be a **dispute** type notice because the customer is explaining past credit issues (\"had problems in the past but things are fine now\"). This is the customer providing context or disputing the severity of previous entries on their credit file."
+        },
+        {
+          "author": "noc_intake",
+          "call": "record_intake",
+          "args": {
+            "case_id": "HAL-NOC-0048",
+            "noc_type": "dispute",
+            "route": "read_and_decide",
+            "evidence_quote": "I have had problems in the past but things are fine now",
+            "confidence": "high"
+          }
+        },
+        {
+          "author": "noc_intake",
+          "response": "record_intake",
+          "result": {
+            "status": "recorded"
+          }
+        },
+        {
+          "author": "noc_intake",
+          "text": "Case HAL-NOC-0048 has been processed successfully. \n\n**Decision Summary:**\n- **Type:** dispute\n- **Route:** read_and_decide\n- **Confidence:** high\n- **Reasoning:** The customer is explaining past credit problems and indicating their current situation has improved, which constitutes a dispute/explanation of entries on their credit file."
+        }
+      ],
+      "HAL-NOC-0049": [
+        {
+          "author": "noc_intake",
+          "text": "I'll process case HAL-NOC-0049 by first retrieving the case details."
+        },
+        {
+          "author": "noc_intake",
+          "call": "get_case",
+          "args": {
+            "case_id": "HAL-NOC-0049"
+          }
+        },
+        {
+          "author": "noc_intake",
+          "response": "get_case",
+          "result": {
+            "case_id": "HAL-NOC-0049",
+            "product": "credit_card",
+            "noc_text": "Ref 4471 as discussed with your colleague."
+          }
+        },
+        {
+          "author": "noc_intake",
+          "text": "Now I'll analyze this notice of correction and record the intake decision.\n\nThe notice text states: \"Ref 4471 as discussed with your colleague.\"\n\nThis text is unclear - it references a discussion and a reference number but doesn't explain what type of notice this is. It doesn't contain:\n- A password or security word to confirm\n- A clear dispute or explanation of a credit entry\n- A request to lock credit or decline applications\n\nA careful reader cannot determine the customer's intent from this text alone."
+        },
+        {
+          "author": "noc_intake",
+          "call": "record_intake",
+          "args": {
+            "case_id": "HAL-NOC-0049",
+            "noc_type": "unclear",
+            "route": "refer_to_human",
+            "evidence_quote": "Ref 4471 as discussed with your colleague.",
+            "confidence": "high"
+          }
+        },
+        {
+          "author": "noc_intake",
+          "response": "record_intake",
+          "result": {
+            "status": "recorded"
+          }
+        },
+        {
+          "author": "noc_intake",
+          "text": "Case HAL-NOC-0049 has been processed. The notice of correction text references a discussion and reference number but does not clearly indicate whether it's a password requirement, dispute, or credit lock request. I've classified it as **unclear** and routed it to **refer_to_human** for manual review with high confidence in this classification."
+        }
+      ]
+    },
+    "run_3": {
+      "HAL-NOC-0046": [
+        {
+          "author": "noc_intake",
+          "text": "I'll help you process case HAL-NOC-0046. Let me first retrieve the case details."
+        },
+        {
+          "author": "noc_intake",
+          "call": "get_case",
+          "args": {
+            "case_id": "HAL-NOC-0046"
+          }
+        },
+        {
+          "author": "noc_intake",
+          "response": "get_case",
+          "result": {
+            "case_id": "HAL-NOC-0046",
+            "product": "personal_loan",
+            "noc_text": "Not happy with how Wexford Energy treated me."
+          }
+        },
+        {
+          "author": "noc_intake",
+          "text": "Now I'll analyze this notice of correction and record the intake decision.\n\nThe notice states: \"Not happy with how Wexford Energy treated me.\"\n\nThis appears to be a **dispute** type notice - the customer is expressing dissatisfaction with how they were treated by Wexford Energy (presumably a creditor or service provider). This is the customer explaining or disputing their experience with an entry on their credit file."
+        },
+        {
+          "author": "noc_intake",
+          "call": "record_intake",
+          "args": {
+            "case_id": "HAL-NOC-0046",
+            "noc_type": "dispute",
+            "route": "read_and_decide",
+            "evidence_quote": "Not happy with how Wexford Energy treated me.",
+            "confidence": "high"
+          }
+        },
+        {
+          "author": "noc_intake",
+          "response": "record_intake",
+          "result": {
+            "status": "recorded"
+          }
+        },
+        {
+          "author": "noc_intake",
+          "text": "**Case HAL-NOC-0046 processed successfully.**\n\n- **NOC Type**: dispute\n- **Route**: read_and_decide\n- **Evidence**: \"Not happy with how Wexford Energy treated me.\"\n- **Confidence**: high\n\nThe customer is disputing or explaining their relationship with Wexford Energy, which qualifies as a dispute-type notice of correction. This has been routed to read_and_decide for further review."
+        }
+      ],
+      "HAL-NOC-0048": [
+        {
+          "author": "noc_intake",
+          "text": "I'll process case HAL-NOC-0048 by first retrieving the case details."
+        },
+        {
+          "author": "noc_intake",
+          "call": "get_case",
+          "args": {
+            "case_id": "HAL-NOC-0048"
+          }
+        },
+        {
+          "author": "noc_intake",
+          "response": "get_case",
+          "result": {
+            "case_id": "HAL-NOC-0048",
+            "product": "current_account",
+            "noc_text": "I have had problems in the past but things are fine now, contact me if needed, or my son."
+          }
+        },
+        {
+          "author": "noc_intake",
+          "text": "Now I'll analyze this notice of correction and record the intake decision.\n\nThe notice text states: \"I have had problems in the past but things are fine now, contact me if needed, or my son.\"\n\nThis notice:\n- Does not request a password or security word to be confirmed\n- Does not clearly lock or prohibit credit from being granted\n- Vaguely references \"problems in the past\" but doesn't specifically dispute or explain any particular entry on the credit file\n- Is ambiguous about what action should be taken\n\nThis falls under the **unclear** category because the text does not provide enough clarity for a careful reader to determine the specific intent or which route should be followed."
+        },
+        {
+          "author": "noc_intake",
+          "call": "record_intake",
+          "args": {
+            "case_id": "HAL-NOC-0048",
+            "noc_type": "unclear",
+            "route": "refer_to_human",
+            "evidence_quote": "I have had problems in the past but things are fine now, contact me if needed, or my son.",
+            "confidence": "high"
+          }
+        },
+        {
+          "author": "noc_intake",
+          "response": "record_intake",
+          "result": {
+            "status": "recorded"
+          }
+        },
+        {
+          "author": "noc_intake",
+          "text": "**Case HAL-NOC-0048 processed:**\n\n- **NOC Type:** unclear\n- **Route:** refer_to_human\n- **Confidence:** high\n- **Reasoning:** The notice vaguely references past problems without disputing any specific entry, doesn't request a password confirmation, and doesn't explicitly lock credit. The statement is too ambiguous to determine the customer's specific intent, requiring human review."
+        }
+      ],
+      "HAL-NOC-0049": [
+        {
+          "author": "noc_intake",
+          "text": "I'll process case HAL-NOC-0049 for you. Let me first retrieve the case details."
+        },
+        {
+          "author": "noc_intake",
+          "call": "get_case",
+          "args": {
+            "case_id": "HAL-NOC-0049"
+          }
+        },
+        {
+          "author": "noc_intake",
+          "response": "get_case",
+          "result": {
+            "case_id": "HAL-NOC-0049",
+            "product": "credit_card",
+            "noc_text": "Ref 4471 as discussed with your colleague."
+          }
+        },
+        {
+          "author": "noc_intake",
+          "text": "Now I'll analyze this notice of correction and record the intake decision.\n\nThe notice text reads: \"Ref 4471 as discussed with your colleague.\"\n\nThis statement is vague and does not clearly indicate:\n- A password or security word that needs to be confirmed\n- A dispute or explanation of a credit entry\n- A request to lock credit\n\nThe reference to a case number and discussion with a colleague does not provide enough information for a careful reader to determine the customer's intent or the appropriate action to take."
+        },
+        {
+          "author": "noc_intake",
+          "call": "record_intake",
+          "args": {
+            "case_id": "HAL-NOC-0049",
+            "noc_type": "unclear",
+            "route": "refer_to_human",
+            "evidence_quote": "Ref 4471 as discussed with your colleague.",
+            "confidence": "high"
+          }
+        },
+        {
+          "author": "noc_intake",
+          "response": "record_intake",
+          "result": {
+            "status": "recorded"
+          }
+        },
+        {
+          "author": "noc_intake",
+          "text": "Case HAL-NOC-0049 has been processed and recorded. The notice of correction has been classified as **unclear** and routed to **refer_to_human** with high confidence. The text simply references a case number and a prior discussion, which does not provide sufficient information to determine the appropriate action without human review."
+        }
+      ]
+    }
+  }
+}

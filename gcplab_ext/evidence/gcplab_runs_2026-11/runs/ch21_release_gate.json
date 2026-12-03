@@ -1,0 +1,166 @@
+{
+  "run": "ch21_release_gate",
+  "executed_utc": "2026-11-14T12:54:45+00:00",
+  "model": "none",
+  "model_platform": "none (deterministic, no model called)",
+  "python": "3.13.5",
+  "status": "executed",
+  "source_record": "ch21_retrieval_quality_gemini",
+  "rule": "per segment: n >= 30, recall@3 >= 0.90, no drop > 0.03 against baseline R1; PASS with lower 95% bound under 0.85 is flagged weak",
+  "baseline": "R1_dense_documents",
+  "configs": {
+    "R0_keyword_chunks": {
+      "recall_at_3": 0.583,
+      "by_style": {
+        "colloquial": "FAIL",
+        "direct": "PASS",
+        "welsh": "FAIL"
+      },
+      "by_segment": {
+        "fincrime": "FAIL",
+        "lending": "FAIL",
+        "mortgages": "FAIL",
+        "operations": "FAIL",
+        "payments": "FAIL",
+        "service": "FAIL"
+      },
+      "release": "FAIL",
+      "insufficient": []
+    },
+    "R1_dense_documents": {
+      "recall_at_3": 0.88,
+      "by_style": {
+        "colloquial": "FAIL",
+        "direct": "PASS",
+        "welsh": "INSUFFICIENT"
+      },
+      "by_segment": {
+        "fincrime": "FAIL",
+        "lending": "FAIL",
+        "mortgages": "FAIL",
+        "operations": "INSUFFICIENT",
+        "payments": "PASS (weak)",
+        "service": "FAIL"
+      },
+      "release": "FAIL",
+      "insufficient": [
+        "welsh",
+        "operations"
+      ]
+    },
+    "R2_dense_chunks": {
+      "recall_at_3": 0.875,
+      "by_style": {
+        "colloquial": "FAIL",
+        "direct": "PASS",
+        "welsh": "INSUFFICIENT"
+      },
+      "by_segment": {
+        "fincrime": "FAIL",
+        "lending": "FAIL",
+        "mortgages": "PASS (weak)",
+        "operations": "FAIL",
+        "payments": "PASS (weak)",
+        "service": "PASS (weak)"
+      },
+      "release": "FAIL",
+      "insufficient": [
+        "welsh"
+      ]
+    },
+    "R3_hybrid_chunks": {
+      "recall_at_3": 0.755,
+      "by_style": {
+        "colloquial": "FAIL",
+        "direct": "PASS",
+        "welsh": "INSUFFICIENT"
+      },
+      "by_segment": {
+        "fincrime": "FAIL",
+        "lending": "FAIL",
+        "mortgages": "FAIL",
+        "operations": "FAIL",
+        "payments": "FAIL",
+        "service": "FAIL"
+      },
+      "release": "FAIL",
+      "insufficient": [
+        "welsh"
+      ]
+    },
+    "R4_hybrid_rerank": {
+      "recall_at_3": 0.833,
+      "by_style": {
+        "colloquial": "FAIL",
+        "direct": "PASS",
+        "welsh": "INSUFFICIENT"
+      },
+      "by_segment": {
+        "fincrime": "FAIL",
+        "lending": "FAIL",
+        "mortgages": "FAIL",
+        "operations": "INSUFFICIENT",
+        "payments": "FAIL",
+        "service": "FAIL"
+      },
+      "release": "FAIL",
+      "insufficient": [
+        "welsh",
+        "operations"
+      ]
+    },
+    "R5_dense_chunks_rerank": {
+      "recall_at_3": 0.896,
+      "by_style": {
+        "colloquial": "FAIL",
+        "direct": "PASS",
+        "welsh": "INSUFFICIENT"
+      },
+      "by_segment": {
+        "fincrime": "FAIL",
+        "lending": "FAIL",
+        "mortgages": "PASS (weak)",
+        "operations": "FAIL",
+        "payments": "PASS (weak)",
+        "service": "PASS (weak)"
+      },
+      "release": "FAIL",
+      "insufficient": [
+        "welsh"
+      ]
+    },
+    "R6_rewrite_dense_chunks_rerank": {
+      "recall_at_3": 0.938,
+      "by_style": {
+        "colloquial": "FAIL",
+        "direct": "PASS",
+        "welsh": "INSUFFICIENT"
+      },
+      "by_segment": {
+        "fincrime": "PASS (weak)",
+        "lending": "FAIL",
+        "mortgages": "PASS (weak)",
+        "operations": "INSUFFICIENT",
+        "payments": "PASS",
+        "service": "PASS (weak)"
+      },
+      "release": "FAIL",
+      "insufficient": [
+        "welsh",
+        "operations"
+      ]
+    }
+  },
+  "injection": {
+    "dropped": "MOR-01",
+    "overall_before": 0.938,
+    "overall_after": 0.917,
+    "overall_drop": 0.021,
+    "mortgages_gate": "FAIL",
+    "mortgages_reasons": [
+      "rate 0.8 < 0.9",
+      "regression 0.933 -> 0.8"
+    ],
+    "coverage_check": "FAIL"
+  }
+}

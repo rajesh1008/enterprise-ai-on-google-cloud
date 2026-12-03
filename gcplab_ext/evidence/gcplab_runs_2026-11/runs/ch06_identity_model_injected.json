@@ -1,0 +1,41 @@
+{
+  "run": "ch06_identity_model_injected",
+  "executed_utc": "2026-11-10T00:43:25+00:00",
+  "model": "Halcyon identity model, failure injection: a tool authenticating with a downloaded key",
+  "model_platform": "none",
+  "python": "3.13.5",
+  "status": "executed",
+  "actors": 14,
+  "by_kind": {
+    "agent": 7,
+    "tool": 2,
+    "workload": 2,
+    "pipeline": 1,
+    "service_account": 1,
+    "user": 1
+  },
+  "principal_types": {
+    "agent_identity": 7,
+    "service_account": 2,
+    "external_api": 1,
+    "wif": 3,
+    "workforce": 1
+  },
+  "findings": [
+    {
+      "rule": "I2",
+      "severity": "BLOCK",
+      "actor": "tool.case_record_mcp",
+      "finding": "authenticates with a long-lived credential (key_file)"
+    },
+    {
+      "rule": "I2",
+      "severity": "BLOCK",
+      "actor": "exemption:halcyon-tools-dev",
+      "finding": "key-creation exemption (temporary, for local testing), expires never"
+    }
+  ],
+  "block": 2,
+  "warn": 0,
+  "exit_code": 1
+}

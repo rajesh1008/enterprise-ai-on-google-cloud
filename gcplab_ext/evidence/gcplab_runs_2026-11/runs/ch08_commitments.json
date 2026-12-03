@@ -1,0 +1,56 @@
+{
+  "run": "ch08_commitments",
+  "executed_utc": "2026-11-10T01:56:39+00:00",
+  "model": "none (deterministic check)",
+  "model_platform": "none",
+  "python": "3.13.5",
+  "status": "executed",
+  "services": 15,
+  "verdict_by_service": {
+    "intake.model": "OK",
+    "extraction.model": "OK",
+    "screening.provider": "OK",
+    "risk.model": "VERIFY",
+    "noc.model": "OK",
+    "noc.similar_cases": "OK",
+    "comms.model": "OK",
+    "closure.rules": "OK",
+    "runtime.agents": "OK",
+    "runtime.sessions": "OK",
+    "data.case_store": "OK",
+    "data.documents": "OK",
+    "logs.agents": "OK",
+    "logs.traces": "OK",
+    "search.policy_manuals": "EXCEPTION"
+  },
+  "service_counts": {
+    "OK": 13,
+    "EXCEPTION": 1,
+    "VERIFY": 1,
+    "BLOCK": 0
+  },
+  "findings": [
+    {
+      "service": "risk.model",
+      "rule": "B11",
+      "verdict": "VERIFY",
+      "why": "gemini-4-argon in europe-west2: probe hit quota (429), endpoint not confirmed by a call"
+    },
+    {
+      "service": "search.policy_manuals",
+      "rule": "B5",
+      "verdict": "EXCEPTION",
+      "why": "EXC-003 residency exception: policy manuals only, signed Nadia Brooks 2026-10-02"
+    },
+    {
+      "service": "AL-1",
+      "rule": "B10",
+      "verdict": "VERIFY",
+      "why": "assurance 'all Gemini processing for the bank stays in the UK' (account team letter 2026-09-14) has no verifying evidence; not counted"
+    }
+  ],
+  "block_findings": 0,
+  "exit_code": 0,
+  "input": "halcyon_boundary.json",
+  "probe_used": "ch08_residency_probe_gemini.json"
+}

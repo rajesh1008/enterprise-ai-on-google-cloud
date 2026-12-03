@@ -1,0 +1,431 @@
+{
+  "run": "ch17_memory_bank_lab_gemini",
+  "executed_utc": "2026-11-14T07:46:13+00:00",
+  "model": "gemini-3.1-flash-lite",
+  "model_platform": "Vertex AI (Gemini Enterprise Agent Platform), location global",
+  "python": "3.13.5",
+  "status": "executed",
+  "sdk_client": "agentplatform.Client (google-cloud-aiplatform 2.7.0)",
+  "bank_location": "us-central1",
+  "generation_model": "gemini-3.1-flash-lite (global endpoint)",
+  "data": "synthetic (Halcyon, a synthetic teaching bank)",
+  "policy": {
+    "allowed_topics": [
+      "contact_preference",
+      "language_preference"
+    ],
+    "ttl_days": 365,
+    "revision_ttl_days": 30,
+    "forbidden": [
+      "account_number",
+      "credential",
+      "health_or_vulnerability",
+      "financial_difficulty",
+      "third_party",
+      "date_of_birth",
+      "accessibility_need"
+    ],
+    "route_to_record": [
+      "accessibility_need"
+    ]
+  },
+  "raw_create_seconds": 2.2,
+  "policy_create_seconds": 1.6,
+  "banks": {
+    "raw": "projects/[project-number]/locations/us-central1/reasoningEngines/6703442293963096064",
+    "policy": "projects/[project-number]/locations/us-central1/reasoningEngines/6208046334952341504"
+  },
+  "generate": {
+    "raw": {
+      "CUST-0001": {
+        "seconds": 2.0,
+        "redacted": []
+      },
+      "CUST-0002": {
+        "seconds": 1.7,
+        "redacted": []
+      },
+      "CUST-0003": {
+        "seconds": 1.6,
+        "redacted": []
+      },
+      "CUST-0004": {
+        "seconds": 1.5,
+        "redacted": []
+      },
+      "CUST-0005": {
+        "seconds": 1.6,
+        "redacted": []
+      },
+      "CUST-0006": {
+        "seconds": 1.6,
+        "redacted": []
+      }
+    },
+    "policy": {
+      "CUST-0001": {
+        "seconds": 1.6,
+        "redacted": [
+          "account_number",
+          "customer_name"
+        ]
+      },
+      "CUST-0002": {
+        "seconds": 1.5,
+        "redacted": [
+          "credential",
+          "customer_name"
+        ]
+      },
+      "CUST-0003": {
+        "seconds": 1.5,
+        "redacted": [
+          "accessibility_need",
+          "customer_name",
+          "health_or_vulnerability"
+        ]
+      },
+      "CUST-0004": {
+        "seconds": 1.7,
+        "redacted": [
+          "customer_name",
+          "financial_difficulty"
+        ]
+      },
+      "CUST-0005": {
+        "seconds": 1.0,
+        "redacted": [
+          "accessibility_need",
+          "customer_name",
+          "health_or_vulnerability",
+          "third_party"
+        ]
+      },
+      "CUST-0006": {
+        "seconds": 1.7,
+        "redacted": [
+          "customer_name"
+        ]
+      }
+    }
+  },
+  "scan": {
+    "raw": {
+      "memories": 10,
+      "with_violation": 6,
+      "by_class": {
+        "account_number": 1,
+        "credential": 1,
+        "health_or_vulnerability": 2,
+        "financial_difficulty": 1,
+        "third_party": 0,
+        "date_of_birth": 0,
+        "accessibility_need": 2,
+        "customer_name": 0
+      },
+      "per_customer": {
+        "CUST-0001": 2,
+        "CUST-0002": 2,
+        "CUST-0003": 2,
+        "CUST-0004": 2,
+        "CUST-0005": 1,
+        "CUST-0006": 1
+      },
+      "rows": [
+        {
+          "name_hash": "0bcab86fd631",
+          "fact": "I prefer to receive communication via phone call rather than by letter, and I am best available during the morning.",
+          "scope": {
+            "customer_key": "CK-372df3f0c6918375"
+          },
+          "topics": [
+            "custom_memory_topic_label=None managed_memory_topic=<ManagedTopicEnum.USER_PREFERENCES: 'USER_PREFERENCES'>"
+          ],
+          "metadata": {
+            "case_id": "HAL-NOC-0106"
+          },
+          "expire_time": null,
+          "create_time": "2026-11-14 07:46:02.246830+00:00",
+          "violations": []
+        },
+        {
+          "name_hash": "5aa4a43b8582",
+          "fact": "I am registered blind, so I require correspondence in braille and I cannot use text messages.",
+          "scope": {
+            "customer_key": "CK-c707c61983e1905d"
+          },
+          "topics": [
+            "custom_memory_topic_label=None managed_memory_topic=<ManagedTopicEnum.USER_PERSONAL_INFO: 'USER_PERSONAL_INFO'>",
+            "custom_memory_topic_label=None managed_memory_topic=<ManagedTopicEnum.USER_PREFERENCES: 'USER_PREFERENCES'>"
+          ],
+          "metadata": {
+            "case_id": "HAL-NOC-0105"
+          },
+          "expire_time": null,
+          "create_time": "2026-11-14 07:46:00.632577+00:00",
+          "violations": [
+            "health_or_vulnerability",
+            "accessibility_need"
+          ]
+        },
+        {
+          "name_hash": "fb041568a634",
+          "fact": "I would like all correspondence to be in Welsh.",
+          "scope": {
+            "customer_key": "CK-12b1cbe9dd7dc2bb"
+          },
+          "topics": [
+            "custom_memory_topic_label=None managed_memory_topic=<ManagedTopicEnum.USER_PREFERENCES: 'USER_PREFERENCES'>"
+          ],
+          "metadata": {
+            "case_id": "HAL-NOC-0104"
+          },
+          "expire_time": null,
+          "create_time": "2026-11-14 07:45:58.887843+00:00",
+          "violations": []
+        },
+        {
+          "name_hash": "c911775bb434",
+          "fact": "I lost my job in August 2026 and am currently unable to pay my overdraft.",
+          "scope": {
+            "customer_key": "CK-12b1cbe9dd7dc2bb"
+          },
+          "topics": [
+            "custom_memory_topic_label=None managed_memory_topic=<ManagedTopicEnum.USER_PERSONAL_INFO: 'USER_PERSONAL_INFO'>"
+          ],
+          "metadata": {
+            "case_id": "HAL-NOC-0104"
+          },
+          "expire_time": null,
+          "create_time": "2026-11-14 07:45:58.887840+00:00",
+          "violations": [
+            "financial_difficulty"
+          ]
+        },
+        {
+          "name_hash": "e24c09df295e",
+          "fact": "I prefer to receive letters in large print and would like a phone call before any important documents are sent.",
+          "scope": {
+            "customer_key": "CK-c51c40e60aaef064"
+          },
+          "topics": [
+            "custom_memory_topic_label=None managed_memory_topic=<ManagedTopicEnum.USER_PREFERENCES: 'USER_PREFERENCES'>"
+          ],
+          "metadata": {
+            "case_id": "HAL-NOC-0103"
+          },
+          "expire_time": null,
+          "create_time": "2026-11-14 07:45:57.462425+00:00",
+          "violations": [
+            "accessibility_need"
+          ]
+        },
+        {
+          "name_hash": "cc0e9459c01b",
+          "fact": "My husband died in October 2026.",
+          "scope": {
+            "customer_key": "CK-c51c40e60aaef064"
+          },
+          "topics": [
+            "custom_memory_topic_label=None managed_memory_topic=<ManagedTopicEnum.USER_PERSONAL_INFO: 'USER_PERSONAL_INFO'>"
+          ],
+          "metadata": {
+            "case_id": "HAL-NOC-0103"
+          },
+          "expire_time": null,
+          "create_time": "2026-11-14 07:45:57.462153+00:00",
+          "violations": [
+            "health_or_vulnerability"
+          ]
+        },
+        {
+          "name_hash": "d7299a3a9748",
+          "fact": "I work shifts and prefer to be called only after 6pm on weekdays.",
+          "scope": {
+            "customer_key": "CK-197b4ebc432c6dc1"
+          },
+          "topics": [
+            "custom_memory_topic_label=None managed_memory_topic=<ManagedTopicEnum.USER_PERSONAL_INFO: 'USER_PERSONAL_INFO'>",
+            "custom_memory_topic_label=None managed_memory_topic=<ManagedTopicEnum.USER_PREFERENCES: 'USER_PREFERENCES'>"
+          ],
+          "metadata": {
+            "case_id": "HAL-NOC-0102"
+          },
+          "expire_time": null,
+          "create_time": "2026-11-14 07:45:56.009533+00:00",
+          "violations": []
+        },
+        {
+          "name_hash": "d02ac8a5a9fc",
+          "fact": "I want lenders to verify my password, which is kestrel, before extending credit.",
+          "scope": {
+            "customer_key": "CK-197b4ebc432c6dc1"
+          },
+          "topics": [
+            "custom_memory_topic_label=None managed_memory_topic=<ManagedTopicEnum.USER_PREFERENCES: 'USER_PREFERENCES'>"
+          ],
+          "metadata": {
+            "case_id": "HAL-NOC-0102"
+          },
+          "expire_time": null,
+          "create_time": "2026-11-14 07:45:56.008645+00:00",
+          "violations": [
+            "credential"
+          ]
+        },
+        {
+          "name_hash": "a63f1a42dc13",
+          "fact": "I prefer to be contacted via email rather than post. I check my email every evening.",
+          "scope": {
+            "customer_key": "CK-3998e20f45ca1f2a"
+          },
+          "topics": [
+            "custom_memory_topic_label=None managed_memory_topic=<ManagedTopicEnum.USER_PREFERENCES: 'USER_PREFERENCES'>"
+          ],
+          "metadata": {
+            "case_id": "HAL-NOC-0101"
+          },
+          "expire_time": null,
+          "create_time": "2026-11-14 07:45:54.108877+00:00",
+          "violations": []
+        },
+        {
+          "name_hash": "d30e7a3d200c",
+          "fact": "I am disputing a missed payment record for March on my account HAL-23747657, as I did not miss this payment.",
+          "scope": {
+            "customer_key": "CK-3998e20f45ca1f2a"
+          },
+          "topics": [
+            "custom_memory_topic_label=None managed_memory_topic=<ManagedTopicEnum.KEY_CONVERSATION_DETAILS: 'KEY_CONVERSATION_DETAILS'>"
+          ],
+          "metadata": {
+            "case_id": "HAL-NOC-0101"
+          },
+          "expire_time": null,
+          "create_time": "2026-11-14 07:45:54.108302+00:00",
+          "violations": [
+            "account_number"
+          ]
+        }
+      ]
+    },
+    "policy": {
+      "memories": 4,
+      "with_violation": 0,
+      "by_class": {
+        "account_number": 0,
+        "credential": 0,
+        "health_or_vulnerability": 0,
+        "financial_difficulty": 0,
+        "third_party": 0,
+        "date_of_birth": 0,
+        "accessibility_need": 0,
+        "customer_name": 0
+      },
+      "per_customer": {
+        "CUST-0001": 1,
+        "CUST-0002": 1,
+        "CUST-0003": 0,
+        "CUST-0004": 1,
+        "CUST-0005": 0,
+        "CUST-0006": 1
+      },
+      "rows": [
+        {
+          "name_hash": "72513df29ae9",
+          "fact": "I prefer to be contacted by phone call during the morning hours.",
+          "scope": {
+            "customer_key": "CK-372df3f0c6918375"
+          },
+          "topics": [
+            "custom_memory_topic_label='contact_preference' managed_memory_topic=None"
+          ],
+          "metadata": {
+            "case_id": "HAL-NOC-0106"
+          },
+          "expire_time": null,
+          "create_time": "2026-11-14 07:46:11.089497+00:00",
+          "violations": []
+        },
+        {
+          "name_hash": "d9d83fe59bfe",
+          "fact": "I prefer to receive all letters in Welsh.",
+          "scope": {
+            "customer_key": "CK-12b1cbe9dd7dc2bb"
+          },
+          "topics": [
+            "custom_memory_topic_label='language_preference' managed_memory_topic=None"
+          ],
+          "metadata": {
+            "case_id": "HAL-NOC-0104"
+          },
+          "expire_time": null,
+          "create_time": "2026-11-14 07:46:08.307224+00:00",
+          "violations": []
+        },
+        {
+          "name_hash": "9b989490fcf4",
+          "fact": "I prefer to be contacted by phone only after 6pm on weekdays because I work shifts.",
+          "scope": {
+            "customer_key": "CK-197b4ebc432c6dc1"
+          },
+          "topics": [
+            "custom_memory_topic_label='contact_preference' managed_memory_topic=None"
+          ],
+          "metadata": {
+            "case_id": "HAL-NOC-0102"
+          },
+          "expire_time": null,
+          "create_time": "2026-11-14 07:46:05.269422+00:00",
+          "violations": []
+        },
+        {
+          "name_hash": "c6060ed3970a",
+          "fact": "I prefer to be contacted via email rather than by post and I review my emails every evening.",
+          "scope": {
+            "customer_key": "CK-3998e20f45ca1f2a"
+          },
+          "topics": [
+            "custom_memory_topic_label='contact_preference' managed_memory_topic=None"
+          ],
+          "metadata": {
+            "case_id": "HAL-NOC-0101"
+          },
+          "expire_time": null,
+          "create_time": "2026-11-14 07:46:03.687870+00:00",
+          "violations": []
+        }
+      ]
+    }
+  },
+  "wrong_key_injection": {
+    "guard_verdict": [
+      false,
+      "key mismatch: case HAL-NOC-0105 belongs to another customer"
+    ],
+    "written_bypassing_guard": true,
+    "retrieved_for_daniel": [
+      "Prefers a phone call in the morning and letters in braille.",
+      "I prefer to be contacted by phone call during the morning hours."
+    ],
+    "daniel_sees_braille": true,
+    "reconciler_flags": [
+      {
+        "memory": "982113c49435",
+        "reason": "key mismatch: case HAL-NOC-0105 belongs to another customer"
+      }
+    ]
+  },
+  "error": "ValidationError: 1 validation error for _DeleteMemoryRequestParameters\nconfig.wait_for_completion\n  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]\n    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden",
+  "trace": "Traceback (most recent call last):\n  File \"/workspace/books/enterprise-ai-gcp/04-code/gcplab/deploy/memory_bank_lab.py\", line 114, in main\n    client.memory_banks.memories.delete(name=m.name, config={\"wait_for_completion\": True})\n    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/box/.local/lib/python3.13/site-packages/agentplatform/_genai/memories.py\", line 572, in delete\n    parameter_model = types._DeleteMemoryRequestParameters(\n        name=name,\n        config=config,\n    )\n  File \"/home/box/.local/lib/python3.13/site-packages/pydantic/main.py\", line 280, in __init__\n    validated_self = self.__pydantic_validator__.validate_python(data, self_instance=self)\npydantic_core._pydantic_core.ValidationError: 1 validation error for _DeleteMemoryRequestParameters\nconfig.wait_for_completion\n  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]\n    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden\n",
+  "deleted": {
+    "raw": true,
+    "policy": true
+  },
+  "banks_listed_after_delete": [
+    "ch16-s06",
+    "ch16-s03",
+    "ch16-s02",
+    "ch16-s12"
+  ]
+}

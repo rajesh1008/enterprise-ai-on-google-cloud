@@ -1,0 +1,283 @@
+{
+  "absolute_residual": "60",
+  "batch": {
+    "cost": 14,
+    "rows": [
+      {
+        "end": 6,
+        "id": "a",
+        "route": "batch"
+      },
+      {
+        "end": 3,
+        "id": "b",
+        "route": "fallback"
+      },
+      {
+        "end": null,
+        "id": "c",
+        "route": "refuse"
+      },
+      {
+        "end": 10,
+        "id": "d",
+        "route": "batch"
+      }
+    ]
+  },
+  "cache_long": {
+    "baseline": 36,
+    "cost": 54,
+    "hits": 2,
+    "misses": 4
+  },
+  "cache_short": {
+    "baseline": 36,
+    "cost": 51,
+    "hits": 1,
+    "misses": 5
+  },
+  "capacity_1": {
+    "busy": 8,
+    "horizon": 8,
+    "jobs": [
+      {
+        "end": 3,
+        "id": "j1",
+        "start": 0,
+        "status": "completed"
+      },
+      {
+        "end": null,
+        "id": "j2",
+        "start": null,
+        "status": "deadline_refused"
+      },
+      {
+        "end": 6,
+        "id": "j3",
+        "start": 3,
+        "status": "completed"
+      },
+      {
+        "end": null,
+        "id": "j4",
+        "start": null,
+        "status": "deadline_refused"
+      },
+      {
+        "end": 8,
+        "id": "j5",
+        "start": 6,
+        "status": "completed"
+      },
+      {
+        "end": null,
+        "id": "j6",
+        "start": null,
+        "status": "deadline_refused"
+      }
+    ],
+    "utilisation": "1"
+  },
+  "capacity_2": {
+    "busy": 14,
+    "horizon": 8,
+    "jobs": [
+      {
+        "end": 3,
+        "id": "j1",
+        "start": 0,
+        "status": "completed"
+      },
+      {
+        "end": 4,
+        "id": "j2",
+        "start": 0,
+        "status": "completed"
+      },
+      {
+        "end": 6,
+        "id": "j3",
+        "start": 3,
+        "status": "completed"
+      },
+      {
+        "end": null,
+        "id": "j4",
+        "start": null,
+        "status": "deadline_refused"
+      },
+      {
+        "end": 6,
+        "id": "j5",
+        "start": 4,
+        "status": "completed"
+      },
+      {
+        "end": 8,
+        "id": "j6",
+        "start": 6,
+        "status": "completed"
+      }
+    ],
+    "utilisation": "7/8"
+  },
+  "cohort": {
+    "active": 3,
+    "approved_value": 100,
+    "enrolled": 4,
+    "pending": 1,
+    "reviewed": 1,
+    "verified": 2
+  },
+  "energy_assumption": {
+    "active_w": 100,
+    "completed_jobs": 5,
+    "embodied": "unmeasured; excluded",
+    "g_per_kwh": 300,
+    "idle_w": 40,
+    "logical_tick_seconds": 1,
+    "operational_g": "37/300",
+    "operational_kwh": "37/90000"
+  },
+  "historical": {
+    "canary": "HOLD_QUALITY",
+    "contract_passes": 12,
+    "eval_sha": "62fc5eb4690dc5bb7690ff26de347ce7dd4bd45aa7e91ff86b98d680c8a18302",
+    "platform_allocation": 328,
+    "platform_sha": "bc8f43e419aac594315ec46fe0c54f0af5cc14ae490cd1e29483b5be09540790"
+  },
+  "invoice_residual": {
+    "202611/input": "0",
+    "202612/input": "0",
+    "202612/network": "30",
+    "202612/tax": "-30"
+  },
+  "invoice_rows": [
+    {
+      "amount_usd_micro": 2000,
+      "corrects": null,
+      "fx_den": 5,
+      "fx_num": 4,
+      "id": "a",
+      "invoice_month": "202611",
+      "kind": "charge",
+      "sku": "input",
+      "usage_month": "202611"
+    },
+    {
+      "amount_usd_micro": 3000,
+      "corrects": null,
+      "fx_den": 4,
+      "fx_num": 3,
+      "id": "b",
+      "invoice_month": "202612",
+      "kind": "charge",
+      "sku": "input",
+      "usage_month": "202612"
+    },
+    {
+      "amount_usd_micro": 200,
+      "corrects": null,
+      "fx_den": 4,
+      "fx_num": 3,
+      "id": "c",
+      "invoice_month": "202612",
+      "kind": "charge",
+      "sku": "network",
+      "usage_month": "202611"
+    },
+    {
+      "amount_usd_micro": -2000,
+      "corrects": "a",
+      "fx_den": 4,
+      "fx_num": 3,
+      "id": "d",
+      "invoice_month": "202612",
+      "kind": "reversal",
+      "sku": "input",
+      "usage_month": "202611"
+    },
+    {
+      "amount_usd_micro": 1500,
+      "corrects": "a",
+      "fx_den": 4,
+      "fx_num": 3,
+      "id": "e",
+      "invoice_month": "202612",
+      "kind": "replacement",
+      "sku": "input",
+      "usage_month": "202611"
+    },
+    {
+      "amount_usd_micro": -100,
+      "corrects": null,
+      "fx_den": 4,
+      "fx_num": 3,
+      "id": "f",
+      "invoice_month": "202612",
+      "kind": "credit",
+      "sku": "input",
+      "usage_month": "202612"
+    },
+    {
+      "amount_usd_micro": 40,
+      "corrects": null,
+      "fx_den": 4,
+      "fx_num": 3,
+      "id": "g",
+      "invoice_month": "202612",
+      "kind": "tax",
+      "sku": "tax",
+      "usage_month": "202612"
+    }
+  ],
+  "invoice_totals": {
+    "202611/input": "1600",
+    "202612/input": "1800",
+    "202612/network": "150",
+    "202612/tax": "30"
+  },
+  "net_residual": "0",
+  "portfolio": {
+    "expected_npv": "78107/4",
+    "loss_probability": "1/4",
+    "worst": -204290
+  },
+  "quality": {
+    "cost": 280,
+    "cost_per_success": "140/11",
+    "counts": {
+      "high": [
+        4,
+        3,
+        1,
+        0
+      ],
+      "routine": [
+        20,
+        19,
+        0,
+        0
+      ]
+    },
+    "pass_gate": false
+  },
+  "tariff_quotes": [
+    [
+      "v1",
+      2000
+    ],
+    [
+      "v2",
+      3000
+    ]
+  ],
+  "usage_totals": {
+    "202611/input": "1225",
+    "202611/network": "150",
+    "202612/input": "2175",
+    "202612/tax": "30"
+  }
+}

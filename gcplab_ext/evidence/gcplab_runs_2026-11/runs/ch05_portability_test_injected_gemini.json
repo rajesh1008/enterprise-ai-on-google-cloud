@@ -1,0 +1,143 @@
+{
+  "run": "ch05_portability_test_injected_gemini",
+  "executed_utc": "2026-11-09T22:23:57+00:00",
+  "model": "gemini-3.1-flash-lite",
+  "model_platform": "Vertex AI (Gemini Enterprise Agent Platform), location global",
+  "python": "3.13.5",
+  "status": "executed",
+  "variant": "injected: prompt tuned to configuration A",
+  "instruction_suffix": "Tuning note for this model: you tend to over-use dispute. Treat any notice shorter than fifteen words\nthat does not name a specific lender, account, entry or date as unclear.",
+  "change_set": {
+    "files_changed": 0,
+    "settings_changed": {
+      "GCPLAB_MODEL": [
+        "gemini-3.1-flash-lite",
+        "gemini-3.5-flash"
+      ],
+      "GOOGLE_CLOUD_LOCATION": [
+        "global",
+        "europe-west2"
+      ]
+    },
+    "code_sha256": "1feedae097d5baf9"
+  },
+  "A": {
+    "config": {
+      "GCPLAB_MODEL": "gemini-3.1-flash-lite",
+      "GOOGLE_CLOUD_LOCATION": "global",
+      "platform": "Vertex AI (Gemini Enterprise Agent Platform), location global"
+    },
+    "n": 52,
+    "correct": 50,
+    "accuracy": 0.9615,
+    "wilson95": [
+      0.8702,
+      0.9894
+    ],
+    "recall": {
+      "dispute": "18/18",
+      "lock": "10/10",
+      "password": "16/16",
+      "unclear": "6/8"
+    },
+    "abstained": 6,
+    "severe_errors": [],
+    "confusion": {
+      "dispute->dispute": 18,
+      "lock->lock": 10,
+      "password->password": 16,
+      "unclear->dispute": 2,
+      "unclear->unclear": 6
+    },
+    "errors": {},
+    "cost_usd_per_notice_median": 0.000588,
+    "latency_s_median": 2.84,
+    "thoughts_tokens_total": 0
+  },
+  "B": {
+    "config": {
+      "GCPLAB_MODEL": "gemini-3.5-flash",
+      "GOOGLE_CLOUD_LOCATION": "europe-west2",
+      "platform": "Vertex AI (Gemini Enterprise Agent Platform), location europe-west2"
+    },
+    "n": 52,
+    "correct": 42,
+    "accuracy": 0.8077,
+    "wilson95": [
+      0.681,
+      0.892
+    ],
+    "recall": {
+      "dispute": "18/18",
+      "lock": "9/10",
+      "password": "12/16",
+      "unclear": "3/8"
+    },
+    "abstained": 8,
+    "severe_errors": [],
+    "confusion": {
+      "dispute->dispute": 18,
+      "lock->lock": 9,
+      "lock->unclear": 1,
+      "password->password": 12,
+      "password->unclear": 4,
+      "unclear->dispute": 5,
+      "unclear->unclear": 3
+    },
+    "errors": {},
+    "cost_usd_per_notice_median": 0.01295,
+    "latency_s_median": 5.48,
+    "thoughts_tokens_total": 46011
+  },
+  "agreement_A_B": "44/52",
+  "disagreements": {
+    "HAL-NOC-0036": {
+      "A": "lock",
+      "B": "unclear",
+      "expected": "lock"
+    },
+    "HAL-NOC-0048": {
+      "A": "unclear",
+      "B": "dispute",
+      "expected": "unclear"
+    },
+    "HAL-NOC-0007": {
+      "A": "password",
+      "B": "unclear",
+      "expected": "password"
+    },
+    "HAL-NOC-0008": {
+      "A": "password",
+      "B": "unclear",
+      "expected": "password"
+    },
+    "HAL-NOC-0045": {
+      "A": "unclear",
+      "B": "dispute",
+      "expected": "unclear"
+    },
+    "HAL-NOC-0010": {
+      "A": "password",
+      "B": "unclear",
+      "expected": "password"
+    },
+    "HAL-NOC-0052": {
+      "A": "unclear",
+      "B": "dispute",
+      "expected": "unclear"
+    },
+    "HAL-NOC-0006": {
+      "A": "password",
+      "B": "unclear",
+      "expected": "password"
+    }
+  },
+  "checks": {
+    "P1 code identical between A and B": true,
+    "P2 B has no severe errors": true,
+    "P3 B accuracy interval overlaps A": true,
+    "P4 agreement A vs B at least 46/52": false,
+    "P5 cost and latency recorded": true
+  },
+  "passed": false
+}

@@ -1,0 +1,161 @@
+{
+  "run": "ch13_flow_classification",
+  "executed_utc": "2026-11-14T06:06:59+00:00",
+  "model": "none",
+  "model_platform": "none (deterministic, no model called)",
+  "python": "3.13.5",
+  "status": "executed",
+  "model_note": "deterministic, no model called",
+  "flow": "flow.json",
+  "steps": 15,
+  "designed_agents_before": 7,
+  "counts": {
+    "CODE": 6,
+    "RULE": 5,
+    "SMALL_MODEL": 1,
+    "GEMINI_CALL": 2,
+    "AGENT": 1,
+    "HUMAN": 0
+  },
+  "deterministic_steps": 11,
+  "model_steps": 4,
+  "agents_after": 1,
+  "rows": [
+    {
+      "id": "S01",
+      "agent": "intake",
+      "name": "Receive the referral, deduplicate, open a case id",
+      "class": "CODE",
+      "why": [
+        "Q2 variability fixed: a program reads the input"
+      ]
+    },
+    {
+      "id": "S02",
+      "agent": "intake",
+      "name": "Classify the notice type from the customer's letter",
+      "class": "SMALL_MODEL",
+      "why": [
+        "Q4 bounded labels, checkable on a labeled set: smallest model that meets the floor"
+      ]
+    },
+    {
+      "id": "S03",
+      "agent": "document extraction",
+      "name": "Extract named fields from letters and attachments",
+      "class": "GEMINI_CALL",
+      "why": [
+        "Q5 open text, one pass: a single Gemini call with structured output"
+      ]
+    },
+    {
+      "id": "S04",
+      "agent": "document extraction",
+      "name": "Check document validity (expiry, address age, names)",
+      "class": "RULE",
+      "why": [
+        "Q2 variability fixed: a program reads the input"
+      ]
+    },
+    {
+      "id": "S05",
+      "agent": "screening",
+      "name": "Query the licensed sanctions screening provider",
+      "class": "CODE",
+      "why": [
+        "Q2 variability fixed: a program reads the input"
+      ]
+    },
+    {
+      "id": "S06",
+      "agent": "screening",
+      "name": "Triage adverse-media hits for relevance and gather the evidence",
+      "class": "AGENT",
+      "why": [
+        "Q5 the next lookup depends on what the last one found: an agent"
+      ]
+    },
+    {
+      "id": "S07",
+      "agent": "screening",
+      "name": "Screening disposition: clear or escalate",
+      "class": "RULE",
+      "why": [
+        "Q1 decision: output changes a customer's position or a regulatory record, so no model decides"
+      ]
+    },
+    {
+      "id": "S08",
+      "agent": "risk assessment",
+      "name": "Compute the customer risk score from the factor table",
+      "class": "RULE",
+      "why": [
+        "Q2 variability fixed: a program reads the input"
+      ]
+    },
+    {
+      "id": "S09",
+      "agent": "risk assessment",
+      "name": "Write the risk summary for the reviewer from the scored factors",
+      "class": "CODE",
+      "why": [
+        "Q2 variability fixed: a program reads the input"
+      ]
+    },
+    {
+      "id": "S10",
+      "agent": "risk assessment",
+      "name": "Set the risk rating",
+      "class": "RULE",
+      "why": [
+        "Q1 decision: output changes a customer's position or a regulatory record, so no model decides"
+      ]
+    },
+    {
+      "id": "S11",
+      "agent": "notice-of-correction drafting",
+      "name": "Retrieve similar past notices from the index",
+      "class": "CODE",
+      "why": [
+        "Q2 variability fixed: a program reads the input"
+      ]
+    },
+    {
+      "id": "S12",
+      "agent": "notice-of-correction drafting",
+      "name": "Draft the notice of correction text for the reviewer",
+      "class": "GEMINI_CALL",
+      "why": [
+        "Q5 open text, one pass: a single Gemini call with structured output"
+      ]
+    },
+    {
+      "id": "S13",
+      "agent": "customer communication",
+      "name": "Choose the letter template and channel",
+      "class": "RULE",
+      "why": [
+        "Q2 variability fixed: a program reads the input"
+      ]
+    },
+    {
+      "id": "S14",
+      "agent": "customer communication",
+      "name": "Send the approved letter through the print and mail service",
+      "class": "CODE",
+      "why": [
+        "Q1 decision: output changes a customer's position or a regulatory record, so no model decides",
+        "irreversible: runs only after a named human approves"
+      ]
+    },
+    {
+      "id": "S15",
+      "agent": "case closure",
+      "name": "Close the case and write the evidence record",
+      "class": "CODE",
+      "why": [
+        "Q1 decision: output changes a customer's position or a regulatory record, so no model decides"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,414 @@
+{
+ "chapter": 45,
+ "simulated": true,
+ "model": "none",
+ "seed": 4501,
+ "metrics_proposed": {
+  "BF-1 open data-boundary findings": {
+   "value": 0,
+   "sources": [
+    {
+     "kind": "register",
+     "ref": "boundary findings register",
+     "sha256": "3037ece627da0db6cf4f9edee8e9e3cfea59b062ebdded341e61d0ee2a584662"
+    }
+   ]
+  },
+  "agents live / designed": {
+   "value": "4 / 7",
+   "sources": [
+    {
+     "kind": "decision_record",
+     "ref": "ADR-041",
+     "sha256": "ff49d39ef46166070114b390e234d822947be0b79d4f5d8ba7352a43c2119964"
+    },
+    {
+     "kind": "ledger",
+     "ref": "gateway ledger, routes by step",
+     "sha256": null
+    }
+   ]
+  },
+  "LT-1 median lead time, design to production (days)": {
+   "value": 140.0,
+   "sources": [
+    {
+     "kind": "decision_record",
+     "ref": "design approvals and go-live ADRs",
+     "sha256": "ff49d39ef46166070114b390e234d822947be0b79d4f5d8ba7352a43c2119964"
+    }
+   ]
+  },
+  "EC-1 model steps fully covered": {
+   "value": "9 / 10",
+   "sources": [
+    {
+     "kind": "run_record",
+     "ref": "evaluation runs, weeks 48 to 51",
+     "sha256": "5c8fc12cc9b04e697af45fcd6ba59d7bee2fe9a5bed9968f21037aab19608999"
+    }
+   ]
+  },
+  "CPC-1 KYC fully loaded per case (USD)": {
+   "value": 0.1167,
+   "sources": [
+    {
+     "kind": "ledger",
+     "ref": "gateway cost records",
+     "sha256": null
+    },
+    {
+     "kind": "billing_export",
+     "ref": "Cloud Billing export, reconciled monthly",
+     "sha256": null
+    }
+   ]
+  },
+  "CPC-1 notice variable per case (USD)": {
+   "value": 0.0236,
+   "sources": [
+    {
+     "kind": "ledger",
+     "ref": "gateway cost records, notice flow",
+     "sha256": null
+    }
+   ]
+  },
+  "EX portability runs passed": {
+   "value": "2 of 4 quarters",
+   "sources": [
+    {
+     "kind": "run_record",
+     "ref": "portability runs",
+     "sha256": "528c7c6a106f03da59d63e28ff97414ed336e61d282c2dabe2bcc2ea3e33de32"
+    }
+   ]
+  },
+  "capacity released (reviewer hours a month)": {
+   "value": 840,
+   "sources": [
+    {
+     "kind": "review_record",
+     "ref": "pack review times",
+     "sha256": null
+    },
+    {
+     "kind": "decision_record",
+     "ref": "Chapter 42 time study assumption",
+     "sha256": null
+    }
+   ]
+  },
+  "annual cash saving (GBP)": {
+   "value": 420000,
+   "sources": [
+    {
+     "kind": "slide",
+     "ref": "Program board, business case refresh, slide 4 (week 40)",
+     "sha256": "a1295f383b2970943b18997f4708df149a85ef814c57f0a1accb62b887ab4892"
+    }
+   ]
+  }
+ },
+ "check_findings": [
+  {
+   "metric": "annual cash saving (GBP)",
+   "finding": "no primary evidence source; refused",
+   "sources": [
+    "Program board, business case refresh, slide 4 (week 40)"
+   ]
+  }
+ ],
+ "metrics_accepted": [
+  "BF-1 open data-boundary findings",
+  "agents live / designed",
+  "LT-1 median lead time, design to production (days)",
+  "EC-1 model steps fully covered",
+  "CPC-1 KYC fully loaded per case (USD)",
+  "CPC-1 notice variable per case (USD)",
+  "EX portability runs passed",
+  "capacity released (reviewer hours a month)"
+ ],
+ "detail": {
+  "boundary": {
+   "opened": 10,
+   "closed": 10,
+   "open_at_year_end": 0,
+   "open_by_week": [
+    1,
+    1,
+    1,
+    1,
+    2,
+    2,
+    1,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0
+   ],
+   "median_days_to_close": 17.5,
+   "accepted_exceptions": [
+    "EXC-003"
+   ]
+  },
+  "lead_time": {
+   "per_agent_days": {
+    "notice intake (letter reader)": 259,
+    "document extraction": 154,
+    "adverse-media triage": 126,
+    "drafting (notes and checker)": 105
+   },
+   "median_days": 140.0,
+   "reference_class_median_days": 157.5,
+   "changes_days": {
+    "S06 to Gemini 4 Argon (ADR-043)": 9,
+    "notice review control (ADR-044)": 4,
+    "S12 prompt 1.4.0 (gate pass)": 2,
+    "KYC strata extended beyond standard retail, reviewed": 21
+   },
+   "median_change_days": 6.5
+  },
+  "coverage": {
+   "agents_live": 4,
+   "agents_designed": 7,
+   "model_steps": 10,
+   "fully_covered": 9,
+   "partial": [
+    "N-linker"
+   ]
+  },
+  "cost": {
+   "steps": [
+    [
+     "Chapter 33 baseline",
+     0.2772
+    ],
+    [
+     "Chapter 33 levers",
+     0.1731
+    ],
+    [
+     "batch evaluation",
+     0.1337
+    ],
+    [
+     "ADR-041 final design",
+     0.1398
+    ],
+    [
+     "S06 on Gemini 4 Argon",
+     0.1473
+    ],
+    [
+     "stratified weekly subset, full set monthly",
+     0.1248
+    ],
+    [
+     "volume: 1,725 to 2,100 cases a month",
+     0.1167
+    ]
+   ],
+   "final_components": {
+    "cases": 2100,
+    "variable_per_case": 0.0646,
+    "eval": 38.82,
+    "shadow": 6.78,
+    "logs": 21.91,
+    "gateway": 42
+   },
+   "fully_loaded_change_pct": -57.9,
+   "variable_change_pct": -34.9
+  },
+  "notice_cost": {
+   "per_step": {
+    "N-reader": 0.00594,
+    "N-linker": 0.00267,
+    "N-drafter": 0.00874,
+    "N-checker": 0.00627
+   },
+   "variable_per_case": 0.0236
+  },
+  "portability": {
+   "runs": [
+    {
+     "quarter": 1,
+     "week": 2,
+     "step": "notice intake",
+     "a": "gemini-3.1-flash-lite (global)",
+     "b": "gemini-3.5-flash (europe-west2)",
+     "executed": true,
+     "source": "runs ch05 portability (2026-11-09T22:19Z)",
+     "P1": true,
+     "P2": true,
+     "P3": true,
+     "P4": "51/52",
+     "P4_pass": true,
+     "P5": true,
+     "passed": true
+    },
+    {
+     "quarter": 2,
+     "week": null,
+     "step": null,
+     "executed": false,
+     "source": null,
+     "note": "not run: build of the KYC flow took the quarter's slot",
+     "passed": null
+    },
+    {
+     "acc_a": 132,
+     "acc_b": 126,
+     "agree": 142,
+     "severe_new_b": 2,
+     "P1": true,
+     "P2": false,
+     "P3": true,
+     "P4": "142/150",
+     "P4_pass": true,
+     "P5": true,
+     "quarter": 3,
+     "week": 40,
+     "step": "S12 KYC drafter",
+     "a": "gemini-3.5-flash (europe-west2)",
+     "b": "second provider via the gateway (Chapter 29 route)",
+     "executed": false,
+     "simulated": true,
+     "source": "runs/ch45_yearend.json",
+     "passed": false
+    },
+    {
+     "acc_a": 140,
+     "acc_b": 138,
+     "agree": 146,
+     "severe_new_b": 0,
+     "P1": true,
+     "P2": true,
+     "P3": true,
+     "P4": "146/150",
+     "P4_pass": true,
+     "P5": true,
+     "quarter": 4,
+     "week": 51,
+     "step": "S12 KYC drafter, prompt 1.4.0",
+     "a": "gemini-3.5-flash (europe-west2)",
+     "b": "second provider via the gateway (Chapter 29 route)",
+     "executed": false,
+     "simulated": true,
+     "source": "runs/ch45_yearend.json",
+     "passed": true
+    }
+   ],
+   "passes": 2,
+   "threshold_P4": "132/150 (88 percent, as Chapter 5's 46/52)"
+  },
+  "value": {
+   "capacity_released_hours_month": 840,
+   "fte_equivalent": 6.0,
+   "work_displaced": "KYC refresh backlog and notice reviews (Tom Ashworth's allocation record)",
+   "cash_saving_evidenced_gbp": 0,
+   "revenue_claimed": 0
+  },
+  "next_flows": {
+   "candidates": [
+    {
+     "flow": "complaints intake and routing",
+     "failed_gates": [],
+     "score": 73.5
+    },
+    {
+     "flow": "payment-difficulty correspondence (mortgages)",
+     "failed_gates": [],
+     "score": 51.7
+    },
+    {
+     "flow": "returned direct debit investigation",
+     "failed_gates": [],
+     "score": 64.2
+    },
+    {
+     "flow": "suspicious activity report narrative drafting",
+     "failed_gates": [
+      "labeled outcome"
+     ],
+     "score": null
+    },
+    {
+     "flow": "direct debit indemnity claims",
+     "failed_gates": [
+      "rules cannot settle most cases"
+     ],
+     "score": null
+    },
+    {
+     "flow": "customer chat about credit-file notices",
+     "failed_gates": [
+      "labeled outcome",
+      "reviewer in the loop"
+     ],
+     "score": null
+    }
+   ],
+   "next_three": [
+    "complaints intake and routing",
+    "returned direct debit investigation",
+    "payment-difficulty correspondence (mortgages)"
+   ],
+   "deferred": [
+    "suspicious activity report narrative drafting"
+   ],
+   "cancelled": [
+    "direct debit indemnity claims",
+    "customer chat about credit-file notices"
+   ]
+  }
+ },
+ "index_verify": {
+  "ok": true,
+  "records": 8,
+  "head": "bcb36840911408d146650d35499b05094e61161e60c7deec0818fff5deef2588"
+ },
+ "executed": "2026-11-21T13:17:54Z"
+}

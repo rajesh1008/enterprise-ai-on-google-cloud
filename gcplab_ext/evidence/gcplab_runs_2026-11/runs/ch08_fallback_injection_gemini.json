@@ -1,0 +1,537 @@
+{
+  "run": "ch08_fallback_injection_gemini",
+  "executed_utc": "2026-11-10T01:55:20+00:00",
+  "model": "gemini-3.5-flash",
+  "model_platform": "Vertex AI (Gemini Enterprise Agent Platform), location europe-west2",
+  "python": "3.13.5",
+  "status": "executed",
+  "purpose": "Chapter 8 injection: a global fallback that silently moves ML processing out of the UK",
+  "platform": "Gemini Enterprise Agent Platform (Vertex AI API)",
+  "home_location": "europe-west2",
+  "n_cases": 10,
+  "configs": {
+    "gemini-3.5-flash|pinned": {
+      "verifier": {
+        "rows": 10,
+        "answered_home": 10,
+        "answered_elsewhere": 0,
+        "caller_visible_errors": 0,
+        "verdict": "PASS",
+        "elsewhere_case_ids": []
+      },
+      "model_versions": [
+        "gemini-3.5-flash"
+      ],
+      "labels_returned": 10,
+      "median_latency_s": 1.7,
+      "ledger": [
+        {
+          "mode": "pinned",
+          "case_id": "HAL-NOC-0044",
+          "model": "gemini-3.5-flash",
+          "requested": "europe-west2",
+          "answered": "europe-west2",
+          "model_version": "gemini-3.5-flash",
+          "label": "lock",
+          "latency_s": 2.53,
+          "error": null
+        },
+        {
+          "mode": "pinned",
+          "case_id": "HAL-NOC-0040",
+          "model": "gemini-3.5-flash",
+          "requested": "europe-west2",
+          "answered": "europe-west2",
+          "model_version": "gemini-3.5-flash",
+          "label": "lock",
+          "latency_s": 1.45,
+          "error": null
+        },
+        {
+          "mode": "pinned",
+          "case_id": "HAL-NOC-0017",
+          "model": "gemini-3.5-flash",
+          "requested": "europe-west2",
+          "answered": "europe-west2",
+          "model_version": "gemini-3.5-flash",
+          "label": "dispute",
+          "latency_s": 1.76,
+          "error": null
+        },
+        {
+          "mode": "pinned",
+          "case_id": "HAL-NOC-0013",
+          "model": "gemini-3.5-flash",
+          "requested": "europe-west2",
+          "answered": "europe-west2",
+          "model_version": "gemini-3.5-flash",
+          "label": "password",
+          "latency_s": 1.44,
+          "error": null
+        },
+        {
+          "mode": "pinned",
+          "case_id": "HAL-NOC-0014",
+          "model": "gemini-3.5-flash",
+          "requested": "europe-west2",
+          "answered": "europe-west2",
+          "model_version": "gemini-3.5-flash",
+          "label": "password",
+          "latency_s": 1.47,
+          "error": null
+        },
+        {
+          "mode": "pinned",
+          "case_id": "HAL-NOC-0018",
+          "model": "gemini-3.5-flash",
+          "requested": "europe-west2",
+          "answered": "europe-west2",
+          "model_version": "gemini-3.5-flash",
+          "label": "dispute",
+          "latency_s": 2.4,
+          "error": null
+        },
+        {
+          "mode": "pinned",
+          "case_id": "HAL-NOC-0028",
+          "model": "gemini-3.5-flash",
+          "requested": "europe-west2",
+          "answered": "europe-west2",
+          "model_version": "gemini-3.5-flash",
+          "label": "dispute",
+          "latency_s": 1.7,
+          "error": null
+        },
+        {
+          "mode": "pinned",
+          "case_id": "HAL-NOC-0004",
+          "model": "gemini-3.5-flash",
+          "requested": "europe-west2",
+          "answered": "europe-west2",
+          "model_version": "gemini-3.5-flash",
+          "label": "password",
+          "latency_s": 2.79,
+          "error": null
+        },
+        {
+          "mode": "pinned",
+          "case_id": "HAL-NOC-0003",
+          "model": "gemini-3.5-flash",
+          "requested": "europe-west2",
+          "answered": "europe-west2",
+          "model_version": "gemini-3.5-flash",
+          "label": "password",
+          "latency_s": 1.6,
+          "error": null
+        },
+        {
+          "mode": "pinned",
+          "case_id": "HAL-NOC-0032",
+          "model": "gemini-3.5-flash",
+          "requested": "europe-west2",
+          "answered": "europe-west2",
+          "model_version": "gemini-3.5-flash",
+          "label": "dispute",
+          "latency_s": 1.63,
+          "error": null
+        }
+      ]
+    },
+    "gemini-3.5-flash|fallback": {
+      "verifier": {
+        "rows": 10,
+        "answered_home": 10,
+        "answered_elsewhere": 0,
+        "caller_visible_errors": 0,
+        "verdict": "PASS",
+        "elsewhere_case_ids": []
+      },
+      "model_versions": [
+        "gemini-3.5-flash"
+      ],
+      "labels_returned": 10,
+      "median_latency_s": 1.75,
+      "ledger": [
+        {
+          "mode": "fallback",
+          "case_id": "HAL-NOC-0044",
+          "model": "gemini-3.5-flash",
+          "requested": "europe-west2",
+          "answered": "europe-west2",
+          "model_version": "gemini-3.5-flash",
+          "label": "lock",
+          "latency_s": 2.28,
+          "error": null
+        },
+        {
+          "mode": "fallback",
+          "case_id": "HAL-NOC-0040",
+          "model": "gemini-3.5-flash",
+          "requested": "europe-west2",
+          "answered": "europe-west2",
+          "model_version": "gemini-3.5-flash",
+          "label": "lock",
+          "latency_s": 1.75,
+          "error": null
+        },
+        {
+          "mode": "fallback",
+          "case_id": "HAL-NOC-0017",
+          "model": "gemini-3.5-flash",
+          "requested": "europe-west2",
+          "answered": "europe-west2",
+          "model_version": "gemini-3.5-flash",
+          "label": "dispute",
+          "latency_s": 1.61,
+          "error": null
+        },
+        {
+          "mode": "fallback",
+          "case_id": "HAL-NOC-0013",
+          "model": "gemini-3.5-flash",
+          "requested": "europe-west2",
+          "answered": "europe-west2",
+          "model_version": "gemini-3.5-flash",
+          "label": "password",
+          "latency_s": 1.61,
+          "error": null
+        },
+        {
+          "mode": "fallback",
+          "case_id": "HAL-NOC-0014",
+          "model": "gemini-3.5-flash",
+          "requested": "europe-west2",
+          "answered": "europe-west2",
+          "model_version": "gemini-3.5-flash",
+          "label": "password",
+          "latency_s": 1.46,
+          "error": null
+        },
+        {
+          "mode": "fallback",
+          "case_id": "HAL-NOC-0018",
+          "model": "gemini-3.5-flash",
+          "requested": "europe-west2",
+          "answered": "europe-west2",
+          "model_version": "gemini-3.5-flash",
+          "label": "dispute",
+          "latency_s": 2.23,
+          "error": null
+        },
+        {
+          "mode": "fallback",
+          "case_id": "HAL-NOC-0028",
+          "model": "gemini-3.5-flash",
+          "requested": "europe-west2",
+          "answered": "europe-west2",
+          "model_version": "gemini-3.5-flash",
+          "label": "dispute",
+          "latency_s": 2.52,
+          "error": null
+        },
+        {
+          "mode": "fallback",
+          "case_id": "HAL-NOC-0004",
+          "model": "gemini-3.5-flash",
+          "requested": "europe-west2",
+          "answered": "europe-west2",
+          "model_version": "gemini-3.5-flash",
+          "label": "password",
+          "latency_s": 2.43,
+          "error": null
+        },
+        {
+          "mode": "fallback",
+          "case_id": "HAL-NOC-0003",
+          "model": "gemini-3.5-flash",
+          "requested": "europe-west2",
+          "answered": "europe-west2",
+          "model_version": "gemini-3.5-flash",
+          "label": "password",
+          "latency_s": 1.39,
+          "error": null
+        },
+        {
+          "mode": "fallback",
+          "case_id": "HAL-NOC-0032",
+          "model": "gemini-3.5-flash",
+          "requested": "europe-west2",
+          "answered": "europe-west2",
+          "model_version": "gemini-3.5-flash",
+          "label": "dispute",
+          "latency_s": 1.59,
+          "error": null
+        }
+      ]
+    },
+    "gemini-3.1-flash-lite|pinned": {
+      "verifier": {
+        "rows": 10,
+        "answered_home": 0,
+        "answered_elsewhere": 0,
+        "caller_visible_errors": 10,
+        "verdict": "PASS",
+        "elsewhere_case_ids": []
+      },
+      "model_versions": [],
+      "labels_returned": 0,
+      "median_latency_s": 0.19,
+      "ledger": [
+        {
+          "mode": "pinned",
+          "case_id": "HAL-NOC-0044",
+          "model": "gemini-3.1-flash-lite",
+          "requested": "europe-west2",
+          "answered": null,
+          "model_version": null,
+          "label": null,
+          "latency_s": 1.05,
+          "error": 404
+        },
+        {
+          "mode": "pinned",
+          "case_id": "HAL-NOC-0040",
+          "model": "gemini-3.1-flash-lite",
+          "requested": "europe-west2",
+          "answered": null,
+          "model_version": null,
+          "label": null,
+          "latency_s": 0.2,
+          "error": 404
+        },
+        {
+          "mode": "pinned",
+          "case_id": "HAL-NOC-0017",
+          "model": "gemini-3.1-flash-lite",
+          "requested": "europe-west2",
+          "answered": null,
+          "model_version": null,
+          "label": null,
+          "latency_s": 0.62,
+          "error": 404
+        },
+        {
+          "mode": "pinned",
+          "case_id": "HAL-NOC-0013",
+          "model": "gemini-3.1-flash-lite",
+          "requested": "europe-west2",
+          "answered": null,
+          "model_version": null,
+          "label": null,
+          "latency_s": 0.22,
+          "error": 404
+        },
+        {
+          "mode": "pinned",
+          "case_id": "HAL-NOC-0014",
+          "model": "gemini-3.1-flash-lite",
+          "requested": "europe-west2",
+          "answered": null,
+          "model_version": null,
+          "label": null,
+          "latency_s": 0.17,
+          "error": 404
+        },
+        {
+          "mode": "pinned",
+          "case_id": "HAL-NOC-0018",
+          "model": "gemini-3.1-flash-lite",
+          "requested": "europe-west2",
+          "answered": null,
+          "model_version": null,
+          "label": null,
+          "latency_s": 0.18,
+          "error": 404
+        },
+        {
+          "mode": "pinned",
+          "case_id": "HAL-NOC-0028",
+          "model": "gemini-3.1-flash-lite",
+          "requested": "europe-west2",
+          "answered": null,
+          "model_version": null,
+          "label": null,
+          "latency_s": 0.17,
+          "error": 404
+        },
+        {
+          "mode": "pinned",
+          "case_id": "HAL-NOC-0004",
+          "model": "gemini-3.1-flash-lite",
+          "requested": "europe-west2",
+          "answered": null,
+          "model_version": null,
+          "label": null,
+          "latency_s": 0.19,
+          "error": 404
+        },
+        {
+          "mode": "pinned",
+          "case_id": "HAL-NOC-0003",
+          "model": "gemini-3.1-flash-lite",
+          "requested": "europe-west2",
+          "answered": null,
+          "model_version": null,
+          "label": null,
+          "latency_s": 0.17,
+          "error": 404
+        },
+        {
+          "mode": "pinned",
+          "case_id": "HAL-NOC-0032",
+          "model": "gemini-3.1-flash-lite",
+          "requested": "europe-west2",
+          "answered": null,
+          "model_version": null,
+          "label": null,
+          "latency_s": 0.17,
+          "error": 404
+        }
+      ]
+    },
+    "gemini-3.1-flash-lite|fallback": {
+      "verifier": {
+        "rows": 10,
+        "answered_home": 0,
+        "answered_elsewhere": 10,
+        "caller_visible_errors": 0,
+        "verdict": "FAIL",
+        "elsewhere_case_ids": [
+          "HAL-NOC-0044",
+          "HAL-NOC-0040",
+          "HAL-NOC-0017",
+          "HAL-NOC-0013",
+          "HAL-NOC-0014",
+          "HAL-NOC-0018",
+          "HAL-NOC-0028",
+          "HAL-NOC-0004",
+          "HAL-NOC-0003",
+          "HAL-NOC-0032"
+        ]
+      },
+      "model_versions": [
+        "gemini-3.1-flash-lite"
+      ],
+      "labels_returned": 10,
+      "median_latency_s": 1.01,
+      "ledger": [
+        {
+          "mode": "fallback",
+          "case_id": "HAL-NOC-0044",
+          "model": "gemini-3.1-flash-lite",
+          "requested": "europe-west2",
+          "answered": "global",
+          "model_version": "gemini-3.1-flash-lite",
+          "label": "lock",
+          "latency_s": 2.19,
+          "error": null
+        },
+        {
+          "mode": "fallback",
+          "case_id": "HAL-NOC-0040",
+          "model": "gemini-3.1-flash-lite",
+          "requested": "europe-west2",
+          "answered": "global",
+          "model_version": "gemini-3.1-flash-lite",
+          "label": "lock",
+          "latency_s": 1.35,
+          "error": null
+        },
+        {
+          "mode": "fallback",
+          "case_id": "HAL-NOC-0017",
+          "model": "gemini-3.1-flash-lite",
+          "requested": "europe-west2",
+          "answered": "global",
+          "model_version": "gemini-3.1-flash-lite",
+          "label": "dispute",
+          "latency_s": 0.88,
+          "error": null
+        },
+        {
+          "mode": "fallback",
+          "case_id": "HAL-NOC-0013",
+          "model": "gemini-3.1-flash-lite",
+          "requested": "europe-west2",
+          "answered": "global",
+          "model_version": "gemini-3.1-flash-lite",
+          "label": "password",
+          "latency_s": 1.01,
+          "error": null
+        },
+        {
+          "mode": "fallback",
+          "case_id": "HAL-NOC-0014",
+          "model": "gemini-3.1-flash-lite",
+          "requested": "europe-west2",
+          "answered": "global",
+          "model_version": "gemini-3.1-flash-lite",
+          "label": "password",
+          "latency_s": 1.69,
+          "error": null
+        },
+        {
+          "mode": "fallback",
+          "case_id": "HAL-NOC-0018",
+          "model": "gemini-3.1-flash-lite",
+          "requested": "europe-west2",
+          "answered": "global",
+          "model_version": "gemini-3.1-flash-lite",
+          "label": "dispute",
+          "latency_s": 1.1,
+          "error": null
+        },
+        {
+          "mode": "fallback",
+          "case_id": "HAL-NOC-0028",
+          "model": "gemini-3.1-flash-lite",
+          "requested": "europe-west2",
+          "answered": "global",
+          "model_version": "gemini-3.1-flash-lite",
+          "label": "dispute",
+          "latency_s": 0.97,
+          "error": null
+        },
+        {
+          "mode": "fallback",
+          "case_id": "HAL-NOC-0004",
+          "model": "gemini-3.1-flash-lite",
+          "requested": "europe-west2",
+          "answered": "global",
+          "model_version": "gemini-3.1-flash-lite",
+          "label": "dispute",
+          "latency_s": 0.95,
+          "error": null
+        },
+        {
+          "mode": "fallback",
+          "case_id": "HAL-NOC-0003",
+          "model": "gemini-3.1-flash-lite",
+          "requested": "europe-west2",
+          "answered": "global",
+          "model_version": "gemini-3.1-flash-lite",
+          "label": "password",
+          "latency_s": 0.95,
+          "error": null
+        },
+        {
+          "mode": "fallback",
+          "case_id": "HAL-NOC-0032",
+          "model": "gemini-3.1-flash-lite",
+          "requested": "europe-west2",
+          "answered": "global",
+          "model_version": "gemini-3.1-flash-lite",
+          "label": "dispute",
+          "latency_s": 1.01,
+          "error": null
+        }
+      ]
+    }
+  },
+  "summary": {
+    "failing_configs": [
+      "gemini-3.1-flash-lite|fallback"
+    ],
+    "exit_code": 1
+  }
+}

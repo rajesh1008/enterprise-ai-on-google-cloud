@@ -1,0 +1,202 @@
+{
+ "access_group": "grp-fincrime-kyc-only",
+ "as_of": "2026-11-30",
+ "customer": "09110006",
+ "documents": [
+  {
+   "doc_id": "D0006",
+   "excerpt": "Confirmation statement for FENWICK MARINE SERVICES LTD (company number 09110006), effective 1 January 2018, filed 5 January 2018. Registered office: 18 Market S",
+   "sensitivity": "registry",
+   "sha256": "85fbc0558b4ba6b8a4b34fd4929362869be951bf909b1e50d9fc1e3c4602b23b",
+   "type": "registry_filing"
+  },
+  {
+   "doc_id": "D0275",
+   "excerpt": "Register of members of Fenwick Marine Services Ltd (England and Wales), supplied by the customer, as at 30 November 2026. Harbour Nominees Ltd holds 1000 of 1,0",
+   "sensitivity": "customer",
+   "sha256": "f3b81ff616004b0ec6851a029106e1b4a3f8ab7eeb4bd5655c3e63ee8a4c7b46",
+   "type": "share_register"
+  },
+  {
+   "doc_id": "D0319",
+   "excerpt": "Declaration of nominee shareholding. Harbour Nominees Ltd (company number 09110106) holds its shares in Fenwick Marine Services Ltd as nominee for Dmitry Volkov",
+   "sensitivity": "customer",
+   "sha256": "3d020f4bdadfffc96fa280de0e9428888340c2fe30740f1cd2f389921be5b233",
+   "type": "nominee_declaration"
+  },
+  {
+   "doc_id": "D0321",
+   "excerpt": "Extract from the articles of association of Fenwick Marine Services Ltd: Dmitri Volkov has the right to appoint and remove a majority of the directors.",
+   "sensitivity": "customer",
+   "sha256": "d19aff23999729bda49ab2e9b775647da084ce0c5535a907e3b9306f6b6c3940",
+   "type": "articles_extract"
+  }
+ ],
+ "edges_cited": [
+  {
+   "dst": "co:09110006",
+   "evidence": [
+    "D0006",
+    "D0275"
+   ],
+   "id": "E77aae13b75",
+   "method": "registry_structured",
+   "pct": 100.0,
+   "recorded_on": "2018-01-05",
+   "sensitivity": "registry",
+   "src": "co:09110106",
+   "type": "OWNS_SHARES",
+   "valid_from": "2018-01-01",
+   "valid_to": null
+  },
+  {
+   "dst": "co:09110006",
+   "evidence": [
+    "D0321"
+   ],
+   "id": "E9dd06b59ef",
+   "method": "rules_extractor",
+   "pct": null,
+   "recorded_on": "2026-11-30",
+   "sensitivity": "customer",
+   "src": "pe:CRM00117",
+   "type": "APPOINTS_BOARD",
+   "valid_from": "2026-11-30",
+   "valid_to": null
+  },
+  {
+   "dst": "pe:CRM00117",
+   "evidence": [
+    "D0319"
+   ],
+   "id": "Ead5a60416e",
+   "method": "rules_extractor",
+   "pct": null,
+   "recorded_on": "2026-11-30",
+   "sensitivity": "customer",
+   "src": "co:09110106",
+   "type": "NOMINEE_FOR",
+   "valid_from": "2026-11-30",
+   "valid_to": null
+  }
+ ],
+ "entity_resolution": [
+  {
+   "band": "match_in_context",
+   "candidates": 1,
+   "in_context": 1,
+   "name": "Dmitri Volkov",
+   "ref": "D0321#0",
+   "resolved_to": "pe:CRM00117"
+  }
+ ],
+ "known_on": null,
+ "method_divergence": {
+  "majority_stake_only": [],
+  "multiplicative_only": []
+ },
+ "ontology": "1.2.0",
+ "overseas_layers": [],
+ "pack_sha256": "9bff05ec8a8fcca9ee07622aa2fe41de73f69463cef03dbdf8edb9cab3b50133",
+ "pep_links": [],
+ "quality": [],
+ "reasons": [
+  "nominee_arrangement"
+ ],
+ "related_party": [],
+ "role": "fincrime_investigator",
+ "route": "edd_review",
+ "screening": {},
+ "snapshot_sha256": "bf18981cdf3834121175165523cbd4fc7f6f52283967de9076bffe274d5fcffa",
+ "tool_log": [
+  {
+   "input": "09110006",
+   "output": "co:09110006",
+   "tool": "resolve_customer"
+  },
+  {
+   "input": {
+    "as_of": "2026-11-30",
+    "known_on": null,
+    "role": "fincrime_investigator"
+   },
+   "output": {
+    "nodes": 3,
+    "snapshot": "bf18981cdf383412"
+   },
+   "tool": "traverse_ownership"
+  },
+  {
+   "output": {
+    "errors": 0,
+    "warnings": 0
+   },
+   "tool": "quality_checks"
+  },
+  {
+   "output": {
+    "cycles": 0,
+    "divergence": {
+     "majority_stake_only": [],
+     "multiplicative_only": []
+    },
+    "nominee": true,
+    "related_party": 0,
+    "trust": false,
+    "ubos": 1
+   },
+   "tool": "compute_ubos"
+  },
+  {
+   "output": {
+    "pep_links": 0,
+    "sanctions_open": 0,
+    "screened": 1
+   },
+   "tool": "screen"
+  },
+  {
+   "output": {
+    "reasons": [
+     "nominee_arrangement"
+    ],
+    "route": "edd_review"
+   },
+   "tool": "decide"
+  }
+ ],
+ "tools": {
+  "extractor": "rules-1.3",
+  "ontology": "1.2.0",
+  "resolver": "er-2.1 (match>=0.85, review>=0.70)",
+  "ubo_policy": "ADR-021A v1"
+ },
+ "ubos": {
+  "pe:CRM00117": {
+   "grounds": [
+    {
+     "ground": "shares_multiplicative",
+     "pct": 100.0
+    },
+    {
+     "ground": "shares_majority_stake",
+     "pct": 100.0
+    },
+    {
+     "ground": "board_appointment",
+     "pct": null
+    }
+   ],
+   "name": "Dmitry Volkov",
+   "paths": [
+    [
+     "Ead5a60416e",
+     "E77aae13b75"
+    ],
+    [
+     "E9dd06b59ef"
+    ]
+   ]
+  }
+ }
+}

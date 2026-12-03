@@ -1,0 +1,13 @@
+steps:
+  - id: judge-validation
+    name: python:3.12
+    entrypoint: bash
+    args: ["-c", "python -m gcplab.evalharness.validate --labels gs://halcyon-eval-ldn/labels/candidate_sample.jsonl --judge J2"]
+  - id: gate
+    name: python:3.12
+    entrypoint: bash
+    args: ["-c", "python -m gcplab.evalharness.gate --candidate ${_PROMPT_VERSION} --baseline drafting-2.3.0 --judge J2"]
+options:
+  logging: CLOUD_LOGGING_ONLY
+  pool:
+    name: projects/halcyon-ai-build/locations/europe-west2/workerPools/private-ldn

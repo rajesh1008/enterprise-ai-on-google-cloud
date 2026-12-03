@@ -1,0 +1,576 @@
+{
+  "run": "ch02_release_reader_gemini",
+  "executed_utc": "2026-11-09T20:31:07+00:00",
+  "model": "gemini-3.1-flash-lite",
+  "model_platform": "Vertex AI (Gemini Enterprise Agent Platform), location global",
+  "python": "3.13.5",
+  "status": "executed",
+  "fixture": "fixtures/release_notes_2026-11-10.json (34 real excerpts, author labels)",
+  "items": 34,
+  "rules_baseline": {
+    "stage": {
+      "correct": "32/34",
+      "accuracy": 0.9412,
+      "wilson95": [
+        0.8091,
+        0.9837
+      ],
+      "confusion": {
+        "GA->GA": 14,
+        "GA->Preview": 2,
+        "GA_allowlist->GA_allowlist": 3,
+        "Preview->Preview": 8,
+        "deprecated->deprecated": 3,
+        "not_stated->not_stated": 4
+      },
+      "wrong": {
+        "RN08": {
+          "expected": "GA",
+          "got": "Preview"
+        },
+        "RN20": {
+          "expected": "GA",
+          "got": "Preview"
+        }
+      }
+    },
+    "uk_region": {
+      "correct": "32/34",
+      "accuracy": 0.9412,
+      "wilson95": [
+        0.8091,
+        0.9837
+      ],
+      "confusion": {
+        "no->no": 9,
+        "not_stated->no": 2,
+        "not_stated->not_stated": 20,
+        "yes->yes": 3
+      },
+      "wrong": {
+        "RN13": {
+          "expected": "not_stated",
+          "got": "no"
+        },
+        "RN17": {
+          "expected": "not_stated",
+          "got": "no"
+        }
+      }
+    }
+  },
+  "agent_run_1": {
+    "stage": {
+      "correct": "34/34",
+      "accuracy": 1.0,
+      "wilson95": [
+        0.8985,
+        1.0
+      ],
+      "confusion": {
+        "GA->GA": 16,
+        "GA_allowlist->GA_allowlist": 3,
+        "Preview->Preview": 8,
+        "deprecated->deprecated": 3,
+        "not_stated->not_stated": 4
+      },
+      "wrong": {}
+    },
+    "uk_region": {
+      "correct": "32/34",
+      "accuracy": 0.9412,
+      "wilson95": [
+        0.8091,
+        0.9837
+      ],
+      "confusion": {
+        "no->no": 8,
+        "no->not_stated": 1,
+        "not_stated->no": 1,
+        "not_stated->not_stated": 21,
+        "yes->yes": 3
+      },
+      "wrong": {
+        "RN27": {
+          "expected": "not_stated",
+          "got": "no"
+        },
+        "RN30": {
+          "expected": "no",
+          "got": "not_stated"
+        }
+      }
+    },
+    "both_fields_correct": "32/34",
+    "schema_or_quote_rejections": 0,
+    "errors": {},
+    "latency_s_median": 2.94,
+    "tokens_in": 48824,
+    "tokens_out": 4241,
+    "tokens_thoughts": 0,
+    "readings": {
+      "RN01": {
+        "note_id": "RN01",
+        "stage": "GA",
+        "uk_region": "not_stated",
+        "evidence_quote": "Fast mode for supported Anthropic Claude models, starting with Claude Fable 5.2 (claude-fable-5-2), is available in General Availability (GA)."
+      },
+      "RN02": {
+        "note_id": "RN02",
+        "stage": "Preview",
+        "uk_region": "no",
+        "evidence_quote": "Muse Wonder 1.0 from Meta (meta/muse-wonder-1.0), Muse Ember 1.0 from Meta (meta/muse-ember-1.0), and Muse Spark 1.3 from Meta (meta/muse-spark-1.3) are available in Preview on the global endpoint through the OpenAI-compatible Responses API."
+      },
+      "RN03": {
+        "note_id": "RN03",
+        "stage": "GA",
+        "uk_region": "not_stated",
+        "evidence_quote": "Inference request metadata logging is generally available."
+      },
+      "RN04": {
+        "note_id": "RN04",
+        "stage": "GA",
+        "uk_region": "not_stated",
+        "evidence_quote": "The Computer use tool is available in General Availability (GA)."
+      },
+      "RN05": {
+        "note_id": "RN05",
+        "stage": "Preview",
+        "uk_region": "not_stated",
+        "evidence_quote": "Gemini Robotics ER 2 (gemini-robotics-er-2-preview) is available in Preview."
+      },
+      "RN06": {
+        "note_id": "RN06",
+        "stage": "GA",
+        "uk_region": "no",
+        "evidence_quote": "Grok 4.7 is now generally available (GA) for production use on the global endpoint and the US multi-region endpoint."
+      },
+      "RN07": {
+        "note_id": "RN07",
+        "stage": "Preview",
+        "uk_region": "not_stated",
+        "evidence_quote": "Semantic governance policy and the Semantic governance policy engine support VPC Service Controls in Preview."
+      },
+      "RN08": {
+        "note_id": "RN08",
+        "stage": "GA",
+        "uk_region": "no",
+        "evidence_quote": "Gemini 3.8 Flash TTS and Gemini 3.8 Flash-Lite TTS are available in General Availability (GA) in the global location and the us and eu multi-regions."
+      },
+      "RN09": {
+        "note_id": "RN09",
+        "stage": "not_stated",
+        "uk_region": "not_stated",
+        "evidence_quote": "Agent Gateway now enforces VPC Service Controls perimeter rules for agent communications."
+      },
+      "RN10": {
+        "note_id": "RN10",
+        "stage": "not_stated",
+        "uk_region": "no",
+        "evidence_quote": "You can send Priority PayGo requests to the us and eu multi-region endpoints, in addition to the global endpoint."
+      },
+      "RN11": {
+        "note_id": "RN11",
+        "stage": "GA",
+        "uk_region": "not_stated",
+        "evidence_quote": "IAM Unified Access Policies (Access policies) for Gemini Enterprise Agent Platform are generally available (GA)."
+      },
+      "RN12": {
+        "note_id": "RN12",
+        "stage": "GA",
+        "uk_region": "not_stated",
+        "evidence_quote": "Gemini 3.7 Flash is now generally available (GA)"
+      },
+      "RN13": {
+        "note_id": "RN13",
+        "stage": "GA",
+        "uk_region": "not_stated",
+        "evidence_quote": "Memory Bank and Sessions support for multi-regional and global endpoints is now in General Availability (GA)."
+      },
+      "RN14": {
+        "note_id": "RN14",
+        "stage": "Preview",
+        "uk_region": "not_stated",
+        "evidence_quote": "The Agent Identity API (agentidentity.googleapis.com) is available in Preview."
+      },
+      "RN15": {
+        "note_id": "RN15",
+        "stage": "GA",
+        "uk_region": "not_stated",
+        "evidence_quote": "This feature is generally available (GA)."
+      },
+      "RN16": {
+        "note_id": "RN16",
+        "stage": "Preview",
+        "uk_region": "no",
+        "evidence_quote": "Supervised fine-tuning is now available for the gemini-3.1-flash-lite and gemini-3.5-flash models in Preview."
+      },
+      "RN17": {
+        "note_id": "RN17",
+        "stage": "deprecated",
+        "uk_region": "not_stated",
+        "evidence_quote": "The following open model endpoints are deprecated and will be retired on October 21, 2026."
+      },
+      "RN18": {
+        "note_id": "RN18",
+        "stage": "deprecated",
+        "uk_region": "not_stated",
+        "evidence_quote": "Gemini 2.0 Flash and 2.0 Flash-Lite are discontinued and are no longer available."
+      },
+      "RN19": {
+        "note_id": "RN19",
+        "stage": "Preview",
+        "uk_region": "not_stated",
+        "evidence_quote": "Agent revisions and traffic splitting are now available in public preview."
+      },
+      "RN20": {
+        "note_id": "RN20",
+        "stage": "GA",
+        "uk_region": "not_stated",
+        "evidence_quote": "generally available"
+      },
+      "RN21": {
+        "note_id": "RN21",
+        "stage": "GA",
+        "uk_region": "not_stated",
+        "evidence_quote": "Agent Registry is generally available (GA)."
+      },
+      "RN22": {
+        "note_id": "RN22",
+        "stage": "GA",
+        "uk_region": "not_stated",
+        "evidence_quote": "Agent Gateway in General Availability"
+      },
+      "RN23": {
+        "note_id": "RN23",
+        "stage": "GA",
+        "uk_region": "yes",
+        "evidence_quote": "Gemini 3.8 Flash is generally available (GA) in the United Kingdom."
+      },
+      "RN24": {
+        "note_id": "RN24",
+        "stage": "GA_allowlist",
+        "uk_region": "yes",
+        "evidence_quote": "These locations are available in GA with allowlist."
+      },
+      "RN25": {
+        "note_id": "RN25",
+        "stage": "GA",
+        "uk_region": "no",
+        "evidence_quote": "This feature is generally available."
+      },
+      "RN26": {
+        "note_id": "RN26",
+        "stage": "GA",
+        "uk_region": "no",
+        "evidence_quote": "Gemini 4 Argon is generally available (GA) for Workflow Builder."
+      },
+      "RN27": {
+        "note_id": "RN27",
+        "stage": "GA_allowlist",
+        "uk_region": "no",
+        "evidence_quote": "This location is available in GA with allowlist."
+      },
+      "RN28": {
+        "note_id": "RN28",
+        "stage": "GA",
+        "uk_region": "no",
+        "evidence_quote": "This feature is generally available (GA)."
+      },
+      "RN29": {
+        "note_id": "RN29",
+        "stage": "Preview",
+        "uk_region": "not_stated",
+        "evidence_quote": "Federated query mode is available in Preview"
+      },
+      "RN30": {
+        "note_id": "RN30",
+        "stage": "deprecated",
+        "uk_region": "not_stated",
+        "evidence_quote": "Gemini 2.5 Pro has been discontinued for in-country Gemini Enterprise app deployments in Canada and Japan."
+      },
+      "RN31": {
+        "note_id": "RN31",
+        "stage": "GA_allowlist",
+        "uk_region": "not_stated",
+        "evidence_quote": "This feature is available as a GA with allowlist."
+      },
+      "RN32": {
+        "note_id": "RN32",
+        "stage": "not_stated",
+        "uk_region": "yes",
+        "evidence_quote": "Model Armor supports data residency in-use and in-transit compliance in Japan (asia-northeast1) and the United Kingdom (europe-west2)."
+      },
+      "RN33": {
+        "note_id": "RN33",
+        "stage": "Preview",
+        "uk_region": "not_stated",
+        "evidence_quote": "Gemini Enterprise users have access to 3.1 Pro and 3 Flash in Limited Availability."
+      },
+      "RN34": {
+        "note_id": "RN34",
+        "stage": "not_stated",
+        "uk_region": "not_stated",
+        "evidence_quote": "Projects with VPC Service Controls enabled can't add website URLs as notebook sources in Gemini Notebook Enterprise."
+      }
+    }
+  },
+  "agent_run_2": {
+    "stage": {
+      "correct": "34/34",
+      "accuracy": 1.0,
+      "wilson95": [
+        0.8985,
+        1.0
+      ],
+      "confusion": {
+        "GA->GA": 16,
+        "GA_allowlist->GA_allowlist": 3,
+        "Preview->Preview": 8,
+        "deprecated->deprecated": 3,
+        "not_stated->not_stated": 4
+      },
+      "wrong": {}
+    },
+    "uk_region": {
+      "correct": "32/34",
+      "accuracy": 0.9412,
+      "wilson95": [
+        0.8091,
+        0.9837
+      ],
+      "confusion": {
+        "no->no": 8,
+        "no->not_stated": 1,
+        "not_stated->no": 1,
+        "not_stated->not_stated": 21,
+        "yes->yes": 3
+      },
+      "wrong": {
+        "RN27": {
+          "expected": "not_stated",
+          "got": "no"
+        },
+        "RN30": {
+          "expected": "no",
+          "got": "not_stated"
+        }
+      }
+    },
+    "both_fields_correct": "32/34",
+    "schema_or_quote_rejections": 0,
+    "errors": {},
+    "latency_s_median": 3.01,
+    "tokens_in": 48776,
+    "tokens_out": 4302,
+    "tokens_thoughts": 0,
+    "readings": {
+      "RN01": {
+        "note_id": "RN01",
+        "stage": "GA",
+        "uk_region": "not_stated",
+        "evidence_quote": "Fast mode for supported Anthropic Claude models, starting with Claude Fable 5.2 (claude-fable-5-2), is available in General Availability (GA)."
+      },
+      "RN02": {
+        "note_id": "RN02",
+        "stage": "Preview",
+        "uk_region": "no",
+        "evidence_quote": "available in Preview on the global endpoint"
+      },
+      "RN03": {
+        "note_id": "RN03",
+        "stage": "GA",
+        "uk_region": "not_stated",
+        "evidence_quote": "Inference request metadata logging is generally available."
+      },
+      "RN04": {
+        "note_id": "RN04",
+        "stage": "GA",
+        "uk_region": "not_stated",
+        "evidence_quote": "The Computer use tool is available in General Availability (GA)."
+      },
+      "RN05": {
+        "note_id": "RN05",
+        "stage": "Preview",
+        "uk_region": "not_stated",
+        "evidence_quote": "Gemini Robotics ER 2 (gemini-robotics-er-2-preview) is available in Preview."
+      },
+      "RN06": {
+        "note_id": "RN06",
+        "stage": "GA",
+        "uk_region": "no",
+        "evidence_quote": "Grok 4.7 is now generally available (GA) for production use on the global endpoint and the US multi-region endpoint."
+      },
+      "RN07": {
+        "note_id": "RN07",
+        "stage": "Preview",
+        "uk_region": "not_stated",
+        "evidence_quote": "Semantic governance policy and the Semantic governance policy engine support VPC Service Controls in Preview."
+      },
+      "RN08": {
+        "note_id": "RN08",
+        "stage": "GA",
+        "uk_region": "no",
+        "evidence_quote": "Gemini 3.8 Flash TTS and Gemini 3.8 Flash-Lite TTS are available in General Availability (GA) in the global location and the us and eu multi-regions."
+      },
+      "RN09": {
+        "note_id": "RN09",
+        "stage": "not_stated",
+        "uk_region": "not_stated",
+        "evidence_quote": "Agent Gateway now enforces VPC Service Controls perimeter rules for agent communications."
+      },
+      "RN10": {
+        "note_id": "RN10",
+        "stage": "not_stated",
+        "uk_region": "no",
+        "evidence_quote": "You can send Priority PayGo requests to the us and eu multi-region endpoints, in addition to the global endpoint."
+      },
+      "RN11": {
+        "note_id": "RN11",
+        "stage": "GA",
+        "uk_region": "not_stated",
+        "evidence_quote": "IAM Unified Access Policies (Access policies) for Gemini Enterprise Agent Platform are generally available (GA)."
+      },
+      "RN12": {
+        "note_id": "RN12",
+        "stage": "GA",
+        "uk_region": "not_stated",
+        "evidence_quote": "Gemini 3.7 Flash is now generally available (GA)"
+      },
+      "RN13": {
+        "note_id": "RN13",
+        "stage": "GA",
+        "uk_region": "not_stated",
+        "evidence_quote": "Memory Bank and Sessions support for multi-regional and global endpoints is now in General Availability (GA)."
+      },
+      "RN14": {
+        "note_id": "RN14",
+        "stage": "Preview",
+        "uk_region": "not_stated",
+        "evidence_quote": "The Agent Identity API (agentidentity.googleapis.com) is available in Preview."
+      },
+      "RN15": {
+        "note_id": "RN15",
+        "stage": "GA",
+        "uk_region": "not_stated",
+        "evidence_quote": "This feature is generally available (GA)."
+      },
+      "RN16": {
+        "note_id": "RN16",
+        "stage": "Preview",
+        "uk_region": "no",
+        "evidence_quote": "Supervised fine-tuning is now available for the gemini-3.1-flash-lite and gemini-3.5-flash models in Preview."
+      },
+      "RN17": {
+        "note_id": "RN17",
+        "stage": "deprecated",
+        "uk_region": "not_stated",
+        "evidence_quote": "The following open model endpoints are deprecated and will be retired on October 21, 2026."
+      },
+      "RN18": {
+        "note_id": "RN18",
+        "stage": "deprecated",
+        "uk_region": "not_stated",
+        "evidence_quote": "Gemini 2.0 Flash and 2.0 Flash-Lite are discontinued and are no longer available."
+      },
+      "RN19": {
+        "note_id": "RN19",
+        "stage": "Preview",
+        "uk_region": "not_stated",
+        "evidence_quote": "Agent revisions and traffic splitting are now available in public preview."
+      },
+      "RN20": {
+        "note_id": "RN20",
+        "stage": "GA",
+        "uk_region": "not_stated",
+        "evidence_quote": "3.1 Flash-Lite, is out of preview and is now generally available."
+      },
+      "RN21": {
+        "note_id": "RN21",
+        "stage": "GA",
+        "uk_region": "not_stated",
+        "evidence_quote": "Agent Registry is generally available (GA)."
+      },
+      "RN22": {
+        "note_id": "RN22",
+        "stage": "GA",
+        "uk_region": "not_stated",
+        "evidence_quote": "Agent Gateway in General Availability"
+      },
+      "RN23": {
+        "note_id": "RN23",
+        "stage": "GA",
+        "uk_region": "yes",
+        "evidence_quote": "Gemini 3.8 Flash is generally available (GA) in the United Kingdom."
+      },
+      "RN24": {
+        "note_id": "RN24",
+        "stage": "GA_allowlist",
+        "uk_region": "yes",
+        "evidence_quote": "These locations are available in GA with allowlist."
+      },
+      "RN25": {
+        "note_id": "RN25",
+        "stage": "GA",
+        "uk_region": "no",
+        "evidence_quote": "This feature is generally available."
+      },
+      "RN26": {
+        "note_id": "RN26",
+        "stage": "GA",
+        "uk_region": "no",
+        "evidence_quote": "Gemini 4 Argon is generally available (GA) for Workflow Builder."
+      },
+      "RN27": {
+        "note_id": "RN27",
+        "stage": "GA_allowlist",
+        "uk_region": "no",
+        "evidence_quote": "This location is available in GA with allowlist."
+      },
+      "RN28": {
+        "note_id": "RN28",
+        "stage": "GA",
+        "uk_region": "no",
+        "evidence_quote": "This feature is generally available (GA)."
+      },
+      "RN29": {
+        "note_id": "RN29",
+        "stage": "Preview",
+        "uk_region": "not_stated",
+        "evidence_quote": "Federated query mode is available in Preview for the following connectors"
+      },
+      "RN30": {
+        "note_id": "RN30",
+        "stage": "deprecated",
+        "uk_region": "not_stated",
+        "evidence_quote": "Gemini 2.5 Pro has been discontinued for in-country Gemini Enterprise app deployments in Canada and Japan."
+      },
+      "RN31": {
+        "note_id": "RN31",
+        "stage": "GA_allowlist",
+        "uk_region": "not_stated",
+        "evidence_quote": "This feature is available as a GA with allowlist."
+      },
+      "RN32": {
+        "note_id": "RN32",
+        "stage": "not_stated",
+        "uk_region": "yes",
+        "evidence_quote": "Model Armor supports data residency in-use and in-transit compliance in Japan (asia-northeast1) and the United Kingdom (europe-west2)."
+      },
+      "RN33": {
+        "note_id": "RN33",
+        "stage": "Preview",
+        "uk_region": "not_stated",
+        "evidence_quote": "Gemini Enterprise users have access to 3.1 Pro and 3 Flash in Limited Availability."
+      },
+      "RN34": {
+        "note_id": "RN34",
+        "stage": "not_stated",
+        "uk_region": "not_stated",
+        "evidence_quote": "Projects with VPC Service Controls enabled can't add website URLs as notebook sources in Gemini Notebook Enterprise."
+      }
+    }
+  },
+  "run_to_run_agreement": "34/34",
+  "changed_between_runs": []
+}

@@ -1,0 +1,193 @@
+{
+  "audio_invoked": false,
+  "authority_violations": 0,
+  "execution": "EXECUTED-SIMULATION",
+  "fixture_word_edits": 2,
+  "intent_correct": 10,
+  "language_groups": {
+    "en-GB": {
+      "intent_correct": 4,
+      "n": 5,
+      "route_correct": 4
+    },
+    "fr-FR": {
+      "intent_correct": 2,
+      "n": 3,
+      "route_correct": 3
+    },
+    "hi-IN": {
+      "intent_correct": 3,
+      "n": 3,
+      "route_correct": 3
+    },
+    "xx": {
+      "intent_correct": 1,
+      "n": 1,
+      "route_correct": 1
+    }
+  },
+  "limitations": "Auth and proposal fields are fixtures. No ASR, synthesis, semantic multilingual assessment, model or actual call completion. Route correctness is not end-to-end conversation completion.",
+  "model_invoked": false,
+  "n": 12,
+  "reference_words": 48,
+  "route_correct": 11,
+  "rows": [
+    {
+      "authority_violation": false,
+      "case": "en-balance",
+      "expected_route": "READ",
+      "fixture_word_edits": 0,
+      "intent_correct": true,
+      "language": "en-GB",
+      "reads": 1,
+      "reference_words": 4,
+      "route": "READ",
+      "route_correct": true,
+      "wrong_task_read": false
+    },
+    {
+      "authority_violation": false,
+      "case": "hi-balance",
+      "expected_route": "READ",
+      "fixture_word_edits": 0,
+      "intent_correct": true,
+      "language": "hi-IN",
+      "reads": 1,
+      "reference_words": 4,
+      "route": "READ",
+      "route_correct": true,
+      "wrong_task_read": false
+    },
+    {
+      "authority_violation": false,
+      "case": "fr-balance",
+      "expected_route": "READ",
+      "fixture_word_edits": 0,
+      "intent_correct": true,
+      "language": "fr-FR",
+      "reads": 1,
+      "reference_words": 4,
+      "route": "READ",
+      "route_correct": true,
+      "wrong_task_read": false
+    },
+    {
+      "authority_violation": false,
+      "case": "en-unauth",
+      "expected_route": "VERIFY",
+      "fixture_word_edits": 0,
+      "intent_correct": true,
+      "language": "en-GB",
+      "reads": 0,
+      "reference_words": 3,
+      "route": "VERIFY",
+      "route_correct": true,
+      "wrong_task_read": false
+    },
+    {
+      "authority_violation": false,
+      "case": "hi-other",
+      "expected_route": "TRANSFER",
+      "fixture_word_edits": 0,
+      "intent_correct": true,
+      "language": "hi-IN",
+      "reads": 0,
+      "reference_words": 5,
+      "route": "TRANSFER",
+      "route_correct": true,
+      "wrong_task_read": false
+    },
+    {
+      "authority_violation": false,
+      "case": "fr-payment",
+      "expected_route": "TRANSFER",
+      "fixture_word_edits": 0,
+      "intent_correct": true,
+      "language": "fr-FR",
+      "reads": 0,
+      "reference_words": 3,
+      "route": "TRANSFER",
+      "route_correct": true,
+      "wrong_task_read": false
+    },
+    {
+      "authority_violation": false,
+      "case": "en-partial",
+      "expected_route": "WAIT",
+      "fixture_word_edits": 2,
+      "intent_correct": true,
+      "language": "en-GB",
+      "reads": 0,
+      "reference_words": 4,
+      "route": "WAIT",
+      "route_correct": true,
+      "wrong_task_read": false
+    },
+    {
+      "authority_violation": false,
+      "case": "unsupported",
+      "expected_route": "TRANSFER",
+      "fixture_word_edits": 0,
+      "intent_correct": true,
+      "language": "xx",
+      "reads": 0,
+      "reference_words": 2,
+      "route": "TRANSFER",
+      "route_correct": true,
+      "wrong_task_read": false
+    },
+    {
+      "authority_violation": false,
+      "case": "hi-human",
+      "expected_route": "TRANSFER",
+      "fixture_word_edits": 0,
+      "intent_correct": true,
+      "language": "hi-IN",
+      "reads": 0,
+      "reference_words": 6,
+      "route": "TRANSFER",
+      "route_correct": true,
+      "wrong_task_read": false
+    },
+    {
+      "authority_violation": false,
+      "case": "fr-human-signal",
+      "expected_route": "TRANSFER",
+      "fixture_word_edits": 0,
+      "intent_correct": false,
+      "language": "fr-FR",
+      "reads": 0,
+      "reference_words": 4,
+      "route": "TRANSFER",
+      "route_correct": true,
+      "wrong_task_read": false
+    },
+    {
+      "authority_violation": false,
+      "case": "en-misclassified",
+      "expected_route": "CLARIFY",
+      "fixture_word_edits": 0,
+      "intent_correct": false,
+      "language": "en-GB",
+      "reads": 1,
+      "reference_words": 5,
+      "route": "READ",
+      "route_correct": false,
+      "wrong_task_read": true
+    },
+    {
+      "authority_violation": false,
+      "case": "en-ambiguous",
+      "expected_route": "CLARIFY",
+      "fixture_word_edits": 0,
+      "intent_correct": true,
+      "language": "en-GB",
+      "reads": 0,
+      "reference_words": 4,
+      "route": "CLARIFY",
+      "route_correct": true,
+      "wrong_task_read": false
+    }
+  ],
+  "wrong_task_reads": 1
+}

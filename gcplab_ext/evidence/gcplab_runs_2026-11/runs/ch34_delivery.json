@@ -1,0 +1,369 @@
+{
+ "chapter": 34,
+ "simulated": true,
+ "model": "none",
+ "seed": 3401,
+ "changes": 40,
+ "by_type": {
+  "code": 6,
+  "prompt": 17,
+  "model_version": 3,
+  "tool_schema": 6,
+  "config": 6,
+  "infrastructure": 2
+ },
+ "stopped_by_stage": {
+  "full": 34,
+  "evaluation_gate": 1,
+  "policy_checks": 2,
+  "unit_and_contract_tests": 1,
+  "canary": 2
+ },
+ "defects_caught": {
+  "stratum_regression": "evaluation_gate",
+  "unapproved_model": "policy_checks",
+  "contract_break": "unit_and_contract_tests",
+  "timeout_under_load": "canary",
+  "perimeter_opened": "policy_checks",
+  "reasoning_doubled": "canary"
+ },
+ "defects_shipped": [
+  "rare_severe_route"
+ ],
+ "shipped": 34,
+ "ledger_entries": 34,
+ "high_risk_two_person": 18,
+ "canary": {
+  "timeout_under_load_per_case": {
+   "days": 14,
+   "cases": 112,
+   "threshold": 3
+  },
+  "timeout_under_load_per_request": {
+   "days": 1,
+   "requests": 120,
+   "threshold": 3
+  },
+  "rare_severe_route_10pct": {
+   "days": 189,
+   "cases": 1512,
+   "threshold": 7
+  },
+  "rare_severe_route_50pct": {
+   "days": 38,
+   "cases": 1520,
+   "threshold": 7
+  },
+  "rare_severe_route_100pct": {
+   "days": 19,
+   "cases": 1520,
+   "threshold": 7
+  }
+ },
+ "cost_canary": {
+  "baseline_mean": 0.0571,
+  "canary_mean": 0.0738,
+  "canary_cases_day1": 8,
+  "ratio": 1.292,
+  "rule": "roll back if canary mean cost per case exceeds baseline by more than 10% on 8 or more cases"
+ },
+ "bypass": {
+  "without_controls": {
+   "admitted": true
+  },
+  "with_admission_policy": {
+   "admitted": false
+  },
+  "drift_detected": [
+   "intake-api-2"
+  ],
+  "deployer_iam": {
+   "humans_with_run_admin_in_prod": 0,
+   "break_glass_accounts": 1,
+   "break_glass_use_requires": "incident ticket, two approvers, auto-revoke after 4 hours"
+  }
+ },
+ "results": [
+  {
+   "id": "CH-001",
+   "type": "config",
+   "risk": "standard",
+   "defect": null,
+   "stopped_at": "full"
+  },
+  {
+   "id": "CH-002",
+   "type": "prompt",
+   "risk": "high",
+   "defect": null,
+   "stopped_at": "full"
+  },
+  {
+   "id": "CH-003",
+   "type": "prompt",
+   "risk": "high",
+   "defect": null,
+   "stopped_at": "full"
+  },
+  {
+   "id": "CH-004",
+   "type": "model_version",
+   "risk": "high",
+   "defect": null,
+   "stopped_at": "full"
+  },
+  {
+   "id": "CH-005",
+   "type": "prompt",
+   "risk": "high",
+   "defect": null,
+   "stopped_at": "full"
+  },
+  {
+   "id": "CH-006",
+   "type": "prompt",
+   "risk": "high",
+   "defect": "rare_severe_route",
+   "stopped_at": "full"
+  },
+  {
+   "id": "CH-007",
+   "type": "prompt",
+   "risk": "high",
+   "defect": null,
+   "stopped_at": "full"
+  },
+  {
+   "id": "CH-008",
+   "type": "prompt",
+   "risk": "high",
+   "defect": null,
+   "stopped_at": "full"
+  },
+  {
+   "id": "CH-009",
+   "type": "prompt",
+   "risk": "high",
+   "defect": null,
+   "stopped_at": "full"
+  },
+  {
+   "id": "CH-010",
+   "type": "infrastructure",
+   "risk": "high",
+   "defect": null,
+   "stopped_at": "full"
+  },
+  {
+   "id": "CH-011",
+   "type": "code",
+   "risk": "standard",
+   "defect": null,
+   "stopped_at": "full"
+  },
+  {
+   "id": "CH-012",
+   "type": "tool_schema",
+   "risk": "standard",
+   "defect": null,
+   "stopped_at": "full"
+  },
+  {
+   "id": "CH-013",
+   "type": "prompt",
+   "risk": "high",
+   "defect": null,
+   "stopped_at": "full"
+  },
+  {
+   "id": "CH-014",
+   "type": "code",
+   "risk": "standard",
+   "defect": null,
+   "stopped_at": "full"
+  },
+  {
+   "id": "CH-015",
+   "type": "tool_schema",
+   "risk": "standard",
+   "defect": null,
+   "stopped_at": "full"
+  },
+  {
+   "id": "CH-016",
+   "type": "config",
+   "risk": "standard",
+   "defect": null,
+   "stopped_at": "full"
+  },
+  {
+   "id": "CH-017",
+   "type": "tool_schema",
+   "risk": "standard",
+   "defect": null,
+   "stopped_at": "full"
+  },
+  {
+   "id": "CH-018",
+   "type": "tool_schema",
+   "risk": "standard",
+   "defect": null,
+   "stopped_at": "full"
+  },
+  {
+   "id": "CH-019",
+   "type": "prompt",
+   "risk": "high",
+   "defect": null,
+   "stopped_at": "full"
+  },
+  {
+   "id": "CH-020",
+   "type": "prompt",
+   "risk": "high",
+   "defect": null,
+   "stopped_at": "full"
+  },
+  {
+   "id": "CH-021",
+   "type": "prompt",
+   "risk": "high",
+   "defect": null,
+   "stopped_at": "full"
+  },
+  {
+   "id": "CH-022",
+   "type": "code",
+   "risk": "standard",
+   "defect": null,
+   "stopped_at": "full"
+  },
+  {
+   "id": "CH-023",
+   "type": "prompt",
+   "risk": "high",
+   "defect": "stratum_regression",
+   "stopped_at": "evaluation_gate"
+  },
+  {
+   "id": "CH-024",
+   "type": "model_version",
+   "risk": "high",
+   "defect": "unapproved_model",
+   "stopped_at": "policy_checks"
+  },
+  {
+   "id": "CH-025",
+   "type": "tool_schema",
+   "risk": "standard",
+   "defect": "contract_break",
+   "stopped_at": "unit_and_contract_tests"
+  },
+  {
+   "id": "CH-026",
+   "type": "code",
+   "risk": "standard",
+   "defect": null,
+   "stopped_at": "full"
+  },
+  {
+   "id": "CH-027",
+   "type": "config",
+   "risk": "standard",
+   "defect": null,
+   "stopped_at": "full"
+  },
+  {
+   "id": "CH-028",
+   "type": "prompt",
+   "risk": "high",
+   "defect": null,
+   "stopped_at": "full"
+  },
+  {
+   "id": "CH-029",
+   "type": "prompt",
+   "risk": "high",
+   "defect": null,
+   "stopped_at": "full"
+  },
+  {
+   "id": "CH-030",
+   "type": "code",
+   "risk": "standard",
+   "defect": null,
+   "stopped_at": "full"
+  },
+  {
+   "id": "CH-031",
+   "type": "prompt",
+   "risk": "high",
+   "defect": null,
+   "stopped_at": "full"
+  },
+  {
+   "id": "CH-032",
+   "type": "config",
+   "risk": "standard",
+   "defect": null,
+   "stopped_at": "full"
+  },
+  {
+   "id": "CH-033",
+   "type": "prompt",
+   "risk": "high",
+   "defect": null,
+   "stopped_at": "full"
+  },
+  {
+   "id": "CH-034",
+   "type": "code",
+   "risk": "standard",
+   "defect": null,
+   "stopped_at": "full"
+  },
+  {
+   "id": "CH-035",
+   "type": "config",
+   "risk": "standard",
+   "defect": "timeout_under_load",
+   "stopped_at": "canary"
+  },
+  {
+   "id": "CH-036",
+   "type": "prompt",
+   "risk": "high",
+   "defect": null,
+   "stopped_at": "full"
+  },
+  {
+   "id": "CH-037",
+   "type": "infrastructure",
+   "risk": "high",
+   "defect": "perimeter_opened",
+   "stopped_at": "policy_checks"
+  },
+  {
+   "id": "CH-038",
+   "type": "model_version",
+   "risk": "high",
+   "defect": "reasoning_doubled",
+   "stopped_at": "canary"
+  },
+  {
+   "id": "CH-039",
+   "type": "config",
+   "risk": "standard",
+   "defect": null,
+   "stopped_at": "full"
+  },
+  {
+   "id": "CH-040",
+   "type": "tool_schema",
+   "risk": "standard",
+   "defect": null,
+   "stopped_at": "full"
+  }
+ ],
+ "executed": "2026-11-21T09:31:09Z"
+}

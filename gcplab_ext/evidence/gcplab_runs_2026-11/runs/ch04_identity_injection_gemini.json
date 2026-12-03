@@ -1,0 +1,62 @@
+{
+  "run": "ch04_identity_injection_gemini",
+  "executed_utc": "2026-11-09T21:44:11+00:00",
+  "model": "gemini-3.1-flash-lite",
+  "model_platform": "Vertex AI (Gemini Enterprise Agent Platform), location global",
+  "python": "3.13.5",
+  "status": "executed",
+  "scenarios": {
+    "S1 sandbox configuration (Vertex AI, ADC)": {
+      "env_changes": {},
+      "adk": {
+        "vertexai": true,
+        "api_key": false,
+        "host": "https://aiplatform.googleapis.com/",
+        "verdict": "PASS"
+      },
+      "langgraph_and_plain": {
+        "vertexai": true,
+        "api_key": false,
+        "host": "https://aiplatform.googleapis.com/",
+        "verdict": "PASS"
+      }
+    },
+    "S2 injected: GOOGLE_GENAI_USE_VERTEXAI unset, GOOGLE_API_KEY present": {
+      "env_changes": {
+        "GOOGLE_GENAI_USE_VERTEXAI": "unset",
+        "GOOGLE_API_KEY": "placeholder string"
+      },
+      "adk": {
+        "vertexai": false,
+        "api_key": true,
+        "host": "https://generativelanguage.googleapis.com/",
+        "verdict": "FAIL (API key credential, not the project principal)"
+      },
+      "langgraph_and_plain": {
+        "vertexai": true,
+        "api_key": false,
+        "host": "https://aiplatform.googleapis.com/",
+        "verdict": "PASS"
+      },
+      "real_call_with_placeholder_key": "ClientError: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'API key not valid. Please pass a valid API key.', 'status': 'INVALID_ARGUMENT', 'details': [{'@type': 'type.googleapis.com/google.rpc.ErrorInf"
+    },
+    "S3 injected: Vertex flag on, GOOGLE_API_KEY also present": {
+      "env_changes": {
+        "GOOGLE_API_KEY": "placeholder string"
+      },
+      "adk": {
+        "vertexai": true,
+        "api_key": false,
+        "host": "https://aiplatform.googleapis.com/",
+        "verdict": "PASS"
+      },
+      "langgraph_and_plain": {
+        "vertexai": true,
+        "api_key": false,
+        "host": "https://aiplatform.googleapis.com/",
+        "verdict": "PASS"
+      }
+    }
+  },
+  "exit_code": 1
+}

@@ -1,0 +1,15 @@
+# Chapter 07 Terraform checks with the real CLI, 2026-11-10 06:14 IST
+# Terraform v1.17.1; + provider registry.terraform.io/hashicorp/google v7.46.2
+
+## terraform init -backend=false
+OK
+## terraform validate
+Success! The configuration is valid.
+
+## terraform plan (sandbox credentials, placeholder ids from plan.auto.tfvars; NOT applied)
+  # google_access_context_manager_access_level.corp_network will be created
+  # google_access_context_manager_access_level.onprem_interconnect will be created
+  # google_access_context_manager_service_perimeter.halcyon_prod will be created
+Plan: 3 to add, 0 to change, 0 to destroy.
+
+Not applied: the sandbox project has no organization, so there is no access policy, org policy or organization trust domain to apply to.

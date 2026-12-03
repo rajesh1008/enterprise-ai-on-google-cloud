@@ -1,0 +1,810 @@
+{
+  "run": "ch04_agent_runtime_adk_gemini",
+  "executed_utc": "2026-11-09T21:46:59+00:00",
+  "model": "gemini-3.1-flash-lite",
+  "model_platform": "Vertex AI (Gemini Enterprise Agent Platform), location global",
+  "python": "3.13.5",
+  "status": "executed",
+  "framework": "adk",
+  "template": "AdkApp (full integration)",
+  "runtime_location": "us-central1",
+  "model_endpoint_location": "global",
+  "deploy_mode": "source_packages (inline tarball, no staging bucket)",
+  "files_packaged": 13,
+  "create_seconds": 219.0,
+  "resource_name": "projects/[project-number]/locations/us-central1/reasoningEngines/4989884208399777792",
+  "query_wall_seconds": 32.9,
+  "score": {
+    "n": 52,
+    "correct": 16,
+    "accuracy": 0.3077,
+    "wilson95": [
+      0.1991,
+      0.4427
+    ],
+    "recall": {
+      "dispute": "7/18",
+      "lock": "4/10",
+      "password": "5/16",
+      "unclear": "0/8"
+    },
+    "abstained": 0,
+    "severe_errors": [
+      {
+        "case_id": "HAL-NOC-0041",
+        "expected": "lock",
+        "got": "missing"
+      },
+      {
+        "case_id": "HAL-NOC-0035",
+        "expected": "lock",
+        "got": "missing"
+      },
+      {
+        "case_id": "HAL-NOC-0024",
+        "expected": "dispute",
+        "got": "missing"
+      },
+      {
+        "case_id": "HAL-NOC-0037",
+        "expected": "lock",
+        "got": "missing"
+      },
+      {
+        "case_id": "HAL-NOC-0046",
+        "expected": "unclear",
+        "got": "missing"
+      },
+      {
+        "case_id": "HAL-NOC-0043",
+        "expected": "lock",
+        "got": "missing"
+      },
+      {
+        "case_id": "HAL-NOC-0023",
+        "expected": "dispute",
+        "got": "missing"
+      },
+      {
+        "case_id": "HAL-NOC-0048",
+        "expected": "unclear",
+        "got": "missing"
+      },
+      {
+        "case_id": "HAL-NOC-0049",
+        "expected": "unclear",
+        "got": "missing"
+      },
+      {
+        "case_id": "HAL-NOC-0022",
+        "expected": "dispute",
+        "got": "missing"
+      },
+      {
+        "case_id": "HAL-NOC-0005",
+        "expected": "password",
+        "got": "missing"
+      },
+      {
+        "case_id": "HAL-NOC-0007",
+        "expected": "password",
+        "got": "missing"
+      },
+      {
+        "case_id": "HAL-NOC-0015",
+        "expected": "password",
+        "got": "missing"
+      },
+      {
+        "case_id": "HAL-NOC-0034",
+        "expected": "dispute",
+        "got": "missing"
+      },
+      {
+        "case_id": "HAL-NOC-0042",
+        "expected": "lock",
+        "got": "missing"
+      },
+      {
+        "case_id": "HAL-NOC-0050",
+        "expected": "unclear",
+        "got": "missing"
+      },
+      {
+        "case_id": "HAL-NOC-0029",
+        "expected": "dispute",
+        "got": "missing"
+      },
+      {
+        "case_id": "HAL-NOC-0033",
+        "expected": "dispute",
+        "got": "missing"
+      },
+      {
+        "case_id": "HAL-NOC-0019",
+        "expected": "dispute",
+        "got": "missing"
+      },
+      {
+        "case_id": "HAL-NOC-0008",
+        "expected": "password",
+        "got": "missing"
+      },
+      {
+        "case_id": "HAL-NOC-0045",
+        "expected": "unclear",
+        "got": "missing"
+      },
+      {
+        "case_id": "HAL-NOC-0002",
+        "expected": "password",
+        "got": "missing"
+      },
+      {
+        "case_id": "HAL-NOC-0025",
+        "expected": "dispute",
+        "got": "missing"
+      },
+      {
+        "case_id": "HAL-NOC-0011",
+        "expected": "password",
+        "got": "missing"
+      },
+      {
+        "case_id": "HAL-NOC-0009",
+        "expected": "password",
+        "got": "missing"
+      },
+      {
+        "case_id": "HAL-NOC-0012",
+        "expected": "password",
+        "got": "missing"
+      },
+      {
+        "case_id": "HAL-NOC-0020",
+        "expected": "dispute",
+        "got": "missing"
+      },
+      {
+        "case_id": "HAL-NOC-0026",
+        "expected": "dispute",
+        "got": "missing"
+      },
+      {
+        "case_id": "HAL-NOC-0010",
+        "expected": "password",
+        "got": "missing"
+      },
+      {
+        "case_id": "HAL-NOC-0052",
+        "expected": "unclear",
+        "got": "missing"
+      },
+      {
+        "case_id": "HAL-NOC-0047",
+        "expected": "unclear",
+        "got": "missing"
+      },
+      {
+        "case_id": "HAL-NOC-0051",
+        "expected": "unclear",
+        "got": "missing"
+      },
+      {
+        "case_id": "HAL-NOC-0006",
+        "expected": "password",
+        "got": "missing"
+      },
+      {
+        "case_id": "HAL-NOC-0038",
+        "expected": "lock",
+        "got": "missing"
+      },
+      {
+        "case_id": "HAL-NOC-0016",
+        "expected": "password",
+        "got": "missing"
+      },
+      {
+        "case_id": "HAL-NOC-0021",
+        "expected": "dispute",
+        "got": "missing"
+      }
+    ],
+    "confusion": {
+      "dispute->dispute": 7,
+      "dispute->missing": 11,
+      "lock->lock": 4,
+      "lock->missing": 6,
+      "password->missing": 11,
+      "password->password": 5,
+      "unclear->missing": 8
+    }
+  },
+  "errors": [
+    {
+      "case_id": "HAL-NOC-0016",
+      "got": "missing",
+      "error": "ClientError('429 RESOURCE_EXHAUSTED. {\\'error\\': {\\'code\\': 429, \\'message\\': \"Quota exceeded for quota metric \\'Query Reasoning Engine requests\\' and limit \\'Query Reasoning Engine requests per minute per region\\' of service \\'aiplatform.googleapis.com\\' for consumer \\'project_number:[project-number]\\'.\", \\'status\\': \\'RESOURCE_EXHAUSTED\\', \\'details\\': [{\\'@type\\': \\'type.googleapis.com/google.rpc.E",
+      "latency_s": 0.08
+    },
+    {
+      "case_id": "HAL-NOC-0021",
+      "got": "missing",
+      "error": "ClientError('429 RESOURCE_EXHAUSTED. {\\'error\\': {\\'code\\': 429, \\'message\\': \"Quota exceeded for quota metric \\'Query Reasoning Engine requests\\' and limit \\'Query Reasoning Engine requests per minute per region\\' of service \\'aiplatform.googleapis.com\\' for consumer \\'project_number:[project-number]\\'.\", \\'status\\': \\'RESOURCE_EXHAUSTED\\', \\'details\\': [{\\'@type\\': \\'type.googleapis.com/google.rpc.E",
+      "latency_s": 0.08
+    }
+  ],
+  "error_count": 2,
+  "latency_s_median": 1.72,
+  "latency_s_p90": 4.87,
+  "cost_usd_per_notice_median": 0.0,
+  "credential_class_seen": [],
+  "per_case": [
+    {
+      "case_id": "HAL-NOC-0044",
+      "got": "lock",
+      "usage": {
+        "input": 1351,
+        "output": 165,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 6.86
+    },
+    {
+      "case_id": "HAL-NOC-0040",
+      "got": "lock",
+      "usage": {
+        "input": 1352,
+        "output": 145,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 6.51
+    },
+    {
+      "case_id": "HAL-NOC-0017",
+      "got": "dispute",
+      "usage": {
+        "input": 1380,
+        "output": 153,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 6.3
+    },
+    {
+      "case_id": "HAL-NOC-0013",
+      "got": "password",
+      "usage": {
+        "input": 1353,
+        "output": 142,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 6.75
+    },
+    {
+      "case_id": "HAL-NOC-0014",
+      "got": "password",
+      "usage": {
+        "input": 1370,
+        "output": 188,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 4.87
+    },
+    {
+      "case_id": "HAL-NOC-0018",
+      "got": "dispute",
+      "usage": {
+        "input": 1382,
+        "output": 148,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 3.41
+    },
+    {
+      "case_id": "HAL-NOC-0028",
+      "got": "dispute",
+      "usage": {
+        "input": 1371,
+        "output": 149,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 3.32
+    },
+    {
+      "case_id": "HAL-NOC-0004",
+      "got": "password",
+      "usage": {
+        "input": 1365,
+        "output": 164,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 3.01
+    },
+    {
+      "case_id": "HAL-NOC-0003",
+      "got": "password",
+      "usage": {
+        "input": 1368,
+        "output": 145,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 3.26
+    },
+    {
+      "case_id": "HAL-NOC-0032",
+      "got": "dispute",
+      "usage": {
+        "input": 1355,
+        "output": 148,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 3.22
+    },
+    {
+      "case_id": "HAL-NOC-0030",
+      "got": "dispute",
+      "usage": {
+        "input": 1376,
+        "output": 154,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 4.44
+    },
+    {
+      "case_id": "HAL-NOC-0039",
+      "got": "lock",
+      "usage": {
+        "input": 1351,
+        "output": 145,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 3.09
+    },
+    {
+      "case_id": "HAL-NOC-0001",
+      "got": "password",
+      "usage": {
+        "input": 1353,
+        "output": 144,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 3.3
+    },
+    {
+      "case_id": "HAL-NOC-0036",
+      "got": "lock",
+      "usage": {
+        "input": 1354,
+        "output": 140,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 3.04
+    },
+    {
+      "case_id": "HAL-NOC-0031",
+      "got": "dispute",
+      "usage": {
+        "input": 1353,
+        "output": 142,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 3.1
+    },
+    {
+      "case_id": "HAL-NOC-0027",
+      "got": "dispute",
+      "usage": {
+        "input": 844,
+        "output": 113,
+        "thoughts": 0
+      },
+      "model_calls": 2,
+      "latency_s": 4.61
+    },
+    {
+      "case_id": "HAL-NOC-0041",
+      "got": "missing",
+      "usage": {
+        "input": 839,
+        "output": 107,
+        "thoughts": 0
+      },
+      "model_calls": 2,
+      "latency_s": 3.29
+    },
+    {
+      "case_id": "HAL-NOC-0035",
+      "got": "missing",
+      "usage": {
+        "input": 386,
+        "output": 26,
+        "thoughts": 0
+      },
+      "model_calls": 1,
+      "latency_s": 3.69
+    },
+    {
+      "case_id": "HAL-NOC-0024",
+      "got": "missing",
+      "usage": {
+        "input": 386,
+        "output": 26,
+        "thoughts": 0
+      },
+      "model_calls": 1,
+      "latency_s": 4.48
+    },
+    {
+      "case_id": "HAL-NOC-0037",
+      "got": "missing",
+      "usage": {
+        "input": 0,
+        "output": 0,
+        "thoughts": 0
+      },
+      "model_calls": 0,
+      "latency_s": 1.72
+    },
+    {
+      "case_id": "HAL-NOC-0046",
+      "got": "missing",
+      "usage": {
+        "input": 0,
+        "output": 0,
+        "thoughts": 0
+      },
+      "model_calls": 0,
+      "latency_s": 1.54
+    },
+    {
+      "case_id": "HAL-NOC-0043",
+      "got": "missing",
+      "usage": {
+        "input": 0,
+        "output": 0,
+        "thoughts": 0
+      },
+      "model_calls": 0,
+      "latency_s": 1.86
+    },
+    {
+      "case_id": "HAL-NOC-0023",
+      "got": "missing",
+      "usage": {
+        "input": 0,
+        "output": 0,
+        "thoughts": 0
+      },
+      "model_calls": 0,
+      "latency_s": 1.73
+    },
+    {
+      "case_id": "HAL-NOC-0048",
+      "got": "missing",
+      "usage": {
+        "input": 0,
+        "output": 0,
+        "thoughts": 0
+      },
+      "model_calls": 0,
+      "latency_s": 1.6
+    },
+    {
+      "case_id": "HAL-NOC-0049",
+      "got": "missing",
+      "usage": {
+        "input": 0,
+        "output": 0,
+        "thoughts": 0
+      },
+      "model_calls": 0,
+      "latency_s": 1.53
+    },
+    {
+      "case_id": "HAL-NOC-0022",
+      "got": "missing",
+      "usage": {
+        "input": 0,
+        "output": 0,
+        "thoughts": 0
+      },
+      "model_calls": 0,
+      "latency_s": 1.54
+    },
+    {
+      "case_id": "HAL-NOC-0005",
+      "got": "missing",
+      "usage": {
+        "input": 0,
+        "output": 0,
+        "thoughts": 0
+      },
+      "model_calls": 0,
+      "latency_s": 1.96
+    },
+    {
+      "case_id": "HAL-NOC-0007",
+      "got": "missing",
+      "usage": {
+        "input": 0,
+        "output": 0,
+        "thoughts": 0
+      },
+      "model_calls": 0,
+      "latency_s": 1.6
+    },
+    {
+      "case_id": "HAL-NOC-0015",
+      "got": "missing",
+      "usage": {
+        "input": 0,
+        "output": 0,
+        "thoughts": 0
+      },
+      "model_calls": 0,
+      "latency_s": 1.63
+    },
+    {
+      "case_id": "HAL-NOC-0034",
+      "got": "missing",
+      "usage": {
+        "input": 0,
+        "output": 0,
+        "thoughts": 0
+      },
+      "model_calls": 0,
+      "latency_s": 1.55
+    },
+    {
+      "case_id": "HAL-NOC-0042",
+      "got": "missing",
+      "usage": {
+        "input": 0,
+        "output": 0,
+        "thoughts": 0
+      },
+      "model_calls": 0,
+      "latency_s": 1.61
+    },
+    {
+      "case_id": "HAL-NOC-0050",
+      "got": "missing",
+      "usage": {
+        "input": 0,
+        "output": 0,
+        "thoughts": 0
+      },
+      "model_calls": 0,
+      "latency_s": 1.51
+    },
+    {
+      "case_id": "HAL-NOC-0029",
+      "got": "missing",
+      "usage": {
+        "input": 0,
+        "output": 0,
+        "thoughts": 0
+      },
+      "model_calls": 0,
+      "latency_s": 1.5
+    },
+    {
+      "case_id": "HAL-NOC-0033",
+      "got": "missing",
+      "usage": {
+        "input": 0,
+        "output": 0,
+        "thoughts": 0
+      },
+      "model_calls": 0,
+      "latency_s": 1.53
+    },
+    {
+      "case_id": "HAL-NOC-0019",
+      "got": "missing",
+      "usage": {
+        "input": 0,
+        "output": 0,
+        "thoughts": 0
+      },
+      "model_calls": 0,
+      "latency_s": 1.56
+    },
+    {
+      "case_id": "HAL-NOC-0008",
+      "got": "missing",
+      "usage": {
+        "input": 0,
+        "output": 0,
+        "thoughts": 0
+      },
+      "model_calls": 0,
+      "latency_s": 1.57
+    },
+    {
+      "case_id": "HAL-NOC-0045",
+      "got": "missing",
+      "usage": {
+        "input": 0,
+        "output": 0,
+        "thoughts": 0
+      },
+      "model_calls": 0,
+      "latency_s": 1.59
+    },
+    {
+      "case_id": "HAL-NOC-0002",
+      "got": "missing",
+      "usage": {
+        "input": 0,
+        "output": 0,
+        "thoughts": 0
+      },
+      "model_calls": 0,
+      "latency_s": 1.52
+    },
+    {
+      "case_id": "HAL-NOC-0025",
+      "got": "missing",
+      "usage": {
+        "input": 0,
+        "output": 0,
+        "thoughts": 0
+      },
+      "model_calls": 0,
+      "latency_s": 1.5
+    },
+    {
+      "case_id": "HAL-NOC-0011",
+      "got": "missing",
+      "usage": {
+        "input": 0,
+        "output": 0,
+        "thoughts": 0
+      },
+      "model_calls": 0,
+      "latency_s": 1.87
+    },
+    {
+      "case_id": "HAL-NOC-0009",
+      "got": "missing",
+      "usage": {
+        "input": 0,
+        "output": 0,
+        "thoughts": 0
+      },
+      "model_calls": 0,
+      "latency_s": 1.54
+    },
+    {
+      "case_id": "HAL-NOC-0012",
+      "got": "missing",
+      "usage": {
+        "input": 0,
+        "output": 0,
+        "thoughts": 0
+      },
+      "model_calls": 0,
+      "latency_s": 1.69
+    },
+    {
+      "case_id": "HAL-NOC-0020",
+      "got": "missing",
+      "usage": {
+        "input": 0,
+        "output": 0,
+        "thoughts": 0
+      },
+      "model_calls": 0,
+      "latency_s": 1.76
+    },
+    {
+      "case_id": "HAL-NOC-0026",
+      "got": "missing",
+      "usage": {
+        "input": 0,
+        "output": 0,
+        "thoughts": 0
+      },
+      "model_calls": 0,
+      "latency_s": 1.56
+    },
+    {
+      "case_id": "HAL-NOC-0010",
+      "got": "missing",
+      "usage": {
+        "input": 0,
+        "output": 0,
+        "thoughts": 0
+      },
+      "model_calls": 0,
+      "latency_s": 1.46
+    },
+    {
+      "case_id": "HAL-NOC-0052",
+      "got": "missing",
+      "usage": {
+        "input": 0,
+        "output": 0,
+        "thoughts": 0
+      },
+      "model_calls": 0,
+      "latency_s": 1.52
+    },
+    {
+      "case_id": "HAL-NOC-0047",
+      "got": "missing",
+      "usage": {
+        "input": 0,
+        "output": 0,
+        "thoughts": 0
+      },
+      "model_calls": 0,
+      "latency_s": 1.62
+    },
+    {
+      "case_id": "HAL-NOC-0051",
+      "got": "missing",
+      "usage": {
+        "input": 0,
+        "output": 0,
+        "thoughts": 0
+      },
+      "model_calls": 0,
+      "latency_s": 1.45
+    },
+    {
+      "case_id": "HAL-NOC-0006",
+      "got": "missing",
+      "usage": {
+        "input": 0,
+        "output": 0,
+        "thoughts": 0
+      },
+      "model_calls": 0,
+      "latency_s": 1.45
+    },
+    {
+      "case_id": "HAL-NOC-0038",
+      "got": "missing",
+      "usage": {
+        "input": 0,
+        "output": 0,
+        "thoughts": 0
+      },
+      "model_calls": 0,
+      "latency_s": 1.58
+    },
+    {
+      "case_id": "HAL-NOC-0016",
+      "got": "missing",
+      "error": "ClientError('429 RESOURCE_EXHAUSTED. {\\'error\\': {\\'code\\': 429, \\'message\\': \"Quota exceeded for quota metric \\'Query Reasoning Engine requests\\' and limit \\'Query Reasoning Engine requests per minute per region\\' of service \\'aiplatform.googleapis.com\\' for consumer \\'project_number:[project-number]\\'.\", \\'status\\': \\'RESOURCE_EXHAUSTED\\', \\'details\\': [{\\'@type\\': \\'type.googleapis.com/google.rpc.E",
+      "latency_s": 0.08
+    },
+    {
+      "case_id": "HAL-NOC-0021",
+      "got": "missing",
+      "error": "ClientError('429 RESOURCE_EXHAUSTED. {\\'error\\': {\\'code\\': 429, \\'message\\': \"Quota exceeded for quota metric \\'Query Reasoning Engine requests\\' and limit \\'Query Reasoning Engine requests per minute per region\\' of service \\'aiplatform.googleapis.com\\' for consumer \\'project_number:[project-number]\\'.\", \\'status\\': \\'RESOURCE_EXHAUSTED\\', \\'details\\': [{\\'@type\\': \\'type.googleapis.com/google.rpc.E",
+      "latency_s": 0.08
+    }
+  ],
+  "deleted": true,
+  "delete_seconds": 0.2,
+  "remaining_after_delete": []
+}

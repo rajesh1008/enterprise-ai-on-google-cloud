@@ -1,0 +1,59 @@
+{
+  "run": "ch12_sessions_agent_platform_gemini",
+  "executed_utc": "2026-11-14T05:53:05+00:00",
+  "model": "gemini-3.1-flash-lite",
+  "model_platform": "Vertex AI (Gemini Enterprise Agent Platform), location global",
+  "python": "3.13.5",
+  "status": "executed",
+  "runtime_location": "us-central1",
+  "model_endpoint_location": "global",
+  "instance": "Agent Runtime instance with no code (Sessions only)",
+  "session_service": "google.adk.sessions.VertexAiSessionService",
+  "data": "synthetic KYC application K09 (Halcyon, a synthetic teaching bank)",
+  "create_seconds": 2.8,
+  "resource": "projects/[project-number]/locations/us-central1/reasoningEngines/2109207724091768832",
+  "first_turn": {
+    "route": "refer_to_human",
+    "label": "refer_to_human",
+    "correct": true,
+    "error": null,
+    "latency_s": 4.96,
+    "usage": {
+      "model_calls": 4,
+      "in": 2483,
+      "out": 137,
+      "thoughts": 0,
+      "usd": 0.0008263
+    },
+    "tool_calls": [
+      "get_application",
+      "check_documents",
+      "record_intake"
+    ],
+    "n_events": 7
+  },
+  "first_turn_wall_s": 6.87,
+  "session_id_shape": "numeric",
+  "resume_get_s": 0.69,
+  "resumed_events": 8,
+  "resumed_state_keys": [
+    "app_id",
+    "doc_check",
+    "intake_record"
+  ],
+  "resumed_route": "refer_to_human",
+  "second_turn": {
+    "latency_s": 1.64,
+    "tool_calls": [],
+    "text": [
+      "I recorded the route as \"refer_to_human\" because the applicant's notes stated: \"I run a hand car wash that takes mostly cash. I will pay in about 9,000 pounds in cash every week.\""
+    ],
+    "input_tokens": 806
+  },
+  "events_after_second_turn": 10,
+  "sessions_listed_for_user": 1,
+  "sessions_after_delete": 0,
+  "deleted": true,
+  "delete_seconds": 0.6,
+  "agent_runtime_list_after": 0
+}

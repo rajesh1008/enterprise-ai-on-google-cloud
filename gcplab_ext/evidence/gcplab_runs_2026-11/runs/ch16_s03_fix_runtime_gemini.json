@@ -1,0 +1,285 @@
+{
+  "run": "ch16_s03_fix_runtime_gemini",
+  "executed_utc": "2026-11-14T07:52:46+00:00",
+  "model": "gemini-3.1-flash-lite",
+  "model_platform": "Vertex AI (Gemini Enterprise Agent Platform), location global",
+  "python": "3.13.5",
+  "status": "executed",
+  "sdk_client": "agentplatform.Client",
+  "runtime_location": "us-central1",
+  "model_endpoint_location": "global",
+  "change": "S03 instruction 1.0 -> 1.1 (normalize account_ref to HAL- + 8 digits)",
+  "data": "synthetic (Halcyon)",
+  "create_seconds": 157.1,
+  "n": 8,
+  "correct": 6,
+  "errors": 0,
+  "field_correct": {
+    "account_ref": 8,
+    "notice_type": 6,
+    "letter_date": 8
+  },
+  "served_by": [
+    "s03-1.1"
+  ],
+  "latency_median_s": 1.91,
+  "rows": [
+    {
+      "item": "HAL-LTR-0004",
+      "latency_s": 4.54,
+      "attempts": 1,
+      "ok": true,
+      "score": {
+        "ok": true,
+        "fields": {
+          "account_ref": true,
+          "notice_type": true,
+          "letter_date": true
+        },
+        "got": {
+          "account_ref": "HAL-25283992",
+          "notice_type": "password",
+          "letter_date": "2026-11-07"
+        },
+        "want": {
+          "account_ref": "HAL-25283992",
+          "notice_type": "password",
+          "letter_date": "2026-11-07"
+        }
+      },
+      "served_by": "s03-1.1",
+      "runtime_flag": "agent-runtime",
+      "model_calls": 1,
+      "input_tokens": 460,
+      "tool_calls": [],
+      "events_returned": 2,
+      "session_events_stored": 3,
+      "session_id_shape": "numeric"
+    },
+    {
+      "item": "HAL-LTR-0012",
+      "latency_s": 3.07,
+      "attempts": 1,
+      "ok": true,
+      "score": {
+        "ok": true,
+        "fields": {
+          "account_ref": true,
+          "notice_type": true,
+          "letter_date": true
+        },
+        "got": {
+          "account_ref": "HAL-45807266",
+          "notice_type": "password",
+          "letter_date": "2026-10-27"
+        },
+        "want": {
+          "account_ref": "HAL-45807266",
+          "notice_type": "password",
+          "letter_date": "2026-10-27"
+        }
+      },
+      "served_by": "s03-1.1",
+      "runtime_flag": "agent-runtime",
+      "model_calls": 1,
+      "input_tokens": 480,
+      "tool_calls": [],
+      "events_returned": 2,
+      "session_events_stored": 3,
+      "session_id_shape": "numeric"
+    },
+    {
+      "item": "HAL-LTR-0001",
+      "latency_s": 2.92,
+      "attempts": 1,
+      "ok": true,
+      "score": {
+        "ok": true,
+        "fields": {
+          "account_ref": true,
+          "notice_type": true,
+          "letter_date": true
+        },
+        "got": {
+          "account_ref": "HAL-23747657",
+          "notice_type": "dispute",
+          "letter_date": "2026-09-16"
+        },
+        "want": {
+          "account_ref": "HAL-23747657",
+          "notice_type": "dispute",
+          "letter_date": "2026-09-16"
+        }
+      },
+      "served_by": "s03-1.1",
+      "runtime_flag": "agent-runtime",
+      "model_calls": 1,
+      "input_tokens": 446,
+      "tool_calls": [],
+      "events_returned": 2,
+      "session_events_stored": 3,
+      "session_id_shape": "numeric"
+    },
+    {
+      "item": "HAL-LTR-0002",
+      "latency_s": 1.9,
+      "attempts": 1,
+      "ok": true,
+      "score": {
+        "ok": true,
+        "fields": {
+          "account_ref": true,
+          "notice_type": true,
+          "letter_date": true
+        },
+        "got": {
+          "account_ref": "HAL-47397298",
+          "notice_type": "dispute",
+          "letter_date": "2026-10-06"
+        },
+        "want": {
+          "account_ref": "HAL-47397298",
+          "notice_type": "dispute",
+          "letter_date": "2026-10-06"
+        }
+      },
+      "served_by": "s03-1.1",
+      "runtime_flag": "agent-runtime",
+      "model_calls": 1,
+      "input_tokens": 445,
+      "tool_calls": [],
+      "events_returned": 2,
+      "session_events_stored": 3,
+      "session_id_shape": "numeric"
+    },
+    {
+      "item": "HAL-LTR-0006",
+      "latency_s": 1.57,
+      "attempts": 1,
+      "ok": true,
+      "score": {
+        "ok": true,
+        "fields": {
+          "account_ref": true,
+          "notice_type": true,
+          "letter_date": true
+        },
+        "got": {
+          "account_ref": "HAL-81786415",
+          "notice_type": "lock",
+          "letter_date": "2026-10-20"
+        },
+        "want": {
+          "account_ref": "HAL-81786415",
+          "notice_type": "lock",
+          "letter_date": "2026-10-20"
+        }
+      },
+      "served_by": "s03-1.1",
+      "runtime_flag": "agent-runtime",
+      "model_calls": 1,
+      "input_tokens": 443,
+      "tool_calls": [],
+      "events_returned": 2,
+      "session_events_stored": 3,
+      "session_id_shape": "numeric"
+    },
+    {
+      "item": "HAL-LTR-0007",
+      "latency_s": 1.95,
+      "attempts": 1,
+      "ok": true,
+      "score": {
+        "ok": true,
+        "fields": {
+          "account_ref": true,
+          "notice_type": true,
+          "letter_date": true
+        },
+        "got": {
+          "account_ref": "HAL-51543690",
+          "notice_type": "lock",
+          "letter_date": "2026-11-02"
+        },
+        "want": {
+          "account_ref": "HAL-51543690",
+          "notice_type": "lock",
+          "letter_date": "2026-11-02"
+        }
+      },
+      "served_by": "s03-1.1",
+      "runtime_flag": "agent-runtime",
+      "model_calls": 1,
+      "input_tokens": 456,
+      "tool_calls": [],
+      "events_returned": 2,
+      "session_events_stored": 3,
+      "session_id_shape": "numeric"
+    },
+    {
+      "item": "HAL-LTR-0003",
+      "latency_s": 1.91,
+      "attempts": 1,
+      "ok": false,
+      "score": {
+        "ok": false,
+        "fields": {
+          "account_ref": true,
+          "notice_type": false,
+          "letter_date": true
+        },
+        "got": {
+          "account_ref": "HAL-13757748",
+          "notice_type": "dispute",
+          "letter_date": "2026-09-21"
+        },
+        "want": {
+          "account_ref": "HAL-13757748",
+          "notice_type": "unclear",
+          "letter_date": "2026-09-21"
+        }
+      },
+      "served_by": "s03-1.1",
+      "runtime_flag": "agent-runtime",
+      "model_calls": 1,
+      "input_tokens": 443,
+      "tool_calls": [],
+      "events_returned": 2,
+      "session_events_stored": 3,
+      "session_id_shape": "numeric"
+    },
+    {
+      "item": "HAL-LTR-0005",
+      "latency_s": 1.68,
+      "attempts": 1,
+      "ok": false,
+      "score": {
+        "ok": false,
+        "fields": {
+          "account_ref": true,
+          "notice_type": false,
+          "letter_date": true
+        },
+        "got": {
+          "account_ref": "HAL-67067858",
+          "notice_type": "dispute",
+          "letter_date": "2026-11-01"
+        },
+        "want": {
+          "account_ref": "HAL-67067858",
+          "notice_type": "unclear",
+          "letter_date": "2026-11-01"
+        }
+      },
+      "served_by": "s03-1.1",
+      "runtime_flag": "agent-runtime",
+      "model_calls": 1,
+      "input_tokens": 441,
+      "tool_calls": [],
+      "events_returned": 2,
+      "session_events_stored": 3,
+      "session_id_shape": "numeric"
+    }
+  ],
+  "deleted": true
+}

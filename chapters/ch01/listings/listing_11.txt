@@ -1,0 +1,8 @@
+[tool call] describe_boundary()
+[tool result] {"project": "none configured", "runtime": "local process (not deployed)",
+  "vpc_sc_perimeter": "none (no project, so no perimeter applies)",
+  "principal": "the developer's local credentials",
+  "model_string": "anthropic/claude-sonnet-4-5", "host": "Linux"}
+[agent] I am running as a local process on Linux, not deployed. I act as the principal
+using the developer's local credentials. No data perimeter applies because no project
+is configured. My model string is anthropic/claude-sonnet-4-5.

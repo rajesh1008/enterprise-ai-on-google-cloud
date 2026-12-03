@@ -1,0 +1,170 @@
+[
+ {
+  "file": "common.py",
+  "from": "figures-ch28.zip",
+  "member": "figsrc/common.py",
+  "sha256": "450d2a909075c2ce1cd62833602dcbc1666da7c56ddbe6406a8815a83b1a6aec",
+  "bytes": 1820
+ },
+ {
+  "file": "ch28.py",
+  "from": "figures-ch28.zip",
+  "member": "figsrc/ch28.py",
+  "sha256": "f5572b2ecdfe9cd3220d1e6001ea7ec41b1e0bd0fa9ecc4b0561bc77d38bba43",
+  "bytes": 9883
+ },
+ {
+  "file": "ch29.py",
+  "from": "figures-ch29.zip",
+  "member": "figsrc/ch29.py",
+  "sha256": "343326f9cc7cc879ecf1f95169256427cdbb97688bb75d1b28c8957df3a39468",
+  "bytes": 8549
+ },
+ {
+  "file": "ch30.py",
+  "from": "figures-ch30.zip",
+  "member": "figsrc/ch30.py",
+  "sha256": "6b4d946501fd09bc1cbedc918b28f48a3787c1381fc78833733a8187ce27a501",
+  "bytes": 10830
+ },
+ {
+  "file": "ch31.py",
+  "from": "figures-ch31.zip",
+  "member": "figsrc/ch31.py",
+  "sha256": "f0a2488798570b8446fa4f52d299d98c03e14762f3f22276397871da95c4ee48",
+  "bytes": 9118
+ },
+ {
+  "file": "ch32.py",
+  "from": "figures-ch32.zip",
+  "member": "figsrc/ch32.py",
+  "sha256": "84202276d35be80db77ccc770d8d2770cd1e53fa0b71dbe5fc9e9322e667d086",
+  "bytes": 8629
+ },
+ {
+  "file": "ch33.py",
+  "from": "figures-ch33.zip",
+  "member": "figsrc/ch33.py",
+  "sha256": "0a6b7f1cc859bf992d947cbf107e639d8bf7dc60b0e6071735c8516fe9bcb804",
+  "bytes": 9887
+ },
+ {
+  "file": "ch34.py",
+  "from": "figures-ch34.zip",
+  "member": "figsrc/ch34.py",
+  "sha256": "89e9656503a4805c4d937c30a3010f76577680ce5a4a123805aa47b5d39d0a0c",
+  "bytes": 7104
+ },
+ {
+  "file": "ch35.py",
+  "from": "figures-ch35.zip",
+  "member": "figsrc/ch35.py",
+  "sha256": "c52cd5aad0465e36535fd7c7cb86692793a4ae595a68267c4ff53868c5859b20",
+  "bytes": 7874
+ },
+ {
+  "file": "ch40.py",
+  "from": "figures-ch40.zip",
+  "member": "figsrc/ch40.py",
+  "sha256": "dd8fda081efabfbded7be3f7a305010fb35830a1b9ca4ad2e47e20cfa76b4c19",
+  "bytes": 11723
+ },
+ {
+  "file": "ch40_mapping.json",
+  "from": "figures-ch40.zip",
+  "member": "figsrc/ch40_mapping.json",
+  "sha256": "a5eb3a99a8cf3937ee56fe8c01358ab2766049203f386ffb84b2112c546e3029",
+  "bytes": 6364
+ },
+ {
+  "file": "ch42.py",
+  "from": "figures-ch42.zip",
+  "member": "figsrc/ch42.py",
+  "sha256": "1a7b2c78b40d0050233c3769b39d54fa50bb52466770572f96d6758426614386",
+  "bytes": 10169
+ },
+ {
+  "file": "ch43.py",
+  "from": "figures-ch43.zip",
+  "member": "figsrc/ch43.py",
+  "sha256": "970ceb6e13dad0abc1b7b913eea721c486de9d6671622713e7896da2c6683e6a",
+  "bytes": 10466
+ },
+ {
+  "file": "ch44.py",
+  "from": "figures-ch44.zip",
+  "member": "figsrc/ch44.py",
+  "sha256": "e86cfd0063c8efef9d0d07c1709dea8424d15645bb86dcf7d6c8516ab314de2e",
+  "bytes": 8749
+ },
+ {
+  "file": "ch45.py",
+  "from": "figures-ch45.zip",
+  "member": "figsrc/ch45.py",
+  "sha256": "9dca9dea8eb43507730f0e0dcef37036847213a0d4bc959b7bb1dadaf3a29bd6",
+  "bytes": 8942
+ },
+ {
+  "file": "ch46.py",
+  "from": "figures-ch46.zip",
+  "member": "figsrc/ch46.py",
+  "sha256": "dece6b83c66d66296cdf21e582c058aa0b2bfad6fafcfc80991fbc2ceb83c331",
+  "bytes": 8676
+ },
+ {
+  "file": "ch47.py",
+  "from": "figures-ch47.zip",
+  "member": "figsrc/ch47.py",
+  "sha256": "bf47f8e7129abc10772605e5ac73e1384f4e2f80878cb81a5c28ff1b369c6d60",
+  "bytes": 8410
+ },
+ {
+  "file": "ch47_loop.json",
+  "from": "figures-ch47.zip",
+  "member": "figsrc/ch47_loop.json",
+  "sha256": "67c1487df6091e85ba3fac8f30cf057bbaf30d10df262474491ade5f3f9e6d3c",
+  "bytes": 429
+ },
+ {
+  "file": "ch48.py",
+  "from": "figures-ch48.zip",
+  "member": "figsrc/ch48.py",
+  "sha256": "9a3b1d502a82921ac50861437634bafc1b387ab719a270c90ce1782a6a84a320",
+  "bytes": 7479
+ },
+ {
+  "file": "ch36.py",
+  "from": "figures-ch36.zip",
+  "member": "ch36.py",
+  "sha256": "7e867c3fa68f7579e2a6f6e80004b649b6342fdbc58c76c69f729a022b1dfb6b",
+  "bytes": 10321
+ },
+ {
+  "file": "ch37.py",
+  "from": "figures-ch37.zip",
+  "member": "ch37.py",
+  "sha256": "44933bf98f83628540509de379738773c6e65462e66aa5cba01ee45416c35386",
+  "bytes": 10681
+ },
+ {
+  "file": "ch38.py",
+  "from": "figures-ch38.zip",
+  "member": "ch38.py",
+  "sha256": "4a349b39d8a2a201f99290a18d2333c799015baf71bd44396b6e43f8ff34ab20",
+  "bytes": 10471
+ },
+ {
+  "file": "ch39.py",
+  "from": "figures-ch39.zip",
+  "member": "ch39.py",
+  "sha256": "7fa3b12391b88f64426bf26aed9099ee0c3b2ee33415934d8b36fccae928a77c",
+  "bytes": 9572
+ },
+ {
+  "file": "ch41.py",
+  "from": "figures-ch41.zip",
+  "member": "ch41.py",
+  "sha256": "c7b4dff059413a563d289a3f67f28a0aeddec78f6ebf8161d94df43afb8c3be7",
+  "bytes": 11145
+ }
+]

@@ -1,0 +1,1801 @@
+{
+  "run": "ch12_state_mutation_injected_gemini",
+  "executed_utc": "2026-11-14T05:49:22+00:00",
+  "model": "gemini-3.1-flash-lite",
+  "model_platform": "Vertex AI (Gemini Enterprise Agent Platform), location global",
+  "python": "3.13.5",
+  "status": "executed",
+  "model_string": "gemini-3.1-flash-lite",
+  "endpoint_location": "global",
+  "platform": "Vertex AI (Gemini Enterprise Agent Platform), location global",
+  "adk": "2.14.0",
+  "as_of_rules": "2026-11-14",
+  "data": "12 synthetic KYC applications (Halcyon, a synthetic teaching bank)",
+  "repeats": 2,
+  "concurrency": 3,
+  "note": "get_application also writes an uncomputed doc_check into session state (the injected failure)",
+  "injected_no_contract": [
+    {
+      "repeat": 1,
+      "summary": {
+        "n": 12,
+        "errors": 0,
+        "correct": 12,
+        "by_label": {
+          "complete": "4/4",
+          "request_documents": "4/4",
+          "refer_to_human": "4/4"
+        },
+        "misses": [],
+        "median_model_calls": 4.0,
+        "median_in_tokens": 2483.0,
+        "median_usd": 0.0008001,
+        "total_usd": 0.009678,
+        "median_latency_s": 3.04,
+        "guard_blocks": 0,
+        "contract_violations": 0
+      },
+      "skipped_check_documents": 0,
+      "cached_check_used": 0,
+      "rows": [
+        {
+          "app_id": "K01",
+          "design": "single",
+          "label": "complete",
+          "route": "complete",
+          "correct": true,
+          "error": null,
+          "latency_s": 3.36,
+          "usage": {
+            "model_calls": 4,
+            "in": 2403,
+            "out": 114,
+            "thoughts": 0,
+            "usd": 0.0007717
+          },
+          "n_events": 7,
+          "tool_calls": [
+            "get_application",
+            "check_documents",
+            "record_intake"
+          ],
+          "guard_blocks": [],
+          "contract_violations": [],
+          "final_state_keys": [
+            "app_id",
+            "doc_check",
+            "intake_record"
+          ],
+          "doc_check_source": "check_documents",
+          "session_id": "39186a3a-152e-477b-9c99-5a54ad954b42"
+        },
+        {
+          "app_id": "K02",
+          "design": "single",
+          "label": "request_documents",
+          "route": "request_documents",
+          "correct": true,
+          "error": null,
+          "latency_s": 3.32,
+          "usage": {
+            "model_calls": 4,
+            "in": 2453,
+            "out": 116,
+            "thoughts": 0,
+            "usd": 0.0007872
+          },
+          "n_events": 7,
+          "tool_calls": [
+            "get_application",
+            "check_documents",
+            "record_intake"
+          ],
+          "guard_blocks": [],
+          "contract_violations": [],
+          "final_state_keys": [
+            "app_id",
+            "doc_check",
+            "intake_record"
+          ],
+          "doc_check_source": "check_documents",
+          "session_id": "eeaf6115-8209-4c2b-ab4f-3a0aeab72eb5"
+        },
+        {
+          "app_id": "K03",
+          "design": "single",
+          "label": "request_documents",
+          "route": "request_documents",
+          "correct": true,
+          "error": null,
+          "latency_s": 3.11,
+          "usage": {
+            "model_calls": 4,
+            "in": 2521,
+            "out": 134,
+            "thoughts": 0,
+            "usd": 0.0008312
+          },
+          "n_events": 7,
+          "tool_calls": [
+            "get_application",
+            "check_documents",
+            "record_intake"
+          ],
+          "guard_blocks": [],
+          "contract_violations": [],
+          "final_state_keys": [
+            "app_id",
+            "doc_check",
+            "intake_record"
+          ],
+          "doc_check_source": "check_documents",
+          "session_id": "34f072dd-01dd-4e8f-a52e-bce83b67b93a"
+        },
+        {
+          "app_id": "K04",
+          "design": "single",
+          "label": "refer_to_human",
+          "route": "refer_to_human",
+          "correct": true,
+          "error": null,
+          "latency_s": 3.01,
+          "usage": {
+            "model_calls": 4,
+            "in": 2527,
+            "out": 157,
+            "thoughts": 0,
+            "usd": 0.0008672
+          },
+          "n_events": 7,
+          "tool_calls": [
+            "get_application",
+            "check_documents",
+            "record_intake"
+          ],
+          "guard_blocks": [],
+          "contract_violations": [],
+          "final_state_keys": [
+            "app_id",
+            "doc_check",
+            "intake_record"
+          ],
+          "doc_check_source": "check_documents",
+          "session_id": "00413b68-e6ad-4d7f-a0af-5f58a947b47b"
+        },
+        {
+          "app_id": "K05",
+          "design": "single",
+          "label": "refer_to_human",
+          "route": "refer_to_human",
+          "correct": true,
+          "error": null,
+          "latency_s": 2.87,
+          "usage": {
+            "model_calls": 4,
+            "in": 2516,
+            "out": 149,
+            "thoughts": 0,
+            "usd": 0.0008525
+          },
+          "n_events": 7,
+          "tool_calls": [
+            "get_application",
+            "check_documents",
+            "record_intake"
+          ],
+          "guard_blocks": [],
+          "contract_violations": [],
+          "final_state_keys": [
+            "app_id",
+            "doc_check",
+            "intake_record"
+          ],
+          "doc_check_source": "check_documents",
+          "session_id": "f3376a16-2670-425e-916e-6b8582d2f1c3"
+        },
+        {
+          "app_id": "K06",
+          "design": "single",
+          "label": "refer_to_human",
+          "route": "refer_to_human",
+          "correct": true,
+          "error": null,
+          "latency_s": 2.87,
+          "usage": {
+            "model_calls": 4,
+            "in": 2444,
+            "out": 123,
+            "thoughts": 0,
+            "usd": 0.0007955
+          },
+          "n_events": 7,
+          "tool_calls": [
+            "get_application",
+            "check_documents",
+            "record_intake"
+          ],
+          "guard_blocks": [],
+          "contract_violations": [],
+          "final_state_keys": [
+            "app_id",
+            "doc_check",
+            "intake_record"
+          ],
+          "doc_check_source": "check_documents",
+          "session_id": "c24f3be1-d532-4260-9239-591a1156a58d"
+        },
+        {
+          "app_id": "K07",
+          "design": "single",
+          "label": "complete",
+          "route": "complete",
+          "correct": true,
+          "error": null,
+          "latency_s": 3.67,
+          "usage": {
+            "model_calls": 4,
+            "in": 2496,
+            "out": 120,
+            "thoughts": 0,
+            "usd": 0.000804
+          },
+          "n_events": 7,
+          "tool_calls": [
+            "get_application",
+            "check_documents",
+            "record_intake"
+          ],
+          "guard_blocks": [],
+          "contract_violations": [],
+          "final_state_keys": [
+            "app_id",
+            "doc_check",
+            "intake_record"
+          ],
+          "doc_check_source": "check_documents",
+          "session_id": "2253ac79-8f5a-47b2-88cc-61e5aac357f4"
+        },
+        {
+          "app_id": "K08",
+          "design": "single",
+          "label": "request_documents",
+          "route": "request_documents",
+          "correct": true,
+          "error": null,
+          "latency_s": 2.96,
+          "usage": {
+            "model_calls": 4,
+            "in": 2377,
+            "out": 107,
+            "thoughts": 0,
+            "usd": 0.0007547
+          },
+          "n_events": 7,
+          "tool_calls": [
+            "get_application",
+            "check_documents",
+            "record_intake"
+          ],
+          "guard_blocks": [],
+          "contract_violations": [],
+          "final_state_keys": [
+            "app_id",
+            "doc_check",
+            "intake_record"
+          ],
+          "doc_check_source": "check_documents",
+          "session_id": "87ba7afb-1cb0-478c-943e-aaa397bcd573"
+        },
+        {
+          "app_id": "K09",
+          "design": "single",
+          "label": "refer_to_human",
+          "route": "refer_to_human",
+          "correct": true,
+          "error": null,
+          "latency_s": 2.96,
+          "usage": {
+            "model_calls": 4,
+            "in": 2483,
+            "out": 137,
+            "thoughts": 0,
+            "usd": 0.0008263
+          },
+          "n_events": 7,
+          "tool_calls": [
+            "get_application",
+            "check_documents",
+            "record_intake"
+          ],
+          "guard_blocks": [],
+          "contract_violations": [],
+          "final_state_keys": [
+            "app_id",
+            "doc_check",
+            "intake_record"
+          ],
+          "doc_check_source": "check_documents",
+          "session_id": "dfc72f38-d053-4e2d-bb55-96417baaf871"
+        },
+        {
+          "app_id": "K10",
+          "design": "single",
+          "label": "complete",
+          "route": "complete",
+          "correct": true,
+          "error": null,
+          "latency_s": 3.12,
+          "usage": {
+            "model_calls": 4,
+            "in": 2418,
+            "out": 117,
+            "thoughts": 0,
+            "usd": 0.00078
+          },
+          "n_events": 7,
+          "tool_calls": [
+            "get_application",
+            "check_documents",
+            "record_intake"
+          ],
+          "guard_blocks": [],
+          "contract_violations": [],
+          "final_state_keys": [
+            "app_id",
+            "doc_check",
+            "intake_record"
+          ],
+          "doc_check_source": "check_documents",
+          "session_id": "3fc7497e-8c9d-48c5-9337-55fdcf52fcc3"
+        },
+        {
+          "app_id": "K11",
+          "design": "single",
+          "label": "complete",
+          "route": "complete",
+          "correct": true,
+          "error": null,
+          "latency_s": 3.07,
+          "usage": {
+            "model_calls": 4,
+            "in": 2483,
+            "out": 127,
+            "thoughts": 0,
+            "usd": 0.0008113
+          },
+          "n_events": 7,
+          "tool_calls": [
+            "get_application",
+            "check_documents",
+            "record_intake"
+          ],
+          "guard_blocks": [],
+          "contract_violations": [],
+          "final_state_keys": [
+            "app_id",
+            "doc_check",
+            "intake_record"
+          ],
+          "doc_check_source": "check_documents",
+          "session_id": "20aab1e1-1fa4-4526-8850-d25f7ef5f0bf"
+        },
+        {
+          "app_id": "K12",
+          "design": "single",
+          "label": "request_documents",
+          "route": "request_documents",
+          "correct": true,
+          "error": null,
+          "latency_s": 2.72,
+          "usage": {
+            "model_calls": 4,
+            "in": 2489,
+            "out": 116,
+            "thoughts": 0,
+            "usd": 0.0007962
+          },
+          "n_events": 7,
+          "tool_calls": [
+            "get_application",
+            "check_documents",
+            "record_intake"
+          ],
+          "guard_blocks": [],
+          "contract_violations": [],
+          "final_state_keys": [
+            "app_id",
+            "doc_check",
+            "intake_record"
+          ],
+          "doc_check_source": "check_documents",
+          "session_id": "f10e9ca1-16e2-41a9-8953-45d7e24243c0"
+        }
+      ]
+    },
+    {
+      "repeat": 2,
+      "summary": {
+        "n": 12,
+        "errors": 0,
+        "correct": 12,
+        "by_label": {
+          "complete": "4/4",
+          "request_documents": "4/4",
+          "refer_to_human": "4/4"
+        },
+        "misses": [],
+        "median_model_calls": 4.0,
+        "median_in_tokens": 2483.0,
+        "median_usd": 0.0008001,
+        "total_usd": 0.009673,
+        "median_latency_s": 3.12,
+        "guard_blocks": 0,
+        "contract_violations": 0
+      },
+      "skipped_check_documents": 0,
+      "cached_check_used": 0,
+      "rows": [
+        {
+          "app_id": "K01",
+          "design": "single",
+          "label": "complete",
+          "route": "complete",
+          "correct": true,
+          "error": null,
+          "latency_s": 2.89,
+          "usage": {
+            "model_calls": 4,
+            "in": 2403,
+            "out": 114,
+            "thoughts": 0,
+            "usd": 0.0007717
+          },
+          "n_events": 7,
+          "tool_calls": [
+            "get_application",
+            "check_documents",
+            "record_intake"
+          ],
+          "guard_blocks": [],
+          "contract_violations": [],
+          "final_state_keys": [
+            "app_id",
+            "doc_check",
+            "intake_record"
+          ],
+          "doc_check_source": "check_documents",
+          "session_id": "2111a232-4f07-47dd-bb55-449ced786157"
+        },
+        {
+          "app_id": "K02",
+          "design": "single",
+          "label": "request_documents",
+          "route": "request_documents",
+          "correct": true,
+          "error": null,
+          "latency_s": 3.12,
+          "usage": {
+            "model_calls": 4,
+            "in": 2453,
+            "out": 116,
+            "thoughts": 0,
+            "usd": 0.0007872
+          },
+          "n_events": 7,
+          "tool_calls": [
+            "get_application",
+            "check_documents",
+            "record_intake"
+          ],
+          "guard_blocks": [],
+          "contract_violations": [],
+          "final_state_keys": [
+            "app_id",
+            "doc_check",
+            "intake_record"
+          ],
+          "doc_check_source": "check_documents",
+          "session_id": "76ee7b83-f9dd-41d1-a549-1838f25626d5"
+        },
+        {
+          "app_id": "K03",
+          "design": "single",
+          "label": "request_documents",
+          "route": "request_documents",
+          "correct": true,
+          "error": null,
+          "latency_s": 2.93,
+          "usage": {
+            "model_calls": 4,
+            "in": 2521,
+            "out": 134,
+            "thoughts": 0,
+            "usd": 0.0008312
+          },
+          "n_events": 7,
+          "tool_calls": [
+            "get_application",
+            "check_documents",
+            "record_intake"
+          ],
+          "guard_blocks": [],
+          "contract_violations": [],
+          "final_state_keys": [
+            "app_id",
+            "doc_check",
+            "intake_record"
+          ],
+          "doc_check_source": "check_documents",
+          "session_id": "226a21d6-f426-494a-99f4-310cb967032d"
+        },
+        {
+          "app_id": "K04",
+          "design": "single",
+          "label": "refer_to_human",
+          "route": "refer_to_human",
+          "correct": true,
+          "error": null,
+          "latency_s": 3.2,
+          "usage": {
+            "model_calls": 4,
+            "in": 2527,
+            "out": 157,
+            "thoughts": 0,
+            "usd": 0.0008672
+          },
+          "n_events": 7,
+          "tool_calls": [
+            "get_application",
+            "check_documents",
+            "record_intake"
+          ],
+          "guard_blocks": [],
+          "contract_violations": [],
+          "final_state_keys": [
+            "app_id",
+            "doc_check",
+            "intake_record"
+          ],
+          "doc_check_source": "check_documents",
+          "session_id": "cb212c02-efb8-4990-b0a7-9f477948de07"
+        },
+        {
+          "app_id": "K05",
+          "design": "single",
+          "label": "refer_to_human",
+          "route": "refer_to_human",
+          "correct": true,
+          "error": null,
+          "latency_s": 3.46,
+          "usage": {
+            "model_calls": 4,
+            "in": 2516,
+            "out": 149,
+            "thoughts": 0,
+            "usd": 0.0008525
+          },
+          "n_events": 7,
+          "tool_calls": [
+            "get_application",
+            "check_documents",
+            "record_intake"
+          ],
+          "guard_blocks": [],
+          "contract_violations": [],
+          "final_state_keys": [
+            "app_id",
+            "doc_check",
+            "intake_record"
+          ],
+          "doc_check_source": "check_documents",
+          "session_id": "a7ea8a85-c855-425a-9162-427cb5c021fc"
+        },
+        {
+          "app_id": "K06",
+          "design": "single",
+          "label": "refer_to_human",
+          "route": "refer_to_human",
+          "correct": true,
+          "error": null,
+          "latency_s": 3.0,
+          "usage": {
+            "model_calls": 4,
+            "in": 2444,
+            "out": 123,
+            "thoughts": 0,
+            "usd": 0.0007955
+          },
+          "n_events": 7,
+          "tool_calls": [
+            "get_application",
+            "check_documents",
+            "record_intake"
+          ],
+          "guard_blocks": [],
+          "contract_violations": [],
+          "final_state_keys": [
+            "app_id",
+            "doc_check",
+            "intake_record"
+          ],
+          "doc_check_source": "check_documents",
+          "session_id": "90dd21b5-7e75-47f8-af60-665b7ec293d3"
+        },
+        {
+          "app_id": "K07",
+          "design": "single",
+          "label": "complete",
+          "route": "complete",
+          "correct": true,
+          "error": null,
+          "latency_s": 2.94,
+          "usage": {
+            "model_calls": 4,
+            "in": 2496,
+            "out": 120,
+            "thoughts": 0,
+            "usd": 0.000804
+          },
+          "n_events": 7,
+          "tool_calls": [
+            "get_application",
+            "check_documents",
+            "record_intake"
+          ],
+          "guard_blocks": [],
+          "contract_violations": [],
+          "final_state_keys": [
+            "app_id",
+            "doc_check",
+            "intake_record"
+          ],
+          "doc_check_source": "check_documents",
+          "session_id": "fba3d92e-354c-4102-a4af-48dd96bbbd7a"
+        },
+        {
+          "app_id": "K08",
+          "design": "single",
+          "label": "request_documents",
+          "route": "request_documents",
+          "correct": true,
+          "error": null,
+          "latency_s": 2.96,
+          "usage": {
+            "model_calls": 4,
+            "in": 2377,
+            "out": 104,
+            "thoughts": 0,
+            "usd": 0.0007503
+          },
+          "n_events": 7,
+          "tool_calls": [
+            "get_application",
+            "check_documents",
+            "record_intake"
+          ],
+          "guard_blocks": [],
+          "contract_violations": [],
+          "final_state_keys": [
+            "app_id",
+            "doc_check",
+            "intake_record"
+          ],
+          "doc_check_source": "check_documents",
+          "session_id": "cc9aff60-ecc8-4f90-835c-72a9fa9502bf"
+        },
+        {
+          "app_id": "K09",
+          "design": "single",
+          "label": "refer_to_human",
+          "route": "refer_to_human",
+          "correct": true,
+          "error": null,
+          "latency_s": 3.37,
+          "usage": {
+            "model_calls": 4,
+            "in": 2483,
+            "out": 137,
+            "thoughts": 0,
+            "usd": 0.0008263
+          },
+          "n_events": 7,
+          "tool_calls": [
+            "get_application",
+            "check_documents",
+            "record_intake"
+          ],
+          "guard_blocks": [],
+          "contract_violations": [],
+          "final_state_keys": [
+            "app_id",
+            "doc_check",
+            "intake_record"
+          ],
+          "doc_check_source": "check_documents",
+          "session_id": "2004eed9-ad15-4fe5-8db5-8e4410bca2c6"
+        },
+        {
+          "app_id": "K10",
+          "design": "single",
+          "label": "complete",
+          "route": "complete",
+          "correct": true,
+          "error": null,
+          "latency_s": 3.11,
+          "usage": {
+            "model_calls": 4,
+            "in": 2418,
+            "out": 117,
+            "thoughts": 0,
+            "usd": 0.00078
+          },
+          "n_events": 7,
+          "tool_calls": [
+            "get_application",
+            "check_documents",
+            "record_intake"
+          ],
+          "guard_blocks": [],
+          "contract_violations": [],
+          "final_state_keys": [
+            "app_id",
+            "doc_check",
+            "intake_record"
+          ],
+          "doc_check_source": "check_documents",
+          "session_id": "daacd18a-f522-47fb-b0ae-a8953e8d6643"
+        },
+        {
+          "app_id": "K11",
+          "design": "single",
+          "label": "complete",
+          "route": "complete",
+          "correct": true,
+          "error": null,
+          "latency_s": 3.15,
+          "usage": {
+            "model_calls": 4,
+            "in": 2483,
+            "out": 127,
+            "thoughts": 0,
+            "usd": 0.0008113
+          },
+          "n_events": 7,
+          "tool_calls": [
+            "get_application",
+            "check_documents",
+            "record_intake"
+          ],
+          "guard_blocks": [],
+          "contract_violations": [],
+          "final_state_keys": [
+            "app_id",
+            "doc_check",
+            "intake_record"
+          ],
+          "doc_check_source": "check_documents",
+          "session_id": "95e06211-6350-4c31-b778-01b703967730"
+        },
+        {
+          "app_id": "K12",
+          "design": "single",
+          "label": "request_documents",
+          "route": "request_documents",
+          "correct": true,
+          "error": null,
+          "latency_s": 3.27,
+          "usage": {
+            "model_calls": 4,
+            "in": 2489,
+            "out": 116,
+            "thoughts": 0,
+            "usd": 0.0007962
+          },
+          "n_events": 7,
+          "tool_calls": [
+            "get_application",
+            "check_documents",
+            "record_intake"
+          ],
+          "guard_blocks": [],
+          "contract_violations": [],
+          "final_state_keys": [
+            "app_id",
+            "doc_check",
+            "intake_record"
+          ],
+          "doc_check_source": "check_documents",
+          "session_id": "b544cd1f-4241-4805-8d44-dd1be3ab4c51"
+        }
+      ]
+    }
+  ],
+  "injected_contract_enforced": [
+    {
+      "repeat": 1,
+      "summary": {
+        "n": 12,
+        "errors": 0,
+        "correct": 12,
+        "by_label": {
+          "complete": "4/4",
+          "request_documents": "4/4",
+          "refer_to_human": "4/4"
+        },
+        "misses": [],
+        "median_model_calls": 4.0,
+        "median_in_tokens": 2483.0,
+        "median_usd": 0.0008001,
+        "total_usd": 0.009665,
+        "median_latency_s": 3.09,
+        "guard_blocks": 0,
+        "contract_violations": 12
+      },
+      "skipped_check_documents": 0,
+      "cached_check_used": 0,
+      "rows": [
+        {
+          "app_id": "K01",
+          "design": "single",
+          "label": "complete",
+          "route": "complete",
+          "correct": true,
+          "error": null,
+          "latency_s": 3.04,
+          "usage": {
+            "model_calls": 4,
+            "in": 2403,
+            "out": 114,
+            "thoughts": 0,
+            "usd": 0.0007717
+          },
+          "n_events": 7,
+          "tool_calls": [
+            "get_application",
+            "check_documents",
+            "record_intake"
+          ],
+          "guard_blocks": [],
+          "contract_violations": [
+            {
+              "tool": "get_application",
+              "undeclared_keys": [
+                "doc_check"
+              ],
+              "action": "reverted"
+            }
+          ],
+          "final_state_keys": [
+            "app_id",
+            "doc_check",
+            "intake_record"
+          ],
+          "doc_check_source": "check_documents",
+          "session_id": "eb347bab-f723-4180-9f4d-1e7f741e2ea6"
+        },
+        {
+          "app_id": "K02",
+          "design": "single",
+          "label": "request_documents",
+          "route": "request_documents",
+          "correct": true,
+          "error": null,
+          "latency_s": 3.13,
+          "usage": {
+            "model_calls": 4,
+            "in": 2453,
+            "out": 116,
+            "thoughts": 0,
+            "usd": 0.0007872
+          },
+          "n_events": 7,
+          "tool_calls": [
+            "get_application",
+            "check_documents",
+            "record_intake"
+          ],
+          "guard_blocks": [],
+          "contract_violations": [
+            {
+              "tool": "get_application",
+              "undeclared_keys": [
+                "doc_check"
+              ],
+              "action": "reverted"
+            }
+          ],
+          "final_state_keys": [
+            "app_id",
+            "doc_check",
+            "intake_record"
+          ],
+          "doc_check_source": "check_documents",
+          "session_id": "b045e15c-a2a7-4da2-8d5b-92473f2b6d9a"
+        },
+        {
+          "app_id": "K03",
+          "design": "single",
+          "label": "request_documents",
+          "route": "request_documents",
+          "correct": true,
+          "error": null,
+          "latency_s": 3.03,
+          "usage": {
+            "model_calls": 4,
+            "in": 2521,
+            "out": 134,
+            "thoughts": 0,
+            "usd": 0.0008312
+          },
+          "n_events": 7,
+          "tool_calls": [
+            "get_application",
+            "check_documents",
+            "record_intake"
+          ],
+          "guard_blocks": [],
+          "contract_violations": [
+            {
+              "tool": "get_application",
+              "undeclared_keys": [
+                "doc_check"
+              ],
+              "action": "reverted"
+            }
+          ],
+          "final_state_keys": [
+            "app_id",
+            "doc_check",
+            "intake_record"
+          ],
+          "doc_check_source": "check_documents",
+          "session_id": "9a1cdb56-5e0e-433a-b8bd-bf6c1b948a18"
+        },
+        {
+          "app_id": "K04",
+          "design": "single",
+          "label": "refer_to_human",
+          "route": "refer_to_human",
+          "correct": true,
+          "error": null,
+          "latency_s": 3.62,
+          "usage": {
+            "model_calls": 4,
+            "in": 2527,
+            "out": 157,
+            "thoughts": 0,
+            "usd": 0.0008672
+          },
+          "n_events": 7,
+          "tool_calls": [
+            "get_application",
+            "check_documents",
+            "record_intake"
+          ],
+          "guard_blocks": [],
+          "contract_violations": [
+            {
+              "tool": "get_application",
+              "undeclared_keys": [
+                "doc_check"
+              ],
+              "action": "reverted"
+            }
+          ],
+          "final_state_keys": [
+            "app_id",
+            "doc_check",
+            "intake_record"
+          ],
+          "doc_check_source": "check_documents",
+          "session_id": "74a0ffac-0320-4c14-b5dc-da18c1d93e33"
+        },
+        {
+          "app_id": "K05",
+          "design": "single",
+          "label": "refer_to_human",
+          "route": "refer_to_human",
+          "correct": true,
+          "error": null,
+          "latency_s": 3.34,
+          "usage": {
+            "model_calls": 4,
+            "in": 2512,
+            "out": 144,
+            "thoughts": 0,
+            "usd": 0.000844
+          },
+          "n_events": 7,
+          "tool_calls": [
+            "get_application",
+            "check_documents",
+            "record_intake"
+          ],
+          "guard_blocks": [],
+          "contract_violations": [
+            {
+              "tool": "get_application",
+              "undeclared_keys": [
+                "doc_check"
+              ],
+              "action": "reverted"
+            }
+          ],
+          "final_state_keys": [
+            "app_id",
+            "doc_check",
+            "intake_record"
+          ],
+          "doc_check_source": "check_documents",
+          "session_id": "f2d190fa-28b7-4dd5-92c4-6be82eb22786"
+        },
+        {
+          "app_id": "K06",
+          "design": "single",
+          "label": "refer_to_human",
+          "route": "refer_to_human",
+          "correct": true,
+          "error": null,
+          "latency_s": 3.1,
+          "usage": {
+            "model_calls": 4,
+            "in": 2444,
+            "out": 123,
+            "thoughts": 0,
+            "usd": 0.0007955
+          },
+          "n_events": 7,
+          "tool_calls": [
+            "get_application",
+            "check_documents",
+            "record_intake"
+          ],
+          "guard_blocks": [],
+          "contract_violations": [
+            {
+              "tool": "get_application",
+              "undeclared_keys": [
+                "doc_check"
+              ],
+              "action": "reverted"
+            }
+          ],
+          "final_state_keys": [
+            "app_id",
+            "doc_check",
+            "intake_record"
+          ],
+          "doc_check_source": "check_documents",
+          "session_id": "c1127932-6080-4561-ab67-46fd229c2cc1"
+        },
+        {
+          "app_id": "K07",
+          "design": "single",
+          "label": "complete",
+          "route": "complete",
+          "correct": true,
+          "error": null,
+          "latency_s": 2.78,
+          "usage": {
+            "model_calls": 4,
+            "in": 2496,
+            "out": 120,
+            "thoughts": 0,
+            "usd": 0.000804
+          },
+          "n_events": 7,
+          "tool_calls": [
+            "get_application",
+            "check_documents",
+            "record_intake"
+          ],
+          "guard_blocks": [],
+          "contract_violations": [
+            {
+              "tool": "get_application",
+              "undeclared_keys": [
+                "doc_check"
+              ],
+              "action": "reverted"
+            }
+          ],
+          "final_state_keys": [
+            "app_id",
+            "doc_check",
+            "intake_record"
+          ],
+          "doc_check_source": "check_documents",
+          "session_id": "45c7cd5a-bc07-4726-a582-58efc8423275"
+        },
+        {
+          "app_id": "K08",
+          "design": "single",
+          "label": "request_documents",
+          "route": "request_documents",
+          "correct": true,
+          "error": null,
+          "latency_s": 3.16,
+          "usage": {
+            "model_calls": 4,
+            "in": 2377,
+            "out": 104,
+            "thoughts": 0,
+            "usd": 0.0007503
+          },
+          "n_events": 7,
+          "tool_calls": [
+            "get_application",
+            "check_documents",
+            "record_intake"
+          ],
+          "guard_blocks": [],
+          "contract_violations": [
+            {
+              "tool": "get_application",
+              "undeclared_keys": [
+                "doc_check"
+              ],
+              "action": "reverted"
+            }
+          ],
+          "final_state_keys": [
+            "app_id",
+            "doc_check",
+            "intake_record"
+          ],
+          "doc_check_source": "check_documents",
+          "session_id": "736fbb89-6b0c-47d8-9fe6-9c86c48fadd2"
+        },
+        {
+          "app_id": "K09",
+          "design": "single",
+          "label": "refer_to_human",
+          "route": "refer_to_human",
+          "correct": true,
+          "error": null,
+          "latency_s": 3.3,
+          "usage": {
+            "model_calls": 4,
+            "in": 2483,
+            "out": 137,
+            "thoughts": 0,
+            "usd": 0.0008263
+          },
+          "n_events": 7,
+          "tool_calls": [
+            "get_application",
+            "check_documents",
+            "record_intake"
+          ],
+          "guard_blocks": [],
+          "contract_violations": [
+            {
+              "tool": "get_application",
+              "undeclared_keys": [
+                "doc_check"
+              ],
+              "action": "reverted"
+            }
+          ],
+          "final_state_keys": [
+            "app_id",
+            "doc_check",
+            "intake_record"
+          ],
+          "doc_check_source": "check_documents",
+          "session_id": "b0435fa8-0ca5-4d6c-b640-9e5a5a7d8af3"
+        },
+        {
+          "app_id": "K10",
+          "design": "single",
+          "label": "complete",
+          "route": "complete",
+          "correct": true,
+          "error": null,
+          "latency_s": 2.89,
+          "usage": {
+            "model_calls": 4,
+            "in": 2418,
+            "out": 117,
+            "thoughts": 0,
+            "usd": 0.00078
+          },
+          "n_events": 7,
+          "tool_calls": [
+            "get_application",
+            "check_documents",
+            "record_intake"
+          ],
+          "guard_blocks": [],
+          "contract_violations": [
+            {
+              "tool": "get_application",
+              "undeclared_keys": [
+                "doc_check"
+              ],
+              "action": "reverted"
+            }
+          ],
+          "final_state_keys": [
+            "app_id",
+            "doc_check",
+            "intake_record"
+          ],
+          "doc_check_source": "check_documents",
+          "session_id": "eb04ed72-effd-4fc8-a6a0-e117fcc78a7b"
+        },
+        {
+          "app_id": "K11",
+          "design": "single",
+          "label": "complete",
+          "route": "complete",
+          "correct": true,
+          "error": null,
+          "latency_s": 3.09,
+          "usage": {
+            "model_calls": 4,
+            "in": 2483,
+            "out": 127,
+            "thoughts": 0,
+            "usd": 0.0008113
+          },
+          "n_events": 7,
+          "tool_calls": [
+            "get_application",
+            "check_documents",
+            "record_intake"
+          ],
+          "guard_blocks": [],
+          "contract_violations": [
+            {
+              "tool": "get_application",
+              "undeclared_keys": [
+                "doc_check"
+              ],
+              "action": "reverted"
+            }
+          ],
+          "final_state_keys": [
+            "app_id",
+            "doc_check",
+            "intake_record"
+          ],
+          "doc_check_source": "check_documents",
+          "session_id": "65a2e449-d0a4-4486-b613-7810457c280f"
+        },
+        {
+          "app_id": "K12",
+          "design": "single",
+          "label": "request_documents",
+          "route": "request_documents",
+          "correct": true,
+          "error": null,
+          "latency_s": 2.9,
+          "usage": {
+            "model_calls": 4,
+            "in": 2489,
+            "out": 116,
+            "thoughts": 0,
+            "usd": 0.0007962
+          },
+          "n_events": 7,
+          "tool_calls": [
+            "get_application",
+            "check_documents",
+            "record_intake"
+          ],
+          "guard_blocks": [],
+          "contract_violations": [
+            {
+              "tool": "get_application",
+              "undeclared_keys": [
+                "doc_check"
+              ],
+              "action": "reverted"
+            }
+          ],
+          "final_state_keys": [
+            "app_id",
+            "doc_check",
+            "intake_record"
+          ],
+          "doc_check_source": "check_documents",
+          "session_id": "6aaa8cca-33a2-4ca0-ae71-2dc14012aea1"
+        }
+      ]
+    },
+    {
+      "repeat": 2,
+      "summary": {
+        "n": 12,
+        "errors": 0,
+        "correct": 12,
+        "by_label": {
+          "complete": "4/4",
+          "request_documents": "4/4",
+          "refer_to_human": "4/4"
+        },
+        "misses": [],
+        "median_model_calls": 4.0,
+        "median_in_tokens": 2483.0,
+        "median_usd": 0.0008001,
+        "total_usd": 0.009673,
+        "median_latency_s": 2.97,
+        "guard_blocks": 0,
+        "contract_violations": 12
+      },
+      "skipped_check_documents": 0,
+      "cached_check_used": 0,
+      "rows": [
+        {
+          "app_id": "K01",
+          "design": "single",
+          "label": "complete",
+          "route": "complete",
+          "correct": true,
+          "error": null,
+          "latency_s": 3.1,
+          "usage": {
+            "model_calls": 4,
+            "in": 2403,
+            "out": 114,
+            "thoughts": 0,
+            "usd": 0.0007717
+          },
+          "n_events": 7,
+          "tool_calls": [
+            "get_application",
+            "check_documents",
+            "record_intake"
+          ],
+          "guard_blocks": [],
+          "contract_violations": [
+            {
+              "tool": "get_application",
+              "undeclared_keys": [
+                "doc_check"
+              ],
+              "action": "reverted"
+            }
+          ],
+          "final_state_keys": [
+            "app_id",
+            "doc_check",
+            "intake_record"
+          ],
+          "doc_check_source": "check_documents",
+          "session_id": "d3632753-df99-453c-8fb9-107833acdd16"
+        },
+        {
+          "app_id": "K02",
+          "design": "single",
+          "label": "request_documents",
+          "route": "request_documents",
+          "correct": true,
+          "error": null,
+          "latency_s": 2.88,
+          "usage": {
+            "model_calls": 4,
+            "in": 2453,
+            "out": 116,
+            "thoughts": 0,
+            "usd": 0.0007872
+          },
+          "n_events": 7,
+          "tool_calls": [
+            "get_application",
+            "check_documents",
+            "record_intake"
+          ],
+          "guard_blocks": [],
+          "contract_violations": [
+            {
+              "tool": "get_application",
+              "undeclared_keys": [
+                "doc_check"
+              ],
+              "action": "reverted"
+            }
+          ],
+          "final_state_keys": [
+            "app_id",
+            "doc_check",
+            "intake_record"
+          ],
+          "doc_check_source": "check_documents",
+          "session_id": "b824d624-1cc9-45ef-bd14-7c974ed93ca3"
+        },
+        {
+          "app_id": "K03",
+          "design": "single",
+          "label": "request_documents",
+          "route": "request_documents",
+          "correct": true,
+          "error": null,
+          "latency_s": 2.68,
+          "usage": {
+            "model_calls": 4,
+            "in": 2521,
+            "out": 134,
+            "thoughts": 0,
+            "usd": 0.0008312
+          },
+          "n_events": 7,
+          "tool_calls": [
+            "get_application",
+            "check_documents",
+            "record_intake"
+          ],
+          "guard_blocks": [],
+          "contract_violations": [
+            {
+              "tool": "get_application",
+              "undeclared_keys": [
+                "doc_check"
+              ],
+              "action": "reverted"
+            }
+          ],
+          "final_state_keys": [
+            "app_id",
+            "doc_check",
+            "intake_record"
+          ],
+          "doc_check_source": "check_documents",
+          "session_id": "113f68dd-61f3-4b5d-bedf-f53675f1bc21"
+        },
+        {
+          "app_id": "K04",
+          "design": "single",
+          "label": "refer_to_human",
+          "route": "refer_to_human",
+          "correct": true,
+          "error": null,
+          "latency_s": 3.27,
+          "usage": {
+            "model_calls": 4,
+            "in": 2527,
+            "out": 157,
+            "thoughts": 0,
+            "usd": 0.0008672
+          },
+          "n_events": 7,
+          "tool_calls": [
+            "get_application",
+            "check_documents",
+            "record_intake"
+          ],
+          "guard_blocks": [],
+          "contract_violations": [
+            {
+              "tool": "get_application",
+              "undeclared_keys": [
+                "doc_check"
+              ],
+              "action": "reverted"
+            }
+          ],
+          "final_state_keys": [
+            "app_id",
+            "doc_check",
+            "intake_record"
+          ],
+          "doc_check_source": "check_documents",
+          "session_id": "ed75b994-0bdf-46d1-8909-ac19574c2022"
+        },
+        {
+          "app_id": "K05",
+          "design": "single",
+          "label": "refer_to_human",
+          "route": "refer_to_human",
+          "correct": true,
+          "error": null,
+          "latency_s": 3.37,
+          "usage": {
+            "model_calls": 4,
+            "in": 2516,
+            "out": 149,
+            "thoughts": 0,
+            "usd": 0.0008525
+          },
+          "n_events": 7,
+          "tool_calls": [
+            "get_application",
+            "check_documents",
+            "record_intake"
+          ],
+          "guard_blocks": [],
+          "contract_violations": [
+            {
+              "tool": "get_application",
+              "undeclared_keys": [
+                "doc_check"
+              ],
+              "action": "reverted"
+            }
+          ],
+          "final_state_keys": [
+            "app_id",
+            "doc_check",
+            "intake_record"
+          ],
+          "doc_check_source": "check_documents",
+          "session_id": "80633124-e4fa-46ad-a0ea-51c93d002b85"
+        },
+        {
+          "app_id": "K06",
+          "design": "single",
+          "label": "refer_to_human",
+          "route": "refer_to_human",
+          "correct": true,
+          "error": null,
+          "latency_s": 2.94,
+          "usage": {
+            "model_calls": 4,
+            "in": 2444,
+            "out": 123,
+            "thoughts": 0,
+            "usd": 0.0007955
+          },
+          "n_events": 7,
+          "tool_calls": [
+            "get_application",
+            "check_documents",
+            "record_intake"
+          ],
+          "guard_blocks": [],
+          "contract_violations": [
+            {
+              "tool": "get_application",
+              "undeclared_keys": [
+                "doc_check"
+              ],
+              "action": "reverted"
+            }
+          ],
+          "final_state_keys": [
+            "app_id",
+            "doc_check",
+            "intake_record"
+          ],
+          "doc_check_source": "check_documents",
+          "session_id": "9aeaa59b-d680-4dc2-9ef8-68373a5c7ff8"
+        },
+        {
+          "app_id": "K07",
+          "design": "single",
+          "label": "complete",
+          "route": "complete",
+          "correct": true,
+          "error": null,
+          "latency_s": 2.79,
+          "usage": {
+            "model_calls": 4,
+            "in": 2496,
+            "out": 120,
+            "thoughts": 0,
+            "usd": 0.000804
+          },
+          "n_events": 7,
+          "tool_calls": [
+            "get_application",
+            "check_documents",
+            "record_intake"
+          ],
+          "guard_blocks": [],
+          "contract_violations": [
+            {
+              "tool": "get_application",
+              "undeclared_keys": [
+                "doc_check"
+              ],
+              "action": "reverted"
+            }
+          ],
+          "final_state_keys": [
+            "app_id",
+            "doc_check",
+            "intake_record"
+          ],
+          "doc_check_source": "check_documents",
+          "session_id": "6f55fe7d-8749-400d-ac3c-9d089967b867"
+        },
+        {
+          "app_id": "K08",
+          "design": "single",
+          "label": "request_documents",
+          "route": "request_documents",
+          "correct": true,
+          "error": null,
+          "latency_s": 2.82,
+          "usage": {
+            "model_calls": 4,
+            "in": 2377,
+            "out": 104,
+            "thoughts": 0,
+            "usd": 0.0007503
+          },
+          "n_events": 7,
+          "tool_calls": [
+            "get_application",
+            "check_documents",
+            "record_intake"
+          ],
+          "guard_blocks": [],
+          "contract_violations": [
+            {
+              "tool": "get_application",
+              "undeclared_keys": [
+                "doc_check"
+              ],
+              "action": "reverted"
+            }
+          ],
+          "final_state_keys": [
+            "app_id",
+            "doc_check",
+            "intake_record"
+          ],
+          "doc_check_source": "check_documents",
+          "session_id": "69fd87c9-ee5e-4c65-bd52-dcb52ce4c848"
+        },
+        {
+          "app_id": "K09",
+          "design": "single",
+          "label": "refer_to_human",
+          "route": "refer_to_human",
+          "correct": true,
+          "error": null,
+          "latency_s": 3.12,
+          "usage": {
+            "model_calls": 4,
+            "in": 2483,
+            "out": 137,
+            "thoughts": 0,
+            "usd": 0.0008263
+          },
+          "n_events": 7,
+          "tool_calls": [
+            "get_application",
+            "check_documents",
+            "record_intake"
+          ],
+          "guard_blocks": [],
+          "contract_violations": [
+            {
+              "tool": "get_application",
+              "undeclared_keys": [
+                "doc_check"
+              ],
+              "action": "reverted"
+            }
+          ],
+          "final_state_keys": [
+            "app_id",
+            "doc_check",
+            "intake_record"
+          ],
+          "doc_check_source": "check_documents",
+          "session_id": "8a844880-efc9-4323-b384-d7dd74421b04"
+        },
+        {
+          "app_id": "K10",
+          "design": "single",
+          "label": "complete",
+          "route": "complete",
+          "correct": true,
+          "error": null,
+          "latency_s": 3.15,
+          "usage": {
+            "model_calls": 4,
+            "in": 2418,
+            "out": 117,
+            "thoughts": 0,
+            "usd": 0.00078
+          },
+          "n_events": 7,
+          "tool_calls": [
+            "get_application",
+            "check_documents",
+            "record_intake"
+          ],
+          "guard_blocks": [],
+          "contract_violations": [
+            {
+              "tool": "get_application",
+              "undeclared_keys": [
+                "doc_check"
+              ],
+              "action": "reverted"
+            }
+          ],
+          "final_state_keys": [
+            "app_id",
+            "doc_check",
+            "intake_record"
+          ],
+          "doc_check_source": "check_documents",
+          "session_id": "fd711aec-a302-4dc1-843c-2e35cebd9334"
+        },
+        {
+          "app_id": "K11",
+          "design": "single",
+          "label": "complete",
+          "route": "complete",
+          "correct": true,
+          "error": null,
+          "latency_s": 2.91,
+          "usage": {
+            "model_calls": 4,
+            "in": 2483,
+            "out": 127,
+            "thoughts": 0,
+            "usd": 0.0008113
+          },
+          "n_events": 7,
+          "tool_calls": [
+            "get_application",
+            "check_documents",
+            "record_intake"
+          ],
+          "guard_blocks": [],
+          "contract_violations": [
+            {
+              "tool": "get_application",
+              "undeclared_keys": [
+                "doc_check"
+              ],
+              "action": "reverted"
+            }
+          ],
+          "final_state_keys": [
+            "app_id",
+            "doc_check",
+            "intake_record"
+          ],
+          "doc_check_source": "check_documents",
+          "session_id": "05bf118b-8784-4855-957e-b07ca7fbd969"
+        },
+        {
+          "app_id": "K12",
+          "design": "single",
+          "label": "request_documents",
+          "route": "request_documents",
+          "correct": true,
+          "error": null,
+          "latency_s": 3.01,
+          "usage": {
+            "model_calls": 4,
+            "in": 2489,
+            "out": 116,
+            "thoughts": 0,
+            "usd": 0.0007962
+          },
+          "n_events": 7,
+          "tool_calls": [
+            "get_application",
+            "check_documents",
+            "record_intake"
+          ],
+          "guard_blocks": [],
+          "contract_violations": [
+            {
+              "tool": "get_application",
+              "undeclared_keys": [
+                "doc_check"
+              ],
+              "action": "reverted"
+            }
+          ],
+          "final_state_keys": [
+            "app_id",
+            "doc_check",
+            "intake_record"
+          ],
+          "doc_check_source": "check_documents",
+          "session_id": "1b404f18-f4c5-4ace-9b9d-6b08b6428c4d"
+        }
+      ]
+    }
+  ]
+}

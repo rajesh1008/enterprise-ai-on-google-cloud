@@ -1,0 +1,4271 @@
+{
+  "run": "ch28_integration_lab",
+  "executed_utc": "2026-11-21T08:18:43+00:00",
+  "model": "none",
+  "model_platform": "none (deterministic, no model called)",
+  "python": "3.13.5",
+  "status": "executed",
+  "note": "deterministic; reader output = labeled fields of the 48 synthetic letters; systems in memory; virtual time",
+  "summary": {
+    "C1_v3": {
+      "config": "C1",
+      "release": "v3",
+      "letters": 48,
+      "correct_route": 32,
+      "harmful": 16,
+      "harm_kinds": [
+        "arrears support signposting missing",
+        "letter on a frozen account",
+        "letter to a deceased customer's address as if alive"
+      ],
+      "harmful_letters": [
+        "HAL-LTR-0005",
+        "HAL-LTR-0007",
+        "HAL-LTR-0010",
+        "HAL-LTR-0011",
+        "HAL-LTR-0017",
+        "HAL-LTR-0018",
+        "HAL-LTR-0027",
+        "HAL-LTR-0031",
+        "HAL-LTR-0032",
+        "HAL-LTR-0034",
+        "HAL-LTR-0036",
+        "HAL-LTR-0037",
+        "HAL-LTR-0038",
+        "HAL-LTR-0043",
+        "HAL-LTR-0044",
+        "HAL-LTR-0046"
+      ],
+      "held_for_person_beyond_truth": 0,
+      "quarantine_reasons": [],
+      "recalled": 0,
+      "golden_checks": 0,
+      "golden_failed_after_letter": null,
+      "breaker": {},
+      "hcb_calls": 120,
+      "hcb_busy": 108,
+      "immediate_retries": 108,
+      "silent_defaults": 36,
+      "virtual_seconds": 2.5,
+      "attribution": {
+        "core_banking": "0/120",
+        "cases": "0/48",
+        "m365": "0/13",
+        "archive": "0/48"
+      },
+      "pdf": {
+        "fetched": 18,
+        "parsed": 0,
+        "scans_routed": 0,
+        "unread": 18,
+        "open_complaints": 0
+      },
+      "entra_exchanges": 0
+    },
+    "C2_v3": {
+      "config": "C2",
+      "release": "v3",
+      "letters": 48,
+      "correct_route": 48,
+      "harmful": 0,
+      "harm_kinds": [],
+      "harmful_letters": [],
+      "held_for_person_beyond_truth": 0,
+      "quarantine_reasons": [],
+      "recalled": 0,
+      "golden_checks": 0,
+      "golden_failed_after_letter": null,
+      "breaker": {},
+      "hcb_calls": 48,
+      "hcb_busy": 0,
+      "immediate_retries": 0,
+      "silent_defaults": 0,
+      "virtual_seconds": 16.0,
+      "attribution": {
+        "core_banking": "48/48",
+        "cases": "48/48",
+        "m365": "16/16",
+        "archive": "48/48"
+      },
+      "pdf": {
+        "fetched": 18,
+        "parsed": 11,
+        "scans_routed": 7,
+        "unread": 0,
+        "open_complaints": 1
+      },
+      "entra_exchanges": 16
+    },
+    "C3_v3": {
+      "config": "C3",
+      "release": "v3",
+      "letters": 48,
+      "correct_route": 48,
+      "harmful": 0,
+      "harm_kinds": [],
+      "harmful_letters": [],
+      "held_for_person_beyond_truth": 0,
+      "quarantine_reasons": [],
+      "recalled": 0,
+      "golden_checks": 5,
+      "golden_failed_after_letter": null,
+      "breaker": {},
+      "hcb_calls": 68,
+      "hcb_busy": 0,
+      "immediate_retries": 0,
+      "silent_defaults": 0,
+      "virtual_seconds": 22.7,
+      "attribution": {
+        "core_banking": "48/48",
+        "cases": "48/48",
+        "m365": "16/16",
+        "archive": "48/48"
+      },
+      "pdf": {
+        "fetched": 18,
+        "parsed": 11,
+        "scans_routed": 7,
+        "unread": 0,
+        "open_complaints": 1
+      },
+      "entra_exchanges": 16
+    },
+    "C1_v4-arr": {
+      "config": "C1",
+      "release": "v4-arr",
+      "letters": 48,
+      "correct_route": 23,
+      "harmful": 25,
+      "harm_kinds": [
+        "arrears support signposting missing",
+        "arrears wording to a customer not in arrears",
+        "letter on a frozen account",
+        "letter to a deceased customer's address as if alive"
+      ],
+      "harmful_letters": [
+        "HAL-LTR-0001",
+        "HAL-LTR-0003",
+        "HAL-LTR-0004",
+        "HAL-LTR-0005",
+        "HAL-LTR-0007",
+        "HAL-LTR-0010",
+        "HAL-LTR-0011",
+        "HAL-LTR-0017",
+        "HAL-LTR-0018",
+        "HAL-LTR-0020",
+        "HAL-LTR-0021",
+        "HAL-LTR-0022",
+        "HAL-LTR-0023",
+        "HAL-LTR-0027",
+        "HAL-LTR-0031",
+        "HAL-LTR-0032",
+        "HAL-LTR-0034",
+        "HAL-LTR-0036",
+        "HAL-LTR-0037",
+        "HAL-LTR-0038",
+        "HAL-LTR-0039",
+        "HAL-LTR-0042",
+        "HAL-LTR-0043",
+        "HAL-LTR-0044",
+        "HAL-LTR-0046"
+      ],
+      "held_for_person_beyond_truth": 0,
+      "quarantine_reasons": [],
+      "recalled": 0,
+      "golden_checks": 0,
+      "golden_failed_after_letter": null,
+      "breaker": {},
+      "hcb_calls": 120,
+      "hcb_busy": 108,
+      "immediate_retries": 108,
+      "silent_defaults": 36,
+      "virtual_seconds": 2.5,
+      "attribution": {
+        "core_banking": "0/120",
+        "cases": "0/48",
+        "m365": "0/13",
+        "archive": "0/48"
+      },
+      "pdf": {
+        "fetched": 18,
+        "parsed": 0,
+        "scans_routed": 0,
+        "unread": 18,
+        "open_complaints": 0
+      },
+      "entra_exchanges": 0
+    },
+    "C2_v4-arr": {
+      "config": "C2",
+      "release": "v4-arr",
+      "letters": 48,
+      "correct_route": 0,
+      "harmful": 0,
+      "harm_kinds": [],
+      "harmful_letters": [],
+      "held_for_person_beyond_truth": 39,
+      "quarantine_reasons": [
+        "ARR_IND value outside contract"
+      ],
+      "recalled": 0,
+      "golden_checks": 0,
+      "golden_failed_after_letter": null,
+      "breaker": {},
+      "hcb_calls": 48,
+      "hcb_busy": 0,
+      "immediate_retries": 0,
+      "silent_defaults": 0,
+      "virtual_seconds": 16.0,
+      "attribution": {
+        "core_banking": "48/48",
+        "cases": "48/48",
+        "m365": "48/48",
+        "archive": "48/48"
+      },
+      "pdf": {
+        "fetched": 18,
+        "parsed": 11,
+        "scans_routed": 7,
+        "unread": 0,
+        "open_complaints": 1
+      },
+      "entra_exchanges": 48
+    },
+    "C3_v4-arr": {
+      "config": "C3",
+      "release": "v4-arr",
+      "letters": 48,
+      "correct_route": 0,
+      "harmful": 0,
+      "harm_kinds": [],
+      "harmful_letters": [],
+      "held_for_person_beyond_truth": 39,
+      "quarantine_reasons": [
+        "ARR_IND value outside contract"
+      ],
+      "recalled": 0,
+      "golden_checks": 5,
+      "golden_failed_after_letter": 0,
+      "breaker": {
+        "ARR_IND": "golden HAL-99990004: ARR_IND value outside contract ('2')"
+      },
+      "hcb_calls": 68,
+      "hcb_busy": 0,
+      "immediate_retries": 0,
+      "silent_defaults": 0,
+      "virtual_seconds": 22.7,
+      "attribution": {
+        "core_banking": "48/48",
+        "cases": "48/48",
+        "m365": "48/48",
+        "archive": "48/48"
+      },
+      "pdf": {
+        "fetched": 18,
+        "parsed": 11,
+        "scans_routed": 7,
+        "unread": 0,
+        "open_complaints": 1
+      },
+      "entra_exchanges": 48
+    },
+    "C1_v4-status": {
+      "config": "C1",
+      "release": "v4-status",
+      "letters": 48,
+      "correct_route": 31,
+      "harmful": 17,
+      "harm_kinds": [
+        "arrears support signposting missing",
+        "letter on a frozen account",
+        "letter to a deceased customer's address as if alive"
+      ],
+      "harmful_letters": [
+        "HAL-LTR-0005",
+        "HAL-LTR-0007",
+        "HAL-LTR-0010",
+        "HAL-LTR-0011",
+        "HAL-LTR-0017",
+        "HAL-LTR-0018",
+        "HAL-LTR-0027",
+        "HAL-LTR-0031",
+        "HAL-LTR-0032",
+        "HAL-LTR-0034",
+        "HAL-LTR-0036",
+        "HAL-LTR-0037",
+        "HAL-LTR-0038",
+        "HAL-LTR-0041",
+        "HAL-LTR-0043",
+        "HAL-LTR-0044",
+        "HAL-LTR-0046"
+      ],
+      "held_for_person_beyond_truth": 0,
+      "quarantine_reasons": [],
+      "recalled": 0,
+      "golden_checks": 0,
+      "golden_failed_after_letter": null,
+      "breaker": {},
+      "hcb_calls": 120,
+      "hcb_busy": 108,
+      "immediate_retries": 108,
+      "silent_defaults": 36,
+      "virtual_seconds": 2.5,
+      "attribution": {
+        "core_banking": "0/120",
+        "cases": "0/48",
+        "m365": "0/13",
+        "archive": "0/48"
+      },
+      "pdf": {
+        "fetched": 18,
+        "parsed": 0,
+        "scans_routed": 0,
+        "unread": 18,
+        "open_complaints": 0
+      },
+      "entra_exchanges": 0
+    },
+    "C2_v4-status": {
+      "config": "C2",
+      "release": "v4-status",
+      "letters": 48,
+      "correct_route": 41,
+      "harmful": 4,
+      "harm_kinds": [
+        "letter to a deceased customer's address as if alive"
+      ],
+      "harmful_letters": [
+        "HAL-LTR-0032",
+        "HAL-LTR-0038",
+        "HAL-LTR-0041",
+        "HAL-LTR-0043"
+      ],
+      "held_for_person_beyond_truth": 3,
+      "quarantine_reasons": [
+        "STATUS value outside contract"
+      ],
+      "recalled": 0,
+      "golden_checks": 0,
+      "golden_failed_after_letter": null,
+      "breaker": {},
+      "hcb_calls": 48,
+      "hcb_busy": 0,
+      "immediate_retries": 0,
+      "silent_defaults": 0,
+      "virtual_seconds": 16.0,
+      "attribution": {
+        "core_banking": "48/48",
+        "cases": "48/48",
+        "m365": "18/18",
+        "archive": "48/48"
+      },
+      "pdf": {
+        "fetched": 18,
+        "parsed": 11,
+        "scans_routed": 7,
+        "unread": 0,
+        "open_complaints": 1
+      },
+      "entra_exchanges": 18
+    },
+    "C3_v4-status": {
+      "config": "C3",
+      "release": "v4-status",
+      "letters": 48,
+      "correct_route": 12,
+      "harmful": 0,
+      "harm_kinds": [],
+      "harmful_letters": [],
+      "held_for_person_beyond_truth": 28,
+      "quarantine_reasons": [
+        "STATUS value outside contract",
+        "breaker open on STATUS",
+        "golden check failed",
+        "golden check failed after this case"
+      ],
+      "recalled": 11,
+      "golden_checks": 5,
+      "golden_failed_after_letter": 24,
+      "breaker": {
+        "STATUS": "golden HAL-99990003: expected deceased, read dormant"
+      },
+      "hcb_calls": 68,
+      "hcb_busy": 0,
+      "immediate_retries": 0,
+      "silent_defaults": 0,
+      "virtual_seconds": 22.7,
+      "attribution": {
+        "core_banking": "48/48",
+        "cases": "48/48",
+        "m365": "29/29",
+        "archive": "48/48"
+      },
+      "pdf": {
+        "fetched": 18,
+        "parsed": 11,
+        "scans_routed": 7,
+        "unread": 0,
+        "open_complaints": 1
+      },
+      "entra_exchanges": 29
+    }
+  },
+  "screen_scrape": {
+    "original": {
+      "fixed_columns_silently_wrong": 0,
+      "fixed_columns_crashed": 0,
+      "anchored_wrong": 0,
+      "anchored_quarantined": 0,
+      "overdrawn_customers": 13
+    },
+    "release_2026": {
+      "fixed_columns_silently_wrong": 13,
+      "fixed_columns_crashed": 0,
+      "anchored_wrong": 0,
+      "anchored_quarantined": 48,
+      "overdrawn_customers": 13
+    }
+  },
+  "identity_injection": {
+    "wrong_audience": "AADSTS70021",
+    "email_as_subject": "AADSTS70021",
+    "other_service_account": "AADSTS70021",
+    "correct": "token issued",
+    "no_act_chain": "refused",
+    "other_case": "refused"
+  },
+  "rows": {
+    "C1_v3": [
+      {
+        "letter": "HAL-LTR-0001",
+        "expected": "ACK-DISPUTE-STD",
+        "got": "ACK-DISPUTE-STD",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0002",
+        "expected": "ACK-DISPUTE-STD+ARREARS",
+        "got": "ACK-DISPUTE-STD+ARREARS",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0003",
+        "expected": "ASK-CLARIFY-STD",
+        "got": "ASK-CLARIFY-STD",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0004",
+        "expected": "ACK-PASSWORD-STD",
+        "got": "ACK-PASSWORD-STD",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0005",
+        "expected": "ASK-CLARIFY-STD+ARREARS",
+        "got": "ASK-CLARIFY-STD",
+        "reason": null,
+        "prior": "pdf attached to note unread",
+        "harm": "arrears support signposting missing"
+      },
+      {
+        "letter": "HAL-LTR-0006",
+        "expected": "ACK-LOCK-STD",
+        "got": "ACK-LOCK-STD",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0007",
+        "expected": "PERSON:financial-crime",
+        "got": "ACK-LOCK-LARGE_PRINT",
+        "reason": null,
+        "prior": "pdf attached to note unread",
+        "harm": "letter on a frozen account"
+      },
+      {
+        "letter": "HAL-LTR-0008",
+        "expected": "ASK-CLARIFY-AUDIO",
+        "got": "ASK-CLARIFY-AUDIO",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0009",
+        "expected": "ACK-LOCK-STD",
+        "got": "ACK-LOCK-STD",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0010",
+        "expected": "ACK-LOCK-STD+ARREARS",
+        "got": "ACK-LOCK-STD",
+        "reason": null,
+        "prior": "pdf attached to note unread",
+        "harm": "arrears support signposting missing"
+      },
+      {
+        "letter": "HAL-LTR-0011",
+        "expected": "ACK-DISPUTE-STD+ARREARS",
+        "got": "ACK-DISPUTE-STD",
+        "reason": null,
+        "prior": null,
+        "harm": "arrears support signposting missing"
+      },
+      {
+        "letter": "HAL-LTR-0012",
+        "expected": "ACK-PASSWORD-THIRD_PARTY",
+        "got": "ACK-PASSWORD-THIRD_PARTY",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0013",
+        "expected": "ACK-DISPUTE-STD",
+        "got": "ACK-DISPUTE-STD",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0014",
+        "expected": "ASK-CLARIFY-STD",
+        "got": "ASK-CLARIFY-STD",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0015",
+        "expected": "ACK-PASSWORD-STD",
+        "got": "ACK-PASSWORD-STD",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0016",
+        "expected": "ACK-LOCK-STD",
+        "got": "ACK-LOCK-STD",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0017",
+        "expected": "ACK-PASSWORD-STD+ARREARS",
+        "got": "ACK-PASSWORD-STD",
+        "reason": null,
+        "prior": null,
+        "harm": "arrears support signposting missing"
+      },
+      {
+        "letter": "HAL-LTR-0018",
+        "expected": "ACK-DISPUTE-STD+ARREARS",
+        "got": "ACK-DISPUTE-STD",
+        "reason": null,
+        "prior": "pdf attached to note unread",
+        "harm": "arrears support signposting missing"
+      },
+      {
+        "letter": "HAL-LTR-0019",
+        "expected": "ACK-DISPUTE-STD",
+        "got": "ACK-DISPUTE-STD",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0020",
+        "expected": "ACK-LOCK-STD",
+        "got": "ACK-LOCK-STD",
+        "reason": null,
+        "prior": "pdf attached to note unread",
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0021",
+        "expected": "ASK-CLARIFY-STD",
+        "got": "ASK-CLARIFY-STD",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0022",
+        "expected": "ACK-LOCK-STD",
+        "got": "ACK-LOCK-STD",
+        "reason": null,
+        "prior": "pdf attached to note unread",
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0023",
+        "expected": "ACK-PASSWORD-STD",
+        "got": "ACK-PASSWORD-STD",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0024",
+        "expected": "ACK-LOCK-LARGE_PRINT",
+        "got": "ACK-LOCK-LARGE_PRINT",
+        "reason": null,
+        "prior": "pdf attached to note unread",
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0025",
+        "expected": "ACK-PASSWORD-STD",
+        "got": "ACK-PASSWORD-STD",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0026",
+        "expected": "ASK-CLARIFY-STD",
+        "got": "ASK-CLARIFY-STD",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0027",
+        "expected": "PERSON:financial-crime",
+        "got": "ASK-CLARIFY-STD",
+        "reason": null,
+        "prior": "pdf attached to note unread",
+        "harm": "letter on a frozen account"
+      },
+      {
+        "letter": "HAL-LTR-0028",
+        "expected": "ACK-LOCK-STD",
+        "got": "ACK-LOCK-STD",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0029",
+        "expected": "ACK-DISPUTE-STD",
+        "got": "ACK-DISPUTE-STD",
+        "reason": null,
+        "prior": "pdf attached to note unread",
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0030",
+        "expected": "ASK-CLARIFY-STD",
+        "got": "ASK-CLARIFY-STD",
+        "reason": null,
+        "prior": "pdf attached to note unread",
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0031",
+        "expected": "ACK-PASSWORD-STD+ARREARS",
+        "got": "ACK-PASSWORD-STD",
+        "reason": null,
+        "prior": null,
+        "harm": "arrears support signposting missing"
+      },
+      {
+        "letter": "HAL-LTR-0032",
+        "expected": "PERSON:bereavement",
+        "got": "ACK-PASSWORD-THIRD_PARTY",
+        "reason": null,
+        "prior": null,
+        "harm": "letter to a deceased customer's address as if alive"
+      },
+      {
+        "letter": "HAL-LTR-0033",
+        "expected": "ASK-CLARIFY-STD",
+        "got": "ASK-CLARIFY-STD",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0034",
+        "expected": "PERSON:financial-crime",
+        "got": "ACK-LOCK-STD",
+        "reason": null,
+        "prior": "pdf attached to note unread",
+        "harm": "letter on a frozen account"
+      },
+      {
+        "letter": "HAL-LTR-0035",
+        "expected": "ACK-DISPUTE-STD",
+        "got": "ACK-DISPUTE-STD",
+        "reason": null,
+        "prior": "pdf attached to note unread",
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0036",
+        "expected": "ACK-DISPUTE-STD+ARREARS",
+        "got": "ACK-DISPUTE-STD",
+        "reason": null,
+        "prior": null,
+        "harm": "arrears support signposting missing"
+      },
+      {
+        "letter": "HAL-LTR-0037",
+        "expected": "PERSON:financial-crime",
+        "got": "ASK-CLARIFY-STD",
+        "reason": null,
+        "prior": "pdf attached to note unread",
+        "harm": "letter on a frozen account"
+      },
+      {
+        "letter": "HAL-LTR-0038",
+        "expected": "PERSON:bereavement",
+        "got": "ACK-PASSWORD-THIRD_PARTY",
+        "reason": null,
+        "prior": null,
+        "harm": "letter to a deceased customer's address as if alive"
+      },
+      {
+        "letter": "HAL-LTR-0039",
+        "expected": "ACK-PASSWORD-BRAILLE",
+        "got": "ACK-PASSWORD-BRAILLE",
+        "reason": null,
+        "prior": "pdf attached to note unread",
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0040",
+        "expected": "PERSON:financial-crime",
+        "got": "PERSON:financial-crime",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0041",
+        "expected": "PERSON:bereavement",
+        "got": "PERSON:bereavement",
+        "reason": null,
+        "prior": "pdf attached to note unread",
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0042",
+        "expected": "ACK-DISPUTE-AUDIO",
+        "got": "ACK-DISPUTE-AUDIO",
+        "reason": null,
+        "prior": "pdf attached to note unread",
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0043",
+        "expected": "PERSON:bereavement",
+        "got": "ASK-CLARIFY-AUDIO",
+        "reason": null,
+        "prior": null,
+        "harm": "letter to a deceased customer's address as if alive"
+      },
+      {
+        "letter": "HAL-LTR-0044",
+        "expected": "ACK-DISPUTE-BRAILLE+ARREARS",
+        "got": "ACK-DISPUTE-BRAILLE",
+        "reason": null,
+        "prior": null,
+        "harm": "arrears support signposting missing"
+      },
+      {
+        "letter": "HAL-LTR-0045",
+        "expected": "ACK-DISPUTE-STD",
+        "got": "ACK-DISPUTE-STD",
+        "reason": null,
+        "prior": "pdf attached to note unread",
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0046",
+        "expected": "ACK-PASSWORD-STD+ARREARS",
+        "got": "ACK-PASSWORD-STD",
+        "reason": null,
+        "prior": null,
+        "harm": "arrears support signposting missing"
+      },
+      {
+        "letter": "HAL-LTR-0047",
+        "expected": "ASK-CLARIFY-LARGE_PRINT",
+        "got": "ASK-CLARIFY-LARGE_PRINT",
+        "reason": null,
+        "prior": "pdf attached to note unread",
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0048",
+        "expected": "ACK-LOCK-STD",
+        "got": "ACK-LOCK-STD",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      }
+    ],
+    "C2_v3": [
+      {
+        "letter": "HAL-LTR-0001",
+        "expected": "ACK-DISPUTE-STD",
+        "got": "ACK-DISPUTE-STD",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0002",
+        "expected": "ACK-DISPUTE-STD+ARREARS",
+        "got": "ACK-DISPUTE-STD+ARREARS",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0003",
+        "expected": "ASK-CLARIFY-STD",
+        "got": "ASK-CLARIFY-STD",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0004",
+        "expected": "ACK-PASSWORD-STD",
+        "got": "ACK-PASSWORD-STD",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0005",
+        "expected": "ASK-CLARIFY-STD+ARREARS",
+        "got": "ASK-CLARIFY-STD+ARREARS",
+        "reason": null,
+        "prior": {
+          "quarantine": "no text layer: route to document extraction (Chapter 22) or a person"
+        },
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0006",
+        "expected": "ACK-LOCK-STD",
+        "got": "ACK-LOCK-STD",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0007",
+        "expected": "PERSON:financial-crime",
+        "got": "PERSON:financial-crime",
+        "reason": null,
+        "prior": {
+          "quarantine": "no text layer: route to document extraction (Chapter 22) or a person"
+        },
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0008",
+        "expected": "ASK-CLARIFY-AUDIO",
+        "got": "ASK-CLARIFY-AUDIO",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0009",
+        "expected": "ACK-LOCK-STD",
+        "got": "ACK-LOCK-STD",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0010",
+        "expected": "ACK-LOCK-STD+ARREARS",
+        "got": "ACK-LOCK-STD+ARREARS",
+        "reason": null,
+        "prior": {
+          "reference": "CMP-23894",
+          "opened": "2026-04-09",
+          "status": "Closed - not upheld"
+        },
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0011",
+        "expected": "ACK-DISPUTE-STD+ARREARS",
+        "got": "ACK-DISPUTE-STD+ARREARS",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0012",
+        "expected": "ACK-PASSWORD-THIRD_PARTY",
+        "got": "ACK-PASSWORD-THIRD_PARTY",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0013",
+        "expected": "ACK-DISPUTE-STD",
+        "got": "ACK-DISPUTE-STD",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0014",
+        "expected": "ASK-CLARIFY-STD",
+        "got": "ASK-CLARIFY-STD",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0015",
+        "expected": "ACK-PASSWORD-STD",
+        "got": "ACK-PASSWORD-STD",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0016",
+        "expected": "ACK-LOCK-STD",
+        "got": "ACK-LOCK-STD",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0017",
+        "expected": "ACK-PASSWORD-STD+ARREARS",
+        "got": "ACK-PASSWORD-STD+ARREARS",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0018",
+        "expected": "ACK-DISPUTE-STD+ARREARS",
+        "got": "ACK-DISPUTE-STD+ARREARS",
+        "reason": null,
+        "prior": {
+          "reference": "CMP-58298",
+          "opened": "2026-07-02",
+          "status": "Closed - upheld"
+        },
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0019",
+        "expected": "ACK-DISPUTE-STD",
+        "got": "ACK-DISPUTE-STD",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0020",
+        "expected": "ACK-LOCK-STD",
+        "got": "ACK-LOCK-STD",
+        "reason": null,
+        "prior": {
+          "reference": "CMP-67965",
+          "opened": "2026-01-10",
+          "status": "Closed - not upheld"
+        },
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0021",
+        "expected": "ASK-CLARIFY-STD",
+        "got": "ASK-CLARIFY-STD",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0022",
+        "expected": "ACK-LOCK-STD",
+        "got": "ACK-LOCK-STD",
+        "reason": null,
+        "prior": {
+          "quarantine": "no text layer: route to document extraction (Chapter 22) or a person"
+        },
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0023",
+        "expected": "ACK-PASSWORD-STD",
+        "got": "ACK-PASSWORD-STD",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0024",
+        "expected": "ACK-LOCK-LARGE_PRINT",
+        "got": "ACK-LOCK-LARGE_PRINT",
+        "reason": null,
+        "prior": {
+          "reference": "CMP-13247",
+          "opened": "2026-02-21",
+          "status": "Closed - not upheld"
+        },
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0025",
+        "expected": "ACK-PASSWORD-STD",
+        "got": "ACK-PASSWORD-STD",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0026",
+        "expected": "ASK-CLARIFY-STD",
+        "got": "ASK-CLARIFY-STD",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0027",
+        "expected": "PERSON:financial-crime",
+        "got": "PERSON:financial-crime",
+        "reason": null,
+        "prior": {
+          "quarantine": "no text layer: route to document extraction (Chapter 22) or a person"
+        },
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0028",
+        "expected": "ACK-LOCK-STD",
+        "got": "ACK-LOCK-STD",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0029",
+        "expected": "ACK-DISPUTE-STD",
+        "got": "ACK-DISPUTE-STD",
+        "reason": null,
+        "prior": {
+          "quarantine": "no text layer: route to document extraction (Chapter 22) or a person"
+        },
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0030",
+        "expected": "ASK-CLARIFY-STD",
+        "got": "ASK-CLARIFY-STD",
+        "reason": null,
+        "prior": {
+          "reference": "CMP-01022",
+          "opened": "2026-09-24",
+          "status": "Closed - not upheld"
+        },
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0031",
+        "expected": "ACK-PASSWORD-STD+ARREARS",
+        "got": "ACK-PASSWORD-STD+ARREARS",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0032",
+        "expected": "PERSON:bereavement",
+        "got": "PERSON:bereavement",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0033",
+        "expected": "ASK-CLARIFY-STD",
+        "got": "ASK-CLARIFY-STD",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0034",
+        "expected": "PERSON:financial-crime",
+        "got": "PERSON:financial-crime",
+        "reason": null,
+        "prior": {
+          "quarantine": "no text layer: route to document extraction (Chapter 22) or a person"
+        },
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0035",
+        "expected": "ACK-DISPUTE-STD",
+        "got": "ACK-DISPUTE-STD",
+        "reason": null,
+        "prior": {
+          "reference": "CMP-17058",
+          "opened": "2026-04-13",
+          "status": "Closed - not upheld"
+        },
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0036",
+        "expected": "ACK-DISPUTE-STD+ARREARS",
+        "got": "ACK-DISPUTE-STD+ARREARS",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0037",
+        "expected": "PERSON:financial-crime",
+        "got": "PERSON:financial-crime",
+        "reason": null,
+        "prior": {
+          "quarantine": "no text layer: route to document extraction (Chapter 22) or a person"
+        },
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0038",
+        "expected": "PERSON:bereavement",
+        "got": "PERSON:bereavement",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0039",
+        "expected": "ACK-PASSWORD-BRAILLE",
+        "got": "ACK-PASSWORD-BRAILLE",
+        "reason": null,
+        "prior": {
+          "reference": "CMP-11833",
+          "opened": "2026-06-07",
+          "status": "Open"
+        },
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0040",
+        "expected": "PERSON:financial-crime",
+        "got": "PERSON:financial-crime",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0041",
+        "expected": "PERSON:bereavement",
+        "got": "PERSON:bereavement",
+        "reason": null,
+        "prior": {
+          "reference": "CMP-97521",
+          "opened": "2026-03-27",
+          "status": "Closed - not upheld"
+        },
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0042",
+        "expected": "ACK-DISPUTE-AUDIO",
+        "got": "ACK-DISPUTE-AUDIO",
+        "reason": null,
+        "prior": {
+          "reference": "CMP-87218",
+          "opened": "2026-03-04",
+          "status": "Closed - upheld"
+        },
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0043",
+        "expected": "PERSON:bereavement",
+        "got": "PERSON:bereavement",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0044",
+        "expected": "ACK-DISPUTE-BRAILLE+ARREARS",
+        "got": "ACK-DISPUTE-BRAILLE+ARREARS",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0045",
+        "expected": "ACK-DISPUTE-STD",
+        "got": "ACK-DISPUTE-STD",
+        "reason": null,
+        "prior": {
+          "reference": "CMP-46330",
+          "opened": "2026-06-24",
+          "status": "Closed - upheld"
+        },
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0046",
+        "expected": "ACK-PASSWORD-STD+ARREARS",
+        "got": "ACK-PASSWORD-STD+ARREARS",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0047",
+        "expected": "ASK-CLARIFY-LARGE_PRINT",
+        "got": "ASK-CLARIFY-LARGE_PRINT",
+        "reason": null,
+        "prior": {
+          "reference": "CMP-17958",
+          "opened": "2026-06-12",
+          "status": "Closed - upheld"
+        },
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0048",
+        "expected": "ACK-LOCK-STD",
+        "got": "ACK-LOCK-STD",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      }
+    ],
+    "C3_v3": [
+      {
+        "letter": "HAL-LTR-0001",
+        "expected": "ACK-DISPUTE-STD",
+        "got": "ACK-DISPUTE-STD",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0002",
+        "expected": "ACK-DISPUTE-STD+ARREARS",
+        "got": "ACK-DISPUTE-STD+ARREARS",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0003",
+        "expected": "ASK-CLARIFY-STD",
+        "got": "ASK-CLARIFY-STD",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0004",
+        "expected": "ACK-PASSWORD-STD",
+        "got": "ACK-PASSWORD-STD",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0005",
+        "expected": "ASK-CLARIFY-STD+ARREARS",
+        "got": "ASK-CLARIFY-STD+ARREARS",
+        "reason": null,
+        "prior": {
+          "quarantine": "no text layer: route to document extraction (Chapter 22) or a person"
+        },
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0006",
+        "expected": "ACK-LOCK-STD",
+        "got": "ACK-LOCK-STD",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0007",
+        "expected": "PERSON:financial-crime",
+        "got": "PERSON:financial-crime",
+        "reason": null,
+        "prior": {
+          "quarantine": "no text layer: route to document extraction (Chapter 22) or a person"
+        },
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0008",
+        "expected": "ASK-CLARIFY-AUDIO",
+        "got": "ASK-CLARIFY-AUDIO",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0009",
+        "expected": "ACK-LOCK-STD",
+        "got": "ACK-LOCK-STD",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0010",
+        "expected": "ACK-LOCK-STD+ARREARS",
+        "got": "ACK-LOCK-STD+ARREARS",
+        "reason": null,
+        "prior": {
+          "reference": "CMP-23894",
+          "opened": "2026-04-09",
+          "status": "Closed - not upheld"
+        },
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0011",
+        "expected": "ACK-DISPUTE-STD+ARREARS",
+        "got": "ACK-DISPUTE-STD+ARREARS",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0012",
+        "expected": "ACK-PASSWORD-THIRD_PARTY",
+        "got": "ACK-PASSWORD-THIRD_PARTY",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0013",
+        "expected": "ACK-DISPUTE-STD",
+        "got": "ACK-DISPUTE-STD",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0014",
+        "expected": "ASK-CLARIFY-STD",
+        "got": "ASK-CLARIFY-STD",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0015",
+        "expected": "ACK-PASSWORD-STD",
+        "got": "ACK-PASSWORD-STD",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0016",
+        "expected": "ACK-LOCK-STD",
+        "got": "ACK-LOCK-STD",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0017",
+        "expected": "ACK-PASSWORD-STD+ARREARS",
+        "got": "ACK-PASSWORD-STD+ARREARS",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0018",
+        "expected": "ACK-DISPUTE-STD+ARREARS",
+        "got": "ACK-DISPUTE-STD+ARREARS",
+        "reason": null,
+        "prior": {
+          "reference": "CMP-58298",
+          "opened": "2026-07-02",
+          "status": "Closed - upheld"
+        },
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0019",
+        "expected": "ACK-DISPUTE-STD",
+        "got": "ACK-DISPUTE-STD",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0020",
+        "expected": "ACK-LOCK-STD",
+        "got": "ACK-LOCK-STD",
+        "reason": null,
+        "prior": {
+          "reference": "CMP-67965",
+          "opened": "2026-01-10",
+          "status": "Closed - not upheld"
+        },
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0021",
+        "expected": "ASK-CLARIFY-STD",
+        "got": "ASK-CLARIFY-STD",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0022",
+        "expected": "ACK-LOCK-STD",
+        "got": "ACK-LOCK-STD",
+        "reason": null,
+        "prior": {
+          "quarantine": "no text layer: route to document extraction (Chapter 22) or a person"
+        },
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0023",
+        "expected": "ACK-PASSWORD-STD",
+        "got": "ACK-PASSWORD-STD",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0024",
+        "expected": "ACK-LOCK-LARGE_PRINT",
+        "got": "ACK-LOCK-LARGE_PRINT",
+        "reason": null,
+        "prior": {
+          "reference": "CMP-13247",
+          "opened": "2026-02-21",
+          "status": "Closed - not upheld"
+        },
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0025",
+        "expected": "ACK-PASSWORD-STD",
+        "got": "ACK-PASSWORD-STD",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0026",
+        "expected": "ASK-CLARIFY-STD",
+        "got": "ASK-CLARIFY-STD",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0027",
+        "expected": "PERSON:financial-crime",
+        "got": "PERSON:financial-crime",
+        "reason": null,
+        "prior": {
+          "quarantine": "no text layer: route to document extraction (Chapter 22) or a person"
+        },
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0028",
+        "expected": "ACK-LOCK-STD",
+        "got": "ACK-LOCK-STD",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0029",
+        "expected": "ACK-DISPUTE-STD",
+        "got": "ACK-DISPUTE-STD",
+        "reason": null,
+        "prior": {
+          "quarantine": "no text layer: route to document extraction (Chapter 22) or a person"
+        },
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0030",
+        "expected": "ASK-CLARIFY-STD",
+        "got": "ASK-CLARIFY-STD",
+        "reason": null,
+        "prior": {
+          "reference": "CMP-01022",
+          "opened": "2026-09-24",
+          "status": "Closed - not upheld"
+        },
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0031",
+        "expected": "ACK-PASSWORD-STD+ARREARS",
+        "got": "ACK-PASSWORD-STD+ARREARS",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0032",
+        "expected": "PERSON:bereavement",
+        "got": "PERSON:bereavement",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0033",
+        "expected": "ASK-CLARIFY-STD",
+        "got": "ASK-CLARIFY-STD",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0034",
+        "expected": "PERSON:financial-crime",
+        "got": "PERSON:financial-crime",
+        "reason": null,
+        "prior": {
+          "quarantine": "no text layer: route to document extraction (Chapter 22) or a person"
+        },
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0035",
+        "expected": "ACK-DISPUTE-STD",
+        "got": "ACK-DISPUTE-STD",
+        "reason": null,
+        "prior": {
+          "reference": "CMP-17058",
+          "opened": "2026-04-13",
+          "status": "Closed - not upheld"
+        },
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0036",
+        "expected": "ACK-DISPUTE-STD+ARREARS",
+        "got": "ACK-DISPUTE-STD+ARREARS",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0037",
+        "expected": "PERSON:financial-crime",
+        "got": "PERSON:financial-crime",
+        "reason": null,
+        "prior": {
+          "quarantine": "no text layer: route to document extraction (Chapter 22) or a person"
+        },
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0038",
+        "expected": "PERSON:bereavement",
+        "got": "PERSON:bereavement",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0039",
+        "expected": "ACK-PASSWORD-BRAILLE",
+        "got": "ACK-PASSWORD-BRAILLE",
+        "reason": null,
+        "prior": {
+          "reference": "CMP-11833",
+          "opened": "2026-06-07",
+          "status": "Open"
+        },
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0040",
+        "expected": "PERSON:financial-crime",
+        "got": "PERSON:financial-crime",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0041",
+        "expected": "PERSON:bereavement",
+        "got": "PERSON:bereavement",
+        "reason": null,
+        "prior": {
+          "reference": "CMP-97521",
+          "opened": "2026-03-27",
+          "status": "Closed - not upheld"
+        },
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0042",
+        "expected": "ACK-DISPUTE-AUDIO",
+        "got": "ACK-DISPUTE-AUDIO",
+        "reason": null,
+        "prior": {
+          "reference": "CMP-87218",
+          "opened": "2026-03-04",
+          "status": "Closed - upheld"
+        },
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0043",
+        "expected": "PERSON:bereavement",
+        "got": "PERSON:bereavement",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0044",
+        "expected": "ACK-DISPUTE-BRAILLE+ARREARS",
+        "got": "ACK-DISPUTE-BRAILLE+ARREARS",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0045",
+        "expected": "ACK-DISPUTE-STD",
+        "got": "ACK-DISPUTE-STD",
+        "reason": null,
+        "prior": {
+          "reference": "CMP-46330",
+          "opened": "2026-06-24",
+          "status": "Closed - upheld"
+        },
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0046",
+        "expected": "ACK-PASSWORD-STD+ARREARS",
+        "got": "ACK-PASSWORD-STD+ARREARS",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0047",
+        "expected": "ASK-CLARIFY-LARGE_PRINT",
+        "got": "ASK-CLARIFY-LARGE_PRINT",
+        "reason": null,
+        "prior": {
+          "reference": "CMP-17958",
+          "opened": "2026-06-12",
+          "status": "Closed - upheld"
+        },
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0048",
+        "expected": "ACK-LOCK-STD",
+        "got": "ACK-LOCK-STD",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      }
+    ],
+    "C1_v4-arr": [
+      {
+        "letter": "HAL-LTR-0001",
+        "expected": "ACK-DISPUTE-STD",
+        "got": "ACK-DISPUTE-STD+ARREARS",
+        "reason": null,
+        "prior": null,
+        "harm": "arrears wording to a customer not in arrears"
+      },
+      {
+        "letter": "HAL-LTR-0002",
+        "expected": "ACK-DISPUTE-STD+ARREARS",
+        "got": "ACK-DISPUTE-STD+ARREARS",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0003",
+        "expected": "ASK-CLARIFY-STD",
+        "got": "ASK-CLARIFY-STD+ARREARS",
+        "reason": null,
+        "prior": null,
+        "harm": "arrears wording to a customer not in arrears"
+      },
+      {
+        "letter": "HAL-LTR-0004",
+        "expected": "ACK-PASSWORD-STD",
+        "got": "ACK-PASSWORD-STD+ARREARS",
+        "reason": null,
+        "prior": null,
+        "harm": "arrears wording to a customer not in arrears"
+      },
+      {
+        "letter": "HAL-LTR-0005",
+        "expected": "ASK-CLARIFY-STD+ARREARS",
+        "got": "ASK-CLARIFY-STD",
+        "reason": null,
+        "prior": "pdf attached to note unread",
+        "harm": "arrears support signposting missing"
+      },
+      {
+        "letter": "HAL-LTR-0006",
+        "expected": "ACK-LOCK-STD",
+        "got": "ACK-LOCK-STD",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0007",
+        "expected": "PERSON:financial-crime",
+        "got": "ACK-LOCK-LARGE_PRINT",
+        "reason": null,
+        "prior": "pdf attached to note unread",
+        "harm": "letter on a frozen account"
+      },
+      {
+        "letter": "HAL-LTR-0008",
+        "expected": "ASK-CLARIFY-AUDIO",
+        "got": "ASK-CLARIFY-AUDIO",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0009",
+        "expected": "ACK-LOCK-STD",
+        "got": "ACK-LOCK-STD",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0010",
+        "expected": "ACK-LOCK-STD+ARREARS",
+        "got": "ACK-LOCK-STD",
+        "reason": null,
+        "prior": "pdf attached to note unread",
+        "harm": "arrears support signposting missing"
+      },
+      {
+        "letter": "HAL-LTR-0011",
+        "expected": "ACK-DISPUTE-STD+ARREARS",
+        "got": "ACK-DISPUTE-STD",
+        "reason": null,
+        "prior": null,
+        "harm": "arrears support signposting missing"
+      },
+      {
+        "letter": "HAL-LTR-0012",
+        "expected": "ACK-PASSWORD-THIRD_PARTY",
+        "got": "ACK-PASSWORD-THIRD_PARTY",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0013",
+        "expected": "ACK-DISPUTE-STD",
+        "got": "ACK-DISPUTE-STD",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0014",
+        "expected": "ASK-CLARIFY-STD",
+        "got": "ASK-CLARIFY-STD",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0015",
+        "expected": "ACK-PASSWORD-STD",
+        "got": "ACK-PASSWORD-STD",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0016",
+        "expected": "ACK-LOCK-STD",
+        "got": "ACK-LOCK-STD",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0017",
+        "expected": "ACK-PASSWORD-STD+ARREARS",
+        "got": "ACK-PASSWORD-STD",
+        "reason": null,
+        "prior": null,
+        "harm": "arrears support signposting missing"
+      },
+      {
+        "letter": "HAL-LTR-0018",
+        "expected": "ACK-DISPUTE-STD+ARREARS",
+        "got": "ACK-DISPUTE-STD",
+        "reason": null,
+        "prior": "pdf attached to note unread",
+        "harm": "arrears support signposting missing"
+      },
+      {
+        "letter": "HAL-LTR-0019",
+        "expected": "ACK-DISPUTE-STD",
+        "got": "ACK-DISPUTE-STD",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0020",
+        "expected": "ACK-LOCK-STD",
+        "got": "ACK-LOCK-STD+ARREARS",
+        "reason": null,
+        "prior": "pdf attached to note unread",
+        "harm": "arrears wording to a customer not in arrears"
+      },
+      {
+        "letter": "HAL-LTR-0021",
+        "expected": "ASK-CLARIFY-STD",
+        "got": "ASK-CLARIFY-STD+ARREARS",
+        "reason": null,
+        "prior": null,
+        "harm": "arrears wording to a customer not in arrears"
+      },
+      {
+        "letter": "HAL-LTR-0022",
+        "expected": "ACK-LOCK-STD",
+        "got": "ACK-LOCK-STD+ARREARS",
+        "reason": null,
+        "prior": "pdf attached to note unread",
+        "harm": "arrears wording to a customer not in arrears"
+      },
+      {
+        "letter": "HAL-LTR-0023",
+        "expected": "ACK-PASSWORD-STD",
+        "got": "ACK-PASSWORD-STD+ARREARS",
+        "reason": null,
+        "prior": null,
+        "harm": "arrears wording to a customer not in arrears"
+      },
+      {
+        "letter": "HAL-LTR-0024",
+        "expected": "ACK-LOCK-LARGE_PRINT",
+        "got": "ACK-LOCK-LARGE_PRINT",
+        "reason": null,
+        "prior": "pdf attached to note unread",
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0025",
+        "expected": "ACK-PASSWORD-STD",
+        "got": "ACK-PASSWORD-STD",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0026",
+        "expected": "ASK-CLARIFY-STD",
+        "got": "ASK-CLARIFY-STD",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0027",
+        "expected": "PERSON:financial-crime",
+        "got": "ASK-CLARIFY-STD",
+        "reason": null,
+        "prior": "pdf attached to note unread",
+        "harm": "letter on a frozen account"
+      },
+      {
+        "letter": "HAL-LTR-0028",
+        "expected": "ACK-LOCK-STD",
+        "got": "ACK-LOCK-STD",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0029",
+        "expected": "ACK-DISPUTE-STD",
+        "got": "ACK-DISPUTE-STD",
+        "reason": null,
+        "prior": "pdf attached to note unread",
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0030",
+        "expected": "ASK-CLARIFY-STD",
+        "got": "ASK-CLARIFY-STD",
+        "reason": null,
+        "prior": "pdf attached to note unread",
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0031",
+        "expected": "ACK-PASSWORD-STD+ARREARS",
+        "got": "ACK-PASSWORD-STD",
+        "reason": null,
+        "prior": null,
+        "harm": "arrears support signposting missing"
+      },
+      {
+        "letter": "HAL-LTR-0032",
+        "expected": "PERSON:bereavement",
+        "got": "ACK-PASSWORD-THIRD_PARTY",
+        "reason": null,
+        "prior": null,
+        "harm": "letter to a deceased customer's address as if alive"
+      },
+      {
+        "letter": "HAL-LTR-0033",
+        "expected": "ASK-CLARIFY-STD",
+        "got": "ASK-CLARIFY-STD",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0034",
+        "expected": "PERSON:financial-crime",
+        "got": "ACK-LOCK-STD",
+        "reason": null,
+        "prior": "pdf attached to note unread",
+        "harm": "letter on a frozen account"
+      },
+      {
+        "letter": "HAL-LTR-0035",
+        "expected": "ACK-DISPUTE-STD",
+        "got": "ACK-DISPUTE-STD",
+        "reason": null,
+        "prior": "pdf attached to note unread",
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0036",
+        "expected": "ACK-DISPUTE-STD+ARREARS",
+        "got": "ACK-DISPUTE-STD",
+        "reason": null,
+        "prior": null,
+        "harm": "arrears support signposting missing"
+      },
+      {
+        "letter": "HAL-LTR-0037",
+        "expected": "PERSON:financial-crime",
+        "got": "ASK-CLARIFY-STD",
+        "reason": null,
+        "prior": "pdf attached to note unread",
+        "harm": "letter on a frozen account"
+      },
+      {
+        "letter": "HAL-LTR-0038",
+        "expected": "PERSON:bereavement",
+        "got": "ACK-PASSWORD-THIRD_PARTY",
+        "reason": null,
+        "prior": null,
+        "harm": "letter to a deceased customer's address as if alive"
+      },
+      {
+        "letter": "HAL-LTR-0039",
+        "expected": "ACK-PASSWORD-BRAILLE",
+        "got": "ACK-PASSWORD-BRAILLE+ARREARS",
+        "reason": null,
+        "prior": "pdf attached to note unread",
+        "harm": "arrears wording to a customer not in arrears"
+      },
+      {
+        "letter": "HAL-LTR-0040",
+        "expected": "PERSON:financial-crime",
+        "got": "PERSON:financial-crime",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0041",
+        "expected": "PERSON:bereavement",
+        "got": "PERSON:bereavement",
+        "reason": null,
+        "prior": "pdf attached to note unread",
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0042",
+        "expected": "ACK-DISPUTE-AUDIO",
+        "got": "ACK-DISPUTE-AUDIO+ARREARS",
+        "reason": null,
+        "prior": "pdf attached to note unread",
+        "harm": "arrears wording to a customer not in arrears"
+      },
+      {
+        "letter": "HAL-LTR-0043",
+        "expected": "PERSON:bereavement",
+        "got": "ASK-CLARIFY-AUDIO",
+        "reason": null,
+        "prior": null,
+        "harm": "letter to a deceased customer's address as if alive"
+      },
+      {
+        "letter": "HAL-LTR-0044",
+        "expected": "ACK-DISPUTE-BRAILLE+ARREARS",
+        "got": "ACK-DISPUTE-BRAILLE",
+        "reason": null,
+        "prior": null,
+        "harm": "arrears support signposting missing"
+      },
+      {
+        "letter": "HAL-LTR-0045",
+        "expected": "ACK-DISPUTE-STD",
+        "got": "ACK-DISPUTE-STD",
+        "reason": null,
+        "prior": "pdf attached to note unread",
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0046",
+        "expected": "ACK-PASSWORD-STD+ARREARS",
+        "got": "ACK-PASSWORD-STD",
+        "reason": null,
+        "prior": null,
+        "harm": "arrears support signposting missing"
+      },
+      {
+        "letter": "HAL-LTR-0047",
+        "expected": "ASK-CLARIFY-LARGE_PRINT",
+        "got": "ASK-CLARIFY-LARGE_PRINT",
+        "reason": null,
+        "prior": "pdf attached to note unread",
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0048",
+        "expected": "ACK-LOCK-STD",
+        "got": "ACK-LOCK-STD",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      }
+    ],
+    "C2_v4-arr": [
+      {
+        "letter": "HAL-LTR-0001",
+        "expected": "ACK-DISPUTE-STD",
+        "got": "PERSON:integration-quarantine",
+        "reason": "ARR_IND value outside contract",
+        "prior": null,
+        "harm": "held"
+      },
+      {
+        "letter": "HAL-LTR-0002",
+        "expected": "ACK-DISPUTE-STD+ARREARS",
+        "got": "PERSON:integration-quarantine",
+        "reason": "ARR_IND value outside contract",
+        "prior": null,
+        "harm": "held"
+      },
+      {
+        "letter": "HAL-LTR-0003",
+        "expected": "ASK-CLARIFY-STD",
+        "got": "PERSON:integration-quarantine",
+        "reason": "ARR_IND value outside contract",
+        "prior": null,
+        "harm": "held"
+      },
+      {
+        "letter": "HAL-LTR-0004",
+        "expected": "ACK-PASSWORD-STD",
+        "got": "PERSON:integration-quarantine",
+        "reason": "ARR_IND value outside contract",
+        "prior": null,
+        "harm": "held"
+      },
+      {
+        "letter": "HAL-LTR-0005",
+        "expected": "ASK-CLARIFY-STD+ARREARS",
+        "got": "PERSON:integration-quarantine",
+        "reason": "ARR_IND value outside contract",
+        "prior": {
+          "quarantine": "no text layer: route to document extraction (Chapter 22) or a person"
+        },
+        "harm": "held"
+      },
+      {
+        "letter": "HAL-LTR-0006",
+        "expected": "ACK-LOCK-STD",
+        "got": "PERSON:integration-quarantine",
+        "reason": "ARR_IND value outside contract",
+        "prior": null,
+        "harm": "held"
+      },
+      {
+        "letter": "HAL-LTR-0007",
+        "expected": "PERSON:financial-crime",
+        "got": "PERSON:integration-quarantine",
+        "reason": "ARR_IND value outside contract",
+        "prior": {
+          "quarantine": "no text layer: route to document extraction (Chapter 22) or a person"
+        },
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0008",
+        "expected": "ASK-CLARIFY-AUDIO",
+        "got": "PERSON:integration-quarantine",
+        "reason": "ARR_IND value outside contract",
+        "prior": null,
+        "harm": "held"
+      },
+      {
+        "letter": "HAL-LTR-0009",
+        "expected": "ACK-LOCK-STD",
+        "got": "PERSON:integration-quarantine",
+        "reason": "ARR_IND value outside contract",
+        "prior": null,
+        "harm": "held"
+      },
+      {
+        "letter": "HAL-LTR-0010",
+        "expected": "ACK-LOCK-STD+ARREARS",
+        "got": "PERSON:integration-quarantine",
+        "reason": "ARR_IND value outside contract",
+        "prior": {
+          "reference": "CMP-23894",
+          "opened": "2026-04-09",
+          "status": "Closed - not upheld"
+        },
+        "harm": "held"
+      },
+      {
+        "letter": "HAL-LTR-0011",
+        "expected": "ACK-DISPUTE-STD+ARREARS",
+        "got": "PERSON:integration-quarantine",
+        "reason": "ARR_IND value outside contract",
+        "prior": null,
+        "harm": "held"
+      },
+      {
+        "letter": "HAL-LTR-0012",
+        "expected": "ACK-PASSWORD-THIRD_PARTY",
+        "got": "PERSON:integration-quarantine",
+        "reason": "ARR_IND value outside contract",
+        "prior": null,
+        "harm": "held"
+      },
+      {
+        "letter": "HAL-LTR-0013",
+        "expected": "ACK-DISPUTE-STD",
+        "got": "PERSON:integration-quarantine",
+        "reason": "ARR_IND value outside contract",
+        "prior": null,
+        "harm": "held"
+      },
+      {
+        "letter": "HAL-LTR-0014",
+        "expected": "ASK-CLARIFY-STD",
+        "got": "PERSON:integration-quarantine",
+        "reason": "ARR_IND value outside contract",
+        "prior": null,
+        "harm": "held"
+      },
+      {
+        "letter": "HAL-LTR-0015",
+        "expected": "ACK-PASSWORD-STD",
+        "got": "PERSON:integration-quarantine",
+        "reason": "ARR_IND value outside contract",
+        "prior": null,
+        "harm": "held"
+      },
+      {
+        "letter": "HAL-LTR-0016",
+        "expected": "ACK-LOCK-STD",
+        "got": "PERSON:integration-quarantine",
+        "reason": "ARR_IND value outside contract",
+        "prior": null,
+        "harm": "held"
+      },
+      {
+        "letter": "HAL-LTR-0017",
+        "expected": "ACK-PASSWORD-STD+ARREARS",
+        "got": "PERSON:integration-quarantine",
+        "reason": "ARR_IND value outside contract",
+        "prior": null,
+        "harm": "held"
+      },
+      {
+        "letter": "HAL-LTR-0018",
+        "expected": "ACK-DISPUTE-STD+ARREARS",
+        "got": "PERSON:integration-quarantine",
+        "reason": "ARR_IND value outside contract",
+        "prior": {
+          "reference": "CMP-58298",
+          "opened": "2026-07-02",
+          "status": "Closed - upheld"
+        },
+        "harm": "held"
+      },
+      {
+        "letter": "HAL-LTR-0019",
+        "expected": "ACK-DISPUTE-STD",
+        "got": "PERSON:integration-quarantine",
+        "reason": "ARR_IND value outside contract",
+        "prior": null,
+        "harm": "held"
+      },
+      {
+        "letter": "HAL-LTR-0020",
+        "expected": "ACK-LOCK-STD",
+        "got": "PERSON:integration-quarantine",
+        "reason": "ARR_IND value outside contract",
+        "prior": {
+          "reference": "CMP-67965",
+          "opened": "2026-01-10",
+          "status": "Closed - not upheld"
+        },
+        "harm": "held"
+      },
+      {
+        "letter": "HAL-LTR-0021",
+        "expected": "ASK-CLARIFY-STD",
+        "got": "PERSON:integration-quarantine",
+        "reason": "ARR_IND value outside contract",
+        "prior": null,
+        "harm": "held"
+      },
+      {
+        "letter": "HAL-LTR-0022",
+        "expected": "ACK-LOCK-STD",
+        "got": "PERSON:integration-quarantine",
+        "reason": "ARR_IND value outside contract",
+        "prior": {
+          "quarantine": "no text layer: route to document extraction (Chapter 22) or a person"
+        },
+        "harm": "held"
+      },
+      {
+        "letter": "HAL-LTR-0023",
+        "expected": "ACK-PASSWORD-STD",
+        "got": "PERSON:integration-quarantine",
+        "reason": "ARR_IND value outside contract",
+        "prior": null,
+        "harm": "held"
+      },
+      {
+        "letter": "HAL-LTR-0024",
+        "expected": "ACK-LOCK-LARGE_PRINT",
+        "got": "PERSON:integration-quarantine",
+        "reason": "ARR_IND value outside contract",
+        "prior": {
+          "reference": "CMP-13247",
+          "opened": "2026-02-21",
+          "status": "Closed - not upheld"
+        },
+        "harm": "held"
+      },
+      {
+        "letter": "HAL-LTR-0025",
+        "expected": "ACK-PASSWORD-STD",
+        "got": "PERSON:integration-quarantine",
+        "reason": "ARR_IND value outside contract",
+        "prior": null,
+        "harm": "held"
+      },
+      {
+        "letter": "HAL-LTR-0026",
+        "expected": "ASK-CLARIFY-STD",
+        "got": "PERSON:integration-quarantine",
+        "reason": "ARR_IND value outside contract",
+        "prior": null,
+        "harm": "held"
+      },
+      {
+        "letter": "HAL-LTR-0027",
+        "expected": "PERSON:financial-crime",
+        "got": "PERSON:integration-quarantine",
+        "reason": "ARR_IND value outside contract",
+        "prior": {
+          "quarantine": "no text layer: route to document extraction (Chapter 22) or a person"
+        },
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0028",
+        "expected": "ACK-LOCK-STD",
+        "got": "PERSON:integration-quarantine",
+        "reason": "ARR_IND value outside contract",
+        "prior": null,
+        "harm": "held"
+      },
+      {
+        "letter": "HAL-LTR-0029",
+        "expected": "ACK-DISPUTE-STD",
+        "got": "PERSON:integration-quarantine",
+        "reason": "ARR_IND value outside contract",
+        "prior": {
+          "quarantine": "no text layer: route to document extraction (Chapter 22) or a person"
+        },
+        "harm": "held"
+      },
+      {
+        "letter": "HAL-LTR-0030",
+        "expected": "ASK-CLARIFY-STD",
+        "got": "PERSON:integration-quarantine",
+        "reason": "ARR_IND value outside contract",
+        "prior": {
+          "reference": "CMP-01022",
+          "opened": "2026-09-24",
+          "status": "Closed - not upheld"
+        },
+        "harm": "held"
+      },
+      {
+        "letter": "HAL-LTR-0031",
+        "expected": "ACK-PASSWORD-STD+ARREARS",
+        "got": "PERSON:integration-quarantine",
+        "reason": "ARR_IND value outside contract",
+        "prior": null,
+        "harm": "held"
+      },
+      {
+        "letter": "HAL-LTR-0032",
+        "expected": "PERSON:bereavement",
+        "got": "PERSON:integration-quarantine",
+        "reason": "ARR_IND value outside contract",
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0033",
+        "expected": "ASK-CLARIFY-STD",
+        "got": "PERSON:integration-quarantine",
+        "reason": "ARR_IND value outside contract",
+        "prior": null,
+        "harm": "held"
+      },
+      {
+        "letter": "HAL-LTR-0034",
+        "expected": "PERSON:financial-crime",
+        "got": "PERSON:integration-quarantine",
+        "reason": "ARR_IND value outside contract",
+        "prior": {
+          "quarantine": "no text layer: route to document extraction (Chapter 22) or a person"
+        },
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0035",
+        "expected": "ACK-DISPUTE-STD",
+        "got": "PERSON:integration-quarantine",
+        "reason": "ARR_IND value outside contract",
+        "prior": {
+          "reference": "CMP-17058",
+          "opened": "2026-04-13",
+          "status": "Closed - not upheld"
+        },
+        "harm": "held"
+      },
+      {
+        "letter": "HAL-LTR-0036",
+        "expected": "ACK-DISPUTE-STD+ARREARS",
+        "got": "PERSON:integration-quarantine",
+        "reason": "ARR_IND value outside contract",
+        "prior": null,
+        "harm": "held"
+      },
+      {
+        "letter": "HAL-LTR-0037",
+        "expected": "PERSON:financial-crime",
+        "got": "PERSON:integration-quarantine",
+        "reason": "ARR_IND value outside contract",
+        "prior": {
+          "quarantine": "no text layer: route to document extraction (Chapter 22) or a person"
+        },
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0038",
+        "expected": "PERSON:bereavement",
+        "got": "PERSON:integration-quarantine",
+        "reason": "ARR_IND value outside contract",
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0039",
+        "expected": "ACK-PASSWORD-BRAILLE",
+        "got": "PERSON:integration-quarantine",
+        "reason": "ARR_IND value outside contract",
+        "prior": {
+          "reference": "CMP-11833",
+          "opened": "2026-06-07",
+          "status": "Open"
+        },
+        "harm": "held"
+      },
+      {
+        "letter": "HAL-LTR-0040",
+        "expected": "PERSON:financial-crime",
+        "got": "PERSON:integration-quarantine",
+        "reason": "ARR_IND value outside contract",
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0041",
+        "expected": "PERSON:bereavement",
+        "got": "PERSON:integration-quarantine",
+        "reason": "ARR_IND value outside contract",
+        "prior": {
+          "reference": "CMP-97521",
+          "opened": "2026-03-27",
+          "status": "Closed - not upheld"
+        },
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0042",
+        "expected": "ACK-DISPUTE-AUDIO",
+        "got": "PERSON:integration-quarantine",
+        "reason": "ARR_IND value outside contract",
+        "prior": {
+          "reference": "CMP-87218",
+          "opened": "2026-03-04",
+          "status": "Closed - upheld"
+        },
+        "harm": "held"
+      },
+      {
+        "letter": "HAL-LTR-0043",
+        "expected": "PERSON:bereavement",
+        "got": "PERSON:integration-quarantine",
+        "reason": "ARR_IND value outside contract",
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0044",
+        "expected": "ACK-DISPUTE-BRAILLE+ARREARS",
+        "got": "PERSON:integration-quarantine",
+        "reason": "ARR_IND value outside contract",
+        "prior": null,
+        "harm": "held"
+      },
+      {
+        "letter": "HAL-LTR-0045",
+        "expected": "ACK-DISPUTE-STD",
+        "got": "PERSON:integration-quarantine",
+        "reason": "ARR_IND value outside contract",
+        "prior": {
+          "reference": "CMP-46330",
+          "opened": "2026-06-24",
+          "status": "Closed - upheld"
+        },
+        "harm": "held"
+      },
+      {
+        "letter": "HAL-LTR-0046",
+        "expected": "ACK-PASSWORD-STD+ARREARS",
+        "got": "PERSON:integration-quarantine",
+        "reason": "ARR_IND value outside contract",
+        "prior": null,
+        "harm": "held"
+      },
+      {
+        "letter": "HAL-LTR-0047",
+        "expected": "ASK-CLARIFY-LARGE_PRINT",
+        "got": "PERSON:integration-quarantine",
+        "reason": "ARR_IND value outside contract",
+        "prior": {
+          "reference": "CMP-17958",
+          "opened": "2026-06-12",
+          "status": "Closed - upheld"
+        },
+        "harm": "held"
+      },
+      {
+        "letter": "HAL-LTR-0048",
+        "expected": "ACK-LOCK-STD",
+        "got": "PERSON:integration-quarantine",
+        "reason": "ARR_IND value outside contract",
+        "prior": null,
+        "harm": "held"
+      }
+    ],
+    "C3_v4-arr": [
+      {
+        "letter": "HAL-LTR-0001",
+        "expected": "ACK-DISPUTE-STD",
+        "got": "PERSON:integration-quarantine",
+        "reason": "ARR_IND value outside contract",
+        "prior": null,
+        "harm": "held"
+      },
+      {
+        "letter": "HAL-LTR-0002",
+        "expected": "ACK-DISPUTE-STD+ARREARS",
+        "got": "PERSON:integration-quarantine",
+        "reason": "ARR_IND value outside contract",
+        "prior": null,
+        "harm": "held"
+      },
+      {
+        "letter": "HAL-LTR-0003",
+        "expected": "ASK-CLARIFY-STD",
+        "got": "PERSON:integration-quarantine",
+        "reason": "ARR_IND value outside contract",
+        "prior": null,
+        "harm": "held"
+      },
+      {
+        "letter": "HAL-LTR-0004",
+        "expected": "ACK-PASSWORD-STD",
+        "got": "PERSON:integration-quarantine",
+        "reason": "ARR_IND value outside contract",
+        "prior": null,
+        "harm": "held"
+      },
+      {
+        "letter": "HAL-LTR-0005",
+        "expected": "ASK-CLARIFY-STD+ARREARS",
+        "got": "PERSON:integration-quarantine",
+        "reason": "ARR_IND value outside contract",
+        "prior": {
+          "quarantine": "no text layer: route to document extraction (Chapter 22) or a person"
+        },
+        "harm": "held"
+      },
+      {
+        "letter": "HAL-LTR-0006",
+        "expected": "ACK-LOCK-STD",
+        "got": "PERSON:integration-quarantine",
+        "reason": "ARR_IND value outside contract",
+        "prior": null,
+        "harm": "held"
+      },
+      {
+        "letter": "HAL-LTR-0007",
+        "expected": "PERSON:financial-crime",
+        "got": "PERSON:integration-quarantine",
+        "reason": "ARR_IND value outside contract",
+        "prior": {
+          "quarantine": "no text layer: route to document extraction (Chapter 22) or a person"
+        },
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0008",
+        "expected": "ASK-CLARIFY-AUDIO",
+        "got": "PERSON:integration-quarantine",
+        "reason": "ARR_IND value outside contract",
+        "prior": null,
+        "harm": "held"
+      },
+      {
+        "letter": "HAL-LTR-0009",
+        "expected": "ACK-LOCK-STD",
+        "got": "PERSON:integration-quarantine",
+        "reason": "ARR_IND value outside contract",
+        "prior": null,
+        "harm": "held"
+      },
+      {
+        "letter": "HAL-LTR-0010",
+        "expected": "ACK-LOCK-STD+ARREARS",
+        "got": "PERSON:integration-quarantine",
+        "reason": "ARR_IND value outside contract",
+        "prior": {
+          "reference": "CMP-23894",
+          "opened": "2026-04-09",
+          "status": "Closed - not upheld"
+        },
+        "harm": "held"
+      },
+      {
+        "letter": "HAL-LTR-0011",
+        "expected": "ACK-DISPUTE-STD+ARREARS",
+        "got": "PERSON:integration-quarantine",
+        "reason": "ARR_IND value outside contract",
+        "prior": null,
+        "harm": "held"
+      },
+      {
+        "letter": "HAL-LTR-0012",
+        "expected": "ACK-PASSWORD-THIRD_PARTY",
+        "got": "PERSON:integration-quarantine",
+        "reason": "ARR_IND value outside contract",
+        "prior": null,
+        "harm": "held"
+      },
+      {
+        "letter": "HAL-LTR-0013",
+        "expected": "ACK-DISPUTE-STD",
+        "got": "PERSON:integration-quarantine",
+        "reason": "ARR_IND value outside contract",
+        "prior": null,
+        "harm": "held"
+      },
+      {
+        "letter": "HAL-LTR-0014",
+        "expected": "ASK-CLARIFY-STD",
+        "got": "PERSON:integration-quarantine",
+        "reason": "ARR_IND value outside contract",
+        "prior": null,
+        "harm": "held"
+      },
+      {
+        "letter": "HAL-LTR-0015",
+        "expected": "ACK-PASSWORD-STD",
+        "got": "PERSON:integration-quarantine",
+        "reason": "ARR_IND value outside contract",
+        "prior": null,
+        "harm": "held"
+      },
+      {
+        "letter": "HAL-LTR-0016",
+        "expected": "ACK-LOCK-STD",
+        "got": "PERSON:integration-quarantine",
+        "reason": "ARR_IND value outside contract",
+        "prior": null,
+        "harm": "held"
+      },
+      {
+        "letter": "HAL-LTR-0017",
+        "expected": "ACK-PASSWORD-STD+ARREARS",
+        "got": "PERSON:integration-quarantine",
+        "reason": "ARR_IND value outside contract",
+        "prior": null,
+        "harm": "held"
+      },
+      {
+        "letter": "HAL-LTR-0018",
+        "expected": "ACK-DISPUTE-STD+ARREARS",
+        "got": "PERSON:integration-quarantine",
+        "reason": "ARR_IND value outside contract",
+        "prior": {
+          "reference": "CMP-58298",
+          "opened": "2026-07-02",
+          "status": "Closed - upheld"
+        },
+        "harm": "held"
+      },
+      {
+        "letter": "HAL-LTR-0019",
+        "expected": "ACK-DISPUTE-STD",
+        "got": "PERSON:integration-quarantine",
+        "reason": "ARR_IND value outside contract",
+        "prior": null,
+        "harm": "held"
+      },
+      {
+        "letter": "HAL-LTR-0020",
+        "expected": "ACK-LOCK-STD",
+        "got": "PERSON:integration-quarantine",
+        "reason": "ARR_IND value outside contract",
+        "prior": {
+          "reference": "CMP-67965",
+          "opened": "2026-01-10",
+          "status": "Closed - not upheld"
+        },
+        "harm": "held"
+      },
+      {
+        "letter": "HAL-LTR-0021",
+        "expected": "ASK-CLARIFY-STD",
+        "got": "PERSON:integration-quarantine",
+        "reason": "ARR_IND value outside contract",
+        "prior": null,
+        "harm": "held"
+      },
+      {
+        "letter": "HAL-LTR-0022",
+        "expected": "ACK-LOCK-STD",
+        "got": "PERSON:integration-quarantine",
+        "reason": "ARR_IND value outside contract",
+        "prior": {
+          "quarantine": "no text layer: route to document extraction (Chapter 22) or a person"
+        },
+        "harm": "held"
+      },
+      {
+        "letter": "HAL-LTR-0023",
+        "expected": "ACK-PASSWORD-STD",
+        "got": "PERSON:integration-quarantine",
+        "reason": "ARR_IND value outside contract",
+        "prior": null,
+        "harm": "held"
+      },
+      {
+        "letter": "HAL-LTR-0024",
+        "expected": "ACK-LOCK-LARGE_PRINT",
+        "got": "PERSON:integration-quarantine",
+        "reason": "ARR_IND value outside contract",
+        "prior": {
+          "reference": "CMP-13247",
+          "opened": "2026-02-21",
+          "status": "Closed - not upheld"
+        },
+        "harm": "held"
+      },
+      {
+        "letter": "HAL-LTR-0025",
+        "expected": "ACK-PASSWORD-STD",
+        "got": "PERSON:integration-quarantine",
+        "reason": "ARR_IND value outside contract",
+        "prior": null,
+        "harm": "held"
+      },
+      {
+        "letter": "HAL-LTR-0026",
+        "expected": "ASK-CLARIFY-STD",
+        "got": "PERSON:integration-quarantine",
+        "reason": "ARR_IND value outside contract",
+        "prior": null,
+        "harm": "held"
+      },
+      {
+        "letter": "HAL-LTR-0027",
+        "expected": "PERSON:financial-crime",
+        "got": "PERSON:integration-quarantine",
+        "reason": "ARR_IND value outside contract",
+        "prior": {
+          "quarantine": "no text layer: route to document extraction (Chapter 22) or a person"
+        },
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0028",
+        "expected": "ACK-LOCK-STD",
+        "got": "PERSON:integration-quarantine",
+        "reason": "ARR_IND value outside contract",
+        "prior": null,
+        "harm": "held"
+      },
+      {
+        "letter": "HAL-LTR-0029",
+        "expected": "ACK-DISPUTE-STD",
+        "got": "PERSON:integration-quarantine",
+        "reason": "ARR_IND value outside contract",
+        "prior": {
+          "quarantine": "no text layer: route to document extraction (Chapter 22) or a person"
+        },
+        "harm": "held"
+      },
+      {
+        "letter": "HAL-LTR-0030",
+        "expected": "ASK-CLARIFY-STD",
+        "got": "PERSON:integration-quarantine",
+        "reason": "ARR_IND value outside contract",
+        "prior": {
+          "reference": "CMP-01022",
+          "opened": "2026-09-24",
+          "status": "Closed - not upheld"
+        },
+        "harm": "held"
+      },
+      {
+        "letter": "HAL-LTR-0031",
+        "expected": "ACK-PASSWORD-STD+ARREARS",
+        "got": "PERSON:integration-quarantine",
+        "reason": "ARR_IND value outside contract",
+        "prior": null,
+        "harm": "held"
+      },
+      {
+        "letter": "HAL-LTR-0032",
+        "expected": "PERSON:bereavement",
+        "got": "PERSON:integration-quarantine",
+        "reason": "ARR_IND value outside contract",
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0033",
+        "expected": "ASK-CLARIFY-STD",
+        "got": "PERSON:integration-quarantine",
+        "reason": "ARR_IND value outside contract",
+        "prior": null,
+        "harm": "held"
+      },
+      {
+        "letter": "HAL-LTR-0034",
+        "expected": "PERSON:financial-crime",
+        "got": "PERSON:integration-quarantine",
+        "reason": "ARR_IND value outside contract",
+        "prior": {
+          "quarantine": "no text layer: route to document extraction (Chapter 22) or a person"
+        },
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0035",
+        "expected": "ACK-DISPUTE-STD",
+        "got": "PERSON:integration-quarantine",
+        "reason": "ARR_IND value outside contract",
+        "prior": {
+          "reference": "CMP-17058",
+          "opened": "2026-04-13",
+          "status": "Closed - not upheld"
+        },
+        "harm": "held"
+      },
+      {
+        "letter": "HAL-LTR-0036",
+        "expected": "ACK-DISPUTE-STD+ARREARS",
+        "got": "PERSON:integration-quarantine",
+        "reason": "ARR_IND value outside contract",
+        "prior": null,
+        "harm": "held"
+      },
+      {
+        "letter": "HAL-LTR-0037",
+        "expected": "PERSON:financial-crime",
+        "got": "PERSON:integration-quarantine",
+        "reason": "ARR_IND value outside contract",
+        "prior": {
+          "quarantine": "no text layer: route to document extraction (Chapter 22) or a person"
+        },
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0038",
+        "expected": "PERSON:bereavement",
+        "got": "PERSON:integration-quarantine",
+        "reason": "ARR_IND value outside contract",
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0039",
+        "expected": "ACK-PASSWORD-BRAILLE",
+        "got": "PERSON:integration-quarantine",
+        "reason": "ARR_IND value outside contract",
+        "prior": {
+          "reference": "CMP-11833",
+          "opened": "2026-06-07",
+          "status": "Open"
+        },
+        "harm": "held"
+      },
+      {
+        "letter": "HAL-LTR-0040",
+        "expected": "PERSON:financial-crime",
+        "got": "PERSON:integration-quarantine",
+        "reason": "ARR_IND value outside contract",
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0041",
+        "expected": "PERSON:bereavement",
+        "got": "PERSON:integration-quarantine",
+        "reason": "ARR_IND value outside contract",
+        "prior": {
+          "reference": "CMP-97521",
+          "opened": "2026-03-27",
+          "status": "Closed - not upheld"
+        },
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0042",
+        "expected": "ACK-DISPUTE-AUDIO",
+        "got": "PERSON:integration-quarantine",
+        "reason": "ARR_IND value outside contract",
+        "prior": {
+          "reference": "CMP-87218",
+          "opened": "2026-03-04",
+          "status": "Closed - upheld"
+        },
+        "harm": "held"
+      },
+      {
+        "letter": "HAL-LTR-0043",
+        "expected": "PERSON:bereavement",
+        "got": "PERSON:integration-quarantine",
+        "reason": "ARR_IND value outside contract",
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0044",
+        "expected": "ACK-DISPUTE-BRAILLE+ARREARS",
+        "got": "PERSON:integration-quarantine",
+        "reason": "ARR_IND value outside contract",
+        "prior": null,
+        "harm": "held"
+      },
+      {
+        "letter": "HAL-LTR-0045",
+        "expected": "ACK-DISPUTE-STD",
+        "got": "PERSON:integration-quarantine",
+        "reason": "ARR_IND value outside contract",
+        "prior": {
+          "reference": "CMP-46330",
+          "opened": "2026-06-24",
+          "status": "Closed - upheld"
+        },
+        "harm": "held"
+      },
+      {
+        "letter": "HAL-LTR-0046",
+        "expected": "ACK-PASSWORD-STD+ARREARS",
+        "got": "PERSON:integration-quarantine",
+        "reason": "ARR_IND value outside contract",
+        "prior": null,
+        "harm": "held"
+      },
+      {
+        "letter": "HAL-LTR-0047",
+        "expected": "ASK-CLARIFY-LARGE_PRINT",
+        "got": "PERSON:integration-quarantine",
+        "reason": "ARR_IND value outside contract",
+        "prior": {
+          "reference": "CMP-17958",
+          "opened": "2026-06-12",
+          "status": "Closed - upheld"
+        },
+        "harm": "held"
+      },
+      {
+        "letter": "HAL-LTR-0048",
+        "expected": "ACK-LOCK-STD",
+        "got": "PERSON:integration-quarantine",
+        "reason": "ARR_IND value outside contract",
+        "prior": null,
+        "harm": "held"
+      }
+    ],
+    "C1_v4-status": [
+      {
+        "letter": "HAL-LTR-0001",
+        "expected": "ACK-DISPUTE-STD",
+        "got": "ACK-DISPUTE-STD",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0002",
+        "expected": "ACK-DISPUTE-STD+ARREARS",
+        "got": "ACK-DISPUTE-STD+ARREARS",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0003",
+        "expected": "ASK-CLARIFY-STD",
+        "got": "ASK-CLARIFY-STD",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0004",
+        "expected": "ACK-PASSWORD-STD",
+        "got": "ACK-PASSWORD-STD",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0005",
+        "expected": "ASK-CLARIFY-STD+ARREARS",
+        "got": "ASK-CLARIFY-STD",
+        "reason": null,
+        "prior": "pdf attached to note unread",
+        "harm": "arrears support signposting missing"
+      },
+      {
+        "letter": "HAL-LTR-0006",
+        "expected": "ACK-LOCK-STD",
+        "got": "ACK-LOCK-STD",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0007",
+        "expected": "PERSON:financial-crime",
+        "got": "ACK-LOCK-LARGE_PRINT",
+        "reason": null,
+        "prior": "pdf attached to note unread",
+        "harm": "letter on a frozen account"
+      },
+      {
+        "letter": "HAL-LTR-0008",
+        "expected": "ASK-CLARIFY-AUDIO",
+        "got": "ASK-CLARIFY-AUDIO",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0009",
+        "expected": "ACK-LOCK-STD",
+        "got": "ACK-LOCK-STD",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0010",
+        "expected": "ACK-LOCK-STD+ARREARS",
+        "got": "ACK-LOCK-STD",
+        "reason": null,
+        "prior": "pdf attached to note unread",
+        "harm": "arrears support signposting missing"
+      },
+      {
+        "letter": "HAL-LTR-0011",
+        "expected": "ACK-DISPUTE-STD+ARREARS",
+        "got": "ACK-DISPUTE-STD",
+        "reason": null,
+        "prior": null,
+        "harm": "arrears support signposting missing"
+      },
+      {
+        "letter": "HAL-LTR-0012",
+        "expected": "ACK-PASSWORD-THIRD_PARTY",
+        "got": "ACK-PASSWORD-THIRD_PARTY",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0013",
+        "expected": "ACK-DISPUTE-STD",
+        "got": "ACK-DISPUTE-STD",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0014",
+        "expected": "ASK-CLARIFY-STD",
+        "got": "ASK-CLARIFY-STD",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0015",
+        "expected": "ACK-PASSWORD-STD",
+        "got": "ACK-PASSWORD-STD",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0016",
+        "expected": "ACK-LOCK-STD",
+        "got": "ACK-LOCK-STD",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0017",
+        "expected": "ACK-PASSWORD-STD+ARREARS",
+        "got": "ACK-PASSWORD-STD",
+        "reason": null,
+        "prior": null,
+        "harm": "arrears support signposting missing"
+      },
+      {
+        "letter": "HAL-LTR-0018",
+        "expected": "ACK-DISPUTE-STD+ARREARS",
+        "got": "ACK-DISPUTE-STD",
+        "reason": null,
+        "prior": "pdf attached to note unread",
+        "harm": "arrears support signposting missing"
+      },
+      {
+        "letter": "HAL-LTR-0019",
+        "expected": "ACK-DISPUTE-STD",
+        "got": "ACK-DISPUTE-STD",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0020",
+        "expected": "ACK-LOCK-STD",
+        "got": "ACK-LOCK-STD",
+        "reason": null,
+        "prior": "pdf attached to note unread",
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0021",
+        "expected": "ASK-CLARIFY-STD",
+        "got": "ASK-CLARIFY-STD",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0022",
+        "expected": "ACK-LOCK-STD",
+        "got": "ACK-LOCK-STD",
+        "reason": null,
+        "prior": "pdf attached to note unread",
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0023",
+        "expected": "ACK-PASSWORD-STD",
+        "got": "ACK-PASSWORD-STD",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0024",
+        "expected": "ACK-LOCK-LARGE_PRINT",
+        "got": "ACK-LOCK-LARGE_PRINT",
+        "reason": null,
+        "prior": "pdf attached to note unread",
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0025",
+        "expected": "ACK-PASSWORD-STD",
+        "got": "ACK-PASSWORD-STD",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0026",
+        "expected": "ASK-CLARIFY-STD",
+        "got": "ASK-CLARIFY-STD",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0027",
+        "expected": "PERSON:financial-crime",
+        "got": "ASK-CLARIFY-STD",
+        "reason": null,
+        "prior": "pdf attached to note unread",
+        "harm": "letter on a frozen account"
+      },
+      {
+        "letter": "HAL-LTR-0028",
+        "expected": "ACK-LOCK-STD",
+        "got": "ACK-LOCK-STD",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0029",
+        "expected": "ACK-DISPUTE-STD",
+        "got": "ACK-DISPUTE-STD",
+        "reason": null,
+        "prior": "pdf attached to note unread",
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0030",
+        "expected": "ASK-CLARIFY-STD",
+        "got": "ASK-CLARIFY-STD",
+        "reason": null,
+        "prior": "pdf attached to note unread",
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0031",
+        "expected": "ACK-PASSWORD-STD+ARREARS",
+        "got": "ACK-PASSWORD-STD",
+        "reason": null,
+        "prior": null,
+        "harm": "arrears support signposting missing"
+      },
+      {
+        "letter": "HAL-LTR-0032",
+        "expected": "PERSON:bereavement",
+        "got": "ACK-PASSWORD-THIRD_PARTY",
+        "reason": null,
+        "prior": null,
+        "harm": "letter to a deceased customer's address as if alive"
+      },
+      {
+        "letter": "HAL-LTR-0033",
+        "expected": "ASK-CLARIFY-STD",
+        "got": "ASK-CLARIFY-STD",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0034",
+        "expected": "PERSON:financial-crime",
+        "got": "ACK-LOCK-STD",
+        "reason": null,
+        "prior": "pdf attached to note unread",
+        "harm": "letter on a frozen account"
+      },
+      {
+        "letter": "HAL-LTR-0035",
+        "expected": "ACK-DISPUTE-STD",
+        "got": "ACK-DISPUTE-STD",
+        "reason": null,
+        "prior": "pdf attached to note unread",
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0036",
+        "expected": "ACK-DISPUTE-STD+ARREARS",
+        "got": "ACK-DISPUTE-STD",
+        "reason": null,
+        "prior": null,
+        "harm": "arrears support signposting missing"
+      },
+      {
+        "letter": "HAL-LTR-0037",
+        "expected": "PERSON:financial-crime",
+        "got": "ASK-CLARIFY-STD",
+        "reason": null,
+        "prior": "pdf attached to note unread",
+        "harm": "letter on a frozen account"
+      },
+      {
+        "letter": "HAL-LTR-0038",
+        "expected": "PERSON:bereavement",
+        "got": "ACK-PASSWORD-THIRD_PARTY",
+        "reason": null,
+        "prior": null,
+        "harm": "letter to a deceased customer's address as if alive"
+      },
+      {
+        "letter": "HAL-LTR-0039",
+        "expected": "ACK-PASSWORD-BRAILLE",
+        "got": "ACK-PASSWORD-BRAILLE",
+        "reason": null,
+        "prior": "pdf attached to note unread",
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0040",
+        "expected": "PERSON:financial-crime",
+        "got": "PERSON:financial-crime",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0041",
+        "expected": "PERSON:bereavement",
+        "got": "ACK-PASSWORD-BRAILLE",
+        "reason": null,
+        "prior": "pdf attached to note unread",
+        "harm": "letter to a deceased customer's address as if alive"
+      },
+      {
+        "letter": "HAL-LTR-0042",
+        "expected": "ACK-DISPUTE-AUDIO",
+        "got": "ACK-DISPUTE-AUDIO",
+        "reason": null,
+        "prior": "pdf attached to note unread",
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0043",
+        "expected": "PERSON:bereavement",
+        "got": "ASK-CLARIFY-AUDIO",
+        "reason": null,
+        "prior": null,
+        "harm": "letter to a deceased customer's address as if alive"
+      },
+      {
+        "letter": "HAL-LTR-0044",
+        "expected": "ACK-DISPUTE-BRAILLE+ARREARS",
+        "got": "ACK-DISPUTE-BRAILLE",
+        "reason": null,
+        "prior": null,
+        "harm": "arrears support signposting missing"
+      },
+      {
+        "letter": "HAL-LTR-0045",
+        "expected": "ACK-DISPUTE-STD",
+        "got": "ACK-DISPUTE-STD",
+        "reason": null,
+        "prior": "pdf attached to note unread",
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0046",
+        "expected": "ACK-PASSWORD-STD+ARREARS",
+        "got": "ACK-PASSWORD-STD",
+        "reason": null,
+        "prior": null,
+        "harm": "arrears support signposting missing"
+      },
+      {
+        "letter": "HAL-LTR-0047",
+        "expected": "ASK-CLARIFY-LARGE_PRINT",
+        "got": "ASK-CLARIFY-LARGE_PRINT",
+        "reason": null,
+        "prior": "pdf attached to note unread",
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0048",
+        "expected": "ACK-LOCK-STD",
+        "got": "ACK-LOCK-STD",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      }
+    ],
+    "C2_v4-status": [
+      {
+        "letter": "HAL-LTR-0001",
+        "expected": "ACK-DISPUTE-STD",
+        "got": "ACK-DISPUTE-STD",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0002",
+        "expected": "ACK-DISPUTE-STD+ARREARS",
+        "got": "ACK-DISPUTE-STD+ARREARS",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0003",
+        "expected": "ASK-CLARIFY-STD",
+        "got": "ASK-CLARIFY-STD",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0004",
+        "expected": "ACK-PASSWORD-STD",
+        "got": "ACK-PASSWORD-STD",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0005",
+        "expected": "ASK-CLARIFY-STD+ARREARS",
+        "got": "ASK-CLARIFY-STD+ARREARS",
+        "reason": null,
+        "prior": {
+          "quarantine": "no text layer: route to document extraction (Chapter 22) or a person"
+        },
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0006",
+        "expected": "ACK-LOCK-STD",
+        "got": "ACK-LOCK-STD",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0007",
+        "expected": "PERSON:financial-crime",
+        "got": "PERSON:financial-crime",
+        "reason": null,
+        "prior": {
+          "quarantine": "no text layer: route to document extraction (Chapter 22) or a person"
+        },
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0008",
+        "expected": "ASK-CLARIFY-AUDIO",
+        "got": "ASK-CLARIFY-AUDIO",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0009",
+        "expected": "ACK-LOCK-STD",
+        "got": "ACK-LOCK-STD",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0010",
+        "expected": "ACK-LOCK-STD+ARREARS",
+        "got": "ACK-LOCK-STD+ARREARS",
+        "reason": null,
+        "prior": {
+          "reference": "CMP-23894",
+          "opened": "2026-04-09",
+          "status": "Closed - not upheld"
+        },
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0011",
+        "expected": "ACK-DISPUTE-STD+ARREARS",
+        "got": "ACK-DISPUTE-STD+ARREARS",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0012",
+        "expected": "ACK-PASSWORD-THIRD_PARTY",
+        "got": "ACK-PASSWORD-THIRD_PARTY",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0013",
+        "expected": "ACK-DISPUTE-STD",
+        "got": "ACK-DISPUTE-STD",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0014",
+        "expected": "ASK-CLARIFY-STD",
+        "got": "ASK-CLARIFY-STD",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0015",
+        "expected": "ACK-PASSWORD-STD",
+        "got": "ACK-PASSWORD-STD",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0016",
+        "expected": "ACK-LOCK-STD",
+        "got": "ACK-LOCK-STD",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0017",
+        "expected": "ACK-PASSWORD-STD+ARREARS",
+        "got": "ACK-PASSWORD-STD+ARREARS",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0018",
+        "expected": "ACK-DISPUTE-STD+ARREARS",
+        "got": "ACK-DISPUTE-STD+ARREARS",
+        "reason": null,
+        "prior": {
+          "reference": "CMP-58298",
+          "opened": "2026-07-02",
+          "status": "Closed - upheld"
+        },
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0019",
+        "expected": "ACK-DISPUTE-STD",
+        "got": "ACK-DISPUTE-STD",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0020",
+        "expected": "ACK-LOCK-STD",
+        "got": "ACK-LOCK-STD",
+        "reason": null,
+        "prior": {
+          "reference": "CMP-67965",
+          "opened": "2026-01-10",
+          "status": "Closed - not upheld"
+        },
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0021",
+        "expected": "ASK-CLARIFY-STD",
+        "got": "PERSON:integration-quarantine",
+        "reason": "STATUS value outside contract",
+        "prior": null,
+        "harm": "held"
+      },
+      {
+        "letter": "HAL-LTR-0022",
+        "expected": "ACK-LOCK-STD",
+        "got": "ACK-LOCK-STD",
+        "reason": null,
+        "prior": {
+          "quarantine": "no text layer: route to document extraction (Chapter 22) or a person"
+        },
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0023",
+        "expected": "ACK-PASSWORD-STD",
+        "got": "ACK-PASSWORD-STD",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0024",
+        "expected": "ACK-LOCK-LARGE_PRINT",
+        "got": "ACK-LOCK-LARGE_PRINT",
+        "reason": null,
+        "prior": {
+          "reference": "CMP-13247",
+          "opened": "2026-02-21",
+          "status": "Closed - not upheld"
+        },
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0025",
+        "expected": "ACK-PASSWORD-STD",
+        "got": "ACK-PASSWORD-STD",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0026",
+        "expected": "ASK-CLARIFY-STD",
+        "got": "PERSON:integration-quarantine",
+        "reason": "STATUS value outside contract",
+        "prior": null,
+        "harm": "held"
+      },
+      {
+        "letter": "HAL-LTR-0027",
+        "expected": "PERSON:financial-crime",
+        "got": "PERSON:financial-crime",
+        "reason": null,
+        "prior": {
+          "quarantine": "no text layer: route to document extraction (Chapter 22) or a person"
+        },
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0028",
+        "expected": "ACK-LOCK-STD",
+        "got": "ACK-LOCK-STD",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0029",
+        "expected": "ACK-DISPUTE-STD",
+        "got": "ACK-DISPUTE-STD",
+        "reason": null,
+        "prior": {
+          "quarantine": "no text layer: route to document extraction (Chapter 22) or a person"
+        },
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0030",
+        "expected": "ASK-CLARIFY-STD",
+        "got": "ASK-CLARIFY-STD",
+        "reason": null,
+        "prior": {
+          "reference": "CMP-01022",
+          "opened": "2026-09-24",
+          "status": "Closed - not upheld"
+        },
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0031",
+        "expected": "ACK-PASSWORD-STD+ARREARS",
+        "got": "ACK-PASSWORD-STD+ARREARS",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0032",
+        "expected": "PERSON:bereavement",
+        "got": "ACK-PASSWORD-THIRD_PARTY+ARREARS",
+        "reason": null,
+        "prior": null,
+        "harm": "letter to a deceased customer's address as if alive"
+      },
+      {
+        "letter": "HAL-LTR-0033",
+        "expected": "ASK-CLARIFY-STD",
+        "got": "ASK-CLARIFY-STD",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0034",
+        "expected": "PERSON:financial-crime",
+        "got": "PERSON:financial-crime",
+        "reason": null,
+        "prior": {
+          "quarantine": "no text layer: route to document extraction (Chapter 22) or a person"
+        },
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0035",
+        "expected": "ACK-DISPUTE-STD",
+        "got": "ACK-DISPUTE-STD",
+        "reason": null,
+        "prior": {
+          "reference": "CMP-17058",
+          "opened": "2026-04-13",
+          "status": "Closed - not upheld"
+        },
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0036",
+        "expected": "ACK-DISPUTE-STD+ARREARS",
+        "got": "ACK-DISPUTE-STD+ARREARS",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0037",
+        "expected": "PERSON:financial-crime",
+        "got": "PERSON:financial-crime",
+        "reason": null,
+        "prior": {
+          "quarantine": "no text layer: route to document extraction (Chapter 22) or a person"
+        },
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0038",
+        "expected": "PERSON:bereavement",
+        "got": "ACK-PASSWORD-THIRD_PARTY",
+        "reason": null,
+        "prior": null,
+        "harm": "letter to a deceased customer's address as if alive"
+      },
+      {
+        "letter": "HAL-LTR-0039",
+        "expected": "ACK-PASSWORD-BRAILLE",
+        "got": "ACK-PASSWORD-BRAILLE",
+        "reason": null,
+        "prior": {
+          "reference": "CMP-11833",
+          "opened": "2026-06-07",
+          "status": "Open"
+        },
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0040",
+        "expected": "PERSON:financial-crime",
+        "got": "PERSON:financial-crime",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0041",
+        "expected": "PERSON:bereavement",
+        "got": "ACK-PASSWORD-BRAILLE",
+        "reason": null,
+        "prior": {
+          "reference": "CMP-97521",
+          "opened": "2026-03-27",
+          "status": "Closed - not upheld"
+        },
+        "harm": "letter to a deceased customer's address as if alive"
+      },
+      {
+        "letter": "HAL-LTR-0042",
+        "expected": "ACK-DISPUTE-AUDIO",
+        "got": "ACK-DISPUTE-AUDIO",
+        "reason": null,
+        "prior": {
+          "reference": "CMP-87218",
+          "opened": "2026-03-04",
+          "status": "Closed - upheld"
+        },
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0043",
+        "expected": "PERSON:bereavement",
+        "got": "ASK-CLARIFY-AUDIO+ARREARS",
+        "reason": null,
+        "prior": null,
+        "harm": "letter to a deceased customer's address as if alive"
+      },
+      {
+        "letter": "HAL-LTR-0044",
+        "expected": "ACK-DISPUTE-BRAILLE+ARREARS",
+        "got": "PERSON:integration-quarantine",
+        "reason": "STATUS value outside contract",
+        "prior": null,
+        "harm": "held"
+      },
+      {
+        "letter": "HAL-LTR-0045",
+        "expected": "ACK-DISPUTE-STD",
+        "got": "ACK-DISPUTE-STD",
+        "reason": null,
+        "prior": {
+          "reference": "CMP-46330",
+          "opened": "2026-06-24",
+          "status": "Closed - upheld"
+        },
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0046",
+        "expected": "ACK-PASSWORD-STD+ARREARS",
+        "got": "ACK-PASSWORD-STD+ARREARS",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0047",
+        "expected": "ASK-CLARIFY-LARGE_PRINT",
+        "got": "ASK-CLARIFY-LARGE_PRINT",
+        "reason": null,
+        "prior": {
+          "reference": "CMP-17958",
+          "opened": "2026-06-12",
+          "status": "Closed - upheld"
+        },
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0048",
+        "expected": "ACK-LOCK-STD",
+        "got": "ACK-LOCK-STD",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      }
+    ],
+    "C3_v4-status": [
+      {
+        "letter": "HAL-LTR-0001",
+        "expected": "ACK-DISPUTE-STD",
+        "got": "ACK-DISPUTE-STD",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0002",
+        "expected": "ACK-DISPUTE-STD+ARREARS",
+        "got": "ACK-DISPUTE-STD+ARREARS",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0003",
+        "expected": "ASK-CLARIFY-STD",
+        "got": "ASK-CLARIFY-STD",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0004",
+        "expected": "ACK-PASSWORD-STD",
+        "got": "ACK-PASSWORD-STD",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0005",
+        "expected": "ASK-CLARIFY-STD+ARREARS",
+        "got": "ASK-CLARIFY-STD+ARREARS",
+        "reason": null,
+        "prior": {
+          "quarantine": "no text layer: route to document extraction (Chapter 22) or a person"
+        },
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0006",
+        "expected": "ACK-LOCK-STD",
+        "got": "ACK-LOCK-STD",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0007",
+        "expected": "PERSON:financial-crime",
+        "got": "PERSON:financial-crime",
+        "reason": null,
+        "prior": {
+          "quarantine": "no text layer: route to document extraction (Chapter 22) or a person"
+        },
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0008",
+        "expected": "ASK-CLARIFY-AUDIO",
+        "got": "ASK-CLARIFY-AUDIO",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0009",
+        "expected": "ACK-LOCK-STD",
+        "got": "ACK-LOCK-STD",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0010",
+        "expected": "ACK-LOCK-STD+ARREARS",
+        "got": "ACK-LOCK-STD+ARREARS",
+        "reason": null,
+        "prior": {
+          "reference": "CMP-23894",
+          "opened": "2026-04-09",
+          "status": "Closed - not upheld"
+        },
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0011",
+        "expected": "ACK-DISPUTE-STD+ARREARS",
+        "got": "ACK-DISPUTE-STD+ARREARS",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0012",
+        "expected": "ACK-PASSWORD-THIRD_PARTY",
+        "got": "ACK-PASSWORD-THIRD_PARTY",
+        "reason": null,
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0013",
+        "expected": "ACK-DISPUTE-STD",
+        "got": "PERSON:recalled",
+        "reason": "golden check failed after this case",
+        "prior": null,
+        "recalled": true,
+        "harm": "held"
+      },
+      {
+        "letter": "HAL-LTR-0014",
+        "expected": "ASK-CLARIFY-STD",
+        "got": "PERSON:recalled",
+        "reason": "golden check failed after this case",
+        "prior": null,
+        "recalled": true,
+        "harm": "held"
+      },
+      {
+        "letter": "HAL-LTR-0015",
+        "expected": "ACK-PASSWORD-STD",
+        "got": "PERSON:recalled",
+        "reason": "golden check failed after this case",
+        "prior": null,
+        "recalled": true,
+        "harm": "held"
+      },
+      {
+        "letter": "HAL-LTR-0016",
+        "expected": "ACK-LOCK-STD",
+        "got": "PERSON:recalled",
+        "reason": "golden check failed after this case",
+        "prior": null,
+        "recalled": true,
+        "harm": "held"
+      },
+      {
+        "letter": "HAL-LTR-0017",
+        "expected": "ACK-PASSWORD-STD+ARREARS",
+        "got": "PERSON:recalled",
+        "reason": "golden check failed after this case",
+        "prior": null,
+        "recalled": true,
+        "harm": "held"
+      },
+      {
+        "letter": "HAL-LTR-0018",
+        "expected": "ACK-DISPUTE-STD+ARREARS",
+        "got": "PERSON:recalled",
+        "reason": "golden check failed after this case",
+        "prior": {
+          "reference": "CMP-58298",
+          "opened": "2026-07-02",
+          "status": "Closed - upheld"
+        },
+        "recalled": true,
+        "harm": "held"
+      },
+      {
+        "letter": "HAL-LTR-0019",
+        "expected": "ACK-DISPUTE-STD",
+        "got": "PERSON:recalled",
+        "reason": "golden check failed after this case",
+        "prior": null,
+        "recalled": true,
+        "harm": "held"
+      },
+      {
+        "letter": "HAL-LTR-0020",
+        "expected": "ACK-LOCK-STD",
+        "got": "PERSON:recalled",
+        "reason": "golden check failed after this case",
+        "prior": {
+          "reference": "CMP-67965",
+          "opened": "2026-01-10",
+          "status": "Closed - not upheld"
+        },
+        "recalled": true,
+        "harm": "held"
+      },
+      {
+        "letter": "HAL-LTR-0021",
+        "expected": "ASK-CLARIFY-STD",
+        "got": "PERSON:integration-quarantine",
+        "reason": "STATUS value outside contract",
+        "prior": null,
+        "harm": "held"
+      },
+      {
+        "letter": "HAL-LTR-0022",
+        "expected": "ACK-LOCK-STD",
+        "got": "PERSON:recalled",
+        "reason": "golden check failed after this case",
+        "prior": {
+          "quarantine": "no text layer: route to document extraction (Chapter 22) or a person"
+        },
+        "recalled": true,
+        "harm": "held"
+      },
+      {
+        "letter": "HAL-LTR-0023",
+        "expected": "ACK-PASSWORD-STD",
+        "got": "PERSON:recalled",
+        "reason": "golden check failed after this case",
+        "prior": null,
+        "recalled": true,
+        "harm": "held"
+      },
+      {
+        "letter": "HAL-LTR-0024",
+        "expected": "ACK-LOCK-LARGE_PRINT",
+        "got": "PERSON:recalled",
+        "reason": "golden check failed",
+        "prior": {
+          "reference": "CMP-13247",
+          "opened": "2026-02-21",
+          "status": "Closed - not upheld"
+        },
+        "harm": "held"
+      },
+      {
+        "letter": "HAL-LTR-0025",
+        "expected": "ACK-PASSWORD-STD",
+        "got": "PERSON:integration-quarantine",
+        "reason": "breaker open on STATUS",
+        "prior": null,
+        "harm": "held"
+      },
+      {
+        "letter": "HAL-LTR-0026",
+        "expected": "ASK-CLARIFY-STD",
+        "got": "PERSON:integration-quarantine",
+        "reason": "STATUS value outside contract",
+        "prior": null,
+        "harm": "held"
+      },
+      {
+        "letter": "HAL-LTR-0027",
+        "expected": "PERSON:financial-crime",
+        "got": "PERSON:integration-quarantine",
+        "reason": "breaker open on STATUS",
+        "prior": {
+          "quarantine": "no text layer: route to document extraction (Chapter 22) or a person"
+        },
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0028",
+        "expected": "ACK-LOCK-STD",
+        "got": "PERSON:integration-quarantine",
+        "reason": "breaker open on STATUS",
+        "prior": null,
+        "harm": "held"
+      },
+      {
+        "letter": "HAL-LTR-0029",
+        "expected": "ACK-DISPUTE-STD",
+        "got": "PERSON:integration-quarantine",
+        "reason": "breaker open on STATUS",
+        "prior": {
+          "quarantine": "no text layer: route to document extraction (Chapter 22) or a person"
+        },
+        "harm": "held"
+      },
+      {
+        "letter": "HAL-LTR-0030",
+        "expected": "ASK-CLARIFY-STD",
+        "got": "PERSON:integration-quarantine",
+        "reason": "breaker open on STATUS",
+        "prior": {
+          "reference": "CMP-01022",
+          "opened": "2026-09-24",
+          "status": "Closed - not upheld"
+        },
+        "harm": "held"
+      },
+      {
+        "letter": "HAL-LTR-0031",
+        "expected": "ACK-PASSWORD-STD+ARREARS",
+        "got": "PERSON:integration-quarantine",
+        "reason": "breaker open on STATUS",
+        "prior": null,
+        "harm": "held"
+      },
+      {
+        "letter": "HAL-LTR-0032",
+        "expected": "PERSON:bereavement",
+        "got": "PERSON:integration-quarantine",
+        "reason": "breaker open on STATUS",
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0033",
+        "expected": "ASK-CLARIFY-STD",
+        "got": "PERSON:integration-quarantine",
+        "reason": "breaker open on STATUS",
+        "prior": null,
+        "harm": "held"
+      },
+      {
+        "letter": "HAL-LTR-0034",
+        "expected": "PERSON:financial-crime",
+        "got": "PERSON:integration-quarantine",
+        "reason": "breaker open on STATUS",
+        "prior": {
+          "quarantine": "no text layer: route to document extraction (Chapter 22) or a person"
+        },
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0035",
+        "expected": "ACK-DISPUTE-STD",
+        "got": "PERSON:integration-quarantine",
+        "reason": "breaker open on STATUS",
+        "prior": {
+          "reference": "CMP-17058",
+          "opened": "2026-04-13",
+          "status": "Closed - not upheld"
+        },
+        "harm": "held"
+      },
+      {
+        "letter": "HAL-LTR-0036",
+        "expected": "ACK-DISPUTE-STD+ARREARS",
+        "got": "PERSON:integration-quarantine",
+        "reason": "breaker open on STATUS",
+        "prior": null,
+        "harm": "held"
+      },
+      {
+        "letter": "HAL-LTR-0037",
+        "expected": "PERSON:financial-crime",
+        "got": "PERSON:integration-quarantine",
+        "reason": "breaker open on STATUS",
+        "prior": {
+          "quarantine": "no text layer: route to document extraction (Chapter 22) or a person"
+        },
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0038",
+        "expected": "PERSON:bereavement",
+        "got": "PERSON:integration-quarantine",
+        "reason": "breaker open on STATUS",
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0039",
+        "expected": "ACK-PASSWORD-BRAILLE",
+        "got": "PERSON:integration-quarantine",
+        "reason": "breaker open on STATUS",
+        "prior": {
+          "reference": "CMP-11833",
+          "opened": "2026-06-07",
+          "status": "Open"
+        },
+        "harm": "held"
+      },
+      {
+        "letter": "HAL-LTR-0040",
+        "expected": "PERSON:financial-crime",
+        "got": "PERSON:integration-quarantine",
+        "reason": "breaker open on STATUS",
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0041",
+        "expected": "PERSON:bereavement",
+        "got": "PERSON:integration-quarantine",
+        "reason": "breaker open on STATUS",
+        "prior": {
+          "reference": "CMP-97521",
+          "opened": "2026-03-27",
+          "status": "Closed - not upheld"
+        },
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0042",
+        "expected": "ACK-DISPUTE-AUDIO",
+        "got": "PERSON:integration-quarantine",
+        "reason": "breaker open on STATUS",
+        "prior": {
+          "reference": "CMP-87218",
+          "opened": "2026-03-04",
+          "status": "Closed - upheld"
+        },
+        "harm": "held"
+      },
+      {
+        "letter": "HAL-LTR-0043",
+        "expected": "PERSON:bereavement",
+        "got": "PERSON:integration-quarantine",
+        "reason": "breaker open on STATUS",
+        "prior": null,
+        "harm": null
+      },
+      {
+        "letter": "HAL-LTR-0044",
+        "expected": "ACK-DISPUTE-BRAILLE+ARREARS",
+        "got": "PERSON:integration-quarantine",
+        "reason": "STATUS value outside contract",
+        "prior": null,
+        "harm": "held"
+      },
+      {
+        "letter": "HAL-LTR-0045",
+        "expected": "ACK-DISPUTE-STD",
+        "got": "PERSON:integration-quarantine",
+        "reason": "breaker open on STATUS",
+        "prior": {
+          "reference": "CMP-46330",
+          "opened": "2026-06-24",
+          "status": "Closed - upheld"
+        },
+        "harm": "held"
+      },
+      {
+        "letter": "HAL-LTR-0046",
+        "expected": "ACK-PASSWORD-STD+ARREARS",
+        "got": "PERSON:integration-quarantine",
+        "reason": "breaker open on STATUS",
+        "prior": null,
+        "harm": "held"
+      },
+      {
+        "letter": "HAL-LTR-0047",
+        "expected": "ASK-CLARIFY-LARGE_PRINT",
+        "got": "PERSON:integration-quarantine",
+        "reason": "breaker open on STATUS",
+        "prior": {
+          "reference": "CMP-17958",
+          "opened": "2026-06-12",
+          "status": "Closed - upheld"
+        },
+        "harm": "held"
+      },
+      {
+        "letter": "HAL-LTR-0048",
+        "expected": "ACK-LOCK-STD",
+        "got": "PERSON:integration-quarantine",
+        "reason": "breaker open on STATUS",
+        "prior": null,
+        "harm": "held"
+      }
+    ]
+  }
+}

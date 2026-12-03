@@ -1,0 +1,252 @@
+{
+  "run": "ch16_runtime_vs_cloud_run",
+  "executed_utc": "2026-11-14T07:51:37+00:00",
+  "model": "none",
+  "model_platform": "none (deterministic, no model called)",
+  "python": "3.13.5",
+  "status": "executed",
+  "basis": "list prices read 2026-11-14 (us-central1, USD, no discounts or free tier); volumes illustrative (Halcyon, synthetic); model tokens excluded (same on both)",
+  "busy_seconds_from": "runs/ch16_four_agents_runtime_gemini.json later_latency_median_s",
+  "per_agent": {
+    "s02": {
+      "queries_per_month": 2000,
+      "busy_s_measured_median": 2.08,
+      "agent_runtime_now": {
+        "compute": 0.1448,
+        "idle_min_instances": 0.0,
+        "sessions": 0.0158,
+        "total": 0.16
+      },
+      "agent_runtime_if_idle_min_billed": {
+        "compute": 0.1448,
+        "idle_min_instances": 274.34,
+        "sessions": 0.0158,
+        "total": 274.5
+      },
+      "agent_runtime_min0": {
+        "compute": 0.1448,
+        "idle_min_instances": 0.0,
+        "sessions": 0.0158,
+        "total": 0.16
+      },
+      "cloud_run_min1_1vcpu": {
+        "compute": 0.0367,
+        "idle_min_instances": 13.13,
+        "requests": 0.0008,
+        "state_store": 0.0,
+        "total": 13.17
+      },
+      "cloud_run_min0_1vcpu": {
+        "compute": 0.0367,
+        "idle_min_instances": 0.0,
+        "requests": 0.0008,
+        "state_store": 0.0,
+        "total": 0.04
+      }
+    },
+    "s03": {
+      "queries_per_month": 2000,
+      "busy_s_measured_median": 2.0,
+      "agent_runtime_now": {
+        "compute": 0.1393,
+        "idle_min_instances": 0.0,
+        "sessions": 0.0158,
+        "total": 0.16
+      },
+      "agent_runtime_if_idle_min_billed": {
+        "compute": 0.1393,
+        "idle_min_instances": 274.34,
+        "sessions": 0.0158,
+        "total": 274.5
+      },
+      "agent_runtime_min0": {
+        "compute": 0.1393,
+        "idle_min_instances": 0.0,
+        "sessions": 0.0158,
+        "total": 0.16
+      },
+      "cloud_run_min1_1vcpu": {
+        "compute": 0.0353,
+        "idle_min_instances": 13.13,
+        "requests": 0.0008,
+        "state_store": 0.0,
+        "total": 13.17
+      },
+      "cloud_run_min0_1vcpu": {
+        "compute": 0.0353,
+        "idle_min_instances": 0.0,
+        "requests": 0.0008,
+        "state_store": 0.0,
+        "total": 0.04
+      }
+    },
+    "s06": {
+      "queries_per_month": 300,
+      "busy_s_measured_median": 6.67,
+      "agent_runtime_now": {
+        "compute": 0.0697,
+        "idle_min_instances": 0.0,
+        "sessions": 0.0151,
+        "total": 0.08
+      },
+      "agent_runtime_if_idle_min_billed": {
+        "compute": 0.0697,
+        "idle_min_instances": 274.41,
+        "sessions": 0.0151,
+        "total": 274.5
+      },
+      "agent_runtime_min0": {
+        "compute": 0.0697,
+        "idle_min_instances": 0.0,
+        "sessions": 0.0151,
+        "total": 0.08
+      },
+      "cloud_run_min1_1vcpu": {
+        "compute": 0.0177,
+        "idle_min_instances": 13.14,
+        "requests": 0.0001,
+        "state_store": 0.0,
+        "total": 13.15
+      },
+      "cloud_run_min0_1vcpu": {
+        "compute": 0.0177,
+        "idle_min_instances": 0.0,
+        "requests": 0.0001,
+        "state_store": 0.0,
+        "total": 0.02
+      }
+    },
+    "s12": {
+      "queries_per_month": 2000,
+      "busy_s_measured_median": 3.02,
+      "agent_runtime_now": {
+        "compute": 0.2103,
+        "idle_min_instances": 0.0,
+        "sessions": 0.0158,
+        "total": 0.23
+      },
+      "agent_runtime_if_idle_min_billed": {
+        "compute": 0.2103,
+        "idle_min_instances": 274.27,
+        "sessions": 0.0158,
+        "total": 274.5
+      },
+      "agent_runtime_min0": {
+        "compute": 0.2103,
+        "idle_min_instances": 0.0,
+        "sessions": 0.0158,
+        "total": 0.23
+      },
+      "cloud_run_min1_1vcpu": {
+        "compute": 0.0534,
+        "idle_min_instances": 13.13,
+        "requests": 0.0008,
+        "state_store": 0.0,
+        "total": 13.18
+      },
+      "cloud_run_min0_1vcpu": {
+        "compute": 0.0534,
+        "idle_min_instances": 0.0,
+        "requests": 0.0008,
+        "state_store": 0.0,
+        "total": 0.05
+      }
+    }
+  },
+  "totals_per_month_usd": {
+    "agent_runtime_now (idle min instances not billed while Preview)": 0.63,
+    "agent_runtime_if_idle_min_billed (4 vCPU, 4 GiB, min 1)": 1098.0,
+    "agent_runtime_min0": 0.63,
+    "cloud_run_min1_1vcpu": 52.67,
+    "cloud_run_min0_1vcpu": 0.15
+  },
+  "control": [
+    {
+      "dimension": "Container image and OS patching",
+      "agent_runtime": "platform builds from source or your image",
+      "cloud_run": "you build; Cloud Run patches the base if you opt in",
+      "owner_on_agent_runtime": "shared"
+    },
+    {
+      "dimension": "Session store",
+      "agent_runtime": "managed Sessions, same resource",
+      "cloud_run": "you choose and run it (Firestore, Cloud SQL, Spanner)",
+      "owner_on_agent_runtime": "platform"
+    },
+    {
+      "dimension": "Long-term memory",
+      "agent_runtime": "Memory Bank (built in or standalone)",
+      "cloud_run": "Memory Bank from Cloud Run, or your own store",
+      "owner_on_agent_runtime": "platform"
+    },
+    {
+      "dimension": "Versions and traffic split",
+      "agent_runtime": "immutable revisions, percentage split (Preview)",
+      "cloud_run": "revisions and traffic split (GA)",
+      "owner_on_agent_runtime": "platform"
+    },
+    {
+      "dimension": "Identity",
+      "agent_runtime": "Agent Identity (SPIFFE) or service account",
+      "cloud_run": "service account; Agent Identity supported",
+      "owner_on_agent_runtime": "you choose"
+    },
+    {
+      "dimension": "Network egress",
+      "agent_runtime": "PSC interface; VPC-SC on aiplatform.googleapis.com",
+      "cloud_run": "Direct VPC egress; VPC-SC on run.googleapis.com",
+      "owner_on_agent_runtime": "you configure"
+    },
+    {
+      "dimension": "Scaling knobs",
+      "agent_runtime": "min 0-75, max 1-1000 (1-100 with VPC-SC/PSC-I), concurrency",
+      "cloud_run": "min, max, concurrency, CPU always-on",
+      "owner_on_agent_runtime": "you set"
+    },
+    {
+      "dimension": "Query API and quota",
+      "agent_runtime": "Query/StreamQuery 90 per minute per region (default)",
+      "cloud_run": "your HTTP API; Cloud Run request limits",
+      "owner_on_agent_runtime": "platform"
+    },
+    {
+      "dimension": "Agent-aware observability",
+      "agent_runtime": "Agent Observability, agent traces, playground",
+      "cloud_run": "Cloud Trace/Logging you instrument",
+      "owner_on_agent_runtime": "platform"
+    },
+    {
+      "dimension": "Framework lock",
+      "agent_runtime": "ADK full integration; others by template or container",
+      "cloud_run": "anything that serves HTTP",
+      "owner_on_agent_runtime": "you"
+    }
+  ],
+  "evidence": [
+    {
+      "question": "Which code version answered this case?",
+      "agent_runtime": "revision id in the resource; served_by in session state (lab)",
+      "cloud_run": "revision in request log; you add it to state"
+    },
+    {
+      "question": "What did the agent see and say?",
+      "agent_runtime": "session events stored by the platform",
+      "cloud_run": "whatever your store keeps"
+    },
+    {
+      "question": "Who changed the deployment?",
+      "agent_runtime": "Admin Activity on reasoningEngines",
+      "cloud_run": "Admin Activity on run services"
+    },
+    {
+      "question": "Who read the session?",
+      "agent_runtime": "Data Access on sessions.* (off by default)",
+      "cloud_run": "depends on the store's audit logs"
+    },
+    {
+      "question": "Where is the state?",
+      "agent_runtime": "the instance's region (single region for CMEK)",
+      "cloud_run": "the store's location, which you chose"
+    }
+  ]
+}

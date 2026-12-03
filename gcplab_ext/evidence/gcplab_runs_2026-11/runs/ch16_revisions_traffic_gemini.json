@@ -1,0 +1,44 @@
+{
+  "run": "ch16_revisions_traffic_gemini",
+  "executed_utc": "2026-11-14T08:00:07+00:00",
+  "model": "gemini-3.1-flash-lite",
+  "model_platform": "Vertex AI (Gemini Enterprise Agent Platform), location global",
+  "python": "3.13.5",
+  "status": "executed",
+  "sdk_client": "agentplatform.Client (v1 and v1beta1)",
+  "runtime_location": "us-central1",
+  "model_endpoint_location": "global",
+  "feature_stage": "Preview (revisions and traffic split)",
+  "data": "synthetic (Halcyon)",
+  "create_seconds": 157.4,
+  "update_seconds": 125.1,
+  "revisions": [
+    "projects/[project-number]/locations/us-central1/reasoningEngines/2552249337434341376/runtimeRevisions/1",
+    "projects/[project-number]/locations/us-central1/reasoningEngines/2552249337434341376/runtimeRevisions/2"
+  ],
+  "revision_states": [
+    "State.ACTIVE",
+    "State.ACTIVE"
+  ],
+  "always_latest_served_by": {
+    "r1": 0,
+    "r2": 4
+  },
+  "split_seconds": 11.1,
+  "split_queries": 20,
+  "split_errors": 0,
+  "split_served_by": {
+    "r1": 12,
+    "r2": 8
+  },
+  "split_correct": 19,
+  "rollback_seconds": 11.3,
+  "rollback_served_by": {
+    "r1": 8,
+    "r2": 0
+  },
+  "rollback_errors": 0,
+  "traffic_config_after": "traffic_split_always_latest=None traffic_split_manual=ReasoningEngineTrafficConfigTrafficSplitManual(\n  targets=[\n    ReasoningEngineTrafficConfigTrafficSplitManualTarget(\n      percent=100,\n      runtime_revision_name='projects/[project-number]/locations/us-central1/reasoningEngines/2552249337434341376/runtimeRevisions/1'\n    ),\n  ]\n)",
+  "deleted": true,
+  "runtimes_listed_after_delete": []
+}

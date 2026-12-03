@@ -1,0 +1,307 @@
+{
+  "classification": "EXECUTED-LOCAL synthetic logical-region experiment, not cloud failover",
+  "cases": [
+    {
+      "fault": "before_ledger",
+      "before": {
+        "phase": "accepted",
+        "refund_count": 0,
+        "refund_minor_units": 0,
+        "letters": [],
+        "audit": [
+          "accepted"
+        ]
+      },
+      "after": {
+        "phase": "closed",
+        "refund_count": 1,
+        "refund_minor_units": 3500,
+        "letters": [
+          [
+            1,
+            3500
+          ]
+        ],
+        "audit": [
+          "accepted",
+          "failover",
+          "refund",
+          "send_intent",
+          "reconciled"
+        ]
+      },
+      "final": {
+        "phase": "closed",
+        "refund_count": 1,
+        "refund_minor_units": 3500,
+        "letters": [
+          [
+            1,
+            3500
+          ]
+        ],
+        "audit": [
+          "accepted",
+          "failover",
+          "refund",
+          "send_intent",
+          "reconciled",
+          "failover"
+        ]
+      },
+      "stale_refused": true,
+      "owner": [
+        "A",
+        3
+      ],
+      "local_detection_to_disposition_ms": 11.759,
+      "local_admission_to_detection_ms": 0.416
+    },
+    {
+      "fault": "after_ledger_before_commit",
+      "before": {
+        "phase": "accepted",
+        "refund_count": 0,
+        "refund_minor_units": 0,
+        "letters": [],
+        "audit": [
+          "accepted"
+        ]
+      },
+      "after": {
+        "phase": "closed",
+        "refund_count": 1,
+        "refund_minor_units": 3500,
+        "letters": [
+          [
+            1,
+            3500
+          ]
+        ],
+        "audit": [
+          "accepted",
+          "failover",
+          "refund",
+          "send_intent",
+          "reconciled"
+        ]
+      },
+      "final": {
+        "phase": "closed",
+        "refund_count": 1,
+        "refund_minor_units": 3500,
+        "letters": [
+          [
+            1,
+            3500
+          ]
+        ],
+        "audit": [
+          "accepted",
+          "failover",
+          "refund",
+          "send_intent",
+          "reconciled",
+          "failover"
+        ]
+      },
+      "stale_refused": true,
+      "owner": [
+        "A",
+        3
+      ],
+      "local_detection_to_disposition_ms": 11.303,
+      "local_admission_to_detection_ms": 0.356
+    },
+    {
+      "fault": "after_refund_commit",
+      "before": {
+        "phase": "refunded",
+        "refund_count": 1,
+        "refund_minor_units": 3500,
+        "letters": [],
+        "audit": [
+          "accepted",
+          "refund"
+        ]
+      },
+      "after": {
+        "phase": "closed",
+        "refund_count": 1,
+        "refund_minor_units": 3500,
+        "letters": [
+          [
+            1,
+            3500
+          ]
+        ],
+        "audit": [
+          "accepted",
+          "refund",
+          "failover",
+          "send_intent",
+          "reconciled"
+        ]
+      },
+      "final": {
+        "phase": "closed",
+        "refund_count": 1,
+        "refund_minor_units": 3500,
+        "letters": [
+          [
+            1,
+            3500
+          ]
+        ],
+        "audit": [
+          "accepted",
+          "refund",
+          "failover",
+          "send_intent",
+          "reconciled",
+          "failover"
+        ]
+      },
+      "stale_refused": true,
+      "owner": [
+        "A",
+        3
+      ],
+      "local_detection_to_disposition_ms": 9.6,
+      "local_admission_to_detection_ms": 4.119
+    },
+    {
+      "fault": "after_intent",
+      "before": {
+        "phase": "unknown_letter",
+        "refund_count": 1,
+        "refund_minor_units": 3500,
+        "letters": [],
+        "audit": [
+          "accepted",
+          "refund",
+          "send_intent"
+        ]
+      },
+      "after": {
+        "phase": "unknown_letter",
+        "refund_count": 1,
+        "refund_minor_units": 3500,
+        "letters": [],
+        "audit": [
+          "accepted",
+          "refund",
+          "send_intent",
+          "failover"
+        ]
+      },
+      "final": {
+        "phase": "unknown_letter",
+        "refund_count": 1,
+        "refund_minor_units": 3500,
+        "letters": [],
+        "audit": [
+          "accepted",
+          "refund",
+          "send_intent",
+          "failover",
+          "failover"
+        ]
+      },
+      "stale_refused": true,
+      "owner": [
+        "A",
+        3
+      ],
+      "local_detection_to_disposition_ms": 5.285,
+      "local_admission_to_detection_ms": 4.988
+    },
+    {
+      "fault": "after_letter_effect",
+      "before": {
+        "phase": "unknown_letter",
+        "refund_count": 1,
+        "refund_minor_units": 3500,
+        "letters": [
+          [
+            1,
+            3500
+          ]
+        ],
+        "audit": [
+          "accepted",
+          "refund",
+          "send_intent"
+        ]
+      },
+      "after": {
+        "phase": "closed",
+        "refund_count": 1,
+        "refund_minor_units": 3500,
+        "letters": [
+          [
+            1,
+            3500
+          ]
+        ],
+        "audit": [
+          "accepted",
+          "refund",
+          "send_intent",
+          "failover",
+          "reconciled"
+        ]
+      },
+      "final": {
+        "phase": "closed",
+        "refund_count": 1,
+        "refund_minor_units": 3500,
+        "letters": [
+          [
+            1,
+            3500
+          ]
+        ],
+        "audit": [
+          "accepted",
+          "refund",
+          "send_intent",
+          "failover",
+          "reconciled",
+          "failover"
+        ]
+      },
+      "stale_refused": true,
+      "owner": [
+        "A",
+        3
+      ],
+      "local_detection_to_disposition_ms": 5.666,
+      "local_admission_to_detection_ms": 4.758
+    }
+  ],
+  "backup": {
+    "restored": [
+      [
+        "c1"
+      ]
+    ],
+    "primary": [
+      [
+        "c1"
+      ],
+      [
+        "c2"
+      ]
+    ],
+    "integrity": "ok",
+    "missing_acknowledged_ids": [
+      "c2"
+    ]
+  },
+  "burn": {
+    "fast": "PAGE_FAST",
+    "slow": "PAGE_SLOW",
+    "missing": "INSUFFICIENT_DATA"
+  }
+}

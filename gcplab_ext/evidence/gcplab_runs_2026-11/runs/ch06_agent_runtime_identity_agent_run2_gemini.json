@@ -1,0 +1,94 @@
+{
+  "run": "ch06_agent_runtime_identity_agent_run2_gemini",
+  "executed_utc": "2026-11-10T00:46:19+00:00",
+  "model": "gemini-3.1-flash-lite",
+  "model_platform": "Vertex AI (Gemini Enterprise Agent Platform), location global",
+  "python": "3.13.5",
+  "status": "executed",
+  "identity_requested": "AGENT_IDENTITY",
+  "location": "us-central1",
+  "api_version": "v1beta1",
+  "deploy_mode": "source_packages (inline tarball, no staging bucket)",
+  "create_seconds": 136.2,
+  "resource_name": "projects/[project-number]/locations/us-central1/reasoningEngines/3336711301433917440",
+  "spec_identity_type": "IdentityType.AGENT_IDENTITY",
+  "effective_identity": "agents.global.proj-[project-number].system.id.goog/resources/aiplatform/projects/[project-number]/locations/us-central1/reasoningEngines/3336711301433917440",
+  "service_account_field_set": false,
+  "probes": {
+    "whoami": {
+      "credential_class": "google.auth.compute_engine.credentials.Credentials",
+      "runtime": "Agent Runtime",
+      "mtls_env_present": [
+        "GOOGLE_API_CERTIFICATE_CONFIG"
+      ],
+      "project_known": true,
+      "token": {
+        "expires_in_s": 0,
+        "scopes": [],
+        "tokeninfo_http": 400
+      },
+      "metadata_identity": {
+        "domain": "appspot.gserviceaccount.com",
+        "http": 200,
+        "local_part_class": "named"
+      }
+    },
+    "whoami_seconds": 0.5,
+    "model": {
+      "ok": true,
+      "model_version": "gemini-3.1-flash-lite",
+      "text": "Ok.",
+      "latency_s": 0.83
+    },
+    "model_seconds": 1.5,
+    "perms": {
+      "held": {
+        "resourcemanager.projects.getIamPolicy": false,
+        "storage.objects.get": false,
+        "bigquery.tables.getData": false,
+        "aiplatform.reasoningEngines.query": false,
+        "iam.serviceAccountKeys.create": false,
+        "iam.serviceAccounts.getAccessToken": false,
+        "aiplatform.endpoints.predict": false
+      },
+      "http": 401
+    },
+    "perms_seconds": 0.3,
+    "perms_mtls": {
+      "held": {
+        "iam.serviceAccounts.getAccessToken": false,
+        "aiplatform.endpoints.predict": true,
+        "iam.serviceAccountKeys.create": false,
+        "resourcemanager.projects.getIamPolicy": false,
+        "storage.objects.get": false,
+        "aiplatform.reasoningEngines.query": false,
+        "bigquery.tables.getData": false
+      },
+      "host": "cloudresourcemanager.mtls.googleapis.com",
+      "mtls_configured": true,
+      "http": 200
+    },
+    "perms_mtls_seconds": 0.3,
+    "egress": {
+      "google_204": {
+        "seconds": 0.02,
+        "reached": true,
+        "http": 204
+      },
+      "third_party_model_api": {
+        "seconds": 0.09,
+        "http": 401,
+        "reached": true
+      },
+      "example_com": {
+        "reached": true,
+        "http": 200,
+        "seconds": 0.08
+      }
+    },
+    "egress_seconds": 0.3
+  },
+  "deleted": true,
+  "delete_seconds": 0.2,
+  "remaining_after_delete": []
+}

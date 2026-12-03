@@ -1,0 +1,1556 @@
+{
+ "chapter": 41,
+ "simulated": true,
+ "model": "none",
+ "classifier": {
+  "flow": "flow.json",
+  "steps": 15,
+  "designed_agents_before": 7,
+  "counts": {
+   "CODE": 6,
+   "RULE": 5,
+   "SMALL_MODEL": 1,
+   "GEMINI_CALL": 2,
+   "AGENT": 1,
+   "HUMAN": 0
+  },
+  "deterministic_steps": 11,
+  "model_steps": 4,
+  "agents_after": 1
+ },
+ "reconciliation": {
+  "ch33_components": [
+   "S02 classifier",
+   "S03 notes reader",
+   "S06 document reader",
+   "S12 drafting",
+   "Supervisor",
+   "Platform"
+  ],
+  "ch35_boundary": [
+   "S02 classifier :: gemini-3.1-flash-lite@global, prompt kyc-classify 1.4",
+   "S03 notes reader :: gemini-3.5-flash@europe-west2, thinking low, prompt kyc-notes 2.1",
+   "S06 document reader :: deterministic checks 3.2 + gemini-3.5-flash, thinking low",
+   "S12 drafting :: gemini-3.5-flash, dynamic, prompt kyc-draft 2.3.0, cached prefix",
+   "Supervisor :: gemini-3.5-flash, thinking low, prompt kyc-sup 1.2",
+   "Rules D1-D5 and router :: kyc-rules 1.1",
+   "Policy corpus and index :: POL-KYC 2026-10, chunker 2, index build 14",
+   "Gateway :: rate card 2026-11-14.1, budgets",
+   "Evaluation harness :: kyc-eval 600 cases, judge J1"
+  ],
+  "gateway_global_routes": [
+   "letter-reader -> claude-sonnet-4-6@anthropic",
+   "letter-reader -> gemini-3.1-flash-lite@global",
+   "noc-loop-agent -> gemini-3.1-flash-lite@global"
+  ],
+  "findings": [
+   {
+    "id": "RC-1",
+    "kind": "label collision",
+    "text": "Chapter 33 calls S03 'notes reader'; Chapter 13's S03 is 'Extract named fields from letters and attachments'"
+   },
+   {
+    "id": "RC-1",
+    "kind": "label collision",
+    "text": "Chapter 33 calls S06 'document reader'; Chapter 13's S06 is 'Triage adverse-media hits for relevance and gather the evidence'"
+   },
+   {
+    "id": "RC-2",
+    "kind": "route outside the UK commitment",
+    "text": "S02 classifier :: gemini-3.1-flash-lite@global, prompt kyc-classify 1.4; letter-reader -> claude-sonnet-4-6@anthropic; letter-reader -> gemini-3.1-flash-lite@global; noc-loop-agent -> gemini-3.1-flash-lite@global"
+   },
+   {
+    "id": "RC-3",
+    "kind": "model step missing from records",
+    "text": "S06 'Triage adverse-media hits for relevance and gather the evidence' (Chapter 13's only AGENT): missing from Chapter 33's cost lines: yes; missing from Chapter 35's boundary: yes"
+   }
+  ]
+ },
+ "checks": {
+  "as_recorded": {
+   "version": "0.9 (as recorded)",
+   "components": 18,
+   "model_steps": 6,
+   "deterministic": 11,
+   "human": 1,
+   "checks": [
+    {
+     "id": "D1",
+     "chapter": 41,
+     "rule": "Every component cites a decision record that exists",
+     "pass": true,
+     "failing": []
+    },
+    {
+     "id": "D2",
+     "chapter": 13,
+     "rule": "Every step's class equals the autonomy classifier's",
+     "pass": true,
+     "failing": []
+    },
+    {
+     "id": "D3",
+     "chapter": 13,
+     "rule": "No decision step is given to a model",
+     "pass": true,
+     "failing": []
+    },
+    {
+     "id": "D4",
+     "chapter": 8,
+     "rule": "Every component, store and model route is in europe-west2",
+     "pass": false,
+     "failing": [
+      "S02"
+     ]
+    },
+    {
+     "id": "D5",
+     "chapter": 7,
+     "rule": "Every runtime and store is inside the perimeter",
+     "pass": true,
+     "failing": []
+    },
+    {
+     "id": "D6",
+     "chapter": 6,
+     "rule": "Every component has its own principal (shared only by deterministic steps of one service)",
+     "pass": true,
+     "failing": []
+    },
+    {
+     "id": "D7",
+     "chapter": 26,
+     "rule": "Every model call goes through the gateway on an allowed route",
+     "pass": true,
+     "failing": []
+    },
+    {
+     "id": "D8",
+     "chapter": 24,
+     "rule": "Every tool is reached through an MCP server with a scope",
+     "pass": true,
+     "failing": []
+    },
+    {
+     "id": "D9",
+     "chapter": 18,
+     "rule": "Every irreversible action waits for a named human approval",
+     "pass": true,
+     "failing": []
+    },
+    {
+     "id": "D10",
+     "chapter": 30,
+     "rule": "Every model step has an evaluation set and an owner",
+     "pass": true,
+     "failing": []
+    },
+    {
+     "id": "D11",
+     "chapter": 35,
+     "rule": "Every model step and deciding rule is inside the validated boundary",
+     "pass": false,
+     "failing": [
+      "S06"
+     ]
+    },
+    {
+     "id": "D12",
+     "chapter": 33,
+     "rule": "Every model step has a line in the cost per case",
+     "pass": false,
+     "failing": [
+      "S06"
+     ]
+    },
+    {
+     "id": "D13",
+     "chapter": 29,
+     "rule": "Every model step has a lower rung on the ladder",
+     "pass": true,
+     "failing": []
+    },
+    {
+     "id": "D14",
+     "chapter": 15,
+     "rule": "Every prompt is registered at a version",
+     "pass": true,
+     "failing": []
+    },
+    {
+     "id": "D15",
+     "chapter": 32,
+     "rule": "Every step emits a span with the case id",
+     "pass": true,
+     "failing": []
+    },
+    {
+     "id": "D16",
+     "chapter": 17,
+     "rule": "No customer data in long-term memory; web grounding off",
+     "pass": true,
+     "failing": []
+    }
+   ],
+   "passed": 13,
+   "admitted": false
+  },
+  "final": {
+   "version": "1.0",
+   "components": 18,
+   "model_steps": 6,
+   "deterministic": 11,
+   "human": 1,
+   "checks": [
+    {
+     "id": "D1",
+     "chapter": 41,
+     "rule": "Every component cites a decision record that exists",
+     "pass": true,
+     "failing": []
+    },
+    {
+     "id": "D2",
+     "chapter": 13,
+     "rule": "Every step's class equals the autonomy classifier's",
+     "pass": true,
+     "failing": []
+    },
+    {
+     "id": "D3",
+     "chapter": 13,
+     "rule": "No decision step is given to a model",
+     "pass": true,
+     "failing": []
+    },
+    {
+     "id": "D4",
+     "chapter": 8,
+     "rule": "Every component, store and model route is in europe-west2",
+     "pass": true,
+     "failing": []
+    },
+    {
+     "id": "D5",
+     "chapter": 7,
+     "rule": "Every runtime and store is inside the perimeter",
+     "pass": true,
+     "failing": []
+    },
+    {
+     "id": "D6",
+     "chapter": 6,
+     "rule": "Every component has its own principal (shared only by deterministic steps of one service)",
+     "pass": true,
+     "failing": []
+    },
+    {
+     "id": "D7",
+     "chapter": 26,
+     "rule": "Every model call goes through the gateway on an allowed route",
+     "pass": true,
+     "failing": []
+    },
+    {
+     "id": "D8",
+     "chapter": 24,
+     "rule": "Every tool is reached through an MCP server with a scope",
+     "pass": true,
+     "failing": []
+    },
+    {
+     "id": "D9",
+     "chapter": 18,
+     "rule": "Every irreversible action waits for a named human approval",
+     "pass": true,
+     "failing": []
+    },
+    {
+     "id": "D10",
+     "chapter": 30,
+     "rule": "Every model step has an evaluation set and an owner",
+     "pass": true,
+     "failing": []
+    },
+    {
+     "id": "D11",
+     "chapter": 35,
+     "rule": "Every model step and deciding rule is inside the validated boundary",
+     "pass": true,
+     "failing": []
+    },
+    {
+     "id": "D12",
+     "chapter": 33,
+     "rule": "Every model step has a line in the cost per case",
+     "pass": true,
+     "failing": []
+    },
+    {
+     "id": "D13",
+     "chapter": 29,
+     "rule": "Every model step has a lower rung on the ladder",
+     "pass": true,
+     "failing": []
+    },
+    {
+     "id": "D14",
+     "chapter": 15,
+     "rule": "Every prompt is registered at a version",
+     "pass": true,
+     "failing": []
+    },
+    {
+     "id": "D15",
+     "chapter": 32,
+     "rule": "Every step emits a span with the case id",
+     "pass": true,
+     "failing": []
+    },
+    {
+     "id": "D16",
+     "chapter": 17,
+     "rule": "No customer data in long-term memory; web grounding off",
+     "pass": true,
+     "failing": []
+    }
+   ],
+   "passed": 16,
+   "admitted": true
+  },
+  "injected": {
+   "version": "1.0 + unrecorded step",
+   "components": 19,
+   "model_steps": 7,
+   "deterministic": 11,
+   "human": 1,
+   "checks": [
+    {
+     "id": "D1",
+     "chapter": 41,
+     "rule": "Every component cites a decision record that exists",
+     "pass": false,
+     "failing": [
+      "S12T"
+     ]
+    },
+    {
+     "id": "D2",
+     "chapter": 13,
+     "rule": "Every step's class equals the autonomy classifier's",
+     "pass": true,
+     "failing": []
+    },
+    {
+     "id": "D3",
+     "chapter": 13,
+     "rule": "No decision step is given to a model",
+     "pass": true,
+     "failing": []
+    },
+    {
+     "id": "D4",
+     "chapter": 8,
+     "rule": "Every component, store and model route is in europe-west2",
+     "pass": true,
+     "failing": []
+    },
+    {
+     "id": "D5",
+     "chapter": 7,
+     "rule": "Every runtime and store is inside the perimeter",
+     "pass": true,
+     "failing": []
+    },
+    {
+     "id": "D6",
+     "chapter": 6,
+     "rule": "Every component has its own principal (shared only by deterministic steps of one service)",
+     "pass": true,
+     "failing": []
+    },
+    {
+     "id": "D7",
+     "chapter": 26,
+     "rule": "Every model call goes through the gateway on an allowed route",
+     "pass": false,
+     "failing": [
+      "S12T"
+     ]
+    },
+    {
+     "id": "D8",
+     "chapter": 24,
+     "rule": "Every tool is reached through an MCP server with a scope",
+     "pass": true,
+     "failing": []
+    },
+    {
+     "id": "D9",
+     "chapter": 18,
+     "rule": "Every irreversible action waits for a named human approval",
+     "pass": true,
+     "failing": []
+    },
+    {
+     "id": "D10",
+     "chapter": 30,
+     "rule": "Every model step has an evaluation set and an owner",
+     "pass": false,
+     "failing": [
+      "S12T"
+     ]
+    },
+    {
+     "id": "D11",
+     "chapter": 35,
+     "rule": "Every model step and deciding rule is inside the validated boundary",
+     "pass": false,
+     "failing": [
+      "S12T"
+     ]
+    },
+    {
+     "id": "D12",
+     "chapter": 33,
+     "rule": "Every model step has a line in the cost per case",
+     "pass": false,
+     "failing": [
+      "S12T"
+     ]
+    },
+    {
+     "id": "D13",
+     "chapter": 29,
+     "rule": "Every model step has a lower rung on the ladder",
+     "pass": false,
+     "failing": [
+      "S12T"
+     ]
+    },
+    {
+     "id": "D14",
+     "chapter": 15,
+     "rule": "Every prompt is registered at a version",
+     "pass": false,
+     "failing": [
+      "S12T"
+     ]
+    },
+    {
+     "id": "D15",
+     "chapter": 32,
+     "rule": "Every step emits a span with the case id",
+     "pass": true,
+     "failing": []
+    },
+    {
+     "id": "D16",
+     "chapter": 17,
+     "rule": "No customer data in long-term memory; web grounding off",
+     "pass": true,
+     "failing": []
+    }
+   ],
+   "passed": 9,
+   "admitted": false
+  }
+ },
+ "cost": {
+  "ch33_after_levers": 0.056587,
+  "s02_global": 0.000255,
+  "s02_uk": 0.00153,
+  "agent_per_invocation": 0.005651,
+  "agent_per_invocation_with_thinking": 0.011868,
+  "media_hit_share_assumed": 0.2,
+  "added_per_case": 0.003649,
+  "final_mean": 0.060236,
+  "change_pct": 6.4
+ },
+ "case_final": {
+  "case": "HAL-KYC-K01 (synthetic; application K01)",
+  "deliveries": 2,
+  "cases_created": 1,
+  "hops": [
+   {
+    "n": 1,
+    "step": "S01",
+    "principal": "sa-spine",
+    "door": "mcp halcyon-cases.claim_case",
+    "region": "europe-west2",
+    "trace": "b4d63f95c15df4ab44d7f1ac0e38cb8d",
+    "case": "HAL-KYC-K01",
+    "ok": true,
+    "detail": "delivery 1: case claimed",
+    "usd": 0.0,
+    "chain": "2d1e271e2a2e9840"
+   },
+   {
+    "n": 2,
+    "step": "S01",
+    "principal": "sa-spine",
+    "door": "mcp halcyon-cases.claim_case",
+    "region": "europe-west2",
+    "trace": "b4d63f95c15df4ab44d7f1ac0e38cb8d",
+    "case": "HAL-KYC-K01",
+    "ok": true,
+    "detail": "delivery 2: 409 already claimed, execution ends",
+    "usd": 0.0,
+    "chain": "db1c3d7286af5410"
+   },
+   {
+    "n": 3,
+    "step": "S02",
+    "principal": "ag-classifier",
+    "door": "gateway -> agent-runtime",
+    "region": "europe-west2",
+    "trace": "b4d63f95c15df4ab44d7f1ac0e38cb8d",
+    "case": "HAL-KYC-K01",
+    "ok": true,
+    "detail": "stratum standard_retail (simulated output)",
+    "usd": 0.00063,
+    "chain": "15db00dcc99c6023"
+   },
+   {
+    "n": 4,
+    "step": "S03",
+    "principal": "ag-reader",
+    "door": "gateway -> agent-runtime",
+    "region": "europe-west2",
+    "trace": "b4d63f95c15df4ab44d7f1ac0e38cb8d",
+    "case": "HAL-KYC-K01",
+    "ok": true,
+    "detail": "fields valid against kyc-notes 1.1.0 (simulated output)",
+    "usd": 0.001894,
+    "chain": "8ebac2a029ebd4b4"
+   },
+   {
+    "n": 5,
+    "step": "S03D",
+    "principal": "ag-doc-reader",
+    "door": "mcp halcyon-docs + gateway",
+    "region": "europe-west2",
+    "trace": "b4d63f95c15df4ab44d7f1ac0e38cb8d",
+    "case": "HAL-KYC-K01",
+    "ok": true,
+    "detail": "passport read (simulated output)",
+    "usd": 0.005973,
+    "chain": "5db0a3aea733b0e5"
+   },
+   {
+    "n": 6,
+    "step": "S03D",
+    "principal": "ag-doc-reader",
+    "door": "mcp halcyon-docs + gateway",
+    "region": "europe-west2",
+    "trace": "b4d63f95c15df4ab44d7f1ac0e38cb8d",
+    "case": "HAL-KYC-K01",
+    "ok": true,
+    "detail": "utility_bill read (simulated output)",
+    "usd": 0.005914,
+    "chain": "2bf782d80ad02ae3"
+   },
+   {
+    "n": 7,
+    "step": "S04",
+    "principal": "sa-rules",
+    "door": "internal",
+    "region": "europe-west2",
+    "trace": "b4d63f95c15df4ab44d7f1ac0e38cb8d",
+    "case": "HAL-KYC-K01",
+    "ok": true,
+    "detail": "rules D1-D5 passed=True (executed)",
+    "usd": 0.0,
+    "chain": "504dc146c3897c43"
+   },
+   {
+    "n": 8,
+    "step": "S05",
+    "principal": "sa-screening",
+    "door": "mcp screening.screen",
+    "region": "europe-west2",
+    "trace": "b4d63f95c15df4ab44d7f1ac0e38cb8d",
+    "case": "HAL-KYC-K01",
+    "ok": true,
+    "detail": "0 sanctions matches (simulated provider)",
+    "usd": 0.0,
+    "chain": "55202ecd5cec1bfc"
+   },
+   {
+    "n": 9,
+    "step": "S06",
+    "principal": "ag-media",
+    "door": "agent-runtime; mcp media.*; gateway",
+    "region": "europe-west2",
+    "trace": "b4d63f95c15df4ab44d7f1ac0e38cb8d",
+    "case": "HAL-KYC-K01",
+    "ok": true,
+    "detail": "2 hits, 0 relevant; 3 tool calls (simulated)",
+    "usd": 0.013959,
+    "chain": "592a9b1cecd50c1a"
+   },
+   {
+    "n": 10,
+    "step": "S07",
+    "principal": "sa-rules",
+    "door": "internal",
+    "region": "europe-west2",
+    "trace": "b4d63f95c15df4ab44d7f1ac0e38cb8d",
+    "case": "HAL-KYC-K01",
+    "ok": true,
+    "detail": "disposition clear (rule SD: no relevant hit)",
+    "usd": 0.0,
+    "chain": "4ae76f34e35aecce"
+   },
+   {
+    "n": 11,
+    "step": "S08",
+    "principal": "sa-rules",
+    "door": "internal",
+    "region": "europe-west2",
+    "trace": "b4d63f95c15df4ab44d7f1ac0e38cb8d",
+    "case": "HAL-KYC-K01",
+    "ok": true,
+    "detail": "risk score 10 (illustrative factor table)",
+    "usd": 0.0,
+    "chain": "867172d8bc0e2986"
+   },
+   {
+    "n": 12,
+    "step": "S09",
+    "principal": "sa-rules",
+    "door": "internal",
+    "region": "europe-west2",
+    "trace": "b4d63f95c15df4ab44d7f1ac0e38cb8d",
+    "case": "HAL-KYC-K01",
+    "ok": true,
+    "detail": "summary written from scored factors",
+    "usd": 0.0,
+    "chain": "428f853623f647bf"
+   },
+   {
+    "n": 13,
+    "step": "S10",
+    "principal": "sa-rules",
+    "door": "internal",
+    "region": "europe-west2",
+    "trace": "b4d63f95c15df4ab44d7f1ac0e38cb8d",
+    "case": "HAL-KYC-K01",
+    "ok": true,
+    "detail": "rating low",
+    "usd": 0.0,
+    "chain": "4bc38762fa7cbadc"
+   },
+   {
+    "n": 14,
+    "step": "S11",
+    "principal": "sa-retrieval",
+    "door": "vector search europe-west2 (restricts)",
+    "region": "europe-west2",
+    "trace": "b4d63f95c15df4ab44d7f1ac0e38cb8d",
+    "case": "HAL-KYC-K01",
+    "ok": true,
+    "detail": "chunks POL-KYC-03, POL-KYC-07 (simulated index)",
+    "usd": 0.0,
+    "chain": "4f286b2141d018ee"
+   },
+   {
+    "n": 15,
+    "step": "S12",
+    "principal": "ag-drafter",
+    "door": "gateway -> agent-runtime",
+    "region": "europe-west2",
+    "trace": "b4d63f95c15df4ab44d7f1ac0e38cb8d",
+    "case": "HAL-KYC-K01",
+    "ok": true,
+    "detail": "draft written",
+    "usd": 0.012639,
+    "chain": "d122f60d24d0d755"
+   },
+   {
+    "n": 16,
+    "step": "SUP",
+    "principal": "ag-supervisor",
+    "door": "gateway -> agent-runtime",
+    "region": "europe-west2",
+    "trace": "b4d63f95c15df4ab44d7f1ac0e38cb8d",
+    "case": "HAL-KYC-K01",
+    "ok": true,
+    "detail": "0 errors found",
+    "usd": 0.003432,
+    "chain": "900965f38c31541a"
+   },
+   {
+    "n": 17,
+    "step": "HR1",
+    "principal": "user:reviewer",
+    "door": "review queue",
+    "region": "europe-west2",
+    "trace": "b4d63f95c15df4ab44d7f1ac0e38cb8d",
+    "case": "HAL-KYC-K01",
+    "ok": true,
+    "detail": "route complete; reviewer approve (simulated reviewer)",
+    "usd": 0.0,
+    "chain": "e0209e4970830a43"
+   },
+   {
+    "n": 18,
+    "step": "S13",
+    "principal": "sa-rules",
+    "door": "internal",
+    "region": "europe-west2",
+    "trace": "b4d63f95c15df4ab44d7f1ac0e38cb8d",
+    "case": "HAL-KYC-K01",
+    "ok": true,
+    "detail": "template KYC-CONF-02, post",
+    "usd": 0.0,
+    "chain": "6ba2fa5f1cf5954e"
+   },
+   {
+    "n": 19,
+    "step": "S14",
+    "principal": "sa-comms",
+    "door": "mcp print-mail.send",
+    "region": "europe-west2",
+    "trace": "b4d63f95c15df4ab44d7f1ac0e38cb8d",
+    "case": "HAL-KYC-K01",
+    "ok": true,
+    "detail": "sent once (simulated print service), idempotency key K01:refresh:2026-11:send",
+    "usd": 0.0,
+    "chain": "12bd1a6a7b42b65a"
+   },
+   {
+    "n": 20,
+    "step": "S15",
+    "principal": "sa-spine",
+    "door": "mcp halcyon-cases.close_case",
+    "region": "europe-west2",
+    "trace": "b4d63f95c15df4ab44d7f1ac0e38cb8d",
+    "case": "HAL-KYC-K01",
+    "ok": true,
+    "detail": "closed; evidence record written",
+    "usd": 0.0,
+    "chain": "7d5f8862a53fd6c3"
+   }
+  ],
+  "hop_count": 20,
+  "all_ok": true,
+  "trace_ids": 1,
+  "model_calls": 9,
+  "case_usd": 0.044441,
+  "status": "closed",
+  "held_at": null,
+  "sends": 1,
+  "evidence_chain_head": "7d5f8862a53fd6c3a8fd18a1871950609895189abf08c1f1ea71edb4a82bc321",
+  "ledger": [
+   {
+    "step": "S02",
+    "route": "gemini-3.5-flash@europe-west2",
+    "calls": 1,
+    "in": 310,
+    "out": 12,
+    "usd": 0.00063
+   },
+   {
+    "step": "S03",
+    "route": "gemini-3.5-flash@europe-west2",
+    "calls": 1,
+    "in": 620,
+    "out": 88,
+    "usd": 0.001894
+   },
+   {
+    "step": "S03D",
+    "route": "gemini-3.5-flash@europe-west2",
+    "calls": 1,
+    "in": 3200,
+    "out": 70,
+    "usd": 0.005973
+   },
+   {
+    "step": "S03D",
+    "route": "gemini-3.5-flash@europe-west2",
+    "calls": 1,
+    "in": 3200,
+    "out": 64,
+    "usd": 0.005914
+   },
+   {
+    "step": "S06",
+    "route": "gemini-3.5-flash@europe-west2",
+    "calls": 3,
+    "in": 5940,
+    "out": 420,
+    "usd": 0.013959
+   },
+   {
+    "step": "S12",
+    "route": "gemini-3.5-flash@europe-west2",
+    "calls": 1,
+    "in": 6400,
+    "out": 210,
+    "usd": 0.012639
+   },
+   {
+    "step": "SUP",
+    "route": "gemini-3.5-flash@europe-west2",
+    "calls": 1,
+    "in": 1900,
+    "out": 30,
+    "usd": 0.003432
+   }
+  ],
+  "regions": [
+   "europe-west2"
+  ]
+ },
+ "case_injected_bypass": {
+  "case": "HAL-KYC-K01 (synthetic; application K01)",
+  "deliveries": 2,
+  "cases_created": 1,
+  "hops": [
+   {
+    "n": 1,
+    "step": "S01",
+    "principal": "sa-spine",
+    "door": "mcp halcyon-cases.claim_case",
+    "region": "europe-west2",
+    "trace": "b4d63f95c15df4ab44d7f1ac0e38cb8d",
+    "case": "HAL-KYC-K01",
+    "ok": true,
+    "detail": "delivery 1: case claimed",
+    "usd": 0.0,
+    "chain": "2d1e271e2a2e9840"
+   },
+   {
+    "n": 2,
+    "step": "S01",
+    "principal": "sa-spine",
+    "door": "mcp halcyon-cases.claim_case",
+    "region": "europe-west2",
+    "trace": "b4d63f95c15df4ab44d7f1ac0e38cb8d",
+    "case": "HAL-KYC-K01",
+    "ok": true,
+    "detail": "delivery 2: 409 already claimed, execution ends",
+    "usd": 0.0,
+    "chain": "db1c3d7286af5410"
+   },
+   {
+    "n": 3,
+    "step": "S02",
+    "principal": "ag-classifier",
+    "door": "gateway -> agent-runtime",
+    "region": "europe-west2",
+    "trace": "b4d63f95c15df4ab44d7f1ac0e38cb8d",
+    "case": "HAL-KYC-K01",
+    "ok": true,
+    "detail": "stratum standard_retail (simulated output)",
+    "usd": 0.00063,
+    "chain": "15db00dcc99c6023"
+   },
+   {
+    "n": 4,
+    "step": "S03",
+    "principal": "ag-reader",
+    "door": "gateway -> agent-runtime",
+    "region": "europe-west2",
+    "trace": "b4d63f95c15df4ab44d7f1ac0e38cb8d",
+    "case": "HAL-KYC-K01",
+    "ok": true,
+    "detail": "fields valid against kyc-notes 1.1.0 (simulated output)",
+    "usd": 0.001894,
+    "chain": "8ebac2a029ebd4b4"
+   },
+   {
+    "n": 5,
+    "step": "S03D",
+    "principal": "ag-doc-reader",
+    "door": "mcp halcyon-docs + gateway",
+    "region": "europe-west2",
+    "trace": "b4d63f95c15df4ab44d7f1ac0e38cb8d",
+    "case": "HAL-KYC-K01",
+    "ok": true,
+    "detail": "passport read (simulated output)",
+    "usd": 0.005973,
+    "chain": "5db0a3aea733b0e5"
+   },
+   {
+    "n": 6,
+    "step": "S03D",
+    "principal": "ag-doc-reader",
+    "door": "mcp halcyon-docs + gateway",
+    "region": "europe-west2",
+    "trace": "b4d63f95c15df4ab44d7f1ac0e38cb8d",
+    "case": "HAL-KYC-K01",
+    "ok": true,
+    "detail": "utility_bill read (simulated output)",
+    "usd": 0.005914,
+    "chain": "2bf782d80ad02ae3"
+   },
+   {
+    "n": 7,
+    "step": "S04",
+    "principal": "sa-rules",
+    "door": "internal",
+    "region": "europe-west2",
+    "trace": "b4d63f95c15df4ab44d7f1ac0e38cb8d",
+    "case": "HAL-KYC-K01",
+    "ok": true,
+    "detail": "rules D1-D5 passed=True (executed)",
+    "usd": 0.0,
+    "chain": "504dc146c3897c43"
+   },
+   {
+    "n": 8,
+    "step": "S05",
+    "principal": "sa-screening",
+    "door": "mcp screening.screen",
+    "region": "europe-west2",
+    "trace": "b4d63f95c15df4ab44d7f1ac0e38cb8d",
+    "case": "HAL-KYC-K01",
+    "ok": true,
+    "detail": "0 sanctions matches (simulated provider)",
+    "usd": 0.0,
+    "chain": "55202ecd5cec1bfc"
+   },
+   {
+    "n": 9,
+    "step": "S06",
+    "principal": "ag-media",
+    "door": "agent-runtime; mcp media.*; gateway",
+    "region": "europe-west2",
+    "trace": "b4d63f95c15df4ab44d7f1ac0e38cb8d",
+    "case": "HAL-KYC-K01",
+    "ok": true,
+    "detail": "2 hits, 0 relevant; 3 tool calls (simulated)",
+    "usd": 0.013959,
+    "chain": "592a9b1cecd50c1a"
+   },
+   {
+    "n": 10,
+    "step": "S07",
+    "principal": "sa-rules",
+    "door": "internal",
+    "region": "europe-west2",
+    "trace": "b4d63f95c15df4ab44d7f1ac0e38cb8d",
+    "case": "HAL-KYC-K01",
+    "ok": true,
+    "detail": "disposition clear (rule SD: no relevant hit)",
+    "usd": 0.0,
+    "chain": "4ae76f34e35aecce"
+   },
+   {
+    "n": 11,
+    "step": "S08",
+    "principal": "sa-rules",
+    "door": "internal",
+    "region": "europe-west2",
+    "trace": "b4d63f95c15df4ab44d7f1ac0e38cb8d",
+    "case": "HAL-KYC-K01",
+    "ok": true,
+    "detail": "risk score 10 (illustrative factor table)",
+    "usd": 0.0,
+    "chain": "867172d8bc0e2986"
+   },
+   {
+    "n": 12,
+    "step": "S09",
+    "principal": "sa-rules",
+    "door": "internal",
+    "region": "europe-west2",
+    "trace": "b4d63f95c15df4ab44d7f1ac0e38cb8d",
+    "case": "HAL-KYC-K01",
+    "ok": true,
+    "detail": "summary written from scored factors",
+    "usd": 0.0,
+    "chain": "428f853623f647bf"
+   },
+   {
+    "n": 13,
+    "step": "S10",
+    "principal": "sa-rules",
+    "door": "internal",
+    "region": "europe-west2",
+    "trace": "b4d63f95c15df4ab44d7f1ac0e38cb8d",
+    "case": "HAL-KYC-K01",
+    "ok": true,
+    "detail": "rating low",
+    "usd": 0.0,
+    "chain": "4bc38762fa7cbadc"
+   },
+   {
+    "n": 14,
+    "step": "S11",
+    "principal": "sa-retrieval",
+    "door": "vector search europe-west2 (restricts)",
+    "region": "europe-west2",
+    "trace": "b4d63f95c15df4ab44d7f1ac0e38cb8d",
+    "case": "HAL-KYC-K01",
+    "ok": true,
+    "detail": "chunks POL-KYC-03, POL-KYC-07 (simulated index)",
+    "usd": 0.0,
+    "chain": "4f286b2141d018ee"
+   },
+   {
+    "n": 15,
+    "step": "S12",
+    "principal": "ag-drafter",
+    "door": "gateway -> agent-runtime",
+    "region": "europe-west2",
+    "trace": "b4d63f95c15df4ab44d7f1ac0e38cb8d",
+    "case": "HAL-KYC-K01",
+    "ok": true,
+    "detail": "draft written",
+    "usd": 0.012639,
+    "chain": "d122f60d24d0d755"
+   },
+   {
+    "n": 16,
+    "step": "SUP",
+    "principal": "ag-supervisor",
+    "door": "gateway -> agent-runtime",
+    "region": "europe-west2",
+    "trace": "b4d63f95c15df4ab44d7f1ac0e38cb8d",
+    "case": "HAL-KYC-K01",
+    "ok": true,
+    "detail": "0 errors found",
+    "usd": 0.003432,
+    "chain": "900965f38c31541a"
+   },
+   {
+    "n": 17,
+    "step": "S12T",
+    "principal": "ag-polisher",
+    "door": "gateway",
+    "region": "europe-west2",
+    "trace": "b4d63f95c15df4ab44d7f1ac0e38cb8d",
+    "case": "HAL-KYC-K01",
+    "ok": false,
+    "detail": "refused: no recorded route for ag-polisher",
+    "usd": 0.0,
+    "chain": "bc7b63448924e476"
+   },
+   {
+    "n": 18,
+    "step": "S12T",
+    "principal": "ag-polisher",
+    "door": "spine",
+    "region": "europe-west2",
+    "trace": "b4d63f95c15df4ab44d7f1ac0e38cb8d",
+    "case": "HAL-KYC-K01",
+    "ok": false,
+    "detail": "case held for a person: step refused at the gateway",
+    "usd": 0.0,
+    "chain": "771d7767886ca86b"
+   }
+  ],
+  "hop_count": 18,
+  "all_ok": false,
+  "trace_ids": 1,
+  "model_calls": 9,
+  "case_usd": 0.044441,
+  "status": "open",
+  "held_at": "S12T",
+  "sends": 0,
+  "evidence_chain_head": "771d7767886ca86be79d1649ac926b6919ca79fd595c04e0583054f675fde3e4",
+  "ledger": [
+   {
+    "step": "S02",
+    "route": "gemini-3.5-flash@europe-west2",
+    "calls": 1,
+    "in": 310,
+    "out": 12,
+    "usd": 0.00063
+   },
+   {
+    "step": "S03",
+    "route": "gemini-3.5-flash@europe-west2",
+    "calls": 1,
+    "in": 620,
+    "out": 88,
+    "usd": 0.001894
+   },
+   {
+    "step": "S03D",
+    "route": "gemini-3.5-flash@europe-west2",
+    "calls": 1,
+    "in": 3200,
+    "out": 70,
+    "usd": 0.005973
+   },
+   {
+    "step": "S03D",
+    "route": "gemini-3.5-flash@europe-west2",
+    "calls": 1,
+    "in": 3200,
+    "out": 64,
+    "usd": 0.005914
+   },
+   {
+    "step": "S06",
+    "route": "gemini-3.5-flash@europe-west2",
+    "calls": 3,
+    "in": 5940,
+    "out": 420,
+    "usd": 0.013959
+   },
+   {
+    "step": "S12",
+    "route": "gemini-3.5-flash@europe-west2",
+    "calls": 1,
+    "in": 6400,
+    "out": 210,
+    "usd": 0.012639
+   },
+   {
+    "step": "SUP",
+    "route": "gemini-3.5-flash@europe-west2",
+    "calls": 1,
+    "in": 1900,
+    "out": 30,
+    "usd": 0.003432
+   }
+  ],
+  "regions": [
+   "europe-west2"
+  ]
+ },
+ "design_final": {
+  "version": "1.0",
+  "components": [
+   {
+    "id": "S01",
+    "name": "Claim the case by business key",
+    "class": "CODE",
+    "runtime": "workflows",
+    "region": "europe-west2",
+    "principal": "sa-spine",
+    "records": [
+     "ADR-027",
+     "ADR-013"
+    ],
+    "tools": [
+     "halcyon-cases.claim_case:cases.write"
+    ],
+    "irreversible": false,
+    "approval": null,
+    "span": true
+   },
+   {
+    "id": "S02",
+    "name": "Classify the case (stratum or notice type)",
+    "class": "SMALL_MODEL",
+    "runtime": "agent-runtime",
+    "region": "europe-west2",
+    "principal": "ag-classifier",
+    "records": [
+     "ADR-013",
+     "ADR-016",
+     "ADR-041"
+    ],
+    "tools": [],
+    "irreversible": false,
+    "approval": null,
+    "span": true,
+    "model_route": "gemini-3.5-flash@europe-west2",
+    "thinking": "minimal",
+    "via_gateway": true,
+    "prompt": "kyc-classify 1.5",
+    "eval": "kyc-classify set, Priya Raman",
+    "ladder": "R2 rules"
+   },
+   {
+    "id": "S03",
+    "name": "Read the letter or the relationship notes into named fields",
+    "class": "GEMINI_CALL",
+    "runtime": "agent-runtime",
+    "region": "europe-west2",
+    "principal": "ag-reader",
+    "records": [
+     "ADR-013",
+     "ADR-014",
+     "ADR-016"
+    ],
+    "tools": [],
+    "irreversible": false,
+    "approval": null,
+    "span": true,
+    "model_route": "gemini-3.5-flash@europe-west2",
+    "thinking": "low",
+    "via_gateway": true,
+    "prompt": "kyc-notes 2.1 / noc-letter 1.1.0",
+    "eval": "kyc-notes and noc-letters sets, Priya Raman",
+    "ladder": "R2 rules and templates"
+   },
+   {
+    "id": "S03D",
+    "name": "Read each document image (one call per document)",
+    "class": "GEMINI_CALL",
+    "runtime": "agent-runtime",
+    "region": "europe-west2",
+    "principal": "ag-doc-reader",
+    "records": [
+     "ADR-022",
+     "ADR-016",
+     "ADR-041"
+    ],
+    "tools": [
+     "halcyon-docs.get_document:docs.read"
+    ],
+    "irreversible": false,
+    "approval": null,
+    "span": true,
+    "model_route": "gemini-3.5-flash@europe-west2",
+    "thinking": "low",
+    "via_gateway": true,
+    "prompt": "kyc-docs 3.2",
+    "eval": "kyc-docs set, Priya Raman",
+    "ladder": "R3 reviewer reads documents"
+   },
+   {
+    "id": "S04",
+    "name": "Check document validity (rules D1 to D5)",
+    "class": "RULE",
+    "runtime": "cloud-run",
+    "region": "europe-west2",
+    "principal": "sa-rules",
+    "records": [
+     "ADR-013",
+     "ADR-022"
+    ],
+    "tools": [],
+    "irreversible": false,
+    "approval": null,
+    "span": true
+   },
+   {
+    "id": "S05",
+    "name": "Query the licensed sanctions screening provider",
+    "class": "CODE",
+    "runtime": "cloud-run",
+    "region": "europe-west2",
+    "principal": "sa-screening",
+    "records": [
+     "ADR-013",
+     "ADR-028"
+    ],
+    "tools": [
+     "screening.screen:screening.query"
+    ],
+    "irreversible": false,
+    "approval": null,
+    "span": true
+   },
+   {
+    "id": "S06",
+    "name": "Triage adverse-media hits and gather the evidence",
+    "class": "AGENT",
+    "runtime": "agent-runtime",
+    "region": "europe-west2",
+    "principal": "ag-media",
+    "records": [
+     "ADR-013",
+     "ADR-016",
+     "ADR-041"
+    ],
+    "tools": [
+     "media.search:media.read",
+     "media.fetch:media.read"
+    ],
+    "irreversible": false,
+    "approval": null,
+    "span": true,
+    "model_route": "gemini-3.5-flash@europe-west2",
+    "thinking": "low",
+    "via_gateway": true,
+    "prompt": "media-triage 1.0",
+    "eval": "adverse-media set (192 hits, ADR-041 condition), Priya Raman",
+    "ladder": "R3 analyst triages hits"
+   },
+   {
+    "id": "S07",
+    "name": "Screening disposition: clear or escalate",
+    "class": "RULE",
+    "runtime": "cloud-run",
+    "region": "europe-west2",
+    "principal": "sa-rules",
+    "records": [
+     "ADR-013"
+    ],
+    "tools": [],
+    "irreversible": false,
+    "approval": null,
+    "span": true
+   },
+   {
+    "id": "S08",
+    "name": "Compute the customer risk score from the factor table",
+    "class": "RULE",
+    "runtime": "cloud-run",
+    "region": "europe-west2",
+    "principal": "sa-rules",
+    "records": [
+     "ADR-013"
+    ],
+    "tools": [],
+    "irreversible": false,
+    "approval": null,
+    "span": true
+   },
+   {
+    "id": "S09",
+    "name": "Write the risk summary from the scored factors",
+    "class": "CODE",
+    "runtime": "cloud-run",
+    "region": "europe-west2",
+    "principal": "sa-rules",
+    "records": [
+     "ADR-013"
+    ],
+    "tools": [],
+    "irreversible": false,
+    "approval": null,
+    "span": true
+   },
+   {
+    "id": "S10",
+    "name": "Set the risk rating",
+    "class": "RULE",
+    "runtime": "cloud-run",
+    "region": "europe-west2",
+    "principal": "sa-rules",
+    "records": [
+     "ADR-013"
+    ],
+    "tools": [],
+    "irreversible": false,
+    "approval": null,
+    "span": true
+   },
+   {
+    "id": "S11",
+    "name": "Retrieve policy chunks and similar past notices",
+    "class": "CODE",
+    "runtime": "cloud-run",
+    "region": "europe-west2",
+    "principal": "sa-retrieval",
+    "records": [
+     "ADR-019",
+     "ADR-021",
+     "ADR-023"
+    ],
+    "tools": [
+     "policy-index.query:index.read"
+    ],
+    "irreversible": false,
+    "approval": null,
+    "span": true
+   },
+   {
+    "id": "S12",
+    "name": "Draft the reviewer's note",
+    "class": "GEMINI_CALL",
+    "runtime": "agent-runtime",
+    "region": "europe-west2",
+    "principal": "ag-drafter",
+    "records": [
+     "ADR-013",
+     "ADR-020",
+     "ADR-033"
+    ],
+    "tools": [],
+    "irreversible": false,
+    "approval": null,
+    "span": true,
+    "model_route": "gemini-3.5-flash@europe-west2",
+    "thinking": "dynamic",
+    "via_gateway": true,
+    "prompt": "kyc-draft 2.3.0",
+    "eval": "kyc-draft set with judge J2, Priya Raman",
+    "ladder": "R1 low thinking, then R3"
+   },
+   {
+    "id": "SUP",
+    "name": "Supervisor: check the draft against the case facts",
+    "class": "GEMINI_CALL",
+    "runtime": "agent-runtime",
+    "region": "europe-west2",
+    "principal": "ag-supervisor",
+    "records": [
+     "ADR-027",
+     "ADR-033"
+    ],
+    "tools": [],
+    "irreversible": false,
+    "approval": null,
+    "span": true,
+    "model_route": "gemini-3.5-flash@europe-west2",
+    "thinking": "low",
+    "via_gateway": true,
+    "prompt": "kyc-sup 1.2",
+    "eval": "supervisor catch set, Priya Raman",
+    "ladder": "R3 reviewer checks every draft"
+   },
+   {
+    "id": "HR1",
+    "name": "Reviewer approves, amends or refers",
+    "class": "HUMAN",
+    "runtime": "review-queue",
+    "region": "europe-west2",
+    "principal": "user:reviewer",
+    "records": [
+     "ADR-018"
+    ],
+    "tools": [
+     "halcyon-cases.record_decision:cases.decide"
+    ],
+    "irreversible": false,
+    "approval": null,
+    "span": true
+   },
+   {
+    "id": "S13",
+    "name": "Choose the letter template and channel",
+    "class": "RULE",
+    "runtime": "cloud-run",
+    "region": "europe-west2",
+    "principal": "sa-rules",
+    "records": [
+     "ADR-013"
+    ],
+    "tools": [],
+    "irreversible": false,
+    "approval": null,
+    "span": true
+   },
+   {
+    "id": "S14",
+    "name": "Send the approved letter through print and mail",
+    "class": "CODE",
+    "runtime": "cloud-run",
+    "region": "europe-west2",
+    "principal": "sa-comms",
+    "records": [
+     "ADR-013",
+     "ADR-018",
+     "ADR-028"
+    ],
+    "tools": [
+     "print-mail.send:mail.send"
+    ],
+    "irreversible": true,
+    "approval": "HR1",
+    "span": true
+   },
+   {
+    "id": "S15",
+    "name": "Close the case and write the evidence record",
+    "class": "CODE",
+    "runtime": "workflows",
+    "region": "europe-west2",
+    "principal": "sa-spine",
+    "records": [
+     "ADR-013",
+     "ADR-011",
+     "ADR-032"
+    ],
+    "tools": [
+     "halcyon-cases.close_case:cases.write"
+    ],
+    "irreversible": false,
+    "approval": null,
+    "span": true
+   }
+  ],
+  "stores": [
+   {
+    "name": "case store",
+    "service": "Firestore",
+    "region": "europe-west2",
+    "cmek": true,
+    "customer_data": true
+   },
+   {
+    "name": "evidence sink",
+    "service": "Cloud Storage (locked bucket)",
+    "region": "europe-west2",
+    "cmek": true,
+    "customer_data": true
+   },
+   {
+    "name": "policy index",
+    "service": "Vector Search",
+    "region": "europe-west2",
+    "cmek": true,
+    "customer_data": false
+   },
+   {
+    "name": "sessions",
+    "service": "Agent Runtime sessions",
+    "region": "europe-west2",
+    "cmek": true,
+    "customer_data": true
+   },
+   {
+    "name": "long-term memory",
+    "service": "Memory Bank (procedural only, MEM-1)",
+    "region": "europe-west2",
+    "cmek": true,
+    "customer_data": false
+   },
+   {
+    "name": "traces and capsules",
+    "service": "Cloud Trace and Cloud Storage",
+    "region": "europe-west2",
+    "cmek": true,
+    "customer_data": true
+   },
+   {
+    "name": "gateway ledger",
+    "service": "BigQuery",
+    "region": "europe-west2",
+    "cmek": true,
+    "customer_data": false
+   }
+  ],
+  "boundary": [
+   "S02",
+   "S03",
+   "S03D",
+   "S04",
+   "S06",
+   "S07",
+   "S08",
+   "S10",
+   "S12",
+   "S13",
+   "SUP"
+  ],
+  "cost_lines": [
+   "S02",
+   "S03",
+   "S03D",
+   "S06",
+   "S12",
+   "SUP"
+  ],
+  "perimeter": [
+   "Agent Runtime sessions",
+   "BigQuery",
+   "Cloud Storage (locked bucket)",
+   "Cloud Trace and Cloud Storage",
+   "Firestore",
+   "Memory Bank (procedural only, MEM-1)",
+   "Vector Search",
+   "agent-runtime",
+   "cloud-run",
+   "gateway",
+   "review-queue",
+   "workflows"
+  ],
+  "memory_policy": "MEM-1: no customer data in long-term memory",
+  "web_grounding": false
+ },
+ "executed": "2026-11-21T11:45:52Z"
+}

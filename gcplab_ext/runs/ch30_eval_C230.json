@@ -1,0 +1,138 @@
+{
+  "baseline": {
+    "alpha_per_bound": 0.008333333333333333,
+    "release": false,
+    "sample_cost_per_success_pence": 21.89189189189189,
+    "strata": {
+      "complex": {
+        "cost_pence": 1440,
+        "n": 80,
+        "pass_gate": true,
+        "severe": 0,
+        "severe_ucb": 0.058088206990999085,
+        "success": 60,
+        "success_lcb": 0.6166268032578895
+      },
+      "high": {
+        "cost_pence": 540,
+        "n": 30,
+        "pass_gate": false,
+        "severe": 0,
+        "severe_ucb": 0.14750084249828754,
+        "success": 22,
+        "success_lcb": 0.5011133831603177
+      },
+      "routine": {
+        "cost_pence": 2880,
+        "n": 160,
+        "pass_gate": true,
+        "severe": 0,
+        "severe_ucb": 0.029478597346220235,
+        "success": 140,
+        "success_lcb": 0.7993580645035722
+      }
+    },
+    "weighted_cost_per_success_pence": 21.197252208047107,
+    "weighted_success": 0.8491666666666666,
+    "weighted_success_lcb": 0.7570361412495571
+  },
+  "candidate": {
+    "alpha_per_bound": 0.008333333333333333,
+    "release": false,
+    "sample_cost_per_success_pence": 24.647302904564317,
+    "strata": {
+      "complex": {
+        "cost_pence": 1760,
+        "n": 80,
+        "pass_gate": true,
+        "severe": 0,
+        "severe_ucb": 0.058088206990999085,
+        "success": 68,
+        "success_lcb": 0.7303392504114199
+      },
+      "high": {
+        "cost_pence": 660,
+        "n": 30,
+        "pass_gate": false,
+        "severe": 1,
+        "severe_ucb": 0.20724049159085453,
+        "success": 23,
+        "success_lcb": 0.5369989373459921
+      },
+      "routine": {
+        "cost_pence": 3520,
+        "n": 160,
+        "pass_gate": true,
+        "severe": 0,
+        "severe_ucb": 0.029478597346220235,
+        "success": 150,
+        "success_lcb": 0.876164484936733
+      }
+    },
+    "weighted_cost_per_success_pence": 24.021838034576895,
+    "weighted_success": 0.9158333333333333,
+    "weighted_success_lcb": 0.837332422378399
+  },
+  "cases": 270,
+  "four_looks": [
+    0.0125,
+    0.0125,
+    0.0125,
+    0.0125
+  ],
+  "holm": {
+    "latency": true,
+    "quality": true,
+    "retrieval": true
+  },
+  "judge": {
+    "agreement": 0.7,
+    "bins": [
+      {
+        "mean_probability": 0.15,
+        "n": 3,
+        "observed": 0.3333333333333333
+      },
+      {
+        "mean_probability": 0.39142857142857146,
+        "n": 7,
+        "observed": 0.2857142857142857
+      },
+      {
+        "mean_probability": 0.6125,
+        "n": 4,
+        "observed": 0.75
+      },
+      {
+        "mean_probability": 0.8666666666666667,
+        "n": 6,
+        "observed": 0.6666666666666666
+      }
+    ],
+    "brier": 0.22138,
+    "false_fail_rate": 0.3,
+    "false_pass_rate": 0.3,
+    "fn": 3,
+    "fp": 3,
+    "kappa": 0.3999999999999999,
+    "tn": 7,
+    "tp": 7
+  },
+  "paired": {
+    "delta": 0.07037037037037037,
+    "losses": 3,
+    "n": 270,
+    "p": 0.00015652179718017578,
+    "wins": 22
+  },
+  "paired_bootstrap_descriptive": [
+    0.037037037037037035,
+    0.10740740740740741
+  ],
+  "power_n500": [
+    0.8818819296035291,
+    416
+  ],
+  "status": "EXECUTED-SIMULATION: synthetic fixed fixtures; not representative estimates",
+  "zero_failure_n_1pct": 299
+}

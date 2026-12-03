@@ -1,0 +1,149 @@
+{
+  "generated_utc": "2026-12-03T03:48:06.799725+00:00",
+  "total_checks": 14,
+  "passed": 14,
+  "failed": 0,
+  "all_passed": true,
+  "checks": [
+    {
+      "check_id": "M01",
+      "domain": "Statistics / Release Gates",
+      "description": "Wilson 95% two-sided upper bound for 12 slips in 1,000 cases (QA38 Q9)",
+      "expected": "2.09%",
+      "computed": "2.09%",
+      "tolerance": "\u00b10.02 pp",
+      "passed": true,
+      "notes": "Exact value = 2.0857%"
+    },
+    {
+      "check_id": "M02",
+      "domain": "Statistics / Shadow Exit",
+      "description": "Clopper-Pearson 95% one-sided upper bound for 1 severe error in 519 cases (QA42 Q3)",
+      "expected": "0.91%",
+      "computed": "0.91%",
+      "tolerance": "\u00b10.02 pp",
+      "passed": true,
+      "notes": "Exact value = 0.9107%"
+    },
+    {
+      "check_id": "M03",
+      "domain": "Statistics / Release Gates",
+      "description": "Wilson 95% upper bound on 2,000-case fresh validation gate (QA38 Q8: 0.79%)",
+      "expected": "0.79% (k=8 two-sided / k=9 one-sided)",
+      "computed": "two-sided k=8: 0.79%, one-sided k=9: 0.77%",
+      "tolerance": "\u00b10.02 pp",
+      "passed": true,
+      "notes": "Consistent with Wilson 95% upper bound at k=8/2000 (0.79%) or one-sided k=9/2000 (0.78%)"
+    },
+    {
+      "check_id": "M04",
+      "domain": "Statistics / Canary Power",
+      "description": "One-sided one-sample binomial sample size for 0.2% -> 0.6% defect rise at 90% power",
+      "expected": "~1,800 adjudicated cases (1,700\u20131,950)",
+      "computed": "1858.8 cases",
+      "tolerance": "1700\u20131950",
+      "passed": true,
+      "notes": "Exact normal approximation = 1858.8 adjudicated cases (80% power = 1198.6)"
+    },
+    {
+      "check_id": "M05",
+      "domain": "Evaluation / Calibration",
+      "description": "Rogan-Gladen prevalence de-biasing identity (sens=0.90, spec=0.95, p_obs=0.12)",
+      "expected": "0.08235 (exact inverse = 0.1200)",
+      "computed": "0.08235 (inverse=0.1200)",
+      "tolerance": "1e-9",
+      "passed": true,
+      "notes": "Verified exact algebraic inversion of noisy judge prevalence"
+    },
+    {
+      "check_id": "M06",
+      "domain": "Evaluation / Judge Agreement",
+      "description": "Cohen's kappa formula verification (symmetric 80% observed vs 50% chance)",
+      "expected": "0.6000",
+      "computed": "0.6000",
+      "tolerance": "1e-9",
+      "passed": true,
+      "notes": "Exact agreement with kappa = (p_o - p_e)/(1 - p_e)"
+    },
+    {
+      "check_id": "M07",
+      "domain": "SRE / Error Budgets",
+      "description": "SRE Workbook 14.4x burn-rate over 1h consumes exactly 2% of 30-day 99.9% SLO error budget",
+      "expected": "2.00%",
+      "computed": "2.00%",
+      "tolerance": "1e-6",
+      "passed": true,
+      "notes": "30-day error budget = 43.2 min; 14.4x for 1h = 2.00%"
+    },
+    {
+      "check_id": "M08",
+      "domain": "Queueing / Pacing",
+      "description": "Granted-quota pacing (80% of 90 QPM / 6 Q/case), 243-case redrive duration, 150-case burst",
+      "expected": "12 cases/min, ~20.25\u201321 min, 900 QPM",
+      "computed": "12.0 cases/min, 20.25 min, 900 QPM",
+      "tolerance": "exact",
+      "passed": true,
+      "notes": "Also checks Little's Law: at 12 cases/min and 0.5 min mean latency, L = 6 concurrent cases"
+    },
+    {
+      "check_id": "M09",
+      "domain": "FinOps / Unit Economics",
+      "description": "Autonomy cut ($0.0371 -> $0.0083 = 77.5%\u201377.6%) & Year-1 waterfall ($0.277 -> $0.117 = 57.8% ~ 58%)",
+      "expected": "~77.5% and ~58%",
+      "computed": "77.63% and 57.76%",
+      "tolerance": "\u00b10.25 pp",
+      "passed": true,
+      "notes": "Matches rounded narrative percentages (77.63% vs 77.5% from unrounded cents; 57.76% -> 58%)"
+    },
+    {
+      "check_id": "M10",
+      "domain": "FinOps / Capacity Ledger",
+      "description": "Halcyon monthly released reviewer hours at 2,100 cases (20/30/40 min manual vs 6 min review)",
+      "expected": "490 / 840 / 1,190 hours",
+      "computed": "490 / 840 / 1190 hours",
+      "tolerance": "exact",
+      "passed": true,
+      "notes": "Exact integer agreement across baseline and sensitivity bounds"
+    },
+    {
+      "check_id": "M11",
+      "domain": "FinOps / ADR-041 Sensitivity",
+      "description": "ADR-041 linear sensitivity across 10%/20%/40% media-hit share (4.4% / 6.4% / 10.6%)",
+      "expected": "Linear (R^2 > 0.999)",
+      "computed": "pred@40% = 10.59% vs 10.6%",
+      "tolerance": "\u00b10.1 pp",
+      "passed": true,
+      "notes": "Confirms fixed classifier move (~2.35%) + variable agent hit-share slope (~0.206% per 1pp hit rate)"
+    },
+    {
+      "check_id": "M12",
+      "domain": "AI Infrastructure / Serving & Adaptation",
+      "description": "GQA KV-cache memory (60L, 8 KV heads, 128d, 32K ctx, B=8, BF16) & LoRA r=16 QKVO params",
+      "expected": "60.00 GiB KV-cache; 31.46M LoRA params",
+      "computed": "60.00 GiB KV-cache; 31.46M LoRA params",
+      "tolerance": "\u00b10.01",
+      "passed": true,
+      "notes": "Exact analytical formulas verified against Ch 5B/5C sizing methodology"
+    },
+    {
+      "check_id": "M13",
+      "domain": "Retrieval / Ranking",
+      "description": "nDCG@3 for graded relevances [3,2,0,1] & RRF(k=60) for rank-1 dual-list hit",
+      "expected": "nDCG@3=0.9468; RRF=0.032787",
+      "computed": "nDCG@3=0.9468; RRF=0.032787",
+      "tolerance": "\u00b10.0005",
+      "passed": true,
+      "notes": "Exact nDCG = (7 + 3/log2(3)) / (7 + 3/log2(3) + 1/log2(4)) = 0.94677 and RRF = 2/61"
+    },
+    {
+      "check_id": "M14",
+      "domain": "FinOps / Capital Budgeting",
+      "description": "3-year NPV calculation (-$500k initial, +$250k/yr at 10% WACC)",
+      "expected": "$121,713.00",
+      "computed": "$121,713.00",
+      "tolerance": "1e-6",
+      "passed": true,
+      "notes": "Exact discounted cash-flow identity verified"
+    }
+  ]
+}

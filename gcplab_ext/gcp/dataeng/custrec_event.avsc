@@ -1,0 +1,17 @@
+{
+  "type": "record",
+  "name": "CustrecEvent",
+  "namespace": "halcyon.hcb",
+  "doc": "One HCB change event (synthetic). record is the base64 of the 64-byte cp037 CUSTREC record; null for deletes.",
+  "fields": [
+    {"name": "event_id", "type": "string"},
+    {"name": "source", "type": "string"},
+    {"name": "object", "type": "string"},
+    {"name": "op", "type": {"type": "enum", "name": "Op", "symbols": ["r", "c", "u", "d"]}},
+    {"name": "commit_seq", "type": "long"},
+    {"name": "commit_ts", "type": "string"},
+    {"name": "key", "type": "string"},
+    {"name": "copybook", "type": "string"},
+    {"name": "record", "type": ["null", "string"], "default": null}
+  ]
+}

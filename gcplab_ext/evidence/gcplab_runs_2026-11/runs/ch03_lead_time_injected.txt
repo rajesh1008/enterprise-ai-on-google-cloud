@@ -1,0 +1,15 @@
+{
+ "per_team_median_days": {
+  "platform_team": {
+   "definition": "LT-1",
+   "median_days": 157.5
+  },
+  "fincrime_ops": {
+   "definition": "LT-OPS",
+   "median_days": 59.5
+  }
+ },
+ "naive_merged_median_days": 101.5,
+ "guarded_merge": "refused: lead time submitted under different definitions: {'platform_team': 'LT-1', 'fincrime_ops': 'LT-OPS'}"
+}
+exit=1

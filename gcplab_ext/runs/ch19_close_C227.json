@@ -1,0 +1,170 @@
+{
+  "audit": [
+    {
+      "claim_digest": "4d51b6c6e3bf86c2a3464439f23811ea4529ad8862f1a2513ab7396b884aeac9",
+      "period": "2026-09",
+      "subject": "cfo-bank",
+      "token": "pending-1"
+    },
+    {
+      "claim_digest": "a075bf109ccf407ace56a627f9e04769cf30aea70f639ced2bc0c089b3e3efcf",
+      "period": "2026-09",
+      "subject": "cfo-bank",
+      "token": "pending-2"
+    },
+    {
+      "claim_digest": "26ebbbd20841147d7853f9cf68f98000d4d485c1646e700fafe4870945bfefde",
+      "period": "2026-09",
+      "subject": "cfo-bank",
+      "token": "pending-3"
+    },
+    {
+      "claim_digest": "e101811a68f6797a60adc6ad4cb987115f4c6b15df1ae515768dd21db3302d14",
+      "period": "2026-09",
+      "subject": "cfo-bank",
+      "token": "pending-4"
+    },
+    {
+      "claim_digest": "e44606cd81e121d5fab669a4c8f977e3a2fdb3b64dc6e9c7dfe1223028c22b79",
+      "period": "2026-09",
+      "subject": "cfo-bank",
+      "token": "pending-5"
+    },
+    {
+      "claim_digest": "3c00543b2d4feb94ec42c6a5333c261c8c2723e06a0d78eb78baf71cf466a9c3",
+      "period": "2026-09",
+      "subject": "cfo-bank",
+      "token": "pending-6"
+    },
+    {
+      "claim_digest": "5a5168fd3e4591cf8ac9b292ce77383ff29047d515831ac14a7f791e0957ec87",
+      "period": "2026-09",
+      "subject": "cfo-bank",
+      "token": "pending-7"
+    },
+    {
+      "claim_digest": "b71f3278718a910f9d3c134bad1004c5bbca37d1deadc2ba6f2c823774e283d6",
+      "period": "2026-09",
+      "subject": "cfo-bank",
+      "token": "pending-8"
+    }
+  ],
+  "control_totals": {
+    "oct-v1": 644000,
+    "sep-v1": 420000,
+    "sep-v2": 428400
+  },
+  "late_event": {
+    "currency": "EUR",
+    "id": "late-001",
+    "minor": 10000,
+    "month": "2026-09",
+    "rate": "0.84",
+    "recorded": "2026-10-04",
+    "target": "bank/N1/2026-09/loans/branch"
+  },
+  "limits": [
+    "synthetic immutable fixture",
+    "single-process trusted store",
+    "restricted fixed cells, not differential privacy",
+    "no model or actual accounting system"
+  ],
+  "reports": {
+    "published/cac": [
+      {
+        "edition": "published",
+        "group": {},
+        "metric": "cac",
+        "period": "2026-09",
+        "query_sha256": "4d9f1fdc5271785533d7791de9dac9c4f831b907f0b1bd445cbb434776c1310c",
+        "snapshot_sha256": "82c65dbf3b7a9a757f70051c4d987079d109ecd02a63e4b2d4d4f80f17a26cfa",
+        "unit": "GBP/customer",
+        "value": "32.73"
+      }
+    ],
+    "published/cost_income_ratio": [
+      {
+        "edition": "published",
+        "group": {},
+        "metric": "cost_income_ratio",
+        "period": "2026-09",
+        "query_sha256": "87cb3386c8658db74151a2af6d2808a9746db30e931e8468b99fe6ee0f6ee343",
+        "snapshot_sha256": "82c65dbf3b7a9a757f70051c4d987079d109ecd02a63e4b2d4d4f80f17a26cfa",
+        "unit": "percent",
+        "value": "37.50"
+      }
+    ],
+    "published/cost_to_serve": [
+      {
+        "edition": "published",
+        "group": {},
+        "metric": "cost_to_serve",
+        "period": "2026-09",
+        "query_sha256": "d53d810d02af4d2b1439bb486b8085f3eaea52346e304a5fb04fa17bfadc6dcc",
+        "snapshot_sha256": "82c65dbf3b7a9a757f70051c4d987079d109ecd02a63e4b2d4d4f80f17a26cfa",
+        "unit": "GBP/event",
+        "value": "16.88"
+      }
+    ],
+    "published/profit": [
+      {
+        "edition": "published",
+        "group": {},
+        "metric": "profit",
+        "period": "2026-09",
+        "query_sha256": "d56d29175828f66874cebe0d5414c71a2efa573d0e966434601346c6a3bee09e",
+        "snapshot_sha256": "82c65dbf3b7a9a757f70051c4d987079d109ecd02a63e4b2d4d4f80f17a26cfa",
+        "unit": "GBP",
+        "value": "4200.00"
+      }
+    ],
+    "restated/cac": [
+      {
+        "edition": "restated",
+        "group": {},
+        "metric": "cac",
+        "period": "2026-09",
+        "query_sha256": "4d9f1fdc5271785533d7791de9dac9c4f831b907f0b1bd445cbb434776c1310c",
+        "snapshot_sha256": "74eedbf638e3b485715cb00dba2aa2191622fe9b667a5b8f50f0a95e3e67fa57",
+        "unit": "GBP/customer",
+        "value": "32.73"
+      }
+    ],
+    "restated/cost_income_ratio": [
+      {
+        "edition": "restated",
+        "group": {},
+        "metric": "cost_income_ratio",
+        "period": "2026-09",
+        "query_sha256": "87cb3386c8658db74151a2af6d2808a9746db30e931e8468b99fe6ee0f6ee343",
+        "snapshot_sha256": "74eedbf638e3b485715cb00dba2aa2191622fe9b667a5b8f50f0a95e3e67fa57",
+        "unit": "percent",
+        "value": "37.07"
+      }
+    ],
+    "restated/cost_to_serve": [
+      {
+        "edition": "restated",
+        "group": {},
+        "metric": "cost_to_serve",
+        "period": "2026-09",
+        "query_sha256": "d53d810d02af4d2b1439bb486b8085f3eaea52346e304a5fb04fa17bfadc6dcc",
+        "snapshot_sha256": "74eedbf638e3b485715cb00dba2aa2191622fe9b667a5b8f50f0a95e3e67fa57",
+        "unit": "GBP/event",
+        "value": "16.88"
+      }
+    ],
+    "restated/profit": [
+      {
+        "edition": "restated",
+        "group": {},
+        "metric": "profit",
+        "period": "2026-09",
+        "query_sha256": "d56d29175828f66874cebe0d5414c71a2efa573d0e966434601346c6a3bee09e",
+        "snapshot_sha256": "74eedbf638e3b485715cb00dba2aa2191622fe9b667a5b8f50f0a95e3e67fa57",
+        "unit": "GBP",
+        "value": "4284.00"
+      }
+    ]
+  }
+}

@@ -1,0 +1,4 @@
+$ gcloud services enable modelarmor.googleapis.com --project [sandbox-project]
+ERROR: (gcloud.services.enable) PERMISSION_DENIED: Permission denied to enable
+service [modelarmor.googleapis.com]
+  violations: ... permission=serviceusage.services.enable

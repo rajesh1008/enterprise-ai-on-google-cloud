@@ -1,0 +1,179 @@
+{
+ "chapter": 35,
+ "simulated": true,
+ "model": "none",
+ "manifest": [
+  {
+   "source": "evaluation",
+   "file": "ch30_eval_harness.json",
+   "sha256_16": "761e26c92e4c98a5",
+   "simulated": true
+  },
+  {
+   "source": "shadow",
+   "file": "ch31_shadow.json",
+   "sha256_16": "9d9fcfb92b28c350",
+   "simulated": true
+  },
+  {
+   "source": "observability",
+   "file": "ch32_observe.json",
+   "sha256_16": "38c20dc8c125e86b",
+   "simulated": true
+  },
+  {
+   "source": "cost",
+   "file": "ch33_cost.json",
+   "sha256_16": "849f3555651dfadb",
+   "simulated": true
+  },
+  {
+   "source": "delivery",
+   "file": "ch34_delivery.json",
+   "sha256_16": "aab0bc41a0642bd8",
+   "simulated": true
+  },
+  {
+   "source": "exit_route",
+   "file": "ch29_ladder_sim.json",
+   "sha256_16": "8b65f2ea37df1f9c",
+   "simulated": true
+  }
+ ],
+ "thresholds": [
+  {
+   "id": "T1",
+   "metric": "severe error rate upper 95% bound, per stratum in scope",
+   "limit": 0.01,
+   "owner": "Priya Raman",
+   "price": {
+    "expected_errors_month": 11.2,
+    "gbp_month": 13500.0,
+    "basis": "0.0100 x 1125 cases x GBP 1200"
+   }
+  },
+  {
+   "id": "T2",
+   "metric": "agent accuracy vs human, non-inferiority margin",
+   "limit": 0.02,
+   "owner": "Daniel Hughes",
+   "price": {
+    "expected_errors_month": 22.5,
+    "gbp_month": 562.0,
+    "basis": "0.0200 x 1125 cases x GBP 25"
+   }
+  },
+  {
+   "id": "T3",
+   "metric": "drafting judge sensitivity on policy criterion (Chapter 30)",
+   "limit": 0.85,
+   "owner": "Daniel Hughes",
+   "price": {
+    "expected_errors_month": 35.4,
+    "gbp_month": 638.0,
+    "basis": "0.0315 x 1125 cases x GBP 18"
+   }
+  },
+  {
+   "id": "T4",
+   "metric": "cost per case variable, 90th percentile (Chapter 33)",
+   "limit": 0.075,
+   "owner": "Sarah Lindell",
+   "price": {
+    "expected_errors_month": null,
+    "gbp_month": 84.38,
+    "basis": "spend at the limit"
+   }
+  },
+  {
+   "id": "T5",
+   "metric": "supervisor catch rate on drafting errors",
+   "limit": 0.7,
+   "owner": "Priya Raman",
+   "price": {
+    "expected_errors_month": 6.8,
+    "gbp_month": 203.0,
+    "basis": "0.0060 x 1125 cases x GBP 30"
+   }
+  }
+ ],
+ "appetite_gbp_month": 16000,
+ "injected": {
+  "checks": {
+   "C01": true,
+   "C02": true,
+   "C03": true,
+   "C04": false,
+   "C05": true,
+   "C06": true,
+   "C07": true,
+   "C08": true,
+   "C09": true,
+   "C10": true,
+   "C11": true,
+   "C12": false
+  },
+  "findings": [
+   {
+    "id": "F-UNPRICED",
+    "severity": "blocking",
+    "text": "Thresholds without a price: T5"
+   },
+   {
+    "id": "F-LIVE",
+    "severity": "condition",
+    "text": "Deciding-step evidence is simulated or from pre-production runs; repeat outcome testing and shadow comparison on the production model within 90 days"
+   },
+   {
+    "id": "F-SCOPE",
+    "severity": "condition",
+    "text": "PEP-linked stratum: 19 cases, upper bound 22.6%; approval limited to standard_retail; all other strata stay with human review"
+   }
+  ],
+  "decision": "not approved",
+  "conditions": 2,
+  "in_scope_from_shadow": [
+   "standard_retail"
+  ],
+  "thresholds_price_gbp_month": 14700.0,
+  "within_appetite": true
+ },
+ "final": {
+  "checks": {
+   "C01": true,
+   "C02": true,
+   "C03": true,
+   "C04": true,
+   "C05": true,
+   "C06": true,
+   "C07": true,
+   "C08": true,
+   "C09": true,
+   "C10": true,
+   "C11": true,
+   "C12": false
+  },
+  "findings": [
+   {
+    "id": "F-LIVE",
+    "severity": "condition",
+    "text": "Deciding-step evidence is simulated or from pre-production runs; repeat outcome testing and shadow comparison on the production model within 90 days"
+   },
+   {
+    "id": "F-SCOPE",
+    "severity": "condition",
+    "text": "PEP-linked stratum: 19 cases, upper bound 22.6%; approval limited to standard_retail; all other strata stay with human review"
+   }
+  ],
+  "decision": "approved with conditions",
+  "conditions": 2,
+  "in_scope_from_shadow": [
+   "standard_retail"
+  ],
+  "thresholds_price_gbp_month": 14903.0,
+  "within_appetite": true
+ },
+ "boundary_components": 9,
+ "monitoring_metrics": 5,
+ "executed": "2026-11-21T09:38:31Z"
+}

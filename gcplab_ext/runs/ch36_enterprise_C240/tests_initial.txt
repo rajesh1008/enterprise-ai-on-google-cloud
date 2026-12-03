@@ -1,0 +1,71 @@
+......................./usr/lib/python3.13/weakref.py:576: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f6445db0b80>
+  info.weakref = ref(obj, self)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/weakref.py:576: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f6445db2020>
+  info.weakref = ref(obj, self)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/weakref.py:576: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f6445db2b60>
+  info.weakref = ref(obj, self)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/weakref.py:576: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f6445db34c0>
+  info.weakref = ref(obj, self)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/weakref.py:576: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f6445db33d0>
+  info.weakref = ref(obj, self)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/weakref.py:576: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f6445db35b0>
+  info.weakref = ref(obj, self)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/weakref.py:576: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f6445db36a0>
+  info.weakref = ref(obj, self)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/weakref.py:576: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f6445db3790>
+  info.weakref = ref(obj, self)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/weakref.py:576: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f6445db3880>
+  info.weakref = ref(obj, self)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/weakref.py:576: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f6445db3b50>
+  info.weakref = ref(obj, self)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/weakref.py:576: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f6445db3c40>
+  info.weakref = ref(obj, self)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/weakref.py:576: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f6445f8f6a0>
+  info.weakref = ref(obj, self)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/weakref.py:576: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f6445f8f880>
+  info.weakref = ref(obj, self)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/weakref.py:576: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f6445db3970>
+  info.weakref = ref(obj, self)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/weakref.py:576: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f6445db3a60>
+  info.weakref = ref(obj, self)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/weakref.py:576: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f6445db3d30>
+  info.weakref = ref(obj, self)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/weakref.py:576: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f6445db3e20>
+  info.weakref = ref(obj, self)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/weakref.py:576: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f6445db3f10>
+  info.weakref = ref(obj, self)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/weakref.py:576: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f6445cec040>
+  info.weakref = ref(obj, self)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/weakref.py:576: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f6445cec130>
+  info.weakref = ref(obj, self)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/weakref.py:576: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f6445cec220>
+  info.weakref = ref(obj, self)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/weakref.py:576: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f6445cec310>
+  info.weakref = ref(obj, self)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+..........
+----------------------------------------------------------------------
+Ran 33 tests in 3.563s
+
+OK

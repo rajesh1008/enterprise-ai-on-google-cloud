@@ -1,0 +1,30 @@
+test_bounded_buffer (test_voice.VoiceTests.test_bounded_buffer) ... ok
+test_cancelled_result (test_voice.VoiceTests.test_cancelled_result) ... ok
+test_consent_revoked (test_voice.VoiceTests.test_consent_revoked) ... ok
+test_duplicate_sequence (test_voice.VoiceTests.test_duplicate_sequence) ... ok
+test_expiry (test_voice.VoiceTests.test_expiry) ... ok
+test_frame_fence (test_voice.VoiceTests.test_frame_fence) ... ok
+test_key_conflict (test_voice.VoiceTests.test_key_conflict) ... ok
+test_language (test_voice.VoiceTests.test_language) ... ok
+test_new_epoch (test_voice.VoiceTests.test_new_epoch) ... ok
+test_no_recording_without_consent (test_voice.VoiceTests.test_no_recording_without_consent) ... ok
+test_preverification_refusal (test_voice.VoiceTests.test_preverification_refusal) ... ok
+test_read_replay (test_voice.VoiceTests.test_read_replay) ... ok
+test_reconnect (test_voice.VoiceTests.test_reconnect) ... ok
+test_reproducible_scenarios (test_voice.VoiceTests.test_reproducible_scenarios) ... ok
+test_transfer (test_voice.VoiceTests.test_transfer) ... ok
+test_write_denied (test_voice.VoiceTests.test_write_denied) ... ok
+test_wrong_account (test_voice.VoiceTests.test_wrong_account) ... ok
+test_wrong_principal (test_voice.VoiceTests.test_wrong_principal) ... ok
+test_denials (test_voice_assurance.TestVoiceAssurance.test_denials) ... ok
+test_denominators (test_voice_assurance.TestVoiceAssurance.test_denominators) ... ok
+test_distance (test_voice_assurance.TestVoiceAssurance.test_distance) ... ok
+test_human_override (test_voice_assurance.TestVoiceAssurance.test_human_override) ... ok
+test_incomplete_turn (test_voice_assurance.TestVoiceAssurance.test_incomplete_turn) ... ok
+test_repeat (test_voice_assurance.TestVoiceAssurance.test_repeat) ... ok
+test_semantic_residual (test_voice_assurance.TestVoiceAssurance.test_semantic_residual) ... ok
+
+----------------------------------------------------------------------
+Ran 25 tests in 0.002s
+
+OK

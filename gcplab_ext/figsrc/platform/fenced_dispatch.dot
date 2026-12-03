@@ -1,0 +1,7 @@
+digraph Fenced {
+ graph [rankdir=TB, bgcolor="white", pad=0.25, nodesep=0.35, ranksep=0.42, dpi=180, fontname="DejaVu Sans"];
+ node [shape=box, style="rounded,filled", fontname="DejaVu Sans", fontsize=11, color="#466078", fillcolor="#edf3f8", margin="0.16,0.10"];
+ edge [fontname="DejaVu Sans", fontsize=9, color="#52677c", arrowsize=0.7];
+ q [label="Queued\nreservation held"]; l [label="Leased\nowner + fence + expiry"]; s [label="Send intent committed\nreservation held",fillcolor="#dce9f3"]; u [label="Unknown / cancel requested\nno blind replay",fillcolor="#fff1cf",color="#a87928"]; r [label="Independent outcome receipt\nsettle actual charge",fillcolor="#e5f1e7",color="#3f7657"]; d [label="Delivery gate\ncurrent authority + result digest",fillcolor="#e5f1e7",color="#3f7657"]; c [label="Cancelled before send\nrelease reserve",fillcolor="#f2f2f2"];
+ q -> l [label="claim"]; l -> l [label="expired pre-send:\nnew fence"]; l -> s [label="current owner + policy"]; q -> c [label="cancel"]; l -> c [label="cancel before send"]; s -> u [label="timeout / cancel"]; s -> r [label="receipt"]; u -> r [label="reconcile"]; r -> d [label="only if authorised\nand not cancelled"];
+}

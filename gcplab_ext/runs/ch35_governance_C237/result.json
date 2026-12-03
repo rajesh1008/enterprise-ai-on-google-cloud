@@ -1,0 +1,243 @@
+{
+  "accessibility": {
+    "aria_invalid": "false",
+    "focus_order": [
+      "case",
+      "reason",
+      "submit"
+    ],
+    "label_matches": 1,
+    "negative_first_focus": "unlabelled",
+    "negative_label_matches": 0,
+    "status": "Synthetic review request recorded."
+  },
+  "fairness": {
+    "decision": "HOLD",
+    "groups": {
+      "A": {
+        "brier": 0.18400000000000002,
+        "fpr": 0.3,
+        "missing_labels": 0,
+        "n": 100,
+        "negative_labels": 40,
+        "positive_labels": 60,
+        "selected": 60,
+        "selection_rate": 0.6,
+        "sufficient_for_internal_review": true,
+        "tpr": 0.8
+      },
+      "B": {
+        "brier": 0.35200000000000004,
+        "fpr": 0.4,
+        "missing_labels": 0,
+        "n": 50,
+        "negative_labels": 20,
+        "positive_labels": 30,
+        "selected": 20,
+        "selection_rate": 0.4,
+        "sufficient_for_internal_review": true,
+        "tpr": 0.4
+      },
+      "C": {
+        "brier": 0.04,
+        "fpr": 0.0,
+        "missing_labels": 0,
+        "n": 3,
+        "negative_labels": 2,
+        "positive_labels": 1,
+        "selected": 1,
+        "selection_rate": 0.3333333333333333,
+        "sufficient_for_internal_review": false,
+        "tpr": 1.0
+      },
+      "D": {
+        "brier": null,
+        "fpr": null,
+        "missing_labels": 1,
+        "n": 1,
+        "negative_labels": 0,
+        "positive_labels": 0,
+        "selected": 1,
+        "selection_rate": 1.0,
+        "sufficient_for_internal_review": false,
+        "tpr": null
+      }
+    },
+    "selection_rate_ratio_eligible_groups": 0.6666666666666667
+  },
+  "policy_sha256": "c5b24134752f2c90474261bc93760a4dff6765615363295d0981296cb41aa540",
+  "restore": {
+    "integrity": "ok",
+    "logical_export_equal": true,
+    "other_tenant_preserved": true,
+    "restored": 3,
+    "suppressed": [
+      "r2"
+    ]
+  },
+  "rights": {
+    "deleted": [
+      "r2"
+    ],
+    "retained": [
+      "r1",
+      "r3"
+    ]
+  },
+  "scope": "local synthetic component checks; fixture keys not independent real-world identity",
+  "verdicts": {
+    "CO_DEPLOYER": {
+      "active": [],
+      "binding": "3c0385354ef9c180c05dc8f57c9822f6770e2f16c9ee0799bce8933b9c63b684",
+      "decision": "LOCAL_POLICY_PASS",
+      "prepare": [
+        "CO_ADMT"
+      ],
+      "reasons": [],
+      "requirements": {
+        "applicability": "legal_reviewer",
+        "contest_route": "risk_reviewer",
+        "impact_assessment": "risk_reviewer",
+        "transition_CO_ADMT": "legal_reviewer"
+      }
+    },
+    "EU_CONTROLLER": {
+      "active": [
+        "EU_PRIVACY"
+      ],
+      "binding": "928692551b76a6a8e457038ed2241204ed0e961be9af8cdb8803685e14fd7d15",
+      "decision": "LOCAL_POLICY_PASS",
+      "prepare": [],
+      "reasons": [],
+      "requirements": {
+        "applicability": "legal_reviewer",
+        "contest_route": "risk_reviewer",
+        "impact_assessment": "risk_reviewer",
+        "retention_schedule": "legal_reviewer",
+        "rights_workflow": "risk_reviewer"
+      }
+    },
+    "FOREIGN_BACKUP": {
+      "active": [
+        "IN_IRDAI_RECORDS"
+      ],
+      "binding": "4e685d54f18237716e33c7288eaff8545f93fce8f4dc98e819a7ffbd41c9ab6e",
+      "decision": "HOLD",
+      "prepare": [],
+      "reasons": [
+        "insurance_record_location",
+        "location:backup"
+      ],
+      "requirements": {
+        "applicability": "legal_reviewer",
+        "contest_route": "risk_reviewer",
+        "impact_assessment": "risk_reviewer",
+        "record_location": "legal_reviewer",
+        "record_retention": "legal_reviewer",
+        "restore_reconciliation": "risk_reviewer"
+      }
+    },
+    "IL_EMPLOYER": {
+      "active": [
+        "IL_EMPLOYMENT_AI"
+      ],
+      "binding": "508b65e1133610f7f6a676d0b5eb3e18d57d883a470d3a3bf977749ae76d41cb",
+      "decision": "LOCAL_POLICY_PASS",
+      "prepare": [],
+      "reasons": [],
+      "requirements": {
+        "applicability": "legal_reviewer",
+        "contest_route": "risk_reviewer",
+        "discrimination_review": "risk_reviewer",
+        "impact_assessment": "risk_reviewer",
+        "notice": "legal_reviewer"
+      }
+    },
+    "IN_INSURER": {
+      "active": [
+        "IN_IRDAI_RECORDS"
+      ],
+      "binding": "0c5da9e1bd4107077f8a5292a3a665e17a368b4ba13921c8ae3a6e0f1bd27a77",
+      "decision": "LOCAL_POLICY_PASS",
+      "prepare": [],
+      "reasons": [],
+      "requirements": {
+        "applicability": "legal_reviewer",
+        "contest_route": "risk_reviewer",
+        "impact_assessment": "risk_reviewer",
+        "record_location": "legal_reviewer",
+        "record_retention": "legal_reviewer",
+        "restore_reconciliation": "risk_reviewer"
+      }
+    },
+    "NYC_EMPLOYER": {
+      "active": [
+        "NYC_AEDT"
+      ],
+      "binding": "eb70aac9ac247103ae2c3bbf916157da66a48ba7cc269d08cb44a1b1815ef91d",
+      "decision": "LOCAL_POLICY_PASS",
+      "prepare": [],
+      "reasons": [],
+      "requirements": {
+        "applicability": "legal_reviewer",
+        "contest_route": "risk_reviewer",
+        "impact_assessment": "risk_reviewer",
+        "independent_bias_audit": "risk_reviewer",
+        "notice": "legal_reviewer",
+        "public_audit_summary": "legal_reviewer"
+      }
+    },
+    "NY_INSURER": {
+      "active": [
+        "NY_DFS_PRICING"
+      ],
+      "binding": "80371b4e7e93dff1def00dfd6f5ddd02fa820f482e2a26de091da3cc73a2ce4d",
+      "decision": "LOCAL_POLICY_PASS",
+      "prepare": [],
+      "reasons": [],
+      "requirements": {
+        "actuarial_fairness": "risk_reviewer",
+        "applicability": "legal_reviewer",
+        "contest_route": "risk_reviewer",
+        "decision_notice": "legal_reviewer",
+        "impact_assessment": "risk_reviewer",
+        "vendor_review": "risk_reviewer"
+      }
+    },
+    "TAMPER": {
+      "active": [
+        "IN_IRDAI_RECORDS"
+      ],
+      "binding": "0c5da9e1bd4107077f8a5292a3a665e17a368b4ba13921c8ae3a6e0f1bd27a77",
+      "decision": "HOLD",
+      "prepare": [],
+      "reasons": [
+        "evidence:record_location"
+      ],
+      "requirements": {
+        "applicability": "legal_reviewer",
+        "contest_route": "risk_reviewer",
+        "impact_assessment": "risk_reviewer",
+        "record_location": "legal_reviewer",
+        "record_retention": "legal_reviewer",
+        "restore_reconciliation": "risk_reviewer"
+      }
+    },
+    "UK_CONTROLLER": {
+      "active": [
+        "UK_PRIVACY"
+      ],
+      "binding": "c7a874ddf2e985606ae4f3be2cc75afffee291a834c81c1764c75431fc161e92",
+      "decision": "LOCAL_POLICY_PASS",
+      "prepare": [],
+      "reasons": [],
+      "requirements": {
+        "applicability": "legal_reviewer",
+        "contest_route": "risk_reviewer",
+        "impact_assessment": "risk_reviewer",
+        "retention_schedule": "legal_reviewer",
+        "rights_workflow": "risk_reviewer"
+      }
+    }
+  }
+}

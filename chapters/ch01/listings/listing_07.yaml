@@ -1,0 +1,8 @@
+$ terraform init
+Error: Argument definition required
+
+  on main.tf line 57, in resource "google_org_policy_policy" "no_sa_keys":
+  57:   spec { rules { enforce = "TRUE" } }
+
+A single-line block definition can contain only a single argument. If you
+meant to define argument "rules", use an equals sign to assign it a value.

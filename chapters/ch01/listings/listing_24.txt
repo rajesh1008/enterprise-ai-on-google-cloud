@@ -1,0 +1,12 @@
+Program baseline for Halcyon Bank (synthetic) on 2026-11-10
+  BF-1  open boundary findings: 1  P1 google_project.notebook
+  LT-1  lead time: 0 of 7 agents live; median n/a; oldest open design 39 days
+        | 2025 reference class: median 157.5 days (range 105-210, 6 projects)
+  EC-1  evaluation coverage: 0 of 7 agents (0.0%); synthetic development sets:
+        intake (52 items, exit rule no)
+  CPC-1 cost per case, notice_review: unknown; measured part $0.01647 (model tokens
+        only); unmeasured steps: document_extraction, noc_drafting, case_closure
+  CPC-1 cost per case, kyc_refresh: unknown; measured part $0 (model tokens only);
+        unmeasured steps: intake, document_extraction, screening, risk_assessment,
+        case_closure
+  EX-1  exit readiness: 3 of 6 properties evidenced

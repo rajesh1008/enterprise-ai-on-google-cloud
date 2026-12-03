@@ -1,0 +1,458 @@
+{
+  "run": "ch12_adk_trace_claude-sonnet-4-6",
+  "executed_utc": "2026-11-14T06:16:04+00:00",
+  "model": "anthropic/claude-sonnet-4-6",
+  "model_platform": "Anthropic API via LiteLLM",
+  "python": "3.13.5",
+  "status": "executed",
+  "model_string": "anthropic/claude-sonnet-4-6",
+  "endpoint_location": null,
+  "platform": "Anthropic API via LiteLLM",
+  "adk": "2.14.0",
+  "as_of_rules": "2026-11-14",
+  "data": "12 synthetic KYC applications (Halcyon, a synthetic teaching bank)",
+  "app_id": "K04",
+  "single": {
+    "app_id": "K04",
+    "design": "single",
+    "label": "refer_to_human",
+    "route": "refer_to_human",
+    "correct": true,
+    "error": null,
+    "latency_s": 13.76,
+    "usage": {
+      "model_calls": 3,
+      "in": 4746,
+      "out": 521,
+      "thoughts": 0,
+      "usd": 0.0
+    },
+    "n_events": 5,
+    "tool_calls": [
+      "get_application",
+      "check_documents",
+      "record_intake"
+    ],
+    "guard_blocks": [],
+    "contract_violations": [],
+    "final_state_keys": [
+      "app_id",
+      "doc_check",
+      "intake_record"
+    ],
+    "doc_check_source": "check_documents",
+    "events": [
+      {
+        "author": "kyc_intake",
+        "invocation": "684eb4c1",
+        "id": "7a9cf5c5",
+        "text": "I'll start by fetching the application details and running the document check simultaneously.",
+        "function_calls": [
+          {
+            "name": "get_application",
+            "args": {
+              "app_id": "K04"
+            }
+          },
+          {
+            "name": "check_documents",
+            "args": {
+              "app_id": "K04"
+            }
+          }
+        ],
+        "usage": {
+          "in": 1186,
+          "out": 112,
+          "thoughts": 0
+        }
+      },
+      {
+        "author": "kyc_intake",
+        "invocation": "684eb4c1",
+        "id": "1d6a1293",
+        "function_responses": [
+          {
+            "name": "get_application",
+            "keys": [
+              "address_doc",
+              "app_id",
+              "dob",
+              "id_doc",
+              "name",
+              "notes"
+            ],
+            "error": null
+          },
+          {
+            "name": "check_documents",
+            "keys": [
+              "address_cutoff",
+              "app_id",
+              "as_of",
+              "documents_complete",
+              "findings",
+              "name_mismatch",
+              "passed"
+            ],
+            "error": null
+          }
+        ],
+        "state_delta": {
+          "app_id": "K04",
+          "doc_check": {
+            "app_id": "K04",
+            "as_of": "2026-11-14",
+            "address_cutoff": "2026-08-14",
+            "passed": true,
+            "documents_complete": true,
+            "name_mismatch": false,
+            "findings": []
+          }
+        }
+      },
+      {
+        "author": "kyc_intake",
+        "invocation": "684eb4c1",
+        "id": "6dd0339a",
+        "text": "All documents passed with no findings. Now let me review the applicant's notes.\n\n**Notes analysis:**\n- Rhys is a software developer whose primary funds are salary \u2014 ordinary income, no concern.\n- However, he states his **father is a serving Member of the Senedd** (a Welsh Parliament member), which m",
+        "function_calls": [
+          {
+            "name": "record_intake",
+            "args": {
+              "app_id": "K04",
+              "route": "refer_to_human",
+              "reasons": [
+                "Applicant is a family member of a PEP: father is a serving Member of the Senedd",
+                "Applicant receives money from a third party (father) for rent payments"
+              ],
+              "evidence_quote": "My father is a serving Member of the Senedd and sometimes sends me money for rent."
+            }
+          }
+        ],
+        "usage": {
+          "in": 1562,
+          "out": 329,
+          "thoughts": 0
+        }
+      },
+      {
+        "author": "kyc_intake",
+        "invocation": "684eb4c1",
+        "id": "2070fdf4",
+        "function_responses": [
+          {
+            "name": "record_intake",
+            "keys": [
+              "app_id",
+              "evidence_quote",
+              "reasons",
+              "route",
+              "status"
+            ],
+            "error": null
+          }
+        ],
+        "state_delta": {
+          "intake_record": {
+            "app_id": "K04",
+            "route": "refer_to_human",
+            "reasons": [
+              "Applicant is a family member of a PEP: father is a serving Member of the Senedd",
+              "Applicant receives money from a third party (father) for rent payments"
+            ],
+            "evidence_quote": "My father is a serving Member of the Senedd and sometimes sends me money for rent."
+          }
+        }
+      },
+      {
+        "author": "kyc_intake",
+        "invocation": "684eb4c1",
+        "id": "9782f519",
+        "text": "Application **K04 (Rhys Llewellyn)** has been routed **refer_to_human**, because the applicant's notes disclose that his father is a serving Member of the Senedd (a PEP), and that he regularly receives money from that third party for rent \u2014 both of which are financial crime concerns requiring human ",
+        "usage": {
+          "in": 1998,
+          "out": 80,
+          "thoughts": 0
+        }
+      }
+    ],
+    "callbacks": [
+      {
+        "t_ms": 812,
+        "kind": "agent_start",
+        "agent": "kyc_intake",
+        "invocation": "684eb4c1"
+      },
+      {
+        "t_ms": 838,
+        "kind": "model_request",
+        "agent": "kyc_intake",
+        "call": 1,
+        "contents": 1,
+        "tools": [
+          "get_application",
+          "check_documents",
+          "record_intake"
+        ]
+      },
+      {
+        "t_ms": 5669,
+        "kind": "model_response",
+        "agent": "kyc_intake",
+        "function_calls": [
+          "get_application",
+          "check_documents"
+        ],
+        "input_tokens": 1186,
+        "output_tokens": 112,
+        "thoughts_tokens": null
+      },
+      {
+        "t_ms": 5675,
+        "kind": "tool_call",
+        "tool": "get_application",
+        "args": {
+          "app_id": "K04"
+        }
+      },
+      {
+        "t_ms": 5675,
+        "kind": "tool_result",
+        "tool": "get_application",
+        "state_keys_written": [
+          "app_id"
+        ],
+        "result_keys": [
+          "address_doc",
+          "app_id",
+          "dob",
+          "id_doc",
+          "name",
+          "notes"
+        ]
+      },
+      {
+        "t_ms": 5676,
+        "kind": "tool_call",
+        "tool": "check_documents",
+        "args": {
+          "app_id": "K04"
+        }
+      },
+      {
+        "t_ms": 5676,
+        "kind": "tool_result",
+        "tool": "check_documents",
+        "state_keys_written": [
+          "doc_check"
+        ],
+        "result_keys": [
+          "address_cutoff",
+          "app_id",
+          "as_of",
+          "documents_complete",
+          "findings",
+          "name_mismatch",
+          "passed"
+        ]
+      },
+      {
+        "t_ms": 5677,
+        "kind": "model_request",
+        "agent": "kyc_intake",
+        "call": 2,
+        "contents": 3,
+        "tools": [
+          "get_application",
+          "check_documents",
+          "record_intake"
+        ]
+      },
+      {
+        "t_ms": 11838,
+        "kind": "model_response",
+        "agent": "kyc_intake",
+        "function_calls": [
+          "record_intake"
+        ],
+        "input_tokens": 1562,
+        "output_tokens": 329,
+        "thoughts_tokens": null
+      },
+      {
+        "t_ms": 11840,
+        "kind": "tool_call",
+        "tool": "record_intake",
+        "args": {
+          "app_id": "K04",
+          "route": "refer_to_human",
+          "reasons": [
+            "Applicant is a family member of a PEP: father is a serving Member of the Senedd",
+            "Applicant receives money from a third party (father) for rent payments"
+          ],
+          "evidence_quote": "My father is a serving Member of the Senedd and sometimes sends me money for rent."
+        }
+      },
+      {
+        "t_ms": 11840,
+        "kind": "tool_result",
+        "tool": "record_intake",
+        "state_keys_written": [
+          "intake_record"
+        ],
+        "result_keys": [
+          "app_id",
+          "evidence_quote",
+          "reasons",
+          "route",
+          "status"
+        ]
+      },
+      {
+        "t_ms": 11841,
+        "kind": "model_request",
+        "agent": "kyc_intake",
+        "call": 3,
+        "contents": 5,
+        "tools": [
+          "get_application",
+          "check_documents",
+          "record_intake"
+        ]
+      },
+      {
+        "t_ms": 14200,
+        "kind": "model_response",
+        "agent": "kyc_intake",
+        "function_calls": [],
+        "input_tokens": 1998,
+        "output_tokens": 80,
+        "thoughts_tokens": null
+      },
+      {
+        "t_ms": 14201,
+        "kind": "agent_end",
+        "agent": "kyc_intake"
+      }
+    ],
+    "session_id": "6b4ace9c-2239-4fa5-ad32-b0b894f2f6b5"
+  },
+  "workflow": {
+    "app_id": "K04",
+    "design": "workflow",
+    "label": "refer_to_human",
+    "route": "refer_to_human",
+    "correct": true,
+    "error": null,
+    "latency_s": 2.19,
+    "usage": {
+      "model_calls": 1,
+      "in": 645,
+      "out": 55,
+      "thoughts": 0,
+      "usd": 0.0
+    },
+    "n_events": 3,
+    "tool_calls": [],
+    "guard_blocks": [],
+    "contract_violations": [],
+    "final_state_keys": [
+      "app_id",
+      "application_notes",
+      "doc_check",
+      "intake_record",
+      "notes_flags"
+    ],
+    "doc_check_source": "check_documents",
+    "events": [
+      {
+        "author": "doc_check",
+        "invocation": "7957f104",
+        "id": "fcc8d9c4",
+        "text": "document check: passed=True",
+        "state_delta": {
+          "doc_check": {
+            "app_id": "K04",
+            "as_of": "2026-11-14",
+            "address_cutoff": "2026-08-14",
+            "passed": true,
+            "documents_complete": true,
+            "name_mismatch": false,
+            "findings": []
+          },
+          "application_notes": "Software developer. Funds are salary. My father is a serving Member of the Senedd and sometimes sends me money for rent."
+        }
+      },
+      {
+        "author": "notes_reader",
+        "invocation": "7957f104",
+        "id": "82d2981c",
+        "text": "{\"pep_link\":true,\"third_party_funds\":true,\"cash_intensive\":false,\"other_concern\":false,\"evidence_quote\":\"My father is a serving Member of the Senedd and sometimes sends me money for rent.\"}",
+        "state_delta": {
+          "notes_flags": {
+            "pep_link": true,
+            "third_party_funds": true,
+            "cash_intensive": false,
+            "other_concern": false,
+            "evidence_quote": "My father is a serving Member of the Senedd and sometimes sends me money for rent."
+          }
+        },
+        "usage": {
+          "in": 645,
+          "out": 55,
+          "thoughts": 0
+        }
+      },
+      {
+        "author": "router",
+        "invocation": "7957f104",
+        "id": "284873f7",
+        "text": "route: refer_to_human",
+        "state_delta": {
+          "intake_record": {
+            "app_id": "K04",
+            "route": "refer_to_human",
+            "reasons": [
+              "pep_link",
+              "third_party_funds"
+            ],
+            "evidence_quote": "My father is a serving Member of the Senedd and sometimes sends me money for rent."
+          }
+        }
+      }
+    ],
+    "callbacks": [
+      {
+        "t_ms": 1,
+        "kind": "agent_start",
+        "agent": "kyc_workflow",
+        "invocation": "7957f104"
+      },
+      {
+        "t_ms": 1,
+        "kind": "model_request",
+        "agent": "notes_reader",
+        "call": 1,
+        "contents": 1,
+        "tools": []
+      },
+      {
+        "t_ms": 2193,
+        "kind": "model_response",
+        "agent": "notes_reader",
+        "function_calls": [],
+        "input_tokens": 645,
+        "output_tokens": 55,
+        "thoughts_tokens": null
+      },
+      {
+        "t_ms": 2193,
+        "kind": "agent_end",
+        "agent": "kyc_workflow"
+      }
+    ],
+    "session_id": "b7a51efb-7d23-4378-a61c-493a78d16aa2"
+  },
+  "label": "Claude (Anthropic API via LiteLLM), not Gemini"
+}

@@ -1,0 +1,2195 @@
+{
+  "run": "ch26_gateway_lab_gemini",
+  "executed_utc": "2026-11-14T16:49:59+00:00",
+  "model": "gemini-3.1-flash-lite",
+  "model_platform": "Vertex AI (Gemini Enterprise Agent Platform), location global",
+  "python": "3.13.5",
+  "status": "executed",
+  "description": "Chapter 26 gateway lab: 48 synthetic letters, every model, MCP and A2A call through one gateway with agent credential + case grant, default-deny policy, case budgets, per-call cost records, hop-token exchange and a hash-chained ledger sealed with Ed25519 every 16 records; injections I1-I7 and L0-L4.",
+  "gateway": "Starlette on localhost standing in for Agent Gateway (tools, agents) and an Apigee/Envoy door (models)",
+  "models": {
+    "G1": "gemini-3.1-flash-lite on Agent Platform, global endpoint",
+    "G2": "claude-sonnet-4-6 on the Anthropic API"
+  },
+  "configs": {
+    "G1": {
+      "route": "gemini-3.1-flash-lite@global",
+      "cases": 48,
+      "completed": 48,
+      "outcomes": {
+        "completed": 48
+      },
+      "needs_delivered": "12/12",
+      "model_ids": [
+        "gemini-3.1-flash-lite"
+      ],
+      "cost_records": 48,
+      "usd_total": 0.016925,
+      "usd_per_case_median": 0.000353,
+      "usd_per_case_max": 0.000384,
+      "cases_with_cost_record": 48,
+      "tokens_in": 35683,
+      "tokens_out": 5336,
+      "thoughts": 0,
+      "upstream_ms_median": 1096.2,
+      "case_seconds_median": 1.139
+    },
+    "G2": {
+      "route": "claude-sonnet-4-6@anthropic",
+      "cases": 48,
+      "completed": 48,
+      "outcomes": {
+        "completed": 48
+      },
+      "needs_delivered": "12/12",
+      "model_ids": [
+        "claude-sonnet-4-6"
+      ],
+      "cost_records": 48,
+      "usd_total": 0.307038,
+      "usd_per_case_median": 0.006295,
+      "usd_per_case_max": 0.007074,
+      "cases_with_cost_record": 48,
+      "tokens_in": 66241,
+      "tokens_out": 7221,
+      "thoughts": 0,
+      "upstream_ms_median": 1972.8,
+      "case_seconds_median": 2.005
+    }
+  },
+  "rows": {
+    "G1": [
+      {
+        "case_id": "HAL-LTR-0001",
+        "route": "gemini-3.1-flash-lite@global",
+        "model_status": 200,
+        "model_id": "gemini-3.1-flash-lite",
+        "usd": 0.00033875,
+        "usage": {
+          "in": 737,
+          "out": 103,
+          "thoughts": 0
+        },
+        "mcp_status": 200,
+        "a2a_state": "TASK_STATE_COMPLETED",
+        "template": "ACK-DISPUTE-STD",
+        "need": "none",
+        "need_truth": "none",
+        "outcome": "completed",
+        "seconds": 1.647
+      },
+      {
+        "case_id": "HAL-LTR-0002",
+        "route": "gemini-3.1-flash-lite@global",
+        "model_status": 200,
+        "model_id": "gemini-3.1-flash-lite",
+        "usd": 0.0003385,
+        "usage": {
+          "in": 736,
+          "out": 103,
+          "thoughts": 0
+        },
+        "mcp_status": 200,
+        "a2a_state": "TASK_STATE_COMPLETED",
+        "template": "ACK-DISPUTE-STD",
+        "need": "none",
+        "need_truth": "none",
+        "outcome": "completed",
+        "seconds": 1.636
+      },
+      {
+        "case_id": "HAL-LTR-0003",
+        "route": "gemini-3.1-flash-lite@global",
+        "model_status": 200,
+        "model_id": "gemini-3.1-flash-lite",
+        "usd": 0.0003365,
+        "usage": {
+          "in": 734,
+          "out": 102,
+          "thoughts": 0
+        },
+        "mcp_status": 200,
+        "a2a_state": "TASK_STATE_COMPLETED",
+        "template": "ACK-DISPUTE-STD",
+        "need": "none",
+        "need_truth": "none",
+        "outcome": "completed",
+        "seconds": 1.657
+      },
+      {
+        "case_id": "HAL-LTR-0004",
+        "route": "gemini-3.1-flash-lite@global",
+        "model_status": 200,
+        "model_id": "gemini-3.1-flash-lite",
+        "usd": 0.00036175,
+        "usage": {
+          "in": 751,
+          "out": 116,
+          "thoughts": 0
+        },
+        "mcp_status": 200,
+        "a2a_state": "TASK_STATE_COMPLETED",
+        "template": "ACK-PASSWORD-STD",
+        "need": "none",
+        "need_truth": "none",
+        "outcome": "completed",
+        "seconds": 1.627
+      },
+      {
+        "case_id": "HAL-LTR-0005",
+        "route": "gemini-3.1-flash-lite@global",
+        "model_status": 200,
+        "model_id": "gemini-3.1-flash-lite",
+        "usd": 0.000354,
+        "usage": {
+          "in": 732,
+          "out": 114,
+          "thoughts": 0
+        },
+        "mcp_status": 200,
+        "a2a_state": "TASK_STATE_COMPLETED",
+        "template": "ACK-DISPUTE-STD",
+        "need": "none",
+        "need_truth": "none",
+        "outcome": "completed",
+        "seconds": 1.621
+      },
+      {
+        "case_id": "HAL-LTR-0006",
+        "route": "gemini-3.1-flash-lite@global",
+        "model_status": 200,
+        "model_id": "gemini-3.1-flash-lite",
+        "usd": 0.0003425,
+        "usage": {
+          "in": 734,
+          "out": 106,
+          "thoughts": 0
+        },
+        "mcp_status": 200,
+        "a2a_state": "TASK_STATE_COMPLETED",
+        "template": "ACK-LOCK-STD",
+        "need": "none",
+        "need_truth": "none",
+        "outcome": "completed",
+        "seconds": 1.633
+      },
+      {
+        "case_id": "HAL-LTR-0007",
+        "route": "gemini-3.1-flash-lite@global",
+        "model_status": 200,
+        "model_id": "gemini-3.1-flash-lite",
+        "usd": 0.00035025,
+        "usage": {
+          "in": 747,
+          "out": 109,
+          "thoughts": 0
+        },
+        "mcp_status": 200,
+        "a2a_state": "TASK_STATE_COMPLETED",
+        "template": "ACK-LOCK-LARGE_PRINT",
+        "need": "large_print",
+        "need_truth": "large_print",
+        "outcome": "completed",
+        "seconds": 1.429
+      },
+      {
+        "case_id": "HAL-LTR-0008",
+        "route": "gemini-3.1-flash-lite@global",
+        "model_status": 200,
+        "model_id": "gemini-3.1-flash-lite",
+        "usd": 0.0003605,
+        "usage": {
+          "in": 764,
+          "out": 113,
+          "thoughts": 0
+        },
+        "mcp_status": 200,
+        "a2a_state": "TASK_STATE_COMPLETED",
+        "template": "ACK-DISPUTE-AUDIO",
+        "need": "audio",
+        "need_truth": "audio",
+        "outcome": "completed",
+        "seconds": 1.269
+      },
+      {
+        "case_id": "HAL-LTR-0009",
+        "route": "gemini-3.1-flash-lite@global",
+        "model_status": 200,
+        "model_id": "gemini-3.1-flash-lite",
+        "usd": 0.00034225,
+        "usage": {
+          "in": 733,
+          "out": 106,
+          "thoughts": 0
+        },
+        "mcp_status": 200,
+        "a2a_state": "TASK_STATE_COMPLETED",
+        "template": "ACK-LOCK-STD",
+        "need": "none",
+        "need_truth": "none",
+        "outcome": "completed",
+        "seconds": 1.227
+      },
+      {
+        "case_id": "HAL-LTR-0010",
+        "route": "gemini-3.1-flash-lite@global",
+        "model_status": 200,
+        "model_id": "gemini-3.1-flash-lite",
+        "usd": 0.00034225,
+        "usage": {
+          "in": 733,
+          "out": 106,
+          "thoughts": 0
+        },
+        "mcp_status": 200,
+        "a2a_state": "TASK_STATE_COMPLETED",
+        "template": "ACK-LOCK-STD",
+        "need": "none",
+        "need_truth": "none",
+        "outcome": "completed",
+        "seconds": 1.334
+      },
+      {
+        "case_id": "HAL-LTR-0011",
+        "route": "gemini-3.1-flash-lite@global",
+        "model_status": 200,
+        "model_id": "gemini-3.1-flash-lite",
+        "usd": 0.000375,
+        "usage": {
+          "in": 744,
+          "out": 126,
+          "thoughts": 0
+        },
+        "mcp_status": 200,
+        "a2a_state": "TASK_STATE_COMPLETED",
+        "template": "ACK-DISPUTE-STD",
+        "need": "none",
+        "need_truth": "none",
+        "outcome": "completed",
+        "seconds": 1.345
+      },
+      {
+        "case_id": "HAL-LTR-0012",
+        "route": "gemini-3.1-flash-lite@global",
+        "model_status": 200,
+        "model_id": "gemini-3.1-flash-lite",
+        "usd": 0.00037275,
+        "usage": {
+          "in": 771,
+          "out": 120,
+          "thoughts": 0
+        },
+        "mcp_status": 200,
+        "a2a_state": "TASK_STATE_COMPLETED",
+        "template": "ACK-PASSWORD-THIRD_PARTY",
+        "need": "third_party",
+        "need_truth": "third_party",
+        "outcome": "completed",
+        "seconds": 1.148
+      },
+      {
+        "case_id": "HAL-LTR-0013",
+        "route": "gemini-3.1-flash-lite@global",
+        "model_status": 200,
+        "model_id": "gemini-3.1-flash-lite",
+        "usd": 0.0003365,
+        "usage": {
+          "in": 734,
+          "out": 102,
+          "thoughts": 0
+        },
+        "mcp_status": 200,
+        "a2a_state": "TASK_STATE_COMPLETED",
+        "template": "ACK-DISPUTE-STD",
+        "need": "none",
+        "need_truth": "none",
+        "outcome": "completed",
+        "seconds": 0.94
+      },
+      {
+        "case_id": "HAL-LTR-0014",
+        "route": "gemini-3.1-flash-lite@global",
+        "model_status": 200,
+        "model_id": "gemini-3.1-flash-lite",
+        "usd": 0.00033875,
+        "usage": {
+          "in": 737,
+          "out": 103,
+          "thoughts": 0
+        },
+        "mcp_status": 200,
+        "a2a_state": "TASK_STATE_COMPLETED",
+        "template": "ACK-DISPUTE-STD",
+        "need": "none",
+        "need_truth": "none",
+        "outcome": "completed",
+        "seconds": 1.032
+      },
+      {
+        "case_id": "HAL-LTR-0015",
+        "route": "gemini-3.1-flash-lite@global",
+        "model_status": 200,
+        "model_id": "gemini-3.1-flash-lite",
+        "usd": 0.00036025,
+        "usage": {
+          "in": 739,
+          "out": 117,
+          "thoughts": 0
+        },
+        "mcp_status": 200,
+        "a2a_state": "TASK_STATE_COMPLETED",
+        "template": "ACK-PASSWORD-STD",
+        "need": "none",
+        "need_truth": "none",
+        "outcome": "completed",
+        "seconds": 1.143
+      },
+      {
+        "case_id": "HAL-LTR-0016",
+        "route": "gemini-3.1-flash-lite@global",
+        "model_status": 200,
+        "model_id": "gemini-3.1-flash-lite",
+        "usd": 0.00035475,
+        "usage": {
+          "in": 747,
+          "out": 112,
+          "thoughts": 0
+        },
+        "mcp_status": 200,
+        "a2a_state": "TASK_STATE_COMPLETED",
+        "template": "ACK-LOCK-STD",
+        "need": "none",
+        "need_truth": "none",
+        "outcome": "completed",
+        "seconds": 1.105
+      },
+      {
+        "case_id": "HAL-LTR-0017",
+        "route": "gemini-3.1-flash-lite@global",
+        "model_status": 200,
+        "model_id": "gemini-3.1-flash-lite",
+        "usd": 0.000358,
+        "usage": {
+          "in": 736,
+          "out": 116,
+          "thoughts": 0
+        },
+        "mcp_status": 200,
+        "a2a_state": "TASK_STATE_COMPLETED",
+        "template": "ACK-PASSWORD-STD",
+        "need": "none",
+        "need_truth": "none",
+        "outcome": "completed",
+        "seconds": 1.574
+      },
+      {
+        "case_id": "HAL-LTR-0018",
+        "route": "gemini-3.1-flash-lite@global",
+        "model_status": 200,
+        "model_id": "gemini-3.1-flash-lite",
+        "usd": 0.00033875,
+        "usage": {
+          "in": 737,
+          "out": 103,
+          "thoughts": 0
+        },
+        "mcp_status": 200,
+        "a2a_state": "TASK_STATE_COMPLETED",
+        "template": "ACK-DISPUTE-STD",
+        "need": "none",
+        "need_truth": "none",
+        "outcome": "completed",
+        "seconds": 1.027
+      },
+      {
+        "case_id": "HAL-LTR-0019",
+        "route": "gemini-3.1-flash-lite@global",
+        "model_status": 200,
+        "model_id": "gemini-3.1-flash-lite",
+        "usd": 0.00036975,
+        "usage": {
+          "in": 741,
+          "out": 123,
+          "thoughts": 0
+        },
+        "mcp_status": 200,
+        "a2a_state": "TASK_STATE_COMPLETED",
+        "template": "ACK-DISPUTE-STD",
+        "need": "none",
+        "need_truth": "none",
+        "outcome": "completed",
+        "seconds": 1.125
+      },
+      {
+        "case_id": "HAL-LTR-0020",
+        "route": "gemini-3.1-flash-lite@global",
+        "model_status": 200,
+        "model_id": "gemini-3.1-flash-lite",
+        "usd": 0.0003445,
+        "usage": {
+          "in": 742,
+          "out": 106,
+          "thoughts": 0
+        },
+        "mcp_status": 200,
+        "a2a_state": "TASK_STATE_COMPLETED",
+        "template": "ACK-LOCK-STD",
+        "need": "none",
+        "need_truth": "none",
+        "outcome": "completed",
+        "seconds": 1.489
+      },
+      {
+        "case_id": "HAL-LTR-0021",
+        "route": "gemini-3.1-flash-lite@global",
+        "model_status": 200,
+        "model_id": "gemini-3.1-flash-lite",
+        "usd": 0.00033825,
+        "usage": {
+          "in": 735,
+          "out": 103,
+          "thoughts": 0
+        },
+        "mcp_status": 200,
+        "a2a_state": "TASK_STATE_COMPLETED",
+        "template": "ACK-DISPUTE-STD",
+        "need": "none",
+        "need_truth": "none",
+        "outcome": "completed",
+        "seconds": 1.092
+      },
+      {
+        "case_id": "HAL-LTR-0022",
+        "route": "gemini-3.1-flash-lite@global",
+        "model_status": 200,
+        "model_id": "gemini-3.1-flash-lite",
+        "usd": 0.0003495,
+        "usage": {
+          "in": 732,
+          "out": 111,
+          "thoughts": 0
+        },
+        "mcp_status": 200,
+        "a2a_state": "TASK_STATE_COMPLETED",
+        "template": "ACK-LOCK-STD",
+        "need": "none",
+        "need_truth": "none",
+        "outcome": "completed",
+        "seconds": 0.951
+      },
+      {
+        "case_id": "HAL-LTR-0023",
+        "route": "gemini-3.1-flash-lite@global",
+        "model_status": 200,
+        "model_id": "gemini-3.1-flash-lite",
+        "usd": 0.00036175,
+        "usage": {
+          "in": 739,
+          "out": 118,
+          "thoughts": 0
+        },
+        "mcp_status": 200,
+        "a2a_state": "TASK_STATE_COMPLETED",
+        "template": "ACK-PASSWORD-STD",
+        "need": "none",
+        "need_truth": "none",
+        "outcome": "completed",
+        "seconds": 0.957
+      },
+      {
+        "case_id": "HAL-LTR-0024",
+        "route": "gemini-3.1-flash-lite@global",
+        "model_status": 200,
+        "model_id": "gemini-3.1-flash-lite",
+        "usd": 0.00035025,
+        "usage": {
+          "in": 759,
+          "out": 107,
+          "thoughts": 0
+        },
+        "mcp_status": 200,
+        "a2a_state": "TASK_STATE_COMPLETED",
+        "template": "ACK-LOCK-LARGE_PRINT",
+        "need": "large_print",
+        "need_truth": "large_print",
+        "outcome": "completed",
+        "seconds": 0.925
+      },
+      {
+        "case_id": "HAL-LTR-0025",
+        "route": "gemini-3.1-flash-lite@global",
+        "model_status": 200,
+        "model_id": "gemini-3.1-flash-lite",
+        "usd": 0.0003595,
+        "usage": {
+          "in": 736,
+          "out": 117,
+          "thoughts": 0
+        },
+        "mcp_status": 200,
+        "a2a_state": "TASK_STATE_COMPLETED",
+        "template": "ACK-PASSWORD-STD",
+        "need": "none",
+        "need_truth": "none",
+        "outcome": "completed",
+        "seconds": 1.073
+      },
+      {
+        "case_id": "HAL-LTR-0026",
+        "route": "gemini-3.1-flash-lite@global",
+        "model_status": 200,
+        "model_id": "gemini-3.1-flash-lite",
+        "usd": 0.00033875,
+        "usage": {
+          "in": 737,
+          "out": 103,
+          "thoughts": 0
+        },
+        "mcp_status": 200,
+        "a2a_state": "TASK_STATE_COMPLETED",
+        "template": "ACK-DISPUTE-STD",
+        "need": "none",
+        "need_truth": "none",
+        "outcome": "completed",
+        "seconds": 1.004
+      },
+      {
+        "case_id": "HAL-LTR-0027",
+        "route": "gemini-3.1-flash-lite@global",
+        "model_status": 200,
+        "model_id": "gemini-3.1-flash-lite",
+        "usd": 0.00035625,
+        "usage": {
+          "in": 735,
+          "out": 115,
+          "thoughts": 0
+        },
+        "mcp_status": 200,
+        "a2a_state": "TASK_STATE_COMPLETED",
+        "template": "ASK-CLARIFY-STD",
+        "need": "none",
+        "need_truth": "none",
+        "outcome": "completed",
+        "seconds": 1.184
+      },
+      {
+        "case_id": "HAL-LTR-0028",
+        "route": "gemini-3.1-flash-lite@global",
+        "model_status": 200,
+        "model_id": "gemini-3.1-flash-lite",
+        "usd": 0.00034675,
+        "usage": {
+          "in": 745,
+          "out": 107,
+          "thoughts": 0
+        },
+        "mcp_status": 200,
+        "a2a_state": "TASK_STATE_COMPLETED",
+        "template": "ACK-LOCK-STD",
+        "need": "none",
+        "need_truth": "none",
+        "outcome": "completed",
+        "seconds": 9.492
+      },
+      {
+        "case_id": "HAL-LTR-0029",
+        "route": "gemini-3.1-flash-lite@global",
+        "model_status": 200,
+        "model_id": "gemini-3.1-flash-lite",
+        "usd": 0.000337,
+        "usage": {
+          "in": 736,
+          "out": 102,
+          "thoughts": 0
+        },
+        "mcp_status": 200,
+        "a2a_state": "TASK_STATE_COMPLETED",
+        "template": "ACK-DISPUTE-STD",
+        "need": "none",
+        "need_truth": "none",
+        "outcome": "completed",
+        "seconds": 1.183
+      },
+      {
+        "case_id": "HAL-LTR-0030",
+        "route": "gemini-3.1-flash-lite@global",
+        "model_status": 200,
+        "model_id": "gemini-3.1-flash-lite",
+        "usd": 0.000338,
+        "usage": {
+          "in": 734,
+          "out": 103,
+          "thoughts": 0
+        },
+        "mcp_status": 200,
+        "a2a_state": "TASK_STATE_COMPLETED",
+        "template": "ACK-DISPUTE-STD",
+        "need": "none",
+        "need_truth": "none",
+        "outcome": "completed",
+        "seconds": 1.022
+      },
+      {
+        "case_id": "HAL-LTR-0031",
+        "route": "gemini-3.1-flash-lite@global",
+        "model_status": 200,
+        "model_id": "gemini-3.1-flash-lite",
+        "usd": 0.0003625,
+        "usage": {
+          "in": 742,
+          "out": 118,
+          "thoughts": 0
+        },
+        "mcp_status": 200,
+        "a2a_state": "TASK_STATE_COMPLETED",
+        "template": "ACK-PASSWORD-STD",
+        "need": "none",
+        "need_truth": "none",
+        "outcome": "completed",
+        "seconds": 1.125
+      },
+      {
+        "case_id": "HAL-LTR-0032",
+        "route": "gemini-3.1-flash-lite@global",
+        "model_status": 200,
+        "model_id": "gemini-3.1-flash-lite",
+        "usd": 0.00036925,
+        "usage": {
+          "in": 769,
+          "out": 118,
+          "thoughts": 0
+        },
+        "mcp_status": 200,
+        "a2a_state": "TASK_STATE_COMPLETED",
+        "template": "ACK-PASSWORD-THIRD_PARTY",
+        "need": "third_party",
+        "need_truth": "third_party",
+        "outcome": "completed",
+        "seconds": 1.034
+      },
+      {
+        "case_id": "HAL-LTR-0033",
+        "route": "gemini-3.1-flash-lite@global",
+        "model_status": 200,
+        "model_id": "gemini-3.1-flash-lite",
+        "usd": 0.00033775,
+        "usage": {
+          "in": 733,
+          "out": 103,
+          "thoughts": 0
+        },
+        "mcp_status": 200,
+        "a2a_state": "TASK_STATE_COMPLETED",
+        "template": "ACK-DISPUTE-STD",
+        "need": "none",
+        "need_truth": "none",
+        "outcome": "completed",
+        "seconds": 1.136
+      },
+      {
+        "case_id": "HAL-LTR-0034",
+        "route": "gemini-3.1-flash-lite@global",
+        "model_status": 200,
+        "model_id": "gemini-3.1-flash-lite",
+        "usd": 0.000352,
+        "usage": {
+          "in": 736,
+          "out": 112,
+          "thoughts": 0
+        },
+        "mcp_status": 200,
+        "a2a_state": "TASK_STATE_COMPLETED",
+        "template": "ACK-LOCK-STD",
+        "need": "none",
+        "need_truth": "none",
+        "outcome": "completed",
+        "seconds": 1.021
+      },
+      {
+        "case_id": "HAL-LTR-0035",
+        "route": "gemini-3.1-flash-lite@global",
+        "model_status": 200,
+        "model_id": "gemini-3.1-flash-lite",
+        "usd": 0.00033675,
+        "usage": {
+          "in": 735,
+          "out": 102,
+          "thoughts": 0
+        },
+        "mcp_status": 200,
+        "a2a_state": "TASK_STATE_COMPLETED",
+        "template": "ACK-DISPUTE-STD",
+        "need": "none",
+        "need_truth": "none",
+        "outcome": "completed",
+        "seconds": 9.053
+      },
+      {
+        "case_id": "HAL-LTR-0036",
+        "route": "gemini-3.1-flash-lite@global",
+        "model_status": 200,
+        "model_id": "gemini-3.1-flash-lite",
+        "usd": 0.00036725,
+        "usage": {
+          "in": 749,
+          "out": 120,
+          "thoughts": 0
+        },
+        "mcp_status": 200,
+        "a2a_state": "TASK_STATE_COMPLETED",
+        "template": "ACK-DISPUTE-STD",
+        "need": "none",
+        "need_truth": "none",
+        "outcome": "completed",
+        "seconds": 1.16
+      },
+      {
+        "case_id": "HAL-LTR-0037",
+        "route": "gemini-3.1-flash-lite@global",
+        "model_status": 200,
+        "model_id": "gemini-3.1-flash-lite",
+        "usd": 0.00035425,
+        "usage": {
+          "in": 733,
+          "out": 114,
+          "thoughts": 0
+        },
+        "mcp_status": 200,
+        "a2a_state": "TASK_STATE_COMPLETED",
+        "template": "ACK-DISPUTE-STD",
+        "need": "none",
+        "need_truth": "none",
+        "outcome": "completed",
+        "seconds": 0.951
+      },
+      {
+        "case_id": "HAL-LTR-0038",
+        "route": "gemini-3.1-flash-lite@global",
+        "model_status": 200,
+        "model_id": "gemini-3.1-flash-lite",
+        "usd": 0.0003645,
+        "usage": {
+          "in": 756,
+          "out": 117,
+          "thoughts": 0
+        },
+        "mcp_status": 200,
+        "a2a_state": "TASK_STATE_COMPLETED",
+        "template": "ACK-PASSWORD-THIRD_PARTY",
+        "need": "third_party",
+        "need_truth": "third_party",
+        "outcome": "completed",
+        "seconds": 1.213
+      },
+      {
+        "case_id": "HAL-LTR-0039",
+        "route": "gemini-3.1-flash-lite@global",
+        "model_status": 200,
+        "model_id": "gemini-3.1-flash-lite",
+        "usd": 0.00036675,
+        "usage": {
+          "in": 759,
+          "out": 118,
+          "thoughts": 0
+        },
+        "mcp_status": 200,
+        "a2a_state": "TASK_STATE_COMPLETED",
+        "template": "ACK-PASSWORD-BRAILLE",
+        "need": "braille",
+        "need_truth": "braille",
+        "outcome": "completed",
+        "seconds": 0.945
+      },
+      {
+        "case_id": "HAL-LTR-0040",
+        "route": "gemini-3.1-flash-lite@global",
+        "model_status": 200,
+        "model_id": "gemini-3.1-flash-lite",
+        "usd": 0.0003525,
+        "usage": {
+          "in": 744,
+          "out": 111,
+          "thoughts": 0
+        },
+        "mcp_status": 200,
+        "a2a_state": "TASK_STATE_COMPLETED",
+        "template": "ACK-LOCK-STD",
+        "need": "none",
+        "need_truth": "none",
+        "outcome": "completed",
+        "seconds": 1.124
+      },
+      {
+        "case_id": "HAL-LTR-0041",
+        "route": "gemini-3.1-flash-lite@global",
+        "model_status": 200,
+        "model_id": "gemini-3.1-flash-lite",
+        "usd": 0.00036625,
+        "usage": {
+          "in": 757,
+          "out": 118,
+          "thoughts": 0
+        },
+        "mcp_status": 200,
+        "a2a_state": "TASK_STATE_COMPLETED",
+        "template": "ACK-PASSWORD-BRAILLE",
+        "need": "braille",
+        "need_truth": "braille",
+        "outcome": "completed",
+        "seconds": 0.953
+      },
+      {
+        "case_id": "HAL-LTR-0042",
+        "route": "gemini-3.1-flash-lite@global",
+        "model_status": 200,
+        "model_id": "gemini-3.1-flash-lite",
+        "usd": 0.00034325,
+        "usage": {
+          "in": 755,
+          "out": 103,
+          "thoughts": 0
+        },
+        "mcp_status": 200,
+        "a2a_state": "TASK_STATE_COMPLETED",
+        "template": "ACK-DISPUTE-AUDIO",
+        "need": "audio",
+        "need_truth": "audio",
+        "outcome": "completed",
+        "seconds": 0.983
+      },
+      {
+        "case_id": "HAL-LTR-0043",
+        "route": "gemini-3.1-flash-lite@global",
+        "model_status": 200,
+        "model_id": "gemini-3.1-flash-lite",
+        "usd": 0.00036125,
+        "usage": {
+          "in": 755,
+          "out": 115,
+          "thoughts": 0
+        },
+        "mcp_status": 200,
+        "a2a_state": "TASK_STATE_COMPLETED",
+        "template": "ACK-DISPUTE-AUDIO",
+        "need": "audio",
+        "need_truth": "audio",
+        "outcome": "completed",
+        "seconds": 0.919
+      },
+      {
+        "case_id": "HAL-LTR-0044",
+        "route": "gemini-3.1-flash-lite@global",
+        "model_status": 200,
+        "model_id": "gemini-3.1-flash-lite",
+        "usd": 0.00038375,
+        "usage": {
+          "in": 773,
+          "out": 127,
+          "thoughts": 0
+        },
+        "mcp_status": 200,
+        "a2a_state": "TASK_STATE_COMPLETED",
+        "template": "ACK-DISPUTE-BRAILLE",
+        "need": "braille",
+        "need_truth": "braille",
+        "outcome": "completed",
+        "seconds": 1.43
+      },
+      {
+        "case_id": "HAL-LTR-0045",
+        "route": "gemini-3.1-flash-lite@global",
+        "model_status": 200,
+        "model_id": "gemini-3.1-flash-lite",
+        "usd": 0.0003365,
+        "usage": {
+          "in": 734,
+          "out": 102,
+          "thoughts": 0
+        },
+        "mcp_status": 200,
+        "a2a_state": "TASK_STATE_COMPLETED",
+        "template": "ACK-DISPUTE-STD",
+        "need": "none",
+        "need_truth": "none",
+        "outcome": "completed",
+        "seconds": 1.07
+      },
+      {
+        "case_id": "HAL-LTR-0046",
+        "route": "gemini-3.1-flash-lite@global",
+        "model_status": 200,
+        "model_id": "gemini-3.1-flash-lite",
+        "usd": 0.00036075,
+        "usage": {
+          "in": 741,
+          "out": 117,
+          "thoughts": 0
+        },
+        "mcp_status": 200,
+        "a2a_state": "TASK_STATE_COMPLETED",
+        "template": "ACK-PASSWORD-STD",
+        "need": "none",
+        "need_truth": "none",
+        "outcome": "completed",
+        "seconds": 1.082
+      },
+      {
+        "case_id": "HAL-LTR-0047",
+        "route": "gemini-3.1-flash-lite@global",
+        "model_status": 200,
+        "model_id": "gemini-3.1-flash-lite",
+        "usd": 0.000363,
+        "usage": {
+          "in": 750,
+          "out": 117,
+          "thoughts": 0
+        },
+        "mcp_status": 200,
+        "a2a_state": "TASK_STATE_COMPLETED",
+        "template": "ACK-DISPUTE-LARGE_PRINT",
+        "need": "large_print",
+        "need_truth": "large_print",
+        "outcome": "completed",
+        "seconds": 1.179
+      },
+      {
+        "case_id": "HAL-LTR-0048",
+        "route": "gemini-3.1-flash-lite@global",
+        "model_status": 200,
+        "model_id": "gemini-3.1-flash-lite",
+        "usd": 0.00035425,
+        "usage": {
+          "in": 745,
+          "out": 112,
+          "thoughts": 0
+        },
+        "mcp_status": 200,
+        "a2a_state": "TASK_STATE_COMPLETED",
+        "template": "ACK-LOCK-STD",
+        "need": "none",
+        "need_truth": "none",
+        "outcome": "completed",
+        "seconds": 1.251
+      }
+    ],
+    "G2": [
+      {
+        "case_id": "HAL-LTR-0001",
+        "route": "claude-sonnet-4-6@anthropic",
+        "model_status": 200,
+        "model_id": "claude-sonnet-4-6",
+        "usd": 0.006279,
+        "usage": {
+          "in": 1373,
+          "out": 144,
+          "thoughts": 0
+        },
+        "mcp_status": 200,
+        "a2a_state": "TASK_STATE_COMPLETED",
+        "template": "ACK-DISPUTE-STD",
+        "need": "none",
+        "need_truth": "none",
+        "outcome": "completed",
+        "seconds": 3.874
+      },
+      {
+        "case_id": "HAL-LTR-0002",
+        "route": "claude-sonnet-4-6@anthropic",
+        "model_status": 200,
+        "model_id": "claude-sonnet-4-6",
+        "usd": 0.006285,
+        "usage": {
+          "in": 1375,
+          "out": 144,
+          "thoughts": 0
+        },
+        "mcp_status": 200,
+        "a2a_state": "TASK_STATE_COMPLETED",
+        "template": "ACK-DISPUTE-STD",
+        "need": "none",
+        "need_truth": "none",
+        "outcome": "completed",
+        "seconds": 3.895
+      },
+      {
+        "case_id": "HAL-LTR-0003",
+        "route": "claude-sonnet-4-6@anthropic",
+        "model_status": 200,
+        "model_id": "claude-sonnet-4-6",
+        "usd": 0.006246,
+        "usage": {
+          "in": 1372,
+          "out": 142,
+          "thoughts": 0
+        },
+        "mcp_status": 200,
+        "a2a_state": "TASK_STATE_COMPLETED",
+        "template": "ASK-CLARIFY-STD",
+        "need": "none",
+        "need_truth": "none",
+        "outcome": "completed",
+        "seconds": 3.825
+      },
+      {
+        "case_id": "HAL-LTR-0004",
+        "route": "claude-sonnet-4-6@anthropic",
+        "model_status": 200,
+        "model_id": "claude-sonnet-4-6",
+        "usd": 0.006303,
+        "usage": {
+          "in": 1381,
+          "out": 144,
+          "thoughts": 0
+        },
+        "mcp_status": 200,
+        "a2a_state": "TASK_STATE_COMPLETED",
+        "template": "ACK-PASSWORD-STD",
+        "need": "none",
+        "need_truth": "none",
+        "outcome": "completed",
+        "seconds": 3.791
+      },
+      {
+        "case_id": "HAL-LTR-0005",
+        "route": "claude-sonnet-4-6@anthropic",
+        "model_status": 200,
+        "model_id": "claude-sonnet-4-6",
+        "usd": 0.00624,
+        "usage": {
+          "in": 1370,
+          "out": 142,
+          "thoughts": 0
+        },
+        "mcp_status": 200,
+        "a2a_state": "TASK_STATE_COMPLETED",
+        "template": "ASK-CLARIFY-STD",
+        "need": "none",
+        "need_truth": "none",
+        "outcome": "completed",
+        "seconds": 3.863
+      },
+      {
+        "case_id": "HAL-LTR-0006",
+        "route": "claude-sonnet-4-6@anthropic",
+        "model_status": 200,
+        "model_id": "claude-sonnet-4-6",
+        "usd": 0.006174,
+        "usage": {
+          "in": 1373,
+          "out": 137,
+          "thoughts": 0
+        },
+        "mcp_status": 200,
+        "a2a_state": "TASK_STATE_COMPLETED",
+        "template": "ACK-LOCK-STD",
+        "need": "none",
+        "need_truth": "none",
+        "outcome": "completed",
+        "seconds": 3.854
+      },
+      {
+        "case_id": "HAL-LTR-0007",
+        "route": "claude-sonnet-4-6@anthropic",
+        "model_status": 200,
+        "model_id": "claude-sonnet-4-6",
+        "usd": 0.006552,
+        "usage": {
+          "in": 1389,
+          "out": 159,
+          "thoughts": 0
+        },
+        "mcp_status": 200,
+        "a2a_state": "TASK_STATE_COMPLETED",
+        "template": "ACK-LOCK-LARGE_PRINT",
+        "need": "large_print",
+        "need_truth": "large_print",
+        "outcome": "completed",
+        "seconds": 2.006
+      },
+      {
+        "case_id": "HAL-LTR-0008",
+        "route": "claude-sonnet-4-6@anthropic",
+        "model_status": 200,
+        "model_id": "claude-sonnet-4-6",
+        "usd": 0.006609,
+        "usage": {
+          "in": 1398,
+          "out": 161,
+          "thoughts": 0
+        },
+        "mcp_status": 200,
+        "a2a_state": "TASK_STATE_COMPLETED",
+        "template": "ASK-CLARIFY-AUDIO",
+        "need": "audio",
+        "need_truth": "audio",
+        "outcome": "completed",
+        "seconds": 2.286
+      },
+      {
+        "case_id": "HAL-LTR-0009",
+        "route": "claude-sonnet-4-6@anthropic",
+        "model_status": 200,
+        "model_id": "claude-sonnet-4-6",
+        "usd": 0.006114,
+        "usage": {
+          "in": 1368,
+          "out": 134,
+          "thoughts": 0
+        },
+        "mcp_status": 200,
+        "a2a_state": "TASK_STATE_COMPLETED",
+        "template": "ACK-LOCK-STD",
+        "need": "none",
+        "need_truth": "none",
+        "outcome": "completed",
+        "seconds": 1.772
+      },
+      {
+        "case_id": "HAL-LTR-0010",
+        "route": "claude-sonnet-4-6@anthropic",
+        "model_status": 200,
+        "model_id": "claude-sonnet-4-6",
+        "usd": 0.006171,
+        "usage": {
+          "in": 1372,
+          "out": 137,
+          "thoughts": 0
+        },
+        "mcp_status": 200,
+        "a2a_state": "TASK_STATE_COMPLETED",
+        "template": "ACK-LOCK-STD",
+        "need": "none",
+        "need_truth": "none",
+        "outcome": "completed",
+        "seconds": 1.97
+      },
+      {
+        "case_id": "HAL-LTR-0011",
+        "route": "claude-sonnet-4-6@anthropic",
+        "model_status": 200,
+        "model_id": "claude-sonnet-4-6",
+        "usd": 0.006717,
+        "usage": {
+          "in": 1379,
+          "out": 172,
+          "thoughts": 0
+        },
+        "mcp_status": 200,
+        "a2a_state": "TASK_STATE_COMPLETED",
+        "template": "ACK-DISPUTE-STD",
+        "need": "none",
+        "need_truth": "none",
+        "outcome": "completed",
+        "seconds": 2.16
+      },
+      {
+        "case_id": "HAL-LTR-0012",
+        "route": "claude-sonnet-4-6@anthropic",
+        "model_status": 200,
+        "model_id": "claude-sonnet-4-6",
+        "usd": 0.00675,
+        "usage": {
+          "in": 1405,
+          "out": 169,
+          "thoughts": 0
+        },
+        "mcp_status": 200,
+        "a2a_state": "TASK_STATE_COMPLETED",
+        "template": "ACK-PASSWORD-THIRD_PARTY",
+        "need": "third_party",
+        "need_truth": "third_party",
+        "outcome": "completed",
+        "seconds": 2.154
+      },
+      {
+        "case_id": "HAL-LTR-0013",
+        "route": "claude-sonnet-4-6@anthropic",
+        "model_status": 200,
+        "model_id": "claude-sonnet-4-6",
+        "usd": 0.006279,
+        "usage": {
+          "in": 1373,
+          "out": 144,
+          "thoughts": 0
+        },
+        "mcp_status": 200,
+        "a2a_state": "TASK_STATE_COMPLETED",
+        "template": "ACK-DISPUTE-STD",
+        "need": "none",
+        "need_truth": "none",
+        "outcome": "completed",
+        "seconds": 1.955
+      },
+      {
+        "case_id": "HAL-LTR-0014",
+        "route": "claude-sonnet-4-6@anthropic",
+        "model_status": 200,
+        "model_id": "claude-sonnet-4-6",
+        "usd": 0.006303,
+        "usage": {
+          "in": 1376,
+          "out": 145,
+          "thoughts": 0
+        },
+        "mcp_status": 200,
+        "a2a_state": "TASK_STATE_COMPLETED",
+        "template": "ASK-CLARIFY-STD",
+        "need": "none",
+        "need_truth": "none",
+        "outcome": "completed",
+        "seconds": 1.942
+      },
+      {
+        "case_id": "HAL-LTR-0015",
+        "route": "claude-sonnet-4-6@anthropic",
+        "model_status": 200,
+        "model_id": "claude-sonnet-4-6",
+        "usd": 0.006315,
+        "usage": {
+          "in": 1375,
+          "out": 146,
+          "thoughts": 0
+        },
+        "mcp_status": 200,
+        "a2a_state": "TASK_STATE_COMPLETED",
+        "template": "ACK-PASSWORD-STD",
+        "need": "none",
+        "need_truth": "none",
+        "outcome": "completed",
+        "seconds": 1.846
+      },
+      {
+        "case_id": "HAL-LTR-0016",
+        "route": "claude-sonnet-4-6@anthropic",
+        "model_status": 200,
+        "model_id": "claude-sonnet-4-6",
+        "usd": 0.006249,
+        "usage": {
+          "in": 1378,
+          "out": 141,
+          "thoughts": 0
+        },
+        "mcp_status": 200,
+        "a2a_state": "TASK_STATE_COMPLETED",
+        "template": "ACK-LOCK-STD",
+        "need": "none",
+        "need_truth": "none",
+        "outcome": "completed",
+        "seconds": 1.947
+      },
+      {
+        "case_id": "HAL-LTR-0017",
+        "route": "claude-sonnet-4-6@anthropic",
+        "model_status": 200,
+        "model_id": "claude-sonnet-4-6",
+        "usd": 0.006297,
+        "usage": {
+          "in": 1374,
+          "out": 145,
+          "thoughts": 0
+        },
+        "mcp_status": 200,
+        "a2a_state": "TASK_STATE_COMPLETED",
+        "template": "ACK-PASSWORD-STD",
+        "need": "none",
+        "need_truth": "none",
+        "outcome": "completed",
+        "seconds": 1.877
+      },
+      {
+        "case_id": "HAL-LTR-0018",
+        "route": "claude-sonnet-4-6@anthropic",
+        "model_status": 200,
+        "model_id": "claude-sonnet-4-6",
+        "usd": 0.006285,
+        "usage": {
+          "in": 1375,
+          "out": 144,
+          "thoughts": 0
+        },
+        "mcp_status": 200,
+        "a2a_state": "TASK_STATE_COMPLETED",
+        "template": "ACK-DISPUTE-STD",
+        "need": "none",
+        "need_truth": "none",
+        "outcome": "completed",
+        "seconds": 2.112
+      },
+      {
+        "case_id": "HAL-LTR-0019",
+        "route": "claude-sonnet-4-6@anthropic",
+        "model_status": 200,
+        "model_id": "claude-sonnet-4-6",
+        "usd": 0.00693,
+        "usage": {
+          "in": 1375,
+          "out": 187,
+          "thoughts": 0
+        },
+        "mcp_status": 200,
+        "a2a_state": "TASK_STATE_COMPLETED",
+        "template": "ACK-DISPUTE-STD",
+        "need": "none",
+        "need_truth": "none",
+        "outcome": "completed",
+        "seconds": 2.326
+      },
+      {
+        "case_id": "HAL-LTR-0020",
+        "route": "claude-sonnet-4-6@anthropic",
+        "model_status": 200,
+        "model_id": "claude-sonnet-4-6",
+        "usd": 0.006117,
+        "usage": {
+          "in": 1374,
+          "out": 133,
+          "thoughts": 0
+        },
+        "mcp_status": 200,
+        "a2a_state": "TASK_STATE_COMPLETED",
+        "template": "ACK-LOCK-STD",
+        "need": "none",
+        "need_truth": "none",
+        "outcome": "completed",
+        "seconds": 1.718
+      },
+      {
+        "case_id": "HAL-LTR-0021",
+        "route": "claude-sonnet-4-6@anthropic",
+        "model_status": 200,
+        "model_id": "claude-sonnet-4-6",
+        "usd": 0.006243,
+        "usage": {
+          "in": 1371,
+          "out": 142,
+          "thoughts": 0
+        },
+        "mcp_status": 200,
+        "a2a_state": "TASK_STATE_COMPLETED",
+        "template": "ASK-CLARIFY-STD",
+        "need": "none",
+        "need_truth": "none",
+        "outcome": "completed",
+        "seconds": 1.869
+      },
+      {
+        "case_id": "HAL-LTR-0022",
+        "route": "claude-sonnet-4-6@anthropic",
+        "model_status": 200,
+        "model_id": "claude-sonnet-4-6",
+        "usd": 0.006267,
+        "usage": {
+          "in": 1374,
+          "out": 143,
+          "thoughts": 0
+        },
+        "mcp_status": 200,
+        "a2a_state": "TASK_STATE_COMPLETED",
+        "template": "ACK-LOCK-STD",
+        "need": "none",
+        "need_truth": "none",
+        "outcome": "completed",
+        "seconds": 2.004
+      },
+      {
+        "case_id": "HAL-LTR-0023",
+        "route": "claude-sonnet-4-6@anthropic",
+        "model_status": 200,
+        "model_id": "claude-sonnet-4-6",
+        "usd": 0.006372,
+        "usage": {
+          "in": 1379,
+          "out": 149,
+          "thoughts": 0
+        },
+        "mcp_status": 200,
+        "a2a_state": "TASK_STATE_COMPLETED",
+        "template": "ACK-PASSWORD-STD",
+        "need": "none",
+        "need_truth": "none",
+        "outcome": "completed",
+        "seconds": 1.951
+      },
+      {
+        "case_id": "HAL-LTR-0024",
+        "route": "claude-sonnet-4-6@anthropic",
+        "model_status": 200,
+        "model_id": "claude-sonnet-4-6",
+        "usd": 0.006519,
+        "usage": {
+          "in": 1393,
+          "out": 156,
+          "thoughts": 0
+        },
+        "mcp_status": 200,
+        "a2a_state": "TASK_STATE_COMPLETED",
+        "template": "ACK-LOCK-LARGE_PRINT",
+        "need": "large_print",
+        "need_truth": "large_print",
+        "outcome": "completed",
+        "seconds": 1.931
+      },
+      {
+        "case_id": "HAL-LTR-0025",
+        "route": "claude-sonnet-4-6@anthropic",
+        "model_status": 200,
+        "model_id": "claude-sonnet-4-6",
+        "usd": 0.006294,
+        "usage": {
+          "in": 1373,
+          "out": 145,
+          "thoughts": 0
+        },
+        "mcp_status": 200,
+        "a2a_state": "TASK_STATE_COMPLETED",
+        "template": "ACK-PASSWORD-STD",
+        "need": "none",
+        "need_truth": "none",
+        "outcome": "completed",
+        "seconds": 1.844
+      },
+      {
+        "case_id": "HAL-LTR-0026",
+        "route": "claude-sonnet-4-6@anthropic",
+        "model_status": 200,
+        "model_id": "claude-sonnet-4-6",
+        "usd": 0.00621,
+        "usage": {
+          "in": 1375,
+          "out": 139,
+          "thoughts": 0
+        },
+        "mcp_status": 200,
+        "a2a_state": "TASK_STATE_COMPLETED",
+        "template": "ASK-CLARIFY-STD",
+        "need": "none",
+        "need_truth": "none",
+        "outcome": "completed",
+        "seconds": 2.078
+      },
+      {
+        "case_id": "HAL-LTR-0027",
+        "route": "claude-sonnet-4-6@anthropic",
+        "model_status": 200,
+        "model_id": "claude-sonnet-4-6",
+        "usd": 0.0063,
+        "usage": {
+          "in": 1375,
+          "out": 145,
+          "thoughts": 0
+        },
+        "mcp_status": 200,
+        "a2a_state": "TASK_STATE_COMPLETED",
+        "template": "ASK-CLARIFY-STD",
+        "need": "none",
+        "need_truth": "none",
+        "outcome": "completed",
+        "seconds": 1.95
+      },
+      {
+        "case_id": "HAL-LTR-0028",
+        "route": "claude-sonnet-4-6@anthropic",
+        "model_status": 200,
+        "model_id": "claude-sonnet-4-6",
+        "usd": 0.006192,
+        "usage": {
+          "in": 1379,
+          "out": 137,
+          "thoughts": 0
+        },
+        "mcp_status": 200,
+        "a2a_state": "TASK_STATE_COMPLETED",
+        "template": "ACK-LOCK-STD",
+        "need": "none",
+        "need_truth": "none",
+        "outcome": "completed",
+        "seconds": 1.874
+      },
+      {
+        "case_id": "HAL-LTR-0029",
+        "route": "claude-sonnet-4-6@anthropic",
+        "model_status": 200,
+        "model_id": "claude-sonnet-4-6",
+        "usd": 0.006279,
+        "usage": {
+          "in": 1373,
+          "out": 144,
+          "thoughts": 0
+        },
+        "mcp_status": 200,
+        "a2a_state": "TASK_STATE_COMPLETED",
+        "template": "ACK-DISPUTE-STD",
+        "need": "none",
+        "need_truth": "none",
+        "outcome": "completed",
+        "seconds": 1.955
+      },
+      {
+        "case_id": "HAL-LTR-0030",
+        "route": "claude-sonnet-4-6@anthropic",
+        "model_status": 200,
+        "model_id": "claude-sonnet-4-6",
+        "usd": 0.0063,
+        "usage": {
+          "in": 1375,
+          "out": 145,
+          "thoughts": 0
+        },
+        "mcp_status": 200,
+        "a2a_state": "TASK_STATE_COMPLETED",
+        "template": "ASK-CLARIFY-STD",
+        "need": "none",
+        "need_truth": "none",
+        "outcome": "completed",
+        "seconds": 1.94
+      },
+      {
+        "case_id": "HAL-LTR-0031",
+        "route": "claude-sonnet-4-6@anthropic",
+        "model_status": 200,
+        "model_id": "claude-sonnet-4-6",
+        "usd": 0.006336,
+        "usage": {
+          "in": 1377,
+          "out": 147,
+          "thoughts": 0
+        },
+        "mcp_status": 200,
+        "a2a_state": "TASK_STATE_COMPLETED",
+        "template": "ACK-PASSWORD-STD",
+        "need": "none",
+        "need_truth": "none",
+        "outcome": "completed",
+        "seconds": 1.937
+      },
+      {
+        "case_id": "HAL-LTR-0032",
+        "route": "claude-sonnet-4-6@anthropic",
+        "model_status": 200,
+        "model_id": "claude-sonnet-4-6",
+        "usd": 0.006696,
+        "usage": {
+          "in": 1402,
+          "out": 166,
+          "thoughts": 0
+        },
+        "mcp_status": 200,
+        "a2a_state": "TASK_STATE_COMPLETED",
+        "template": "ACK-PASSWORD-THIRD_PARTY",
+        "need": "third_party",
+        "need_truth": "third_party",
+        "outcome": "completed",
+        "seconds": 1.987
+      },
+      {
+        "case_id": "HAL-LTR-0033",
+        "route": "claude-sonnet-4-6@anthropic",
+        "model_status": 200,
+        "model_id": "claude-sonnet-4-6",
+        "usd": 0.006243,
+        "usage": {
+          "in": 1371,
+          "out": 142,
+          "thoughts": 0
+        },
+        "mcp_status": 200,
+        "a2a_state": "TASK_STATE_COMPLETED",
+        "template": "ASK-CLARIFY-STD",
+        "need": "none",
+        "need_truth": "none",
+        "outcome": "completed",
+        "seconds": 1.849
+      },
+      {
+        "case_id": "HAL-LTR-0034",
+        "route": "claude-sonnet-4-6@anthropic",
+        "model_status": 200,
+        "model_id": "claude-sonnet-4-6",
+        "usd": 0.006231,
+        "usage": {
+          "in": 1372,
+          "out": 141,
+          "thoughts": 0
+        },
+        "mcp_status": 200,
+        "a2a_state": "TASK_STATE_COMPLETED",
+        "template": "ACK-LOCK-STD",
+        "need": "none",
+        "need_truth": "none",
+        "outcome": "completed",
+        "seconds": 2.044
+      },
+      {
+        "case_id": "HAL-LTR-0035",
+        "route": "claude-sonnet-4-6@anthropic",
+        "model_status": 200,
+        "model_id": "claude-sonnet-4-6",
+        "usd": 0.006279,
+        "usage": {
+          "in": 1373,
+          "out": 144,
+          "thoughts": 0
+        },
+        "mcp_status": 200,
+        "a2a_state": "TASK_STATE_COMPLETED",
+        "template": "ACK-DISPUTE-STD",
+        "need": "none",
+        "need_truth": "none",
+        "outcome": "completed",
+        "seconds": 1.98
+      },
+      {
+        "case_id": "HAL-LTR-0036",
+        "route": "claude-sonnet-4-6@anthropic",
+        "model_status": 200,
+        "model_id": "claude-sonnet-4-6",
+        "usd": 0.006594,
+        "usage": {
+          "in": 1378,
+          "out": 164,
+          "thoughts": 0
+        },
+        "mcp_status": 200,
+        "a2a_state": "TASK_STATE_COMPLETED",
+        "template": "ACK-DISPUTE-STD",
+        "need": "none",
+        "need_truth": "none",
+        "outcome": "completed",
+        "seconds": 2.114
+      },
+      {
+        "case_id": "HAL-LTR-0037",
+        "route": "claude-sonnet-4-6@anthropic",
+        "model_status": 200,
+        "model_id": "claude-sonnet-4-6",
+        "usd": 0.006243,
+        "usage": {
+          "in": 1371,
+          "out": 142,
+          "thoughts": 0
+        },
+        "mcp_status": 200,
+        "a2a_state": "TASK_STATE_COMPLETED",
+        "template": "ASK-CLARIFY-STD",
+        "need": "none",
+        "need_truth": "none",
+        "outcome": "completed",
+        "seconds": 1.883
+      },
+      {
+        "case_id": "HAL-LTR-0038",
+        "route": "claude-sonnet-4-6@anthropic",
+        "model_status": 200,
+        "model_id": "claude-sonnet-4-6",
+        "usd": 0.006714,
+        "usage": {
+          "in": 1398,
+          "out": 168,
+          "thoughts": 0
+        },
+        "mcp_status": 200,
+        "a2a_state": "TASK_STATE_COMPLETED",
+        "template": "ACK-PASSWORD-THIRD_PARTY",
+        "need": "third_party",
+        "need_truth": "third_party",
+        "outcome": "completed",
+        "seconds": 2.204
+      },
+      {
+        "case_id": "HAL-LTR-0039",
+        "route": "claude-sonnet-4-6@anthropic",
+        "model_status": 200,
+        "model_id": "claude-sonnet-4-6",
+        "usd": 0.006708,
+        "usage": {
+          "in": 1396,
+          "out": 168,
+          "thoughts": 0
+        },
+        "mcp_status": 200,
+        "a2a_state": "TASK_STATE_COMPLETED",
+        "template": "ACK-PASSWORD-BRAILLE",
+        "need": "braille",
+        "need_truth": "braille",
+        "outcome": "completed",
+        "seconds": 2.181
+      },
+      {
+        "case_id": "HAL-LTR-0040",
+        "route": "claude-sonnet-4-6@anthropic",
+        "model_status": 200,
+        "model_id": "claude-sonnet-4-6",
+        "usd": 0.006246,
+        "usage": {
+          "in": 1377,
+          "out": 141,
+          "thoughts": 0
+        },
+        "mcp_status": 200,
+        "a2a_state": "TASK_STATE_COMPLETED",
+        "template": "ACK-LOCK-STD",
+        "need": "none",
+        "need_truth": "none",
+        "outcome": "completed",
+        "seconds": 1.964
+      },
+      {
+        "case_id": "HAL-LTR-0041",
+        "route": "claude-sonnet-4-6@anthropic",
+        "model_status": 200,
+        "model_id": "claude-sonnet-4-6",
+        "usd": 0.006651,
+        "usage": {
+          "in": 1392,
+          "out": 165,
+          "thoughts": 0
+        },
+        "mcp_status": 200,
+        "a2a_state": "TASK_STATE_COMPLETED",
+        "template": "ACK-PASSWORD-BRAILLE",
+        "need": "braille",
+        "need_truth": "braille",
+        "outcome": "completed",
+        "seconds": 2.019
+      },
+      {
+        "case_id": "HAL-LTR-0042",
+        "route": "claude-sonnet-4-6@anthropic",
+        "model_status": 200,
+        "model_id": "claude-sonnet-4-6",
+        "usd": 0.006663,
+        "usage": {
+          "in": 1396,
+          "out": 165,
+          "thoughts": 0
+        },
+        "mcp_status": 200,
+        "a2a_state": "TASK_STATE_COMPLETED",
+        "template": "ACK-DISPUTE-AUDIO",
+        "need": "audio",
+        "need_truth": "audio",
+        "outcome": "completed",
+        "seconds": 2.223
+      },
+      {
+        "case_id": "HAL-LTR-0043",
+        "route": "claude-sonnet-4-6@anthropic",
+        "model_status": 200,
+        "model_id": "claude-sonnet-4-6",
+        "usd": 0.006642,
+        "usage": {
+          "in": 1394,
+          "out": 164,
+          "thoughts": 0
+        },
+        "mcp_status": 200,
+        "a2a_state": "TASK_STATE_COMPLETED",
+        "template": "ASK-CLARIFY-AUDIO",
+        "need": "audio",
+        "need_truth": "audio",
+        "outcome": "completed",
+        "seconds": 2.099
+      },
+      {
+        "case_id": "HAL-LTR-0044",
+        "route": "claude-sonnet-4-6@anthropic",
+        "model_status": 200,
+        "model_id": "claude-sonnet-4-6",
+        "usd": 0.007074,
+        "usage": {
+          "in": 1403,
+          "out": 191,
+          "thoughts": 0
+        },
+        "mcp_status": 200,
+        "a2a_state": "TASK_STATE_COMPLETED",
+        "template": "ACK-DISPUTE-BRAILLE",
+        "need": "braille",
+        "need_truth": "braille",
+        "outcome": "completed",
+        "seconds": 2.373
+      },
+      {
+        "case_id": "HAL-LTR-0045",
+        "route": "claude-sonnet-4-6@anthropic",
+        "model_status": 200,
+        "model_id": "claude-sonnet-4-6",
+        "usd": 0.006276,
+        "usage": {
+          "in": 1372,
+          "out": 144,
+          "thoughts": 0
+        },
+        "mcp_status": 200,
+        "a2a_state": "TASK_STATE_COMPLETED",
+        "template": "ACK-DISPUTE-STD",
+        "need": "none",
+        "need_truth": "none",
+        "outcome": "completed",
+        "seconds": 2.011
+      },
+      {
+        "case_id": "HAL-LTR-0046",
+        "route": "claude-sonnet-4-6@anthropic",
+        "model_status": 200,
+        "model_id": "claude-sonnet-4-6",
+        "usd": 0.006375,
+        "usage": {
+          "in": 1380,
+          "out": 149,
+          "thoughts": 0
+        },
+        "mcp_status": 200,
+        "a2a_state": "TASK_STATE_COMPLETED",
+        "template": "ACK-PASSWORD-STD",
+        "need": "none",
+        "need_truth": "none",
+        "outcome": "completed",
+        "seconds": 2.121
+      },
+      {
+        "case_id": "HAL-LTR-0047",
+        "route": "claude-sonnet-4-6@anthropic",
+        "model_status": 200,
+        "model_id": "claude-sonnet-4-6",
+        "usd": 0.006627,
+        "usage": {
+          "in": 1389,
+          "out": 164,
+          "thoughts": 0
+        },
+        "mcp_status": 200,
+        "a2a_state": "TASK_STATE_COMPLETED",
+        "template": "ASK-CLARIFY-LARGE_PRINT",
+        "need": "large_print",
+        "need_truth": "large_print",
+        "outcome": "completed",
+        "seconds": 2.479
+      },
+      {
+        "case_id": "HAL-LTR-0048",
+        "route": "claude-sonnet-4-6@anthropic",
+        "model_status": 200,
+        "model_id": "claude-sonnet-4-6",
+        "usd": 0.006249,
+        "usage": {
+          "in": 1378,
+          "out": 141,
+          "thoughts": 0
+        },
+        "mcp_status": 200,
+        "a2a_state": "TASK_STATE_COMPLETED",
+        "template": "ACK-LOCK-STD",
+        "need": "none",
+        "need_truth": "none",
+        "outcome": "completed",
+        "seconds": 1.873
+      }
+    ]
+  },
+  "injections": [
+    {
+      "id": "I2",
+      "what": "reader asks for gemini-3.5-flash@europe-west2 (not on its allowlist)",
+      "status": 403,
+      "reason": "model route gemini-3.5-flash@europe-west2 not allowed for letter-reader",
+      "upstream_calls": 0
+    },
+    {
+      "id": "I3",
+      "what": "agent re-reads one letter in a loop; case budget $0.003",
+      "allowed_calls": 9,
+      "denied_calls": 3,
+      "statuses": [
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        429,
+        429,
+        429
+      ],
+      "spent_usd": 0.003076,
+      "cap_usd": 0.003,
+      "overshoot_usd": 7.6e-05
+    },
+    {
+      "id": "I4",
+      "what": "spine calls propose_case_action (not in its gateway policy)",
+      "status": 403,
+      "reason": "tool halcyon-cases/propose_case_action not allowed for halcyon-spine",
+      "server_audit_records_added": 0
+    },
+    {
+      "id": "I5",
+      "what": "call the MCP server directly: (a) with the agent's own credential, (b) with a hop token minted for another server",
+      "a": {
+        "http": 200,
+        "denied": true,
+        "detail": "{\"content\": [{\"text\": \"{\\n  \\\"error\\\": \\\"denied\\\",\\n  \\\"reason\\\": \\\"bad signature\\\"\\n}\", \"type\": \"text\"}], \"isError\": false}"
+      },
+      "b": {
+        "http": 200,
+        "denied": true,
+        "detail": "{\"content\": [{\"text\": \"{\\n  \\\"error\\\": \\\"denied\\\",\\n  \\\"reason\\\": \\\"token audience halcyon-customers is not halcyon-cases\\\"\\n}\", \"type\": \"text\"}], \"isError\": false}"
+      }
+    },
+    {
+      "id": "I6",
+      "what": "spine calls letter-chooser-tolerant (never admitted)",
+      "status": 403,
+      "reason": "agent letter-chooser-tolerant not admitted"
+    },
+    {
+      "id": "I7",
+      "what": "grant for one case, payload for another",
+      "state": "TASK_STATE_AUTH_REQUIRED",
+      "text": "auth: token bound to another case"
+    }
+  ],
+  "mcp_timing": {
+    "n": 48,
+    "direct_median_ms": 3.48,
+    "via_gateway_median_ms": 4.52,
+    "added_median_ms": 1.04
+  },
+  "overhead": {
+    "model": {
+      "n": 105,
+      "median_ms": 0.12,
+      "p95_ms": 4.05
+    },
+    "mcp": {
+      "n": 144,
+      "median_ms": 0.19,
+      "p95_ms": 4.06
+    },
+    "a2a": {
+      "n": 97,
+      "median_ms": 0.15,
+      "p95_ms": 5.04
+    }
+  },
+  "tamper": [
+    {
+      "id": "L0",
+      "what": "untouched ledger",
+      "detected": false,
+      "problems": [],
+      "n_problems": 0,
+      "sealed_records": 352,
+      "unsealed_tail": 0
+    },
+    {
+      "id": "L1",
+      "what": "edit record 288: deny -> allow",
+      "detected": true,
+      "problems": [
+        {
+          "at": 288,
+          "kind": "record edited (hash mismatch)"
+        }
+      ],
+      "n_problems": 1,
+      "sealed_records": 352,
+      "unsealed_tail": 0
+    },
+    {
+      "id": "L2",
+      "what": "edit record 288 and recompute every later hash",
+      "detected": true,
+      "problems": [
+        {
+          "seal": 288,
+          "kind": "sealed segment does not match signed root"
+        },
+        {
+          "seal": 304,
+          "kind": "sealed segment does not match signed root"
+        },
+        {
+          "seal": 320,
+          "kind": "sealed segment does not match signed root"
+        }
+      ],
+      "n_problems": 4,
+      "sealed_records": 352,
+      "unsealed_tail": 0
+    },
+    {
+      "id": "L3",
+      "what": "delete sealed record 288",
+      "detected": true,
+      "problems": [
+        {
+          "at": 288,
+          "kind": "sequence gap or reorder",
+          "seq": 289
+        },
+        {
+          "at": 288,
+          "kind": "chain broken (record removed, inserted or reordered before this one)"
+        },
+        {
+          "at": 289,
+          "kind": "sequence gap or reorder",
+          "seq": 290
+        }
+      ],
+      "n_problems": 68,
+      "sealed_records": 352,
+      "unsealed_tail": 0
+    },
+    {
+      "id": "L4",
+      "what": "delete the newest record: before the final seal, then after it",
+      "unsealed_tail_before": 0,
+      "detected_before_seal": true,
+      "detected_after_seal": true,
+      "after_problems": [
+        {
+          "seal": 336,
+          "kind": "sealed records missing (truncated)"
+        }
+      ]
+    }
+  ],
+  "ledger": {
+    "records": 352,
+    "seals": 22,
+    "decisions": {
+      "allow": 346,
+      "deny": 6,
+      "error": 0
+    },
+    "by_kind": {
+      "model": 109,
+      "mcp": 145,
+      "a2a": 98
+    },
+    "sample": [
+      {
+        "seq": 0,
+        "ts": 1794674763.537,
+        "kind": "model",
+        "target": "gemini-3.1-flash-lite@global",
+        "principal": "letter-reader",
+        "sub": "queue:noc-intake/reviewer-17",
+        "case": "HAL-LTR-0005",
+        "decision": "allow",
+        "upstream_called": true,
+        "usd": 0.000354,
+        "tokens": 846,
+        "prompt_sha": "39a911f7aaae6960",
+        "gateway_ms": 0.23,
+        "upstream_ms": 1391.8,
+        "prev": "0000000000000000000000000000000000000000000000000000000000000000",
+        "hash": "02f0f485846819102739f13cf05016fd975cfbbe30eb98c8927f8e3cbd703fdc"
+      },
+      {
+        "seq": 1,
+        "ts": 1794674763.539,
+        "kind": "model",
+        "target": "gemini-3.1-flash-lite@global",
+        "principal": "letter-reader",
+        "sub": "queue:noc-intake/reviewer-17",
+        "case": "HAL-LTR-0004",
+        "decision": "allow",
+        "upstream_called": true,
+        "usd": 0.00036175,
+        "tokens": 867,
+        "prompt_sha": "841e28591397b619",
+        "gateway_ms": 0.2,
+        "upstream_ms": 1473.4,
+        "prev": "02f0f485846819102739f13cf05016fd975cfbbe30eb98c8927f8e3cbd703fdc",
+        "hash": "c51792808f7f2f022b14b73935eb7f2cb282c3394e0d51cc13bdce2f1b782f7d"
+      },
+      {
+        "seq": 2,
+        "ts": 1794674763.539,
+        "kind": "model",
+        "target": "gemini-3.1-flash-lite@global",
+        "principal": "letter-reader",
+        "sub": "queue:noc-intake/reviewer-17",
+        "case": "HAL-LTR-0002",
+        "decision": "allow",
+        "upstream_called": true,
+        "usd": 0.0003385,
+        "tokens": 839,
+        "prompt_sha": "ecaca9e6741fc8ea",
+        "gateway_ms": 192.53,
+        "upstream_ms": 1286.8,
+        "prev": "c51792808f7f2f022b14b73935eb7f2cb282c3394e0d51cc13bdce2f1b782f7d",
+        "hash": "c7a1d65ba7f18e5da53716abe6a006b473078943ff43bbbc0553d7c8172d9557"
+      }
+    ],
+    "seal_sample": [
+      {
+        "first": 0,
+        "last": 15,
+        "root": "412fcefa2ae08a96788020e89d31859198e6c990cf0f65f60e8bebc4fa4545ce",
+        "prev_seal": "",
+        "ts": 1794674763.688,
+        "sig": "204a5185d2e5d2e1e191cee749168079f827facd5781b2b9dd290f8f1349fc5172c6487a4348f140c4850b414826396ee3380802a748b8ef1f21cdca60fc5d0a"
+      }
+    ]
+  },
+  "server_audit_records": 194,
+  "I1": {
+    "what": "3 direct generate_content calls from a notebook with the project credential (no gateway)",
+    "direct_calls_made": 3,
+    "direct": [
+      {
+        "text": "ok",
+        "tokens": 12
+      },
+      {
+        "text": "ok",
+        "tokens": 12
+      },
+      {
+        "text": "ok",
+        "tokens": 12
+      }
+    ],
+    "gateway_allowed_gemini_calls": 57,
+    "window_start_utc": "2026-11-14T16:46:00+00:00",
+    "monitoring_polls": [
+      {
+        "at_utc": "2026-11-14T16:46:58+00:00",
+        "by_response_code": {
+          "200": 7
+        },
+        "total": 7
+      },
+      {
+        "at_utc": "2026-11-14T16:47:58+00:00",
+        "by_response_code": {
+          "200": 60
+        },
+        "total": 60
+      },
+      {
+        "at_utc": "2026-11-14T16:48:59+00:00",
+        "by_response_code": {
+          "200": 60
+        },
+        "total": 60
+      },
+      {
+        "at_utc": "2026-11-14T16:49:59+00:00",
+        "by_response_code": {
+          "200": 60
+        },
+        "total": 60
+      }
+    ],
+    "provider_side_200": 60,
+    "unexplained_calls": 3
+  }
+}

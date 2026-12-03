@@ -1,0 +1,2 @@
+principal://agents.global.org-ORGANIZATION_ID.system.id.goog/resources/aiplatform/
+  projects/PROJECT_NUMBER/locations/LOCATION/reasoningEngines/ENGINE_ID

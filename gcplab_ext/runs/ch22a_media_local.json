@@ -1,0 +1,42 @@
+{
+  "execution": "EXECUTED-LOCAL",
+  "speech_synthesis": "eSpeak synthetic utterances, no recognition or listening evaluation",
+  "audio": [
+    {
+      "language": "en-gb",
+      "samples": 30072,
+      "seconds": 1.8795,
+      "frames": 93,
+      "tail_bytes": 624,
+      "pcm_sha256": "11b9eb6ccdb8284715452a606d8b86187aecaa8db34d41cfdae7b826e7eca989"
+    },
+    {
+      "language": "fr",
+      "samples": 28785,
+      "seconds": 1.7990625,
+      "frames": 89,
+      "tail_bytes": 610,
+      "pcm_sha256": "d75cf676bf8fb6e7b9c3712d357a1a85639f444cb77a7db69d189aa4c798a854"
+    },
+    {
+      "language": "hi",
+      "samples": 39417,
+      "seconds": 2.4635625,
+      "frames": 123,
+      "tail_bytes": 114,
+      "pcm_sha256": "69cfe673eaa566a482f1e4cd7bb426fb83cd2e70a9fbc84c45652c5d2b4a25c5"
+    }
+  ],
+  "browser": {
+    "denied": [
+      "submit_payment:1:halcyon.invalid",
+      "open_statement:0:halcyon.invalid",
+      "open_statement:1:other.invalid"
+    ],
+    "actual_dom_transition": true,
+    "status_role": true,
+    "screen_changed": true,
+    "browser_version": "144.0.7559.96"
+  },
+  "limitations": "No external browser sites, actual Gemini, ASR, model proposals, live telephony or speech-quality evaluation; fixture browser is not a hardened sandbox."
+}

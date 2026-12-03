@@ -1,0 +1,13 @@
+[
+  {"name": "account_ref", "type": "STRING", "mode": "REQUIRED", "policyTags": {"names": ["${tag_indirect}"]}},
+  {"name": "customer_id", "type": "STRING", "mode": "REQUIRED", "policyTags": {"names": ["${tag_indirect}"]}},
+  {"name": "surname", "type": "STRING", "mode": "REQUIRED", "policyTags": {"names": ["${tag_direct}"]}},
+  {"name": "status_code", "type": "STRING", "mode": "REQUIRED"},
+  {"name": "status", "type": "STRING", "mode": "REQUIRED"},
+  {"name": "in_arrears", "type": "BOOL", "mode": "REQUIRED", "policyTags": {"names": ["${tag_fin}"]}},
+  {"name": "balance_pence", "type": "INT64", "mode": "REQUIRED", "policyTags": {"names": ["${tag_fin}"]}},
+  {"name": "last_updated", "type": "DATE", "mode": "REQUIRED"},
+  {"name": "vulnerable", "type": "BOOL", "mode": "REQUIRED", "policyTags": {"names": ["${tag_vuln}"]}},
+  {"name": "commit_seq", "type": "INT64", "mode": "REQUIRED"},
+  {"name": "event_id", "type": "STRING", "mode": "REQUIRED"}
+]

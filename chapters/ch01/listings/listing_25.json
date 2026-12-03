@@ -1,0 +1,10 @@
+{
+  "run": "ch03_cost_probe",
+  "executed_utc": "2026-11-09T20:07:21+00:00",
+  "model": "anthropic/claude-sonnet-4-5",
+  "python": "3.13.5",
+  "status": "executed",
+  "fixture": "fixtures/noc_cases.json (synthetic, seed 1123)",
+  "price": {"input_per_mtok_usd": 3.0, "output_per_mtok_usd": 15.0, "read": "2026-11-10"},
+  ...
+}

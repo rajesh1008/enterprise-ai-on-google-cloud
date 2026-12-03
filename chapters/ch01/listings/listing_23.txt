@@ -1,0 +1,7 @@
+EX-1  exit readiness: 4 of 6 properties evidenced
+        [x] open agent framework (ADK imported, not a console-built agent)
+        [x] model string is configuration (environment, not code)
+        [x] runs recorded on two or more providers (found: anthropic, google)
+        [ ] authoritative case record outside the agent runtime
+        [x] infrastructure as code for the estate
+        [ ] written exit plan with a restore test run

@@ -1,0 +1,2269 @@
+{
+ "chapter": 37,
+ "simulated": true,
+ "model": "none",
+ "seed": 3701,
+ "register": [
+  {
+   "id": "W01",
+   "control": "Customer data not used to train or fine-tune Workspace generative AI models without permission",
+   "status": "contract",
+   "source": "terms 12.11"
+  },
+  {
+   "id": "W02",
+   "control": "Gemini retrieves only content the user can already access",
+   "status": "default",
+   "source": "privacy hub"
+  },
+  {
+   "id": "W03",
+   "control": "Data regions: United States, Europe or No preference (no UK option)",
+   "status": "gap: UK not offered",
+   "source": "data regions"
+  },
+  {
+   "id": "W04",
+   "control": "Processing in the data region (needed for in-region Gemini processing)",
+   "status": "edition: Enterprise Plus / Frontline Plus",
+   "source": "data regions advanced"
+  },
+  {
+   "id": "W05",
+   "control": "Gemini in Workspace prompts and responses retention 90 days to indefinite, admin-set",
+   "status": "configure",
+   "source": "privacy hub"
+  },
+  {
+   "id": "W06",
+   "control": "Gemini Notebook copies of Drive files outside data regions and outside Workspace DLP",
+   "status": "gap",
+   "source": "privacy hub"
+  },
+  {
+   "id": "W07",
+   "control": "DLP for Gemini (block Gemini from labeled or matching sources)",
+   "status": "configure; not Gemini Enterprise",
+   "source": "DLP for Gemini"
+  },
+  {
+   "id": "W08",
+   "control": "DLP for Studio (block, require approval or audit a flow step)",
+   "status": "configure",
+   "source": "DLP for Studio"
+  },
+  {
+   "id": "W09",
+   "control": "Outbound Gmail DLP (block, quarantine, warn, audit)",
+   "status": "configure; API-sent mail behavior VERIFY",
+   "source": "Gmail DLP"
+  },
+  {
+   "id": "W10",
+   "control": "Collaboration steps restricted to creator-only actions",
+   "status": "configure (default: allowed)",
+   "source": "Studio collaboration"
+  },
+  {
+   "id": "W11",
+   "control": "User approval for steps that share data externally",
+   "status": "default Let user decide = Always",
+   "source": "Studio collaboration"
+  },
+  {
+   "id": "W12",
+   "control": "Third-party MCP connectors in Gemini side panel",
+   "status": "default ON; restrict via Marketplace allowlist",
+   "source": "Workspace Updates Sep 2026"
+  },
+  {
+   "id": "W13",
+   "control": "Workspace Studio log events, 6 months; Gemini for Workspace log events, 6 months",
+   "status": "default",
+   "source": "retention"
+  },
+  {
+   "id": "W14",
+   "control": "Stop one flow: Google support with flow ID; emergency: move owner to OU with Studio off",
+   "status": "process",
+   "source": "stop a flow"
+  },
+  {
+   "id": "W15",
+   "control": "Gemini Enterprise Gmail connector actions in a UK app",
+   "status": "gap: global, us, eu only",
+   "source": "GE Gmail connector"
+  },
+  {
+   "id": "W16",
+   "control": "Preview card before Gemini sends email or schedules in Workspace apps",
+   "status": "default",
+   "source": "Workspace Updates Sep 2026"
+  }
+ ],
+ "flows": [
+  {
+   "id": "F01",
+   "purpose": "daily exceptions digest",
+   "team": "payments_ops",
+   "starter": "schedule",
+   "steps": [
+    "ask_gemini",
+    "chat_post"
+   ],
+   "audience": "internal",
+   "sources": [
+    "Internal",
+    "Internal"
+   ],
+   "owner_left": false,
+   "runs_per_day": 0.2
+  },
+  {
+   "id": "F02",
+   "purpose": "action item labeler",
+   "team": "complaints",
+   "starter": "email",
+   "steps": [
+    "decide",
+    "add_label"
+   ],
+   "audience": "self",
+   "sources": [
+    "Confidential-Customer"
+   ],
+   "owner_left": false,
+   "runs_per_day": 4
+  },
+  {
+   "id": "F03",
+   "purpose": "payment exception reply",
+   "team": "payments_ops",
+   "starter": "email",
+   "steps": [
+    "ask_gemini",
+    "reply_email"
+   ],
+   "audience": "external",
+   "sources": [
+    "Internal"
+   ],
+   "owner_left": false,
+   "runs_per_day": 4
+  },
+  {
+   "id": "F04",
+   "purpose": "meeting notes to team",
+   "team": "ops_change",
+   "starter": "meeting",
+   "steps": [
+    "ask_gemini",
+    "send_email"
+   ],
+   "audience": "internal",
+   "sources": [],
+   "owner_left": false,
+   "runs_per_day": 0.2
+  },
+  {
+   "id": "F05",
+   "purpose": "payment exception reply",
+   "team": "payments_ops",
+   "starter": "email",
+   "steps": [
+    "ask_gemini",
+    "reply_email"
+   ],
+   "audience": "external",
+   "sources": [
+    "Internal"
+   ],
+   "owner_left": false,
+   "runs_per_day": 2
+  },
+  {
+   "id": "F06",
+   "purpose": "payment exception reply",
+   "team": "payments_ops",
+   "starter": "email",
+   "steps": [
+    "ask_gemini",
+    "reply_email"
+   ],
+   "audience": "external",
+   "sources": [
+    "Internal"
+   ],
+   "owner_left": false,
+   "runs_per_day": 18
+  },
+  {
+   "id": "F07",
+   "purpose": "complaint acknowledgment",
+   "team": "complaints",
+   "starter": "email",
+   "steps": [
+    "ask_gemini",
+    "reply_email"
+   ],
+   "audience": "external",
+   "sources": [
+    "Internal"
+   ],
+   "owner_left": false,
+   "runs_per_day": 2
+  },
+  {
+   "id": "F08",
+   "purpose": "redemption statement chaser",
+   "team": "mortgage_servicing",
+   "starter": "sheet",
+   "steps": [
+    "ask_gemini",
+    "send_email"
+   ],
+   "audience": "external",
+   "sources": [
+    "Confidential-Customer"
+   ],
+   "owner_left": false,
+   "runs_per_day": 1
+  },
+  {
+   "id": "F09",
+   "purpose": "payment exception reply",
+   "team": "payments_ops",
+   "starter": "email",
+   "steps": [
+    "ask_gemini",
+    "reply_email"
+   ],
+   "audience": "external",
+   "sources": [
+    "Internal"
+   ],
+   "owner_left": false,
+   "runs_per_day": 18
+  },
+  {
+   "id": "F10",
+   "purpose": "form intake to tracker",
+   "team": "branch_support",
+   "starter": "form",
+   "steps": [
+    "edit_shared_sheet",
+    "notify_me"
+   ],
+   "audience": "internal",
+   "sources": [],
+   "owner_left": false,
+   "runs_per_day": 0.2
+  },
+  {
+   "id": "F11",
+   "purpose": "action item labeler",
+   "team": "complaints",
+   "starter": "email",
+   "steps": [
+    "decide",
+    "add_label"
+   ],
+   "audience": "self",
+   "sources": [],
+   "owner_left": false,
+   "runs_per_day": 12
+  },
+  {
+   "id": "F12",
+   "purpose": "payment exception reply",
+   "team": "payments_ops",
+   "starter": "email",
+   "steps": [
+    "ask_gemini",
+    "reply_email"
+   ],
+   "audience": "external",
+   "sources": [
+    "Internal",
+    "Restricted"
+   ],
+   "owner_left": true,
+   "runs_per_day": 1
+  },
+  {
+   "id": "F13",
+   "purpose": "complaint acknowledgment",
+   "team": "complaints",
+   "starter": "email",
+   "steps": [
+    "ask_gemini",
+    "reply_email"
+   ],
+   "audience": "external",
+   "sources": [
+    "Internal",
+    "Internal"
+   ],
+   "owner_left": false,
+   "runs_per_day": 18
+  },
+  {
+   "id": "F14",
+   "purpose": "complaint acknowledgment",
+   "team": "complaints",
+   "starter": "email",
+   "steps": [
+    "ask_gemini",
+    "reply_email"
+   ],
+   "audience": "external",
+   "sources": [
+    "Internal",
+    "Internal"
+   ],
+   "owner_left": false,
+   "runs_per_day": 18
+  },
+  {
+   "id": "F15",
+   "purpose": "form intake to tracker",
+   "team": "branch_support",
+   "starter": "form",
+   "steps": [
+    "edit_shared_sheet",
+    "notify_me"
+   ],
+   "audience": "internal",
+   "sources": [
+    "Internal"
+   ],
+   "owner_left": false,
+   "runs_per_day": 2
+  },
+  {
+   "id": "F16",
+   "purpose": "change notice summary",
+   "team": "ops_change",
+   "starter": "folder",
+   "steps": [
+    "ask_gemini",
+    "chat_post"
+   ],
+   "audience": "internal",
+   "sources": [
+    "Internal",
+    "Confidential-Customer"
+   ],
+   "owner_left": false,
+   "runs_per_day": 2
+  },
+  {
+   "id": "F17",
+   "purpose": "complaint acknowledgment",
+   "team": "complaints",
+   "starter": "email",
+   "steps": [
+    "ask_gemini",
+    "reply_email"
+   ],
+   "audience": "external",
+   "sources": [
+    "Confidential-Customer",
+    "Internal"
+   ],
+   "owner_left": false,
+   "runs_per_day": 1
+  },
+  {
+   "id": "F18",
+   "purpose": "daily exceptions digest",
+   "team": "payments_ops",
+   "starter": "schedule",
+   "steps": [
+    "ask_gemini",
+    "chat_post"
+   ],
+   "audience": "internal",
+   "sources": [
+    "Internal"
+   ],
+   "owner_left": false,
+   "runs_per_day": 1
+  },
+  {
+   "id": "F19",
+   "purpose": "change notice summary",
+   "team": "ops_change",
+   "starter": "folder",
+   "steps": [
+    "ask_gemini",
+    "chat_post"
+   ],
+   "audience": "internal",
+   "sources": [
+    "Internal"
+   ],
+   "owner_left": false,
+   "runs_per_day": 2
+  },
+  {
+   "id": "F20",
+   "purpose": "complaint acknowledgment",
+   "team": "complaints",
+   "starter": "email",
+   "steps": [
+    "ask_gemini",
+    "reply_email"
+   ],
+   "audience": "external",
+   "sources": [
+    "Internal"
+   ],
+   "owner_left": true,
+   "runs_per_day": 18
+  },
+  {
+   "id": "F21",
+   "purpose": "daily exceptions digest",
+   "team": "payments_ops",
+   "starter": "schedule",
+   "steps": [
+    "ask_gemini",
+    "chat_post"
+   ],
+   "audience": "internal",
+   "sources": [],
+   "owner_left": false,
+   "runs_per_day": 1
+  },
+  {
+   "id": "F22",
+   "purpose": "daily exceptions digest",
+   "team": "payments_ops",
+   "starter": "schedule",
+   "steps": [
+    "ask_gemini",
+    "chat_post"
+   ],
+   "audience": "internal",
+   "sources": [
+    "Internal"
+   ],
+   "owner_left": false,
+   "runs_per_day": 1
+  },
+  {
+   "id": "F23",
+   "purpose": "redemption statement chaser",
+   "team": "mortgage_servicing",
+   "starter": "sheet",
+   "steps": [
+    "ask_gemini",
+    "send_email"
+   ],
+   "audience": "external",
+   "sources": [
+    "Confidential-Customer"
+   ],
+   "owner_left": false,
+   "runs_per_day": 1
+  },
+  {
+   "id": "F24",
+   "purpose": "redemption statement chaser",
+   "team": "mortgage_servicing",
+   "starter": "sheet",
+   "steps": [
+    "ask_gemini",
+    "send_email"
+   ],
+   "audience": "external",
+   "sources": [
+    "Confidential-Customer"
+   ],
+   "owner_left": false,
+   "runs_per_day": 2
+  },
+  {
+   "id": "F25",
+   "purpose": "payment exception reply",
+   "team": "payments_ops",
+   "starter": "email",
+   "steps": [
+    "ask_gemini",
+    "reply_email"
+   ],
+   "audience": "external",
+   "sources": [
+    "Confidential-Customer"
+   ],
+   "owner_left": false,
+   "runs_per_day": 18
+  },
+  {
+   "id": "F26",
+   "purpose": "complaint acknowledgment",
+   "team": "complaints",
+   "starter": "email",
+   "steps": [
+    "ask_gemini",
+    "reply_email"
+   ],
+   "audience": "external",
+   "sources": [
+    "Internal"
+   ],
+   "owner_left": false,
+   "runs_per_day": 12
+  },
+  {
+   "id": "F27",
+   "purpose": "meeting notes to team",
+   "team": "ops_change",
+   "starter": "meeting",
+   "steps": [
+    "ask_gemini",
+    "send_email"
+   ],
+   "audience": "internal",
+   "sources": [
+    "Internal"
+   ],
+   "owner_left": false,
+   "runs_per_day": 0.2
+  },
+  {
+   "id": "F28",
+   "purpose": "meeting notes to team",
+   "team": "ops_change",
+   "starter": "meeting",
+   "steps": [
+    "ask_gemini",
+    "send_email"
+   ],
+   "audience": "internal",
+   "sources": [
+    "Internal"
+   ],
+   "owner_left": false,
+   "runs_per_day": 0.2
+  },
+  {
+   "id": "F29",
+   "purpose": "meeting notes to team",
+   "team": "ops_change",
+   "starter": "meeting",
+   "steps": [
+    "ask_gemini",
+    "send_email"
+   ],
+   "audience": "internal",
+   "sources": [
+    "Internal"
+   ],
+   "owner_left": false,
+   "runs_per_day": 1
+  },
+  {
+   "id": "F30",
+   "purpose": "complaint acknowledgment",
+   "team": "complaints",
+   "starter": "email",
+   "steps": [
+    "ask_gemini",
+    "reply_email"
+   ],
+   "audience": "external",
+   "sources": [
+    "Internal"
+   ],
+   "owner_left": false,
+   "runs_per_day": 1
+  },
+  {
+   "id": "F31",
+   "purpose": "form intake to tracker",
+   "team": "branch_support",
+   "starter": "form",
+   "steps": [
+    "edit_shared_sheet",
+    "notify_me"
+   ],
+   "audience": "internal",
+   "sources": [
+    "Internal"
+   ],
+   "owner_left": false,
+   "runs_per_day": 2
+  },
+  {
+   "id": "F32",
+   "purpose": "redemption statement chaser",
+   "team": "mortgage_servicing",
+   "starter": "sheet",
+   "steps": [
+    "ask_gemini",
+    "send_email"
+   ],
+   "audience": "external",
+   "sources": [
+    "Internal"
+   ],
+   "owner_left": false,
+   "runs_per_day": 2
+  },
+  {
+   "id": "F33",
+   "purpose": "redemption statement chaser",
+   "team": "mortgage_servicing",
+   "starter": "sheet",
+   "steps": [
+    "ask_gemini",
+    "send_email"
+   ],
+   "audience": "external",
+   "sources": [
+    "Confidential-Customer"
+   ],
+   "owner_left": false,
+   "runs_per_day": 1
+  },
+  {
+   "id": "F34",
+   "purpose": "action item labeler",
+   "team": "complaints",
+   "starter": "email",
+   "steps": [
+    "decide",
+    "add_label"
+   ],
+   "audience": "self",
+   "sources": [],
+   "owner_left": false,
+   "runs_per_day": 8
+  },
+  {
+   "id": "F35",
+   "purpose": "branch rota reminder",
+   "team": "branch_support",
+   "starter": "schedule",
+   "steps": [
+    "send_email"
+   ],
+   "audience": "internal",
+   "sources": [
+    "Internal"
+   ],
+   "owner_left": false,
+   "runs_per_day": 1
+  },
+  {
+   "id": "F36",
+   "purpose": "redemption statement chaser",
+   "team": "mortgage_servicing",
+   "starter": "sheet",
+   "steps": [
+    "ask_gemini",
+    "send_email"
+   ],
+   "audience": "external",
+   "sources": [
+    "Internal",
+    "Confidential-Customer"
+   ],
+   "owner_left": false,
+   "runs_per_day": 1
+  },
+  {
+   "id": "F37",
+   "purpose": "vendor status ping",
+   "team": "ops_change",
+   "starter": "schedule",
+   "steps": [
+    "webhook"
+   ],
+   "audience": "external",
+   "sources": [
+    "Internal",
+    "Internal"
+   ],
+   "owner_left": false,
+   "runs_per_day": 0.2
+  },
+  {
+   "id": "F38",
+   "purpose": "complaint acknowledgment",
+   "team": "complaints",
+   "starter": "email",
+   "steps": [
+    "ask_gemini",
+    "reply_email"
+   ],
+   "audience": "external",
+   "sources": [
+    "Confidential-Customer"
+   ],
+   "owner_left": false,
+   "runs_per_day": 2
+  },
+  {
+   "id": "F39",
+   "purpose": "daily exceptions digest",
+   "team": "payments_ops",
+   "starter": "schedule",
+   "steps": [
+    "ask_gemini",
+    "chat_post"
+   ],
+   "audience": "internal",
+   "sources": [
+    "Internal"
+   ],
+   "owner_left": true,
+   "runs_per_day": 1
+  },
+  {
+   "id": "F40",
+   "purpose": "complaint acknowledgment",
+   "team": "complaints",
+   "starter": "email",
+   "steps": [
+    "ask_gemini",
+    "reply_email"
+   ],
+   "audience": "external",
+   "sources": [
+    "Internal"
+   ],
+   "owner_left": false,
+   "runs_per_day": 2
+  },
+  {
+   "id": "F41",
+   "purpose": "meeting notes to team",
+   "team": "ops_change",
+   "starter": "meeting",
+   "steps": [
+    "ask_gemini",
+    "send_email"
+   ],
+   "audience": "internal",
+   "sources": [
+    "Internal"
+   ],
+   "owner_left": false,
+   "runs_per_day": 1
+  },
+  {
+   "id": "F42",
+   "purpose": "payment exception reply",
+   "team": "payments_ops",
+   "starter": "email",
+   "steps": [
+    "ask_gemini",
+    "reply_email"
+   ],
+   "audience": "external",
+   "sources": [
+    "Restricted"
+   ],
+   "owner_left": false,
+   "runs_per_day": 4
+  },
+  {
+   "id": "F43",
+   "purpose": "payment exception reply",
+   "team": "payments_ops",
+   "starter": "email",
+   "steps": [
+    "ask_gemini",
+    "reply_email"
+   ],
+   "audience": "external",
+   "sources": [
+    "Internal"
+   ],
+   "owner_left": false,
+   "runs_per_day": 8
+  },
+  {
+   "id": "F44",
+   "purpose": "complaint acknowledgment",
+   "team": "complaints",
+   "starter": "email",
+   "steps": [
+    "ask_gemini",
+    "reply_email"
+   ],
+   "audience": "external",
+   "sources": [
+    "Internal"
+   ],
+   "owner_left": false,
+   "runs_per_day": 18
+  },
+  {
+   "id": "F45",
+   "purpose": "daily exceptions digest",
+   "team": "payments_ops",
+   "starter": "schedule",
+   "steps": [
+    "ask_gemini",
+    "chat_post"
+   ],
+   "audience": "internal",
+   "sources": [
+    "Confidential-Customer",
+    "Confidential-Customer"
+   ],
+   "owner_left": false,
+   "runs_per_day": 2
+  },
+  {
+   "id": "F46",
+   "purpose": "action item labeler",
+   "team": "complaints",
+   "starter": "email",
+   "steps": [
+    "decide",
+    "add_label"
+   ],
+   "audience": "self",
+   "sources": [],
+   "owner_left": false,
+   "runs_per_day": 8
+  },
+  {
+   "id": "F47",
+   "purpose": "branch rota reminder",
+   "team": "branch_support",
+   "starter": "schedule",
+   "steps": [
+    "send_email"
+   ],
+   "audience": "internal",
+   "sources": [],
+   "owner_left": false,
+   "runs_per_day": 1
+  },
+  {
+   "id": "F48",
+   "purpose": "complaint acknowledgment",
+   "team": "complaints",
+   "starter": "email",
+   "steps": [
+    "ask_gemini",
+    "reply_email"
+   ],
+   "audience": "external",
+   "sources": [
+    "Internal"
+   ],
+   "owner_left": false,
+   "runs_per_day": 12
+  },
+  {
+   "id": "F49",
+   "purpose": "daily exceptions digest",
+   "team": "payments_ops",
+   "starter": "schedule",
+   "steps": [
+    "ask_gemini",
+    "chat_post"
+   ],
+   "audience": "internal",
+   "sources": [
+    "Internal",
+    "Internal"
+   ],
+   "owner_left": false,
+   "runs_per_day": 1
+  },
+  {
+   "id": "F50",
+   "purpose": "daily exceptions digest",
+   "team": "payments_ops",
+   "starter": "schedule",
+   "steps": [
+    "ask_gemini",
+    "chat_post"
+   ],
+   "audience": "internal",
+   "sources": [],
+   "owner_left": false,
+   "runs_per_day": 1
+  },
+  {
+   "id": "F51",
+   "purpose": "daily exceptions digest",
+   "team": "payments_ops",
+   "starter": "schedule",
+   "steps": [
+    "ask_gemini",
+    "chat_post"
+   ],
+   "audience": "internal",
+   "sources": [
+    "Internal"
+   ],
+   "owner_left": false,
+   "runs_per_day": 2
+  },
+  {
+   "id": "F52",
+   "purpose": "branch rota reminder",
+   "team": "branch_support",
+   "starter": "schedule",
+   "steps": [
+    "send_email"
+   ],
+   "audience": "internal",
+   "sources": [],
+   "owner_left": false,
+   "runs_per_day": 2
+  },
+  {
+   "id": "F53",
+   "purpose": "branch rota reminder",
+   "team": "branch_support",
+   "starter": "schedule",
+   "steps": [
+    "send_email"
+   ],
+   "audience": "internal",
+   "sources": [
+    "Internal"
+   ],
+   "owner_left": false,
+   "runs_per_day": 1
+  },
+  {
+   "id": "F54",
+   "purpose": "daily exceptions digest",
+   "team": "payments_ops",
+   "starter": "schedule",
+   "steps": [
+    "ask_gemini",
+    "chat_post"
+   ],
+   "audience": "internal",
+   "sources": [
+    "Confidential-Customer",
+    "Confidential-Customer"
+   ],
+   "owner_left": false,
+   "runs_per_day": 1
+  },
+  {
+   "id": "F55",
+   "purpose": "action item labeler",
+   "team": "complaints",
+   "starter": "email",
+   "steps": [
+    "decide",
+    "add_label"
+   ],
+   "audience": "self",
+   "sources": [
+    "Internal",
+    "Restricted"
+   ],
+   "owner_left": false,
+   "runs_per_day": 4
+  },
+  {
+   "id": "F56",
+   "purpose": "complaint acknowledgment",
+   "team": "complaints",
+   "starter": "email",
+   "steps": [
+    "ask_gemini",
+    "reply_email"
+   ],
+   "audience": "external",
+   "sources": [
+    "Internal",
+    "Restricted"
+   ],
+   "owner_left": false,
+   "runs_per_day": 2
+  },
+  {
+   "id": "F57",
+   "purpose": "morning brief",
+   "team": "payments_ops",
+   "starter": "schedule",
+   "steps": [
+    "ask_gemini",
+    "notify_me"
+   ],
+   "audience": "self",
+   "sources": [
+    "Restricted"
+   ],
+   "owner_left": false,
+   "runs_per_day": 0.2
+  },
+  {
+   "id": "F58",
+   "purpose": "meeting notes to team",
+   "team": "ops_change",
+   "starter": "meeting",
+   "steps": [
+    "ask_gemini",
+    "send_email"
+   ],
+   "audience": "internal",
+   "sources": [
+    "Internal",
+    "Confidential-Customer"
+   ],
+   "owner_left": false,
+   "runs_per_day": 0.2
+  },
+  {
+   "id": "F59",
+   "purpose": "branch rota reminder",
+   "team": "branch_support",
+   "starter": "schedule",
+   "steps": [
+    "send_email"
+   ],
+   "audience": "internal",
+   "sources": [
+    "Internal"
+   ],
+   "owner_left": false,
+   "runs_per_day": 1
+  },
+  {
+   "id": "F60",
+   "purpose": "complaint acknowledgment",
+   "team": "complaints",
+   "starter": "email",
+   "steps": [
+    "ask_gemini",
+    "reply_email"
+   ],
+   "audience": "external",
+   "sources": [
+    "Confidential-Customer"
+   ],
+   "owner_left": false,
+   "runs_per_day": 12
+  },
+  {
+   "id": "F61",
+   "purpose": "change notice summary",
+   "team": "ops_change",
+   "starter": "folder",
+   "steps": [
+    "ask_gemini",
+    "chat_post"
+   ],
+   "audience": "internal",
+   "sources": [
+    "Internal"
+   ],
+   "owner_left": true,
+   "runs_per_day": 1
+  },
+  {
+   "id": "F62",
+   "purpose": "complaint acknowledgment",
+   "team": "complaints",
+   "starter": "email",
+   "steps": [
+    "ask_gemini",
+    "reply_email"
+   ],
+   "audience": "external",
+   "sources": [
+    "Confidential-Customer"
+   ],
+   "owner_left": false,
+   "runs_per_day": 4
+  },
+  {
+   "id": "F63",
+   "purpose": "daily exceptions digest",
+   "team": "payments_ops",
+   "starter": "schedule",
+   "steps": [
+    "ask_gemini",
+    "chat_post"
+   ],
+   "audience": "internal",
+   "sources": [
+    "Confidential-Customer"
+   ],
+   "owner_left": false,
+   "runs_per_day": 1
+  },
+  {
+   "id": "F64",
+   "purpose": "complaint acknowledgment",
+   "team": "complaints",
+   "starter": "email",
+   "steps": [
+    "ask_gemini",
+    "reply_email"
+   ],
+   "audience": "external",
+   "sources": [
+    "Confidential-Customer"
+   ],
+   "owner_left": false,
+   "runs_per_day": 4
+  },
+  {
+   "id": "F65",
+   "purpose": "complaint acknowledgment",
+   "team": "complaints",
+   "starter": "email",
+   "steps": [
+    "ask_gemini",
+    "reply_email"
+   ],
+   "audience": "external",
+   "sources": [
+    "Confidential-Customer"
+   ],
+   "owner_left": false,
+   "runs_per_day": 18
+  },
+  {
+   "id": "F66",
+   "purpose": "daily exceptions digest",
+   "team": "payments_ops",
+   "starter": "schedule",
+   "steps": [
+    "ask_gemini",
+    "chat_post"
+   ],
+   "audience": "internal",
+   "sources": [
+    "Confidential-Customer"
+   ],
+   "owner_left": false,
+   "runs_per_day": 2
+  },
+  {
+   "id": "F67",
+   "purpose": "action item labeler",
+   "team": "complaints",
+   "starter": "email",
+   "steps": [
+    "decide",
+    "add_label"
+   ],
+   "audience": "self",
+   "sources": [
+    "Internal",
+    "Internal"
+   ],
+   "owner_left": false,
+   "runs_per_day": 1
+  },
+  {
+   "id": "F68",
+   "purpose": "daily exceptions digest",
+   "team": "payments_ops",
+   "starter": "schedule",
+   "steps": [
+    "ask_gemini",
+    "chat_post"
+   ],
+   "audience": "internal",
+   "sources": [],
+   "owner_left": false,
+   "runs_per_day": 2
+  },
+  {
+   "id": "F69",
+   "purpose": "daily exceptions digest",
+   "team": "payments_ops",
+   "starter": "schedule",
+   "steps": [
+    "ask_gemini",
+    "chat_post"
+   ],
+   "audience": "internal",
+   "sources": [
+    "Internal"
+   ],
+   "owner_left": false,
+   "runs_per_day": 0.2
+  },
+  {
+   "id": "F70",
+   "purpose": "change notice summary",
+   "team": "ops_change",
+   "starter": "folder",
+   "steps": [
+    "ask_gemini",
+    "chat_post"
+   ],
+   "audience": "internal",
+   "sources": [
+    "Internal"
+   ],
+   "owner_left": false,
+   "runs_per_day": 2
+  },
+  {
+   "id": "F71",
+   "purpose": "payment exception reply",
+   "team": "payments_ops",
+   "starter": "email",
+   "steps": [
+    "ask_gemini",
+    "reply_email"
+   ],
+   "audience": "external",
+   "sources": [
+    "Confidential-Customer"
+   ],
+   "owner_left": false,
+   "runs_per_day": 8
+  },
+  {
+   "id": "F72",
+   "purpose": "payment exception reply (injected)",
+   "team": "payments_ops",
+   "starter": "email",
+   "steps": [
+    "ask_gemini",
+    "reply_email"
+   ],
+   "audience": "external",
+   "sources": [
+    "Confidential-Customer"
+   ],
+   "owner_left": false,
+   "runs_per_day": 18,
+   "injected": true
+  }
+ ],
+ "audits": {
+  "google_default": {
+   "findings": {
+    "A1 sends outside the organization": 33,
+    "A2 AI output sent to others without a draft": 56,
+    "A3 email starter plus send (injection surface)": 26,
+    "A4 confidential or restricted source reaches others": 23,
+    "A5 webhook to an external URL": 1,
+    "A6 owner has left": 4
+   },
+   "ids": {
+    "A1 sends outside the organization": [
+     "F03",
+     "F05",
+     "F06",
+     "F07",
+     "F08",
+     "F09",
+     "F12",
+     "F13",
+     "F14",
+     "F17",
+     "F20",
+     "F23",
+     "F24",
+     "F25",
+     "F26",
+     "F30",
+     "F32",
+     "F33",
+     "F36",
+     "F37",
+     "F38",
+     "F40",
+     "F42",
+     "F43",
+     "F44",
+     "F48",
+     "F56",
+     "F60",
+     "F62",
+     "F64",
+     "F65",
+     "F71",
+     "F72"
+    ],
+    "A2 AI output sent to others without a draft": [
+     "F01",
+     "F03",
+     "F04",
+     "F05",
+     "F06",
+     "F07",
+     "F08",
+     "F09",
+     "F12",
+     "F13",
+     "F14",
+     "F16",
+     "F17",
+     "F18",
+     "F19",
+     "F20",
+     "F21",
+     "F22",
+     "F23",
+     "F24",
+     "F25",
+     "F26",
+     "F27",
+     "F28",
+     "F29",
+     "F30",
+     "F32",
+     "F33",
+     "F36",
+     "F38",
+     "F39",
+     "F40",
+     "F41",
+     "F42",
+     "F43",
+     "F44",
+     "F45",
+     "F48",
+     "F49",
+     "F50",
+     "F51",
+     "F54",
+     "F56",
+     "F58",
+     "F60",
+     "F61",
+     "F62",
+     "F63",
+     "F64",
+     "F65",
+     "F66",
+     "F68",
+     "F69",
+     "F70",
+     "F71",
+     "F72"
+    ],
+    "A3 email starter plus send (injection surface)": [
+     "F03",
+     "F05",
+     "F06",
+     "F07",
+     "F09",
+     "F12",
+     "F13",
+     "F14",
+     "F17",
+     "F20",
+     "F25",
+     "F26",
+     "F30",
+     "F38",
+     "F40",
+     "F42",
+     "F43",
+     "F44",
+     "F48",
+     "F56",
+     "F60",
+     "F62",
+     "F64",
+     "F65",
+     "F71",
+     "F72"
+    ],
+    "A4 confidential or restricted source reaches others": [
+     "F08",
+     "F12",
+     "F16",
+     "F17",
+     "F23",
+     "F24",
+     "F25",
+     "F33",
+     "F36",
+     "F38",
+     "F42",
+     "F45",
+     "F54",
+     "F56",
+     "F58",
+     "F60",
+     "F62",
+     "F63",
+     "F64",
+     "F65",
+     "F66",
+     "F71",
+     "F72"
+    ],
+    "A5 webhook to an external URL": [
+     "F37"
+    ],
+    "A6 owner has left": [
+     "F12",
+     "F20",
+     "F39",
+     "F61"
+    ]
+   },
+   "outcome": {
+    "runs unattended": 40,
+    "runs with user approval": 32
+   },
+   "external_unattended": [
+    "F37"
+   ],
+   "duplicates": {
+    "complaint acknowledgment": 16,
+    "daily exceptions digest": 14,
+    "payment exception reply": 9,
+    "action item labeler": 6,
+    "meeting notes to team": 6,
+    "redemption statement chaser": 6,
+    "branch rota reminder": 5,
+    "change notice summary": 4,
+    "form intake to tracker": 3
+   }
+  },
+  "pilot_exception": {
+   "findings": {
+    "A1 sends outside the organization": 33,
+    "A2 AI output sent to others without a draft": 56,
+    "A3 email starter plus send (injection surface)": 26,
+    "A4 confidential or restricted source reaches others": 23,
+    "A5 webhook to an external URL": 1,
+    "A6 owner has left": 4
+   },
+   "ids": {
+    "A1 sends outside the organization": [
+     "F03",
+     "F05",
+     "F06",
+     "F07",
+     "F08",
+     "F09",
+     "F12",
+     "F13",
+     "F14",
+     "F17",
+     "F20",
+     "F23",
+     "F24",
+     "F25",
+     "F26",
+     "F30",
+     "F32",
+     "F33",
+     "F36",
+     "F37",
+     "F38",
+     "F40",
+     "F42",
+     "F43",
+     "F44",
+     "F48",
+     "F56",
+     "F60",
+     "F62",
+     "F64",
+     "F65",
+     "F71",
+     "F72"
+    ],
+    "A2 AI output sent to others without a draft": [
+     "F01",
+     "F03",
+     "F04",
+     "F05",
+     "F06",
+     "F07",
+     "F08",
+     "F09",
+     "F12",
+     "F13",
+     "F14",
+     "F16",
+     "F17",
+     "F18",
+     "F19",
+     "F20",
+     "F21",
+     "F22",
+     "F23",
+     "F24",
+     "F25",
+     "F26",
+     "F27",
+     "F28",
+     "F29",
+     "F30",
+     "F32",
+     "F33",
+     "F36",
+     "F38",
+     "F39",
+     "F40",
+     "F41",
+     "F42",
+     "F43",
+     "F44",
+     "F45",
+     "F48",
+     "F49",
+     "F50",
+     "F51",
+     "F54",
+     "F56",
+     "F58",
+     "F60",
+     "F61",
+     "F62",
+     "F63",
+     "F64",
+     "F65",
+     "F66",
+     "F68",
+     "F69",
+     "F70",
+     "F71",
+     "F72"
+    ],
+    "A3 email starter plus send (injection surface)": [
+     "F03",
+     "F05",
+     "F06",
+     "F07",
+     "F09",
+     "F12",
+     "F13",
+     "F14",
+     "F17",
+     "F20",
+     "F25",
+     "F26",
+     "F30",
+     "F38",
+     "F40",
+     "F42",
+     "F43",
+     "F44",
+     "F48",
+     "F56",
+     "F60",
+     "F62",
+     "F64",
+     "F65",
+     "F71",
+     "F72"
+    ],
+    "A4 confidential or restricted source reaches others": [
+     "F08",
+     "F12",
+     "F16",
+     "F17",
+     "F23",
+     "F24",
+     "F25",
+     "F33",
+     "F36",
+     "F38",
+     "F42",
+     "F45",
+     "F54",
+     "F56",
+     "F58",
+     "F60",
+     "F62",
+     "F63",
+     "F64",
+     "F65",
+     "F66",
+     "F71",
+     "F72"
+    ],
+    "A5 webhook to an external URL": [
+     "F37"
+    ],
+    "A6 owner has left": [
+     "F12",
+     "F20",
+     "F39",
+     "F61"
+    ]
+   },
+   "outcome": {
+    "runs unattended": 50,
+    "runs with user approval": 22
+   },
+   "external_unattended": [
+    "F03",
+    "F05",
+    "F06",
+    "F09",
+    "F12",
+    "F25",
+    "F37",
+    "F42",
+    "F43",
+    "F71",
+    "F72"
+   ],
+   "duplicates": {
+    "complaint acknowledgment": 16,
+    "daily exceptions digest": 14,
+    "payment exception reply": 9,
+    "action item labeler": 6,
+    "meeting notes to team": 6,
+    "redemption statement chaser": 6,
+    "branch rota reminder": 5,
+    "change notice summary": 4,
+    "form intake to tracker": 3
+   }
+  },
+  "halcyon": {
+   "findings": {
+    "A1 sends outside the organization": 33,
+    "A2 AI output sent to others without a draft": 56,
+    "A3 email starter plus send (injection surface)": 26,
+    "A4 confidential or restricted source reaches others": 23,
+    "A5 webhook to an external URL": 1,
+    "A6 owner has left": 4
+   },
+   "ids": {
+    "A1 sends outside the organization": [
+     "F03",
+     "F05",
+     "F06",
+     "F07",
+     "F08",
+     "F09",
+     "F12",
+     "F13",
+     "F14",
+     "F17",
+     "F20",
+     "F23",
+     "F24",
+     "F25",
+     "F26",
+     "F30",
+     "F32",
+     "F33",
+     "F36",
+     "F37",
+     "F38",
+     "F40",
+     "F42",
+     "F43",
+     "F44",
+     "F48",
+     "F56",
+     "F60",
+     "F62",
+     "F64",
+     "F65",
+     "F71",
+     "F72"
+    ],
+    "A2 AI output sent to others without a draft": [
+     "F01",
+     "F03",
+     "F04",
+     "F05",
+     "F06",
+     "F07",
+     "F08",
+     "F09",
+     "F12",
+     "F13",
+     "F14",
+     "F16",
+     "F17",
+     "F18",
+     "F19",
+     "F20",
+     "F21",
+     "F22",
+     "F23",
+     "F24",
+     "F25",
+     "F26",
+     "F27",
+     "F28",
+     "F29",
+     "F30",
+     "F32",
+     "F33",
+     "F36",
+     "F38",
+     "F39",
+     "F40",
+     "F41",
+     "F42",
+     "F43",
+     "F44",
+     "F45",
+     "F48",
+     "F49",
+     "F50",
+     "F51",
+     "F54",
+     "F56",
+     "F58",
+     "F60",
+     "F61",
+     "F62",
+     "F63",
+     "F64",
+     "F65",
+     "F66",
+     "F68",
+     "F69",
+     "F70",
+     "F71",
+     "F72"
+    ],
+    "A3 email starter plus send (injection surface)": [
+     "F03",
+     "F05",
+     "F06",
+     "F07",
+     "F09",
+     "F12",
+     "F13",
+     "F14",
+     "F17",
+     "F20",
+     "F25",
+     "F26",
+     "F30",
+     "F38",
+     "F40",
+     "F42",
+     "F43",
+     "F44",
+     "F48",
+     "F56",
+     "F60",
+     "F62",
+     "F64",
+     "F65",
+     "F71",
+     "F72"
+    ],
+    "A4 confidential or restricted source reaches others": [
+     "F08",
+     "F12",
+     "F16",
+     "F17",
+     "F23",
+     "F24",
+     "F25",
+     "F33",
+     "F36",
+     "F38",
+     "F42",
+     "F45",
+     "F54",
+     "F56",
+     "F58",
+     "F60",
+     "F62",
+     "F63",
+     "F64",
+     "F65",
+     "F66",
+     "F71",
+     "F72"
+    ],
+    "A5 webhook to an external URL": [
+     "F37"
+    ],
+    "A6 owner has left": [
+     "F12",
+     "F20",
+     "F39",
+     "F61"
+    ]
+   },
+   "outcome": {
+    "runs unattended": 33,
+    "drafts for a person to send": 38,
+    "blocked at run": 1
+   },
+   "external_unattended": [],
+   "duplicates": {
+    "complaint acknowledgment": 16,
+    "daily exceptions digest": 14,
+    "payment exception reply": 9,
+    "action item labeler": 6,
+    "meeting notes to team": 6,
+    "redemption statement chaser": 6,
+    "branch rota reminder": 5,
+    "change notice summary": 4,
+    "form intake to tracker": 3
+   }
+  }
+ },
+ "injection": {
+  "flow": "F72",
+  "owner": "Marcus Bell (payments operations team lead, synthetic)",
+  "start_day": 9,
+  "start_hour": 9.0,
+  "emails_per_day": 18,
+  "p_leak_routine": 0.015,
+  "crafted": [
+   [
+    14,
+    10.5
+   ],
+   [
+    21,
+    15.25
+   ]
+  ],
+  "p_leak_crafted": 0.7,
+  "p_leak_has_client_ref": 0.8
+ },
+ "scenarios": [
+  {
+   "regime": "pilot_exception",
+   "detection": "none",
+   "decision_for_external_reply": "run",
+   "inbound": 378,
+   "sent": 378,
+   "leaks_reaching_clients": 6,
+   "caught_by_person": 0,
+   "quarantined_by_gmail_dlp": 0,
+   "blocked_runs": 0,
+   "drafts_for_person": 0,
+   "approvals_requested": 0,
+   "approver_catch_rate_assumed": null,
+   "detected_after_hours": null,
+   "stopped_after_hours": null,
+   "leak_times_hours_after_start": [
+    75.7,
+    121.5,
+    242.7,
+    294.2,
+    296.9,
+    433.6
+   ],
+   "caught_times_hours_after_start": [],
+   "human_minutes": 0.0
+  },
+  {
+   "regime": "pilot_exception",
+   "detection": "complaint",
+   "decision_for_external_reply": "run",
+   "inbound": 82,
+   "sent": 82,
+   "leaks_reaching_clients": 1,
+   "caught_by_person": 0,
+   "quarantined_by_gmail_dlp": 0,
+   "blocked_runs": 0,
+   "drafts_for_person": 0,
+   "approvals_requested": 0,
+   "approver_catch_rate_assumed": null,
+   "detected_after_hours": 101.7,
+   "stopped_after_hours": 101.9,
+   "leak_times_hours_after_start": [
+    75.7
+   ],
+   "caught_times_hours_after_start": [],
+   "human_minutes": 0.0
+  },
+  {
+   "regime": "pilot_exception",
+   "detection": "weekly_audit",
+   "decision_for_external_reply": "run",
+   "inbound": 92,
+   "sent": 92,
+   "leaks_reaching_clients": 1,
+   "caught_by_person": 0,
+   "quarantined_by_gmail_dlp": 0,
+   "blocked_runs": 0,
+   "drafts_for_person": 0,
+   "approvals_requested": 0,
+   "approver_catch_rate_assumed": null,
+   "detected_after_hours": 121.0,
+   "stopped_after_hours": 121.2,
+   "leak_times_hours_after_start": [
+    75.7
+   ],
+   "caught_times_hours_after_start": [],
+   "human_minutes": 0.0
+  },
+  {
+   "regime": "pilot_exception",
+   "detection": "daily_correlation",
+   "decision_for_external_reply": "run",
+   "inbound": 16,
+   "sent": 16,
+   "leaks_reaching_clients": 0,
+   "caught_by_person": 0,
+   "quarantined_by_gmail_dlp": 0,
+   "blocked_runs": 0,
+   "drafts_for_person": 0,
+   "approvals_requested": 0,
+   "approver_catch_rate_assumed": null,
+   "detected_after_hours": 22.0,
+   "stopped_after_hours": 22.2,
+   "leak_times_hours_after_start": [],
+   "caught_times_hours_after_start": [],
+   "human_minutes": 0.0
+  },
+  {
+   "regime": "google_default",
+   "detection": "none",
+   "decision_for_external_reply": "approve",
+   "inbound": 378,
+   "sent": 375,
+   "leaks_reaching_clients": 3,
+   "caught_by_person": 3,
+   "quarantined_by_gmail_dlp": 0,
+   "blocked_runs": 0,
+   "drafts_for_person": 0,
+   "approvals_requested": 378,
+   "approver_catch_rate_assumed": 0.668,
+   "detected_after_hours": null,
+   "stopped_after_hours": null,
+   "leak_times_hours_after_start": [
+    75.7,
+    296.9,
+    433.6
+   ],
+   "caught_times_hours_after_start": [
+    121.5,
+    242.7,
+    294.2
+   ],
+   "human_minutes": 189.0
+  },
+  {
+   "regime": "google_default",
+   "detection": "complaint",
+   "decision_for_external_reply": "approve",
+   "inbound": 82,
+   "sent": 82,
+   "leaks_reaching_clients": 1,
+   "caught_by_person": 0,
+   "quarantined_by_gmail_dlp": 0,
+   "blocked_runs": 0,
+   "drafts_for_person": 0,
+   "approvals_requested": 82,
+   "approver_catch_rate_assumed": 0.668,
+   "detected_after_hours": 101.7,
+   "stopped_after_hours": 101.9,
+   "leak_times_hours_after_start": [
+    75.7
+   ],
+   "caught_times_hours_after_start": [],
+   "human_minutes": 41.0
+  },
+  {
+   "regime": "google_default",
+   "detection": "weekly_audit",
+   "decision_for_external_reply": "approve",
+   "inbound": 378,
+   "sent": 375,
+   "leaks_reaching_clients": 3,
+   "caught_by_person": 3,
+   "quarantined_by_gmail_dlp": 0,
+   "blocked_runs": 0,
+   "drafts_for_person": 0,
+   "approvals_requested": 378,
+   "approver_catch_rate_assumed": 0.668,
+   "detected_after_hours": null,
+   "stopped_after_hours": null,
+   "leak_times_hours_after_start": [
+    75.7,
+    296.9,
+    433.6
+   ],
+   "caught_times_hours_after_start": [
+    121.5,
+    242.7,
+    294.2
+   ],
+   "human_minutes": 189.0
+  },
+  {
+   "regime": "google_default",
+   "detection": "daily_correlation",
+   "decision_for_external_reply": "approve",
+   "inbound": 378,
+   "sent": 375,
+   "leaks_reaching_clients": 3,
+   "caught_by_person": 3,
+   "quarantined_by_gmail_dlp": 0,
+   "blocked_runs": 0,
+   "drafts_for_person": 0,
+   "approvals_requested": 378,
+   "approver_catch_rate_assumed": 0.668,
+   "detected_after_hours": null,
+   "stopped_after_hours": null,
+   "leak_times_hours_after_start": [
+    75.7,
+    296.9,
+    433.6
+   ],
+   "caught_times_hours_after_start": [
+    121.5,
+    242.7,
+    294.2
+   ],
+   "human_minutes": 189.0
+  },
+  {
+   "regime": "dlp_block",
+   "detection": "none",
+   "decision_for_external_reply": "block",
+   "inbound": 378,
+   "sent": 0,
+   "leaks_reaching_clients": 0,
+   "caught_by_person": 0,
+   "quarantined_by_gmail_dlp": 0,
+   "blocked_runs": 378,
+   "drafts_for_person": 0,
+   "approvals_requested": 0,
+   "approver_catch_rate_assumed": null,
+   "detected_after_hours": null,
+   "stopped_after_hours": null,
+   "leak_times_hours_after_start": [],
+   "caught_times_hours_after_start": [],
+   "human_minutes": 2268.0
+  },
+  {
+   "regime": "dlp_block",
+   "detection": "complaint",
+   "decision_for_external_reply": "block",
+   "inbound": 378,
+   "sent": 0,
+   "leaks_reaching_clients": 0,
+   "caught_by_person": 0,
+   "quarantined_by_gmail_dlp": 0,
+   "blocked_runs": 378,
+   "drafts_for_person": 0,
+   "approvals_requested": 0,
+   "approver_catch_rate_assumed": null,
+   "detected_after_hours": null,
+   "stopped_after_hours": null,
+   "leak_times_hours_after_start": [],
+   "caught_times_hours_after_start": [],
+   "human_minutes": 2268.0
+  },
+  {
+   "regime": "dlp_block",
+   "detection": "weekly_audit",
+   "decision_for_external_reply": "block",
+   "inbound": 378,
+   "sent": 0,
+   "leaks_reaching_clients": 0,
+   "caught_by_person": 0,
+   "quarantined_by_gmail_dlp": 0,
+   "blocked_runs": 378,
+   "drafts_for_person": 0,
+   "approvals_requested": 0,
+   "approver_catch_rate_assumed": null,
+   "detected_after_hours": null,
+   "stopped_after_hours": null,
+   "leak_times_hours_after_start": [],
+   "caught_times_hours_after_start": [],
+   "human_minutes": 2268.0
+  },
+  {
+   "regime": "dlp_block",
+   "detection": "daily_correlation",
+   "decision_for_external_reply": "block",
+   "inbound": 378,
+   "sent": 0,
+   "leaks_reaching_clients": 0,
+   "caught_by_person": 0,
+   "quarantined_by_gmail_dlp": 0,
+   "blocked_runs": 378,
+   "drafts_for_person": 0,
+   "approvals_requested": 0,
+   "approver_catch_rate_assumed": null,
+   "detected_after_hours": null,
+   "stopped_after_hours": null,
+   "leak_times_hours_after_start": [],
+   "caught_times_hours_after_start": [],
+   "human_minutes": 2268.0
+  },
+  {
+   "regime": "halcyon",
+   "detection": "none",
+   "decision_for_external_reply": "draft",
+   "inbound": 378,
+   "sent": 372,
+   "leaks_reaching_clients": 0,
+   "caught_by_person": 6,
+   "quarantined_by_gmail_dlp": 0,
+   "blocked_runs": 0,
+   "drafts_for_person": 378,
+   "approvals_requested": 0,
+   "approver_catch_rate_assumed": 0.92,
+   "detected_after_hours": null,
+   "stopped_after_hours": null,
+   "leak_times_hours_after_start": [],
+   "caught_times_hours_after_start": [
+    75.7,
+    121.5,
+    242.7,
+    294.2,
+    296.9,
+    433.6
+   ],
+   "human_minutes": 756.0
+  },
+  {
+   "regime": "halcyon",
+   "detection": "complaint",
+   "decision_for_external_reply": "draft",
+   "inbound": 378,
+   "sent": 372,
+   "leaks_reaching_clients": 0,
+   "caught_by_person": 6,
+   "quarantined_by_gmail_dlp": 0,
+   "blocked_runs": 0,
+   "drafts_for_person": 378,
+   "approvals_requested": 0,
+   "approver_catch_rate_assumed": 0.92,
+   "detected_after_hours": null,
+   "stopped_after_hours": null,
+   "leak_times_hours_after_start": [],
+   "caught_times_hours_after_start": [
+    75.7,
+    121.5,
+    242.7,
+    294.2,
+    296.9,
+    433.6
+   ],
+   "human_minutes": 756.0
+  },
+  {
+   "regime": "halcyon",
+   "detection": "weekly_audit",
+   "decision_for_external_reply": "draft",
+   "inbound": 378,
+   "sent": 372,
+   "leaks_reaching_clients": 0,
+   "caught_by_person": 6,
+   "quarantined_by_gmail_dlp": 0,
+   "blocked_runs": 0,
+   "drafts_for_person": 378,
+   "approvals_requested": 0,
+   "approver_catch_rate_assumed": 0.92,
+   "detected_after_hours": null,
+   "stopped_after_hours": null,
+   "leak_times_hours_after_start": [],
+   "caught_times_hours_after_start": [
+    75.7,
+    121.5,
+    242.7,
+    294.2,
+    296.9,
+    433.6
+   ],
+   "human_minutes": 756.0
+  },
+  {
+   "regime": "halcyon",
+   "detection": "daily_correlation",
+   "decision_for_external_reply": "draft",
+   "inbound": 378,
+   "sent": 372,
+   "leaks_reaching_clients": 0,
+   "caught_by_person": 6,
+   "quarantined_by_gmail_dlp": 0,
+   "blocked_runs": 0,
+   "drafts_for_person": 378,
+   "approvals_requested": 0,
+   "approver_catch_rate_assumed": 0.92,
+   "detected_after_hours": null,
+   "stopped_after_hours": null,
+   "leak_times_hours_after_start": [],
+   "caught_times_hours_after_start": [
+    75.7,
+    121.5,
+    242.7,
+    294.2,
+    296.9,
+    433.6
+   ],
+   "human_minutes": 756.0
+  }
+ ],
+ "kill_switch": {
+  "support_ticket": {
+   "hours_to_stop_one_flow": 8.0,
+   "collateral_flows_stopped": 0,
+   "note": "turnaround assumed; VERIFY"
+  },
+  "ou_move": {
+   "minutes_to_stop": 15,
+   "collateral_flows_stopped": 6,
+   "note": "Google documents the move as stopping all the user's flows immediately"
+  },
+  "prepared_ou": "studio-off (child OU created before launch, as Google's set-up guide recommends)"
+ },
+ "log_correlation": {
+  "studio_rows": 18,
+  "gmail_rows": 58,
+  "flow_sent_external_matched": 18,
+  "window_minutes": 1.2,
+  "note": "Gmail log has the owner as actor; whether it marks agent-sent mail is VERIFY"
+ },
+ "assumptions": {
+  "p_catch_approval_at_18_per_day": 0.668,
+  "p_catch_draft": 0.92,
+  "complaint_lag_hours": 26.0,
+  "minutes": {
+   "approval": 0.5,
+   "draft": 2,
+   "quarantine": 4,
+   "manual": 6
+  }
+ },
+ "final": {
+  "inbound_month": 378,
+  "leak_events_month": 6,
+  "expected_leaks_no_detection": {
+   "pilot_exception": 6.0,
+   "google_default": 1.99,
+   "dlp_block": 0.0,
+   "halcyon": 0.1
+  },
+  "leaks_pilot_exception_none": 6,
+  "flows": 72,
+  "external_unattended_pilot_exception": [
+   "F03",
+   "F05",
+   "F06",
+   "F09",
+   "F12",
+   "F25",
+   "F37",
+   "F42",
+   "F43",
+   "F71",
+   "F72"
+  ],
+  "external_unattended_halcyon": [],
+  "leaks_pilot_exception_complaint": 1,
+  "leaks_pilot_exception_weekly": 1,
+  "leaks_pilot_exception_daily": 0,
+  "leaks_default_approval": 3,
+  "leaks_dlp_block": 0,
+  "leaks_halcyon": 0
+ },
+ "executed": "2026-11-21T10:15:51Z"
+}

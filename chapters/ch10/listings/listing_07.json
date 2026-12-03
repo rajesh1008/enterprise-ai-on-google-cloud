@@ -1,0 +1,13 @@
+{
+  "event": "handoff.validation_failed",
+  "contract": "halcyon.letter_fields",
+  "expected_version": "1.1.0",
+  "received_version": "2.0.0",
+  "case_id": "HAL-LTR-0001",
+  "producer": "letter_reader",
+  "consumer": "case_linker",
+  "errors": [{"loc": "version", "type": "value_error"},
+             {"loc": "account_ref", "type": "missing"}],
+  "payload_sha256": "…16 hex characters…",
+  "action": "quarantine"
+}

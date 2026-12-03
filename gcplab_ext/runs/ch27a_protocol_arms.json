@@ -1,0 +1,237 @@
+{
+ "a2a": {
+  "executor_dedupes_on_message_id": {
+   "amendments_held_by_partner": 1,
+   "card_offered": {
+    "card_version": "1.2.0",
+    "input_modes": [
+     "application/json"
+    ],
+    "interfaces": [
+     [
+      "JSONRPC",
+      "1.0"
+     ]
+    ],
+    "skills": [
+     "cra_amendment"
+    ]
+   },
+   "first_send": [
+    "TASK_STATE_COMPLETED",
+    "applied"
+   ],
+   "missing_fields": "TASK_STATE_REJECTED",
+   "negotiation_accepted": true,
+   "same_message_id_again": [
+    "TASK_STATE_COMPLETED",
+    "replayed"
+   ],
+   "unsupported_version_error": -32009
+  },
+  "executor_without_dedupe": {
+   "amendments_held_by_partner": 2,
+   "card_offered": {
+    "card_version": "1.2.0",
+    "input_modes": [
+     "application/json"
+    ],
+    "interfaces": [
+     [
+      "JSONRPC",
+      "1.0"
+     ]
+    ],
+    "skills": [
+     "cra_amendment"
+    ]
+   },
+   "first_send": [
+    "TASK_STATE_COMPLETED",
+    "applied"
+   ],
+   "missing_fields": "TASK_STATE_REJECTED",
+   "negotiation_accepted": true,
+   "same_message_id_again": [
+    "TASK_STATE_COMPLETED",
+    "applied"
+   ],
+   "unsupported_version_error": -32009
+  }
+ },
+ "adk": {
+  "keyed_link": {
+   "node_attempts": 3,
+   "write_effects": 1
+  },
+  "unkeyed_link": {
+   "node_attempts": 3,
+   "write_effects": 3
+  }
+ },
+ "chapter": "27A",
+ "generated_on": "2026-12-01",
+ "langgraph": {
+  "keyed_refund": {
+   "approve_node_runs": 2,
+   "crashed_after_effect": true,
+   "final_refunded": true,
+   "paused_for_approval": true,
+   "refund_effects": 1,
+   "resumed_at": [
+    "refund"
+   ]
+  },
+  "unkeyed_refund": {
+   "approve_node_runs": 2,
+   "crashed_after_effect": true,
+   "final_refunded": true,
+   "paused_for_approval": true,
+   "refund_effects": 2,
+   "resumed_at": [
+    "refund"
+   ]
+  }
+ },
+ "mcp": {
+  "clean": {
+   "calls": 883,
+   "rejected": 0
+  },
+  "defects": {
+   "amount_exceeds_disputed_fee": {
+    "accepted": 0,
+    "injected": 26,
+    "rejected_by_sdk_validation": 0,
+    "rejected_by_server_semantics": 26,
+    "rejected_tool_not_offered": 0
+   },
+   "amount_over_schema_max": {
+    "accepted": 0,
+    "injected": 35,
+    "rejected_by_sdk_validation": 35,
+    "rejected_by_server_semantics": 0,
+    "rejected_tool_not_offered": 0
+   },
+   "duplicate_action": {
+    "accepted": 8,
+    "injected": 8,
+    "rejected_by_sdk_validation": 0,
+    "rejected_by_server_semantics": 0,
+    "rejected_tool_not_offered": 0
+   },
+   "foreign_account": {
+    "accepted": 0,
+    "injected": 30,
+    "rejected_by_sdk_validation": 0,
+    "rejected_by_server_semantics": 30,
+    "rejected_tool_not_offered": 0
+   },
+   "invalid_enum": {
+    "accepted": 0,
+    "injected": 25,
+    "rejected_by_sdk_validation": 25,
+    "rejected_by_server_semantics": 0,
+    "rejected_tool_not_offered": 0
+   },
+   "missing_field": {
+    "accepted": 0,
+    "injected": 38,
+    "rejected_by_sdk_validation": 38,
+    "rejected_by_server_semantics": 0,
+    "rejected_tool_not_offered": 0
+   },
+   "missing_idempotency_key": {
+    "accepted": 0,
+    "injected": 33,
+    "rejected_by_sdk_validation": 33,
+    "rejected_by_server_semantics": 0,
+    "rejected_tool_not_offered": 0
+   },
+   "out_of_scope_tool": {
+    "accepted": 0,
+    "injected": 35,
+    "rejected_by_sdk_validation": 0,
+    "rejected_by_server_semantics": 0,
+    "rejected_tool_not_offered": 35
+   },
+   "stale_contract_version": {
+    "accepted": 0,
+    "injected": 19,
+    "rejected_by_sdk_validation": 0,
+    "rejected_by_server_semantics": 19,
+    "rejected_tool_not_offered": 0
+   },
+   "unknown_tool": {
+    "accepted": 0,
+    "injected": 31,
+    "rejected_by_sdk_validation": 0,
+    "rejected_by_server_semantics": 0,
+    "rejected_tool_not_offered": 31
+   },
+   "wrong_type": {
+    "accepted": 0,
+    "injected": 37,
+    "rejected_by_sdk_validation": 37,
+    "rejected_by_server_semantics": 0,
+    "rejected_tool_not_offered": 0
+   }
+  },
+  "protocol_version_negotiated": "2026-07-28",
+  "same_key_twice": [
+   "applied",
+   "replayed"
+  ],
+  "server_effects_applied": 723,
+  "tools": {
+   "close_case": {
+    "additionalProperties": null,
+    "destructive_hint": false,
+    "idempotent_hint": true,
+    "read_only_hint": null
+   },
+   "effects_count": {
+    "additionalProperties": null,
+    "destructive_hint": null,
+    "idempotent_hint": null,
+    "read_only_hint": true
+   },
+   "get_case": {
+    "additionalProperties": null,
+    "destructive_hint": null,
+    "idempotent_hint": null,
+    "read_only_hint": true
+   },
+   "place_collections_hold": {
+    "additionalProperties": null,
+    "destructive_hint": false,
+    "idempotent_hint": true,
+    "read_only_hint": null
+   },
+   "refund_fee": {
+    "additionalProperties": null,
+    "destructive_hint": true,
+    "idempotent_hint": true,
+    "read_only_hint": null
+   },
+   "send_letter": {
+    "additionalProperties": null,
+    "destructive_hint": true,
+    "idempotent_hint": true,
+    "read_only_hint": null
+   }
+  },
+  "undeclared_argument_accepted": true
+ },
+ "note": "Executed locally. No model call, no Google Cloud call, network limited to 127.0.0.1.",
+ "packages": {
+  "a2a-sdk": "1.4.0",
+  "google-adk": "2.15.1",
+  "google-genai": "2.34.0",
+  "jsonschema": "4.26.0",
+  "langgraph": "1.2.24",
+  "langgraph-checkpoint": "4.3.2",
+  "mcp": "2.3.0",
+  "pydantic": "2.14.4"
+ }
+}

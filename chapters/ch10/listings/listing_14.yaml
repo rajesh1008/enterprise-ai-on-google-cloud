@@ -1,0 +1,29 @@
+steps:
+- id: unit-and-structural
+  name: python:3.13-slim
+  entrypoint: bash
+  args: ["-c", "pip install -q -r requirements.txt &&
+         python -m pytest -q tests/ &&
+         python -m gcplab.promptops.repo_check"]
+- id: behavioral-gate        # exit 1 blocks the merge
+  name: python:3.13-slim
+  entrypoint: bash
+  args: ["-c", "pip install -q -r requirements.txt &&
+         for p in ${_PROMPT_PATHS}; do
+           python -m gcplab.promptops.gate check $p || exit 1; done"]
+  env: ["GOOGLE_CLOUD_PROJECT=$PROJECT_ID",
+        "GOOGLE_GENAI_USE_VERTEXAI=TRUE"]
+  secretEnv: ["ANTHROPIC_API_KEY"]
+- id: archive-report
+  name: gcr.io/google.com/cloudsdktool/cloud-sdk:slim
+  entrypoint: bash
+  args: ["-c", "gcloud storage cp runs/ch15_gate_*.json
+         gs://$PROJECT_ID-prompt-gate-reports/$BUILD_ID/"]
+availableSecrets:
+  secretManager:
+  - versionName: projects/$PROJECT_ID/secrets/anthropic-api-key/versions/latest
+    env: ANTHROPIC_API_KEY
+serviceAccount: projects/$PROJECT_ID/serviceAccounts/prompt-gate@$PROJECT_ID.iam.gserviceaccount.com
+options:
+  logging: CLOUD_LOGGING_ONLY
+timeout: 1800s

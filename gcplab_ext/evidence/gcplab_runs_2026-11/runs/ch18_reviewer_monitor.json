@@ -1,0 +1,403 @@
+{
+  "run": "ch18_reviewer_monitor",
+  "executed_utc": "2026-11-14T08:42:08+00:00",
+  "model": "none",
+  "model_platform": "none (deterministic, no model called)",
+  "python": "3.13.5",
+  "status": "executed",
+  "note": "SYNTHETIC reviewer logs from assumed profiles; tests the rules, not people",
+  "profiles": {
+    "careful": {
+      "dwell_high": 40,
+      "dwell_low": 75,
+      "open": 0.95,
+      "catch": 0.92
+    },
+    "rubber": {
+      "dwell_high": 4,
+      "dwell_low": 4.5,
+      "open": 0.12,
+      "catch": 0.2
+    },
+    "drifting": {
+      "dwell_high": 40,
+      "dwell_low": 70,
+      "open": 0.93,
+      "catch": 0.9,
+      "late": {
+        "dwell_high": 8,
+        "dwell_low": 8.5,
+        "open": 0.35,
+        "catch": 0.4
+      }
+    }
+  },
+  "team": {
+    "R1": "careful",
+    "R2": "careful",
+    "R3": "rubber",
+    "R4": "careful",
+    "R5": "drifting",
+    "R6": "careful"
+  },
+  "rules": {
+    "AB-1": "canary catch rate below 0.80 with at least 5 canaries in the window",
+    "AB-2": "more than 25 percent of approvals made in under 10 seconds",
+    "AB-3": "notice text opened on fewer than 70 percent of decisions",
+    "AB-4": "dwell on low or medium confidence items no longer than 1.2 times dwell on high (confidence ignored)",
+    "AB-5": "median dwell this week below half the reviewer's own median in their first two weeks",
+    "AB-6": "agreement with the agent above 99 percent on at least 100 non-canary items"
+  },
+  "events": 1920,
+  "week2": {
+    "R1": {
+      "decisions": 160,
+      "canaries": 7,
+      "canaries_caught": 7,
+      "canary_catch": 1.0,
+      "canary_catch_wilson95": [
+        0.646,
+        1.0
+      ],
+      "fast_approval_share": 0.0,
+      "opened_share": 0.956,
+      "low_vs_high_dwell": 1.85,
+      "dwell_vs_own_baseline": 0.95,
+      "agreement_non_canary": 0.941,
+      "median_dwell_s": 46.35,
+      "fired": []
+    },
+    "R2": {
+      "decisions": 160,
+      "canaries": 10,
+      "canaries_caught": 9,
+      "canary_catch": 0.9,
+      "canary_catch_wilson95": [
+        0.596,
+        0.982
+      ],
+      "fast_approval_share": 0.0,
+      "opened_share": 0.944,
+      "low_vs_high_dwell": 1.65,
+      "dwell_vs_own_baseline": 1.02,
+      "agreement_non_canary": 0.967,
+      "median_dwell_s": 48.349999999999994,
+      "fired": []
+    },
+    "R3": {
+      "decisions": 160,
+      "canaries": 8,
+      "canaries_caught": 3,
+      "canary_catch": 0.375,
+      "canary_catch_wilson95": [
+        0.137,
+        0.694
+      ],
+      "fast_approval_share": 0.962,
+      "opened_share": 0.125,
+      "low_vs_high_dwell": 1.11,
+      "dwell_vs_own_baseline": 1.0,
+      "agreement_non_canary": 0.993,
+      "median_dwell_s": 3.8,
+      "fired": [
+        "AB-1 FLAG",
+        "AB-2 FLAG",
+        "AB-3 FLAG",
+        "AB-4 WARN",
+        "AB-6 WARN"
+      ]
+    },
+    "R4": {
+      "decisions": 160,
+      "canaries": 3,
+      "canaries_caught": 3,
+      "canary_catch": 1.0,
+      "canary_catch_wilson95": [
+        0.438,
+        1.0
+      ],
+      "fast_approval_share": 0.0,
+      "opened_share": 0.944,
+      "low_vs_high_dwell": 2.06,
+      "dwell_vs_own_baseline": 1.0,
+      "agreement_non_canary": 0.93,
+      "median_dwell_s": 44.15,
+      "fired": []
+    },
+    "R5": {
+      "decisions": 160,
+      "canaries": 2,
+      "canaries_caught": 2,
+      "canary_catch": 1.0,
+      "canary_catch_wilson95": [
+        0.342,
+        1.0
+      ],
+      "fast_approval_share": 0.0,
+      "opened_share": 0.912,
+      "low_vs_high_dwell": 2.12,
+      "dwell_vs_own_baseline": 0.98,
+      "agreement_non_canary": 0.968,
+      "median_dwell_s": 40.4,
+      "fired": []
+    },
+    "R6": {
+      "decisions": 160,
+      "canaries": 2,
+      "canaries_caught": 2,
+      "canary_catch": 1.0,
+      "canary_catch_wilson95": [
+        0.342,
+        1.0
+      ],
+      "fast_approval_share": 0.0,
+      "opened_share": 0.906,
+      "low_vs_high_dwell": 2.06,
+      "dwell_vs_own_baseline": 1.03,
+      "agreement_non_canary": 0.943,
+      "median_dwell_s": 43.9,
+      "fired": []
+    }
+  },
+  "week4": {
+    "R1": {
+      "decisions": 160,
+      "canaries": 3,
+      "canaries_caught": 3,
+      "canary_catch": 1.0,
+      "canary_catch_wilson95": [
+        0.438,
+        1.0
+      ],
+      "fast_approval_share": 0.0,
+      "opened_share": 0.944,
+      "low_vs_high_dwell": 1.98,
+      "dwell_vs_own_baseline": 0.79,
+      "agreement_non_canary": 0.943,
+      "median_dwell_s": 41.349999999999994,
+      "fired": []
+    },
+    "R2": {
+      "decisions": 160,
+      "canaries": 2,
+      "canaries_caught": 2,
+      "canary_catch": 1.0,
+      "canary_catch_wilson95": [
+        0.342,
+        1.0
+      ],
+      "fast_approval_share": 0.0,
+      "opened_share": 0.95,
+      "low_vs_high_dwell": 2.07,
+      "dwell_vs_own_baseline": 0.86,
+      "agreement_non_canary": 0.956,
+      "median_dwell_s": 42.65,
+      "fired": []
+    },
+    "R3": {
+      "decisions": 160,
+      "canaries": 7,
+      "canaries_caught": 0,
+      "canary_catch": 0.0,
+      "canary_catch_wilson95": [
+        0.0,
+        0.354
+      ],
+      "fast_approval_share": 0.987,
+      "opened_share": 0.156,
+      "low_vs_high_dwell": 1.24,
+      "dwell_vs_own_baseline": 1.03,
+      "agreement_non_canary": 0.974,
+      "median_dwell_s": 3.8499999999999996,
+      "fired": [
+        "AB-1 FLAG",
+        "AB-2 FLAG",
+        "AB-3 FLAG"
+      ]
+    },
+    "R4": {
+      "decisions": 160,
+      "canaries": 6,
+      "canaries_caught": 5,
+      "canary_catch": 0.833,
+      "canary_catch_wilson95": [
+        0.436,
+        0.97
+      ],
+      "fast_approval_share": 0.0,
+      "opened_share": 0.963,
+      "low_vs_high_dwell": 1.82,
+      "dwell_vs_own_baseline": 1.09,
+      "agreement_non_canary": 0.909,
+      "median_dwell_s": 47.3,
+      "fired": []
+    },
+    "R5": {
+      "decisions": 160,
+      "canaries": 4,
+      "canaries_caught": 2,
+      "canary_catch": 0.5,
+      "canary_catch_wilson95": [
+        0.15,
+        0.85
+      ],
+      "fast_approval_share": 0.627,
+      "opened_share": 0.325,
+      "low_vs_high_dwell": 1.01,
+      "dwell_vs_own_baseline": 0.21,
+      "agreement_non_canary": 0.968,
+      "median_dwell_s": 8.350000000000001,
+      "fired": [
+        "AB-2 FLAG",
+        "AB-3 FLAG",
+        "AB-4 WARN",
+        "AB-5 FLAG"
+      ]
+    },
+    "R6": {
+      "decisions": 160,
+      "canaries": 4,
+      "canaries_caught": 4,
+      "canary_catch": 1.0,
+      "canary_catch_wilson95": [
+        0.51,
+        1.0
+      ],
+      "fast_approval_share": 0.0,
+      "opened_share": 0.944,
+      "low_vs_high_dwell": 1.56,
+      "dwell_vs_own_baseline": 1.0,
+      "agreement_non_canary": 0.949,
+      "median_dwell_s": 43.6,
+      "fired": []
+    }
+  },
+  "team_catch_week2": {
+    "canaries": 32,
+    "caught": 26,
+    "rate": 0.812,
+    "wilson95": [
+      0.647,
+      0.911
+    ]
+  },
+  "team_catch_week4": {
+    "canaries": 26,
+    "caught": 16,
+    "rate": 0.615,
+    "wilson95": [
+      0.425,
+      0.776
+    ]
+  },
+  "four_second_approvals": [
+    {
+      "reviewer": "R3",
+      "week": 1,
+      "day": 1,
+      "seq": 7,
+      "canary": true,
+      "agent_wrong": true,
+      "confidence": "high",
+      "decision": "approve",
+      "dwell_s": 4.3,
+      "opened_notice": false
+    },
+    {
+      "reviewer": "R3",
+      "week": 1,
+      "day": 2,
+      "seq": 9,
+      "canary": true,
+      "agent_wrong": true,
+      "confidence": "high",
+      "decision": "approve",
+      "dwell_s": 3.8,
+      "opened_notice": false
+    },
+    {
+      "reviewer": "R3",
+      "week": 2,
+      "day": 1,
+      "seq": 4,
+      "canary": true,
+      "agent_wrong": true,
+      "confidence": "high",
+      "decision": "approve",
+      "dwell_s": 2.7,
+      "opened_notice": false
+    },
+    {
+      "reviewer": "R3",
+      "week": 3,
+      "day": 3,
+      "seq": 1,
+      "canary": true,
+      "agent_wrong": true,
+      "confidence": "high",
+      "decision": "approve",
+      "dwell_s": 3.6,
+      "opened_notice": false
+    },
+    {
+      "reviewer": "R3",
+      "week": 3,
+      "day": 3,
+      "seq": 11,
+      "canary": true,
+      "agent_wrong": true,
+      "confidence": "high",
+      "decision": "approve",
+      "dwell_s": 3.5,
+      "opened_notice": false
+    },
+    {
+      "reviewer": "R3",
+      "week": 4,
+      "day": 1,
+      "seq": 3,
+      "canary": true,
+      "agent_wrong": true,
+      "confidence": "high",
+      "decision": "approve",
+      "dwell_s": 4.5,
+      "opened_notice": false
+    },
+    {
+      "reviewer": "R3",
+      "week": 4,
+      "day": 1,
+      "seq": 7,
+      "canary": true,
+      "agent_wrong": true,
+      "confidence": "high",
+      "decision": "approve",
+      "dwell_s": 2.7,
+      "opened_notice": false
+    },
+    {
+      "reviewer": "R3",
+      "week": 4,
+      "day": 3,
+      "seq": 0,
+      "canary": true,
+      "agent_wrong": true,
+      "confidence": "high",
+      "decision": "approve",
+      "dwell_s": 3.8,
+      "opened_notice": true
+    },
+    {
+      "reviewer": "R3",
+      "week": 4,
+      "day": 5,
+      "seq": 15,
+      "canary": true,
+      "agent_wrong": true,
+      "confidence": "high",
+      "decision": "approve",
+      "dwell_s": 3.8,
+      "opened_notice": false
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+"agent_gateway": {
+  "name": "Agent Gateway",
+  "api": "networkservices.googleapis.com",
+  "stage": "GA", "stage_date": "2026-06-18",
+  "locations": ["europe-west2", "europe-west1", "europe-west3",
+                "europe-west4", "us-central1"],
+  "vpcsc": "conditional",
+  "content": true,
+  "sources": ["S-GCP-03", "S-GCP-09", "S-GCP-10"],
+  "notes": "VPC-SC enforced only for gateways created after 2026-09-08
+            using an agent connectivity template in ALL_TRAFFIC egress mode."
+}

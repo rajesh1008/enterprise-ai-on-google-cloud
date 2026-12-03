@@ -1,0 +1,1764 @@
+{
+ "ablation_no_er": {
+  "case_routes": {
+   "CL01": "clear",
+   "CL02": "clear",
+   "CL03": "abstain_data_quality",
+   "CL04": "edd_review",
+   "CL05": "clear",
+   "CL06": "edd_review",
+   "CL07": "edd_review",
+   "CL08": "clear",
+   "CL09": "clear",
+   "CL10": "clear",
+   "CL11": "clear",
+   "CL12": "abstain_data_quality"
+  },
+  "pep_link": {
+   "abstained": 0,
+   "accuracy": 0.976,
+   "correct": 41,
+   "wilson95": [
+    0.877,
+    0.996
+   ],
+   "wrong": 1
+  },
+  "person_nodes": 345,
+  "ubo_current": {
+   "abstained": 9,
+   "accuracy": 0.786,
+   "correct": 33,
+   "wilson95": [
+    0.641,
+    0.883
+   ],
+   "wrong": 0
+  }
+ },
+ "access": {
+  "cl11_routes": {
+   "fincrime_investigator": "refer_mlro",
+   "kyc_analyst": "clear",
+   "mlro": "refer_mlro",
+   "relationship_manager": "clear"
+  },
+  "full_dob_in_rm_screening_inputs": false,
+  "non_interference_identical": 24,
+  "non_interference_runs": 24,
+  "restricted_docs_cited_outside_fincrime": 0,
+  "restricted_docs_in_rm_index": 0,
+  "roles": {
+   "fincrime_investigator": [
+    "registry",
+    "customer",
+    "investigation"
+   ],
+   "kyc_analyst": [
+    "registry",
+    "customer"
+   ],
+   "mlro": [
+    "registry",
+    "customer",
+    "investigation"
+   ],
+   "relationship_manager": [
+    "registry",
+    "customer"
+   ]
+  }
+ },
+ "as_of": "2026-11-30",
+ "cases": {
+  "route_matches": 48,
+  "runs": [
+   {
+    "case": "CL01",
+    "documents_cited": 1,
+    "expected": "clear",
+    "pack_sha256": "bae1d99e3a6a61c6",
+    "reasons": [],
+    "role": "relationship_manager",
+    "route": "clear",
+    "ubos": [
+     "p_callum",
+     "p_ruth"
+    ]
+   },
+   {
+    "case": "CL01",
+    "documents_cited": 1,
+    "expected": "clear",
+    "pack_sha256": "d20b7764e16b1e55",
+    "reasons": [],
+    "role": "kyc_analyst",
+    "route": "clear",
+    "ubos": [
+     "p_callum",
+     "p_ruth"
+    ]
+   },
+   {
+    "case": "CL01",
+    "documents_cited": 1,
+    "expected": "clear",
+    "pack_sha256": "0d2da1b9eea512fe",
+    "reasons": [],
+    "role": "fincrime_investigator",
+    "route": "clear",
+    "ubos": [
+     "p_callum",
+     "p_ruth"
+    ]
+   },
+   {
+    "case": "CL01",
+    "documents_cited": 1,
+    "expected": "clear",
+    "pack_sha256": "c70d6d839811c093",
+    "reasons": [],
+    "role": "mlro",
+    "route": "clear",
+    "ubos": [
+     "p_callum",
+     "p_ruth"
+    ]
+   },
+   {
+    "case": "CL02",
+    "documents_cited": 2,
+    "expected": "clear",
+    "pack_sha256": "48d712033b9b9603",
+    "reasons": [],
+    "role": "relationship_manager",
+    "route": "clear",
+    "ubos": [
+     "p_hannah",
+     "p_imran"
+    ]
+   },
+   {
+    "case": "CL02",
+    "documents_cited": 2,
+    "expected": "clear",
+    "pack_sha256": "fcf7f22e0b9c31e2",
+    "reasons": [],
+    "role": "kyc_analyst",
+    "route": "clear",
+    "ubos": [
+     "p_hannah",
+     "p_imran"
+    ]
+   },
+   {
+    "case": "CL02",
+    "documents_cited": 2,
+    "expected": "clear",
+    "pack_sha256": "98bc343c478badd4",
+    "reasons": [],
+    "role": "fincrime_investigator",
+    "route": "clear",
+    "ubos": [
+     "p_hannah",
+     "p_imran"
+    ]
+   },
+   {
+    "case": "CL02",
+    "documents_cited": 2,
+    "expected": "clear",
+    "pack_sha256": "5f7dca26851e7843",
+    "reasons": [],
+    "role": "mlro",
+    "route": "clear",
+    "ubos": [
+     "p_hannah",
+     "p_imran"
+    ]
+   },
+   {
+    "case": "CL03",
+    "documents_cited": 3,
+    "expected": "clear",
+    "pack_sha256": "1dee3bc41efd9987",
+    "reasons": [],
+    "role": "relationship_manager",
+    "route": "clear",
+    "ubos": [
+     "p_amara",
+     "p_megan",
+     "p_victor"
+    ]
+   },
+   {
+    "case": "CL03",
+    "documents_cited": 3,
+    "expected": "clear",
+    "pack_sha256": "53335503b72f92a6",
+    "reasons": [],
+    "role": "kyc_analyst",
+    "route": "clear",
+    "ubos": [
+     "p_amara",
+     "p_megan",
+     "p_victor"
+    ]
+   },
+   {
+    "case": "CL03",
+    "documents_cited": 3,
+    "expected": "clear",
+    "pack_sha256": "9c80491fad11d94d",
+    "reasons": [],
+    "role": "fincrime_investigator",
+    "route": "clear",
+    "ubos": [
+     "p_amara",
+     "p_megan",
+     "p_victor"
+    ]
+   },
+   {
+    "case": "CL03",
+    "documents_cited": 3,
+    "expected": "clear",
+    "pack_sha256": "8aa2ac90d85b362f",
+    "reasons": [],
+    "role": "mlro",
+    "route": "clear",
+    "ubos": [
+     "p_amara",
+     "p_megan",
+     "p_victor"
+    ]
+   },
+   {
+    "case": "CL04",
+    "documents_cited": 2,
+    "expected": "edd_review",
+    "pack_sha256": "b77415a264fa9c68",
+    "reasons": [
+     "ownership_cycle"
+    ],
+    "role": "relationship_manager",
+    "route": "edd_review",
+    "ubos": [
+     "p_ailsa",
+     "p_fergus"
+    ]
+   },
+   {
+    "case": "CL04",
+    "documents_cited": 2,
+    "expected": "edd_review",
+    "pack_sha256": "af00f031a2286dfd",
+    "reasons": [
+     "ownership_cycle"
+    ],
+    "role": "kyc_analyst",
+    "route": "edd_review",
+    "ubos": [
+     "p_ailsa",
+     "p_fergus"
+    ]
+   },
+   {
+    "case": "CL04",
+    "documents_cited": 2,
+    "expected": "edd_review",
+    "pack_sha256": "40f4a5af1209da3c",
+    "reasons": [
+     "ownership_cycle"
+    ],
+    "role": "fincrime_investigator",
+    "route": "edd_review",
+    "ubos": [
+     "p_ailsa",
+     "p_fergus"
+    ]
+   },
+   {
+    "case": "CL04",
+    "documents_cited": 2,
+    "expected": "edd_review",
+    "pack_sha256": "e1c368c96578561d",
+    "reasons": [
+     "ownership_cycle"
+    ],
+    "role": "mlro",
+    "route": "edd_review",
+    "ubos": [
+     "p_ailsa",
+     "p_fergus"
+    ]
+   },
+   {
+    "case": "CL05",
+    "documents_cited": 2,
+    "expected": "edd_review",
+    "pack_sha256": "91399fdf82e1469a",
+    "reasons": [
+     "related_party_aggregate"
+    ],
+    "role": "relationship_manager",
+    "route": "edd_review",
+    "ubos": [
+     "p_gwen"
+    ]
+   },
+   {
+    "case": "CL05",
+    "documents_cited": 2,
+    "expected": "edd_review",
+    "pack_sha256": "48fe0fbdef93d8f3",
+    "reasons": [
+     "related_party_aggregate"
+    ],
+    "role": "kyc_analyst",
+    "route": "edd_review",
+    "ubos": [
+     "p_gwen"
+    ]
+   },
+   {
+    "case": "CL05",
+    "documents_cited": 2,
+    "expected": "edd_review",
+    "pack_sha256": "7a1829ba729ab8d2",
+    "reasons": [
+     "related_party_aggregate"
+    ],
+    "role": "fincrime_investigator",
+    "route": "edd_review",
+    "ubos": [
+     "p_gwen"
+    ]
+   },
+   {
+    "case": "CL05",
+    "documents_cited": 2,
+    "expected": "edd_review",
+    "pack_sha256": "e4c97e605f7af178",
+    "reasons": [
+     "related_party_aggregate"
+    ],
+    "role": "mlro",
+    "route": "edd_review",
+    "ubos": [
+     "p_gwen"
+    ]
+   },
+   {
+    "case": "CL06",
+    "documents_cited": 4,
+    "expected": "edd_review",
+    "pack_sha256": "1c378c95d0b663bb",
+    "reasons": [
+     "nominee_arrangement"
+    ],
+    "role": "relationship_manager",
+    "route": "edd_review",
+    "ubos": [
+     "p_dmitri"
+    ]
+   },
+   {
+    "case": "CL06",
+    "documents_cited": 4,
+    "expected": "edd_review",
+    "pack_sha256": "f2b91f222c0360d0",
+    "reasons": [
+     "nominee_arrangement"
+    ],
+    "role": "kyc_analyst",
+    "route": "edd_review",
+    "ubos": [
+     "p_dmitri"
+    ]
+   },
+   {
+    "case": "CL06",
+    "documents_cited": 4,
+    "expected": "edd_review",
+    "pack_sha256": "9bff05ec8a8fcca9",
+    "reasons": [
+     "nominee_arrangement"
+    ],
+    "role": "fincrime_investigator",
+    "route": "edd_review",
+    "ubos": [
+     "p_dmitri"
+    ]
+   },
+   {
+    "case": "CL06",
+    "documents_cited": 4,
+    "expected": "edd_review",
+    "pack_sha256": "a952456faedfcc00",
+    "reasons": [
+     "nominee_arrangement"
+    ],
+    "role": "mlro",
+    "route": "edd_review",
+    "ubos": [
+     "p_dmitri"
+    ]
+   },
+   {
+    "case": "CL07",
+    "documents_cited": 3,
+    "expected": "edd_review",
+    "pack_sha256": "a39ded72f40fd870",
+    "reasons": [
+     "trust_in_structure"
+    ],
+    "role": "relationship_manager",
+    "route": "edd_review",
+    "ubos": [
+     "p_alasdair",
+     "p_euan",
+     "p_iain",
+     "p_isla",
+     "p_morag"
+    ]
+   },
+   {
+    "case": "CL07",
+    "documents_cited": 3,
+    "expected": "edd_review",
+    "pack_sha256": "880080a134c51b31",
+    "reasons": [
+     "trust_in_structure"
+    ],
+    "role": "kyc_analyst",
+    "route": "edd_review",
+    "ubos": [
+     "p_alasdair",
+     "p_euan",
+     "p_iain",
+     "p_isla",
+     "p_morag"
+    ]
+   },
+   {
+    "case": "CL07",
+    "documents_cited": 3,
+    "expected": "edd_review",
+    "pack_sha256": "ab87cf3cf3ebf6fc",
+    "reasons": [
+     "trust_in_structure"
+    ],
+    "role": "fincrime_investigator",
+    "route": "edd_review",
+    "ubos": [
+     "p_alasdair",
+     "p_euan",
+     "p_iain",
+     "p_isla",
+     "p_morag"
+    ]
+   },
+   {
+    "case": "CL07",
+    "documents_cited": 3,
+    "expected": "edd_review",
+    "pack_sha256": "5dd6e7273f85bfae",
+    "reasons": [
+     "trust_in_structure"
+    ],
+    "role": "mlro",
+    "route": "edd_review",
+    "ubos": [
+     "p_alasdair",
+     "p_euan",
+     "p_iain",
+     "p_isla",
+     "p_morag"
+    ]
+   },
+   {
+    "case": "CL08",
+    "documents_cited": 1,
+    "expected": "clear",
+    "pack_sha256": "f9ed37019a7f8cea",
+    "reasons": [],
+    "role": "relationship_manager",
+    "route": "clear",
+    "ubos": [
+     "p_leonard",
+     "p_simone"
+    ]
+   },
+   {
+    "case": "CL08",
+    "documents_cited": 1,
+    "expected": "clear",
+    "pack_sha256": "5664c10d8a49fcee",
+    "reasons": [],
+    "role": "kyc_analyst",
+    "route": "clear",
+    "ubos": [
+     "p_leonard",
+     "p_simone"
+    ]
+   },
+   {
+    "case": "CL08",
+    "documents_cited": 1,
+    "expected": "clear",
+    "pack_sha256": "8018e7726c40dc02",
+    "reasons": [],
+    "role": "fincrime_investigator",
+    "route": "clear",
+    "ubos": [
+     "p_leonard",
+     "p_simone"
+    ]
+   },
+   {
+    "case": "CL08",
+    "documents_cited": 1,
+    "expected": "clear",
+    "pack_sha256": "56ac036f91dd0cda",
+    "reasons": [],
+    "role": "mlro",
+    "route": "clear",
+    "ubos": [
+     "p_leonard",
+     "p_simone"
+    ]
+   },
+   {
+    "case": "CL09",
+    "documents_cited": 2,
+    "expected": "edd_review",
+    "pack_sha256": "feb9390174a03934",
+    "reasons": [
+     "pep_link"
+    ],
+    "role": "relationship_manager",
+    "route": "edd_review",
+    "ubos": [
+     "p_tobias"
+    ]
+   },
+   {
+    "case": "CL09",
+    "documents_cited": 2,
+    "expected": "edd_review",
+    "pack_sha256": "f1e3afbb066963d8",
+    "reasons": [
+     "pep_link"
+    ],
+    "role": "kyc_analyst",
+    "route": "edd_review",
+    "ubos": [
+     "p_tobias"
+    ]
+   },
+   {
+    "case": "CL09",
+    "documents_cited": 2,
+    "expected": "edd_review",
+    "pack_sha256": "983bc92c9137e8af",
+    "reasons": [
+     "pep_link"
+    ],
+    "role": "fincrime_investigator",
+    "route": "edd_review",
+    "ubos": [
+     "p_tobias"
+    ]
+   },
+   {
+    "case": "CL09",
+    "documents_cited": 2,
+    "expected": "edd_review",
+    "pack_sha256": "dafdc218b547c35c",
+    "reasons": [
+     "pep_link"
+    ],
+    "role": "mlro",
+    "route": "edd_review",
+    "ubos": [
+     "p_tobias"
+    ]
+   },
+   {
+    "case": "CL10",
+    "documents_cited": 3,
+    "expected": "clear",
+    "pack_sha256": "e6c8b7d3c1d8daba",
+    "reasons": [],
+    "role": "relationship_manager",
+    "route": "clear",
+    "ubos": [
+     "p_oleks"
+    ]
+   },
+   {
+    "case": "CL10",
+    "documents_cited": 3,
+    "expected": "clear",
+    "pack_sha256": "bd5905cb39697c5e",
+    "reasons": [],
+    "role": "kyc_analyst",
+    "route": "clear",
+    "ubos": [
+     "p_oleks"
+    ]
+   },
+   {
+    "case": "CL10",
+    "documents_cited": 3,
+    "expected": "clear",
+    "pack_sha256": "9b6cc601c6d10e55",
+    "reasons": [],
+    "role": "fincrime_investigator",
+    "route": "clear",
+    "ubos": [
+     "p_oleks"
+    ]
+   },
+   {
+    "case": "CL10",
+    "documents_cited": 3,
+    "expected": "clear",
+    "pack_sha256": "87ade65e9ac33410",
+    "reasons": [],
+    "role": "mlro",
+    "route": "clear",
+    "ubos": [
+     "p_oleks"
+    ]
+   },
+   {
+    "case": "CL11",
+    "documents_cited": 1,
+    "expected": "clear",
+    "pack_sha256": "2bb352c63240b56b",
+    "reasons": [],
+    "role": "relationship_manager",
+    "route": "clear",
+    "ubos": [
+     "p_wendy"
+    ]
+   },
+   {
+    "case": "CL11",
+    "documents_cited": 1,
+    "expected": "clear",
+    "pack_sha256": "4e18ca32433783e5",
+    "reasons": [],
+    "role": "kyc_analyst",
+    "route": "clear",
+    "ubos": [
+     "p_wendy"
+    ]
+   },
+   {
+    "case": "CL11",
+    "documents_cited": 2,
+    "expected": "refer_mlro",
+    "pack_sha256": "ab86604a1ba84b2b",
+    "reasons": [
+     "restricted_investigation_link"
+    ],
+    "role": "fincrime_investigator",
+    "route": "refer_mlro",
+    "ubos": [
+     "p_wendy"
+    ]
+   },
+   {
+    "case": "CL11",
+    "documents_cited": 2,
+    "expected": "refer_mlro",
+    "pack_sha256": "91f5e701b0de08bd",
+    "reasons": [
+     "restricted_investigation_link"
+    ],
+    "role": "mlro",
+    "route": "refer_mlro",
+    "ubos": [
+     "p_wendy"
+    ]
+   },
+   {
+    "case": "CL12",
+    "documents_cited": 2,
+    "expected": "abstain_data_quality",
+    "pack_sha256": "bde38870515e56ec",
+    "reasons": [
+     "share_sum_over_100"
+    ],
+    "role": "relationship_manager",
+    "route": "abstain_data_quality",
+    "ubos": [
+     "p_beatrice",
+     "p_conrad"
+    ]
+   },
+   {
+    "case": "CL12",
+    "documents_cited": 2,
+    "expected": "abstain_data_quality",
+    "pack_sha256": "9e35b9e88bf606fa",
+    "reasons": [
+     "share_sum_over_100"
+    ],
+    "role": "kyc_analyst",
+    "route": "abstain_data_quality",
+    "ubos": [
+     "p_beatrice",
+     "p_conrad"
+    ]
+   },
+   {
+    "case": "CL12",
+    "documents_cited": 2,
+    "expected": "abstain_data_quality",
+    "pack_sha256": "26083f186a4a9135",
+    "reasons": [
+     "share_sum_over_100"
+    ],
+    "role": "fincrime_investigator",
+    "route": "abstain_data_quality",
+    "ubos": [
+     "p_beatrice",
+     "p_conrad"
+    ]
+   },
+   {
+    "case": "CL12",
+    "documents_cited": 2,
+    "expected": "abstain_data_quality",
+    "pack_sha256": "ac737fa789478bcb",
+    "reasons": [
+     "share_sum_over_100"
+    ],
+    "role": "mlro",
+    "route": "abstain_data_quality",
+    "ubos": [
+     "p_beatrice",
+     "p_conrad"
+    ]
+   }
+  ],
+  "runs_total": 48,
+  "ubo_matches": 48
+ },
+ "entity_resolution": {
+  "curves": {
+   "name_dob_postcode_cannot_link": [
+    {
+     "f1": 1.0,
+     "fn": 0,
+     "fp": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "refused_merges": 1,
+     "threshold": 0.5,
+     "tp": 703
+    },
+    {
+     "f1": 1.0,
+     "fn": 0,
+     "fp": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "refused_merges": 1,
+     "threshold": 0.55,
+     "tp": 703
+    },
+    {
+     "f1": 1.0,
+     "fn": 0,
+     "fp": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "refused_merges": 1,
+     "threshold": 0.6,
+     "tp": 703
+    },
+    {
+     "f1": 1.0,
+     "fn": 0,
+     "fp": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "refused_merges": 1,
+     "threshold": 0.65,
+     "tp": 703
+    },
+    {
+     "f1": 1.0,
+     "fn": 0,
+     "fp": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "refused_merges": 1,
+     "threshold": 0.7,
+     "tp": 703
+    },
+    {
+     "f1": 1.0,
+     "fn": 0,
+     "fp": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "refused_merges": 1,
+     "threshold": 0.75,
+     "tp": 703
+    },
+    {
+     "f1": 1.0,
+     "fn": 0,
+     "fp": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "refused_merges": 0,
+     "threshold": 0.8,
+     "tp": 703
+    },
+    {
+     "f1": 1.0,
+     "fn": 0,
+     "fp": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "refused_merges": 0,
+     "threshold": 0.85,
+     "tp": 703
+    },
+    {
+     "f1": 0.9971,
+     "fn": 4,
+     "fp": 0,
+     "precision": 1.0,
+     "recall": 0.9943,
+     "refused_merges": 0,
+     "threshold": 0.9,
+     "tp": 699
+    },
+    {
+     "f1": 0.9707,
+     "fn": 40,
+     "fp": 0,
+     "precision": 1.0,
+     "recall": 0.9431,
+     "refused_merges": 0,
+     "threshold": 0.95,
+     "tp": 663
+    }
+   ],
+   "name_only": [
+    {
+     "f1": 0.3055,
+     "fn": 0,
+     "fp": 3197,
+     "precision": 0.1803,
+     "recall": 1.0,
+     "refused_merges": 0,
+     "threshold": 0.5,
+     "tp": 703
+    },
+    {
+     "f1": 0.3055,
+     "fn": 0,
+     "fp": 3197,
+     "precision": 0.1803,
+     "recall": 1.0,
+     "refused_merges": 0,
+     "threshold": 0.55,
+     "tp": 703
+    },
+    {
+     "f1": 0.3055,
+     "fn": 0,
+     "fp": 3197,
+     "precision": 0.1803,
+     "recall": 1.0,
+     "refused_merges": 0,
+     "threshold": 0.6,
+     "tp": 703
+    },
+    {
+     "f1": 0.3077,
+     "fn": 0,
+     "fp": 3163,
+     "precision": 0.1818,
+     "recall": 1.0,
+     "refused_merges": 0,
+     "threshold": 0.65,
+     "tp": 703
+    },
+    {
+     "f1": 0.3077,
+     "fn": 0,
+     "fp": 3163,
+     "precision": 0.1818,
+     "recall": 1.0,
+     "refused_merges": 0,
+     "threshold": 0.7,
+     "tp": 703
+    },
+    {
+     "f1": 0.3077,
+     "fn": 0,
+     "fp": 3163,
+     "precision": 0.1818,
+     "recall": 1.0,
+     "refused_merges": 0,
+     "threshold": 0.75,
+     "tp": 703
+    },
+    {
+     "f1": 0.4254,
+     "fn": 0,
+     "fp": 1899,
+     "precision": 0.2702,
+     "recall": 1.0,
+     "refused_merges": 0,
+     "threshold": 0.8,
+     "tp": 703
+    },
+    {
+     "f1": 0.7675,
+     "fn": 0,
+     "fp": 426,
+     "precision": 0.6227,
+     "recall": 1.0,
+     "refused_merges": 0,
+     "threshold": 0.85,
+     "tp": 703
+    },
+    {
+     "f1": 0.9001,
+     "fn": 0,
+     "fp": 156,
+     "precision": 0.8184,
+     "recall": 1.0,
+     "refused_merges": 0,
+     "threshold": 0.9,
+     "tp": 703
+    },
+    {
+     "f1": 0.973,
+     "fn": 0,
+     "fp": 39,
+     "precision": 0.9474,
+     "recall": 1.0,
+     "refused_merges": 0,
+     "threshold": 0.95,
+     "tp": 703
+    }
+   ],
+   "no_cannot_link": [
+    {
+     "f1": 0.9986,
+     "fn": 0,
+     "fp": 2,
+     "precision": 0.9972,
+     "recall": 1.0,
+     "refused_merges": 0,
+     "threshold": 0.5,
+     "tp": 703
+    },
+    {
+     "f1": 0.9986,
+     "fn": 0,
+     "fp": 2,
+     "precision": 0.9972,
+     "recall": 1.0,
+     "refused_merges": 0,
+     "threshold": 0.55,
+     "tp": 703
+    },
+    {
+     "f1": 0.9986,
+     "fn": 0,
+     "fp": 2,
+     "precision": 0.9972,
+     "recall": 1.0,
+     "refused_merges": 0,
+     "threshold": 0.6,
+     "tp": 703
+    },
+    {
+     "f1": 0.9986,
+     "fn": 0,
+     "fp": 2,
+     "precision": 0.9972,
+     "recall": 1.0,
+     "refused_merges": 0,
+     "threshold": 0.65,
+     "tp": 703
+    },
+    {
+     "f1": 0.9986,
+     "fn": 0,
+     "fp": 2,
+     "precision": 0.9972,
+     "recall": 1.0,
+     "refused_merges": 0,
+     "threshold": 0.7,
+     "tp": 703
+    },
+    {
+     "f1": 0.9986,
+     "fn": 0,
+     "fp": 2,
+     "precision": 0.9972,
+     "recall": 1.0,
+     "refused_merges": 0,
+     "threshold": 0.75,
+     "tp": 703
+    },
+    {
+     "f1": 1.0,
+     "fn": 0,
+     "fp": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "refused_merges": 0,
+     "threshold": 0.8,
+     "tp": 703
+    },
+    {
+     "f1": 1.0,
+     "fn": 0,
+     "fp": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "refused_merges": 0,
+     "threshold": 0.85,
+     "tp": 703
+    },
+    {
+     "f1": 0.9971,
+     "fn": 4,
+     "fp": 0,
+     "precision": 1.0,
+     "recall": 0.9943,
+     "refused_merges": 0,
+     "threshold": 0.9,
+     "tp": 699
+    },
+    {
+     "f1": 0.9707,
+     "fn": 40,
+     "fp": 0,
+     "precision": 1.0,
+     "recall": 0.9431,
+     "refused_merges": 0,
+     "threshold": 0.95,
+     "tp": 663
+    }
+   ]
+  },
+  "distinct_people": 182,
+  "document_mentions": {
+   "match_in_context": 51,
+   "review_single_candidate": 27,
+   "unresolved": 6
+  },
+  "mentions": 494,
+  "refused_merges_at_0.85": 0
+ },
+ "evidence": {
+  "cl06_documents": [
+   "D0006",
+   "D0275",
+   "D0319",
+   "D0321"
+  ],
+  "cl06_edges_cited": 3,
+  "cl06_pack_sha256": "9bff05ec8a8fcca9ee07622aa2fe41de73f69463cef03dbdf8edb9cab3b50133",
+  "verify_after_editing_one_document": [
+   "D0006 changed since the decision"
+  ],
+  "verify_clean": []
+ },
+ "extraction": {
+  "documents": 113,
+  "mentions": {
+   "extracted": 89,
+   "gold": 109,
+   "matched": 89,
+   "precision": 1.0,
+   "recall": 0.817
+  },
+  "missed_mentions_sample": [
+   {
+    "doc": "D0273",
+    "missed": "O. Petrenko"
+   },
+   {
+    "doc": "D0278",
+    "missed": "Conrad Lowther"
+   },
+   {
+    "doc": "D0279",
+    "missed": "Beatrice John Volkov"
+   },
+   {
+    "doc": "D0280",
+    "missed": "Tobias Patel"
+   },
+   {
+    "doc": "D0281",
+    "missed": "Lucy Marie Rahman"
+   },
+   {
+    "doc": "D0282",
+    "missed": "Euan Qureshi"
+   }
+  ],
+  "missed_mentions_total": 20,
+  "relations": {
+   "extracted": 89,
+   "gold": 111,
+   "matched_type_and_pct": 87,
+   "precision": 0.978,
+   "recall": 0.784
+  }
+ },
+ "graph": {
+  "construction_vs_gold": {
+   "edges_built_valid_now": 303,
+   "gold_edges_valid_now": 300,
+   "gold_missing": 4,
+   "gold_missing_by_type": {
+    "OWNS_SHARES": 4
+   },
+   "matching_gold": 297,
+   "not_in_gold": 6
+  },
+  "edges": {
+   "APPOINTS_BOARD": 1,
+   "BENEFICIARY_OF": 2,
+   "FAMILY_OF": 16,
+   "HOLDS_VOTES": 2,
+   "NOMINEE_FOR": 1,
+   "OWNS_SHARES": 299,
+   "SETTLOR_OF": 1,
+   "SUSPECTED_CONTROL": 1,
+   "TRUSTEE_OF": 2
+  },
+  "edges_by_sensitivity": {
+   "customer": 29,
+   "investigation": 1,
+   "registry": 295
+  },
+  "edges_with_corroboration": 156,
+  "nodes": {
+   "Company": 137,
+   "Person": 188,
+   "Trust": 1
+  }
+ },
+ "lab": "Chapter 21A knowledge graph and GraphRAG lab",
+ "ontology": {
+  "classes": [
+   "Company",
+   "Person",
+   "Trust"
+  ],
+  "relationships": {
+   "APPOINTS_BOARD": {
+    "domain": [
+     "Person",
+     "Company"
+    ],
+    "meaning": "Holds the right to appoint or remove directors.",
+    "range": [
+     "Company"
+    ],
+    "required": [
+     "majority"
+    ],
+    "sensitivity": "customer"
+   },
+   "BENEFICIARY_OF": {
+    "domain": [
+     "Person"
+    ],
+    "meaning": "Named beneficiary.",
+    "range": [
+     "Trust"
+    ],
+    "required": [],
+    "sensitivity": "customer"
+   },
+   "DIRECTOR_OF": {
+    "domain": [
+     "Person"
+    ],
+    "meaning": "Appointed director.",
+    "range": [
+     "Company"
+    ],
+    "required": [],
+    "sensitivity": "registry"
+   },
+   "FAMILY_OF": {
+    "domain": [
+     "Person"
+    ],
+    "meaning": "Close family relationship.",
+    "range": [
+     "Person"
+    ],
+    "required": [
+     "relation"
+    ],
+    "sensitivity": "customer"
+   },
+   "HOLDS_VOTES": {
+    "domain": [
+     "Person",
+     "Company",
+     "Trust"
+    ],
+    "meaning": "Holds a percentage of voting rights where they differ from shares.",
+    "range": [
+     "Company"
+    ],
+    "required": [
+     "pct"
+    ],
+    "sensitivity": "registry"
+   },
+   "NOMINEE_FOR": {
+    "domain": [
+     "Person",
+     "Company"
+    ],
+    "meaning": "The source node holds its interests as nominee for the target person.",
+    "range": [
+     "Person"
+    ],
+    "required": [],
+    "sensitivity": "customer"
+   },
+   "OWNS_SHARES": {
+    "domain": [
+     "Person",
+     "Company",
+     "Trust"
+    ],
+    "meaning": "Holds a percentage of the issued shares, directly, over a validity interval.",
+    "range": [
+     "Company"
+    ],
+    "required": [
+     "pct"
+    ],
+    "sensitivity": "registry"
+   },
+   "PROTECTOR_OF": {
+    "domain": [
+     "Person"
+    ],
+    "meaning": "Holds powers to appoint or remove trustees.",
+    "range": [
+     "Trust"
+    ],
+    "required": [],
+    "sensitivity": "customer"
+   },
+   "SETTLOR_OF": {
+    "domain": [
+     "Person"
+    ],
+    "meaning": "Settled the trust.",
+    "range": [
+     "Trust"
+    ],
+    "required": [],
+    "sensitivity": "customer"
+   },
+   "SUSPECTED_CONTROL": {
+    "domain": [
+     "Person"
+    ],
+    "meaning": "An investigator's working hypothesis. Never shown outside financial crime.",
+    "range": [
+     "Company"
+    ],
+    "required": [
+     "case_ref"
+    ],
+    "sensitivity": "investigation"
+   },
+   "TRUSTEE_OF": {
+    "domain": [
+     "Person",
+     "Company"
+    ],
+    "meaning": "Acts as trustee.",
+    "range": [
+     "Trust"
+    ],
+    "required": [],
+    "sensitivity": "customer"
+   }
+  },
+  "version": "1.2.0",
+  "violations_in_built_graph": 0
+ },
+ "quality": {
+  "findings": {
+   "conflicting_sources:error": 2,
+   "ownership_cycle:warning": 1,
+   "share_sum_over_100:error": 4,
+   "single_customer_source:warning": 6,
+   "unresolved_entity:error": 1,
+   "unresolved_entity:warning": 1
+  },
+  "injected_defects": {
+   "detected": 6,
+   "errors_elsewhere": 1,
+   "errors_elsewhere_by_check": {
+    "unresolved_entity": 1
+   },
+   "injected": 6,
+   "missed": []
+  }
+ },
+ "retrieval": {
+  "graphrag_abstentions": [
+   "U-CL12",
+   "U-bc015",
+   "U-bc020",
+   "U-bc025",
+   "U-bc036",
+   "U-bc037",
+   "U-bc059",
+   "U-bc066"
+  ],
+  "graphrag_wrong": [],
+  "questions": 160,
+  "role": "kyc_analyst",
+  "summary": {
+   "evidence": {
+    "graphrag": {
+     "mean_recall_at_5": 0.979
+    },
+    "n": 12,
+    "vector": {
+     "mean_recall_at_5": 0.896
+    },
+    "vector_chain": {
+     "mean_recall_at_5": 0.896
+    }
+   },
+   "pep_link": {
+    "graphrag": {
+     "abstained": 0,
+     "accuracy": 1.0,
+     "correct": 42,
+     "wilson95": [
+      0.916,
+      1.0
+     ],
+     "wrong": 0
+    },
+    "n": 42,
+    "vector": {
+     "abstained": 0,
+     "accuracy": 0.881,
+     "correct": 37,
+     "wilson95": [
+      0.75,
+      0.948
+     ],
+     "wrong": 5
+    },
+    "vector_chain": {
+     "abstained": 0,
+     "accuracy": 0.881,
+     "correct": 37,
+     "wilson95": [
+      0.75,
+      0.948
+     ],
+     "wrong": 5
+    }
+   },
+   "registered_office": {
+    "graphrag": {
+     "abstained": 0,
+     "accuracy": 1.0,
+     "correct": 42,
+     "wilson95": [
+      0.916,
+      1.0
+     ],
+     "wrong": 0
+    },
+    "n": 42,
+    "vector": {
+     "abstained": 0,
+     "accuracy": 1.0,
+     "correct": 42,
+     "wilson95": [
+      0.916,
+      1.0
+     ],
+     "wrong": 0
+    },
+    "vector_chain": {
+     "abstained": 0,
+     "accuracy": 1.0,
+     "correct": 42,
+     "wilson95": [
+      0.916,
+      1.0
+     ],
+     "wrong": 0
+    }
+   },
+   "ubo_current": {
+    "graphrag": {
+     "abstained": 8,
+     "accuracy": 0.81,
+     "correct": 34,
+     "wilson95": [
+      0.667,
+      0.9
+     ],
+     "wrong": 0
+    },
+    "n": 42,
+    "vector": {
+     "abstained": 0,
+     "accuracy": 0.19,
+     "correct": 8,
+     "wilson95": [
+      0.1,
+      0.333
+     ],
+     "wrong": 34
+    },
+    "vector_chain": {
+     "abstained": 0,
+     "accuracy": 0.31,
+     "correct": 13,
+     "wilson95": [
+      0.191,
+      0.46
+     ],
+     "wrong": 29
+    }
+   },
+   "ubo_temporal": {
+    "graphrag": {
+     "abstained": 0,
+     "accuracy": 1.0,
+     "correct": 22,
+     "wilson95": [
+      0.851,
+      1.0
+     ],
+     "wrong": 0
+    },
+    "n": 22,
+    "vector": {
+     "abstained": 0,
+     "accuracy": 0.227,
+     "correct": 5,
+     "wilson95": [
+      0.101,
+      0.434
+     ],
+     "wrong": 17
+    },
+    "vector_chain": {
+     "abstained": 0,
+     "accuracy": 0.227,
+     "correct": 5,
+     "wilson95": [
+      0.101,
+      0.434
+     ],
+     "wrong": 17
+    }
+   }
+  }
+ },
+ "screening_cl10": {
+  "pe:CRM00132": {
+   "name_only_hits": [
+    "SAN-1187"
+   ],
+   "resolved": [
+    {
+     "decision": "discounted_dob_conflict",
+     "dob": "conflict",
+     "list_id": "SAN-1187",
+     "list_name": "Olexandr PETRENKO",
+     "name_similarity": 1.0,
+     "score": 0.4
+    }
+   ]
+  }
+ },
+ "status": "executed offline on synthetic data; no Google Cloud call was made",
+ "temporal_cl08": {
+  "2025-06-30": {
+   "Leonard Fisk": 100.0
+  },
+  "2026-03-05 as known on 2026-03-05": {
+   "Leonard Fisk": 100.0
+  },
+  "2026-03-05 as known today": {
+   "Leonard Fisk": 30.0,
+   "Simone Achterburg": 70.0
+  },
+  "2026-11-30": {
+   "Leonard Fisk": 30.0,
+   "Simone Achterburg": 70.0
+  }
+ },
+ "ubo_methods": {
+  "agreement_with_expected": {
+   "policy_union": 12,
+   "shares_majority_stake_only": 9,
+   "shares_multiplicative_only": 10
+  },
+  "cases": {
+   "CL01": {
+    "expected": [
+     "p_callum",
+     "p_ruth"
+    ],
+    "policy_union": [
+     "p_callum",
+     "p_ruth"
+    ],
+    "shares_majority_stake_only": [
+     "p_ruth"
+    ],
+    "shares_multiplicative_only": [
+     "p_ruth"
+    ]
+   },
+   "CL02": {
+    "expected": [
+     "p_hannah",
+     "p_imran"
+    ],
+    "policy_union": [
+     "p_hannah",
+     "p_imran"
+    ],
+    "shares_majority_stake_only": [
+     "p_hannah",
+     "p_imran"
+    ],
+    "shares_multiplicative_only": [
+     "p_hannah",
+     "p_imran"
+    ]
+   },
+   "CL03": {
+    "expected": [
+     "p_amara",
+     "p_megan",
+     "p_victor"
+    ],
+    "policy_union": [
+     "p_amara",
+     "p_megan",
+     "p_victor"
+    ],
+    "shares_majority_stake_only": [
+     "p_megan",
+     "p_victor"
+    ],
+    "shares_multiplicative_only": [
+     "p_amara",
+     "p_megan",
+     "p_victor"
+    ]
+   },
+   "CL04": {
+    "expected": [
+     "p_ailsa",
+     "p_fergus"
+    ],
+    "policy_union": [
+     "p_ailsa",
+     "p_fergus"
+    ],
+    "shares_majority_stake_only": [
+     "p_ailsa",
+     "p_fergus"
+    ],
+    "shares_multiplicative_only": [
+     "p_ailsa",
+     "p_fergus"
+    ]
+   },
+   "CL05": {
+    "expected": [
+     "p_gwen"
+    ],
+    "policy_union": [
+     "p_gwen"
+    ],
+    "shares_majority_stake_only": [
+     "p_gwen"
+    ],
+    "shares_multiplicative_only": [
+     "p_gwen"
+    ]
+   },
+   "CL06": {
+    "expected": [
+     "p_dmitri"
+    ],
+    "policy_union": [
+     "p_dmitri"
+    ],
+    "shares_majority_stake_only": [
+     "p_dmitri"
+    ],
+    "shares_multiplicative_only": [
+     "p_dmitri"
+    ]
+   },
+   "CL07": {
+    "expected": [
+     "p_alasdair",
+     "p_euan",
+     "p_iain",
+     "p_isla",
+     "p_morag"
+    ],
+    "policy_union": [
+     "p_alasdair",
+     "p_euan",
+     "p_iain",
+     "p_isla",
+     "p_morag"
+    ],
+    "shares_majority_stake_only": [
+     "p_morag"
+    ],
+    "shares_multiplicative_only": [
+     "p_morag"
+    ]
+   },
+   "CL08": {
+    "expected": [
+     "p_leonard",
+     "p_simone"
+    ],
+    "policy_union": [
+     "p_leonard",
+     "p_simone"
+    ],
+    "shares_majority_stake_only": [
+     "p_leonard",
+     "p_simone"
+    ],
+    "shares_multiplicative_only": [
+     "p_leonard",
+     "p_simone"
+    ]
+   },
+   "CL09": {
+    "expected": [
+     "p_tobias"
+    ],
+    "policy_union": [
+     "p_tobias"
+    ],
+    "shares_majority_stake_only": [
+     "p_tobias"
+    ],
+    "shares_multiplicative_only": [
+     "p_tobias"
+    ]
+   },
+   "CL10": {
+    "expected": [
+     "p_oleks"
+    ],
+    "policy_union": [
+     "p_oleks"
+    ],
+    "shares_majority_stake_only": [
+     "p_oleks"
+    ],
+    "shares_multiplicative_only": [
+     "p_oleks"
+    ]
+   },
+   "CL11": {
+    "expected": [
+     "p_wendy"
+    ],
+    "policy_union": [
+     "p_wendy"
+    ],
+    "shares_majority_stake_only": [
+     "p_wendy"
+    ],
+    "shares_multiplicative_only": [
+     "p_wendy"
+    ]
+   },
+   "CL12": {
+    "expected": [
+     "p_beatrice",
+     "p_conrad"
+    ],
+    "policy_union": [
+     "p_beatrice",
+     "p_conrad"
+    ],
+    "shares_majority_stake_only": [
+     "p_beatrice",
+     "p_conrad"
+    ],
+    "shares_multiplicative_only": [
+     "p_beatrice",
+     "p_conrad"
+    ]
+   }
+  },
+  "cl03_divergence": {
+   "majority_stake_only": [],
+   "multiplicative_only": [
+    "pe:CRM00112"
+   ]
+  }
+ },
+ "world": {
+  "companies": 137,
+  "crm_records": 139,
+  "documents": 384,
+  "documents_by_type": {
+   "articles_extract": 1,
+   "certificate_of_incumbency": 1,
+   "investigation_note": 1,
+   "news_item": 4,
+   "nominee_declaration": 1,
+   "onboarding_form": 42,
+   "registry_filing": 271,
+   "related_party_declaration": 15,
+   "share_register": 47,
+   "trust_deed_summary": 1
+  },
+  "gold_relationships": 321,
+  "pep_entries": 5,
+  "persons": 208,
+  "sanctions_entries": 2,
+  "trusts": 1
+ }
+}

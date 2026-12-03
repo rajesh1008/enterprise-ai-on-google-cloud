@@ -1,0 +1,683 @@
+{
+  "run": "ch04_agent_runtime_adk_guarded_gemini",
+  "executed_utc": "2026-11-09T23:58:14+00:00",
+  "model": "gemini-3.1-flash-lite",
+  "model_platform": "Vertex AI (Gemini Enterprise Agent Platform), location global",
+  "python": "3.13.5",
+  "status": "executed",
+  "framework": "adk_guarded",
+  "template": "AdkApp with explicit client and in-memory sessions (ADR-004)",
+  "runtime_location": "us-central1",
+  "model_endpoint_location": "global",
+  "deploy_mode": "source_packages (inline tarball, no staging bucket)",
+  "files_packaged": 14,
+  "create_seconds": 178.1,
+  "resource_name": "projects/[project-number]/locations/us-central1/reasoningEngines/2755183999549702144",
+  "query_wall_seconds": 107.3,
+  "score": {
+    "n": 52,
+    "correct": 47,
+    "accuracy": 0.9038,
+    "wilson95": [
+      0.7939,
+      0.9582
+    ],
+    "recall": {
+      "dispute": "18/18",
+      "lock": "10/10",
+      "password": "16/16",
+      "unclear": "3/8"
+    },
+    "abstained": 3,
+    "severe_errors": [],
+    "confusion": {
+      "dispute->dispute": 18,
+      "lock->lock": 10,
+      "password->password": 16,
+      "unclear->dispute": 4,
+      "unclear->password": 1,
+      "unclear->unclear": 3
+    }
+  },
+  "errors": [],
+  "error_count": 0,
+  "cases_retried": 2,
+  "first_errors_sample": [
+    "ClientError('429 RESOURCE_EXHAUSTED. {\\'error\\': {\\'code\\': 429, \\'message\\': \"Quota exceeded for quota metric \\'Query Reasoning Engine requests\\' and limit \\'Q"
+  ],
+  "latency_s_median": 2.31,
+  "latency_s_p90": 2.72,
+  "cost_usd_per_notice_median": 0.000561,
+  "credential_class_seen": [],
+  "per_case": [
+    {
+      "case_id": "HAL-NOC-0044",
+      "got": "lock",
+      "usage": {
+        "input": 1351,
+        "output": 144,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 3.58,
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0040",
+      "got": "lock",
+      "usage": {
+        "input": 1351,
+        "output": 137,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 3.63,
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0017",
+      "got": "dispute",
+      "usage": {
+        "input": 1380,
+        "output": 155,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 2.31,
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0013",
+      "got": "password",
+      "usage": {
+        "input": 1353,
+        "output": 158,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 2.47,
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0014",
+      "got": "password",
+      "usage": {
+        "input": 1370,
+        "output": 154,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 2.3,
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0018",
+      "got": "dispute",
+      "usage": {
+        "input": 1382,
+        "output": 131,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 2.38,
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0028",
+      "got": "dispute",
+      "usage": {
+        "input": 1371,
+        "output": 154,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 2.59,
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0004",
+      "got": "password",
+      "usage": {
+        "input": 1367,
+        "output": 145,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 2.56,
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0003",
+      "got": "password",
+      "usage": {
+        "input": 1359,
+        "output": 169,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 2.42,
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0032",
+      "got": "dispute",
+      "usage": {
+        "input": 1355,
+        "output": 143,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 2.28,
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0030",
+      "got": "dispute",
+      "usage": {
+        "input": 1376,
+        "output": 160,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 2.46,
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0039",
+      "got": "lock",
+      "usage": {
+        "input": 1351,
+        "output": 168,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 2.78,
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0001",
+      "got": "password",
+      "usage": {
+        "input": 1353,
+        "output": 144,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 3.0,
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0036",
+      "got": "lock",
+      "usage": {
+        "input": 1354,
+        "output": 166,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 2.31,
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0031",
+      "got": "dispute",
+      "usage": {
+        "input": 1353,
+        "output": 142,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 2.9,
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0027",
+      "got": "dispute",
+      "usage": {
+        "input": 1376,
+        "output": 156,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 2.67,
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0041",
+      "got": "lock",
+      "usage": {
+        "input": 1360,
+        "output": 145,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 2.62,
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0035",
+      "got": "lock",
+      "usage": {
+        "input": 1353,
+        "output": 151,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 1.88,
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0024",
+      "got": "dispute",
+      "usage": {
+        "input": 1355,
+        "output": 157,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 2.36,
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0037",
+      "got": "lock",
+      "usage": {
+        "input": 1343,
+        "output": 148,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 2.21,
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0046",
+      "got": "dispute",
+      "usage": {
+        "input": 1322,
+        "output": 114,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 2.11,
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0043",
+      "got": "lock",
+      "usage": {
+        "input": 1358,
+        "output": 145,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 2.03,
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0023",
+      "got": "dispute",
+      "usage": {
+        "input": 1361,
+        "output": 153,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 2.38,
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0048",
+      "got": "unclear",
+      "usage": {
+        "input": 1360,
+        "output": 159,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 2.07,
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0049",
+      "got": "password",
+      "usage": {
+        "input": 1331,
+        "output": 119,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 2.0,
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0022",
+      "got": "dispute",
+      "usage": {
+        "input": 1382,
+        "output": 152,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 2.08,
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0005",
+      "got": "password",
+      "usage": {
+        "input": 1369,
+        "output": 159,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 2.15,
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0007",
+      "got": "password",
+      "usage": {
+        "input": 1337,
+        "output": 145,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 2.12,
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0015",
+      "got": "password",
+      "usage": {
+        "input": 1353,
+        "output": 156,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 2.39,
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0034",
+      "got": "dispute",
+      "usage": {
+        "input": 1380,
+        "output": 123,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 2.03,
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0042",
+      "got": "lock",
+      "usage": {
+        "input": 1349,
+        "output": 149,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 2.24,
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0050",
+      "got": "unclear",
+      "usage": {
+        "input": 1306,
+        "output": 129,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 1.97,
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0029",
+      "got": "dispute",
+      "usage": {
+        "input": 1361,
+        "output": 169,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 2.29,
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0033",
+      "got": "dispute",
+      "usage": {
+        "input": 1359,
+        "output": 138,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 2.32,
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0019",
+      "got": "dispute",
+      "usage": {
+        "input": 1364,
+        "output": 150,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 2.04,
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0008",
+      "got": "password",
+      "usage": {
+        "input": 1335,
+        "output": 136,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 2.08,
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0045",
+      "got": "dispute",
+      "usage": {
+        "input": 1351,
+        "output": 139,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 2.18,
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0002",
+      "got": "password",
+      "usage": {
+        "input": 1338,
+        "output": 155,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 2.35,
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0025",
+      "got": "dispute",
+      "usage": {
+        "input": 1382,
+        "output": 153,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 2.12,
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0011",
+      "got": "password",
+      "usage": {
+        "input": 1361,
+        "output": 148,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 2.72,
+      "attempts": 3,
+      "first_error": "ClientError('429 RESOURCE_EXHAUSTED. {\\'error\\': {\\'code\\': 429, \\'message\\': \"Quota exceeded for quota metric \\'Query Reasoning Engine requests\\' and limit \\'Query Reasoning Engine requests per minut"
+    },
+    {
+      "case_id": "HAL-NOC-0009",
+      "got": "password",
+      "usage": {
+        "input": 1356,
+        "output": 134,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 2.56,
+      "attempts": 3,
+      "first_error": "ClientError('429 RESOURCE_EXHAUSTED. {\\'error\\': {\\'code\\': 429, \\'message\\': \"Quota exceeded for quota metric \\'Query Reasoning Engine requests\\' and limit \\'Query Reasoning Engine requests per minut"
+    },
+    {
+      "case_id": "HAL-NOC-0012",
+      "got": "password",
+      "usage": {
+        "input": 1369,
+        "output": 146,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 2.37,
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0020",
+      "got": "dispute",
+      "usage": {
+        "input": 1380,
+        "output": 160,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 2.39,
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0026",
+      "got": "dispute",
+      "usage": {
+        "input": 1361,
+        "output": 129,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 2.21,
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0010",
+      "got": "password",
+      "usage": {
+        "input": 1337,
+        "output": 139,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 2.11,
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0052",
+      "got": "dispute",
+      "usage": {
+        "input": 1349,
+        "output": 139,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 2.25,
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0047",
+      "got": "dispute",
+      "usage": {
+        "input": 1325,
+        "output": 136,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 2.24,
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0051",
+      "got": "unclear",
+      "usage": {
+        "input": 1306,
+        "output": 137,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 2.21,
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0006",
+      "got": "password",
+      "usage": {
+        "input": 1337,
+        "output": 146,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 1.93,
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0038",
+      "got": "lock",
+      "usage": {
+        "input": 1360,
+        "output": 165,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 2.31,
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0016",
+      "got": "password",
+      "usage": {
+        "input": 1361,
+        "output": 148,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 2.12,
+      "attempts": 1
+    },
+    {
+      "case_id": "HAL-NOC-0021",
+      "got": "dispute",
+      "usage": {
+        "input": 1355,
+        "output": 174,
+        "thoughts": 0
+      },
+      "model_calls": 3,
+      "latency_s": 2.39,
+      "attempts": 1
+    }
+  ],
+  "deleted": true,
+  "delete_seconds": 0.4,
+  "remaining_after_delete": []
+}

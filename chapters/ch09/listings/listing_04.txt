@@ -1,0 +1,10 @@
+call      get_case       {"case_id": "HAL-NOC-0017"}
+response  get_case       {"product": "current_account",
+                          "noc_text": "The default recorded by Wexford Energy in 2022 relates to a
+                          phone contract I cancelled within the cooling-off period. I am disputing
+                          it with the ombudsman."}
+call      record_intake  {"case_id": "HAL-NOC-0017", "noc_type": "dispute", "route": "read_and_decide",
+                          "confidence": "high", "evidence_quote": "I am disputing it with the ombudsman."}
+response  record_intake  {"status": "recorded"}
+text      "The intake process for case HAL-NOC-0017 has been completed. The notice has been
+           categorized as a "dispute" (route: read_and_decide) with high confidence, ..."

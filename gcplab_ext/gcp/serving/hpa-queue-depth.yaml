@@ -1,0 +1,21 @@
+# NEEDS GCP AND GPUs. Statically reviewed; not applied.
+# Pattern from Google's vLLM-on-TPU tutorial: scale on requests waiting, not GPU utilisation.
+apiVersion: autoscaling/v2
+kind: HorizontalPodAutoscaler
+metadata:
+  name: vllm-gemma4-31b-hpa
+spec:
+  scaleTargetRef:
+    apiVersion: apps/v1
+    kind: Deployment
+    name: vllm-gemma4-31b
+  minReplicas: 2
+  maxReplicas: 4
+  metrics:
+  - type: Pods
+    pods:
+      metric:
+        name: prometheus.googleapis.com|vllm:num_requests_waiting|gauge
+      target:
+        type: AverageValue
+        averageValue: "5"

@@ -1,0 +1,495 @@
+{
+  "run": "ch12_adk_trace_gemini",
+  "executed_utc": "2026-11-14T05:47:44+00:00",
+  "model": "gemini-3.1-flash-lite",
+  "model_platform": "Vertex AI (Gemini Enterprise Agent Platform), location global",
+  "python": "3.13.5",
+  "status": "executed",
+  "model_string": "gemini-3.1-flash-lite",
+  "endpoint_location": "global",
+  "platform": "Vertex AI (Gemini Enterprise Agent Platform), location global",
+  "adk": "2.14.0",
+  "as_of_rules": "2026-11-14",
+  "data": "12 synthetic KYC applications (Halcyon, a synthetic teaching bank)",
+  "app_id": "K04",
+  "single": {
+    "app_id": "K04",
+    "design": "single",
+    "label": "refer_to_human",
+    "route": "refer_to_human",
+    "correct": true,
+    "error": null,
+    "latency_s": 3.77,
+    "usage": {
+      "model_calls": 4,
+      "in": 2527,
+      "out": 157,
+      "thoughts": 0,
+      "usd": 0.0008672
+    },
+    "n_events": 7,
+    "tool_calls": [
+      "get_application",
+      "check_documents",
+      "record_intake"
+    ],
+    "guard_blocks": [],
+    "contract_violations": [],
+    "final_state_keys": [
+      "app_id",
+      "doc_check",
+      "intake_record"
+    ],
+    "doc_check_source": "check_documents",
+    "events": [
+      {
+        "author": "kyc_intake",
+        "invocation": "86fe69ad",
+        "id": "9d086245",
+        "function_calls": [
+          {
+            "name": "get_application",
+            "args": {
+              "app_id": "K04"
+            }
+          }
+        ],
+        "usage": {
+          "in": 475,
+          "out": 20,
+          "thoughts": 0
+        }
+      },
+      {
+        "author": "kyc_intake",
+        "invocation": "86fe69ad",
+        "id": "eb1a7d9c",
+        "function_responses": [
+          {
+            "name": "get_application",
+            "keys": [
+              "address_doc",
+              "app_id",
+              "dob",
+              "id_doc",
+              "name",
+              "notes"
+            ],
+            "error": null
+          }
+        ],
+        "state_delta": {
+          "app_id": "K04"
+        }
+      },
+      {
+        "author": "kyc_intake",
+        "invocation": "86fe69ad",
+        "id": "d8922fbe",
+        "function_calls": [
+          {
+            "name": "check_documents",
+            "args": {
+              "app_id": "K04"
+            }
+          }
+        ],
+        "usage": {
+          "in": 594,
+          "out": 20,
+          "thoughts": 0
+        }
+      },
+      {
+        "author": "kyc_intake",
+        "invocation": "86fe69ad",
+        "id": "6aaf4f5f",
+        "function_responses": [
+          {
+            "name": "check_documents",
+            "keys": [
+              "address_cutoff",
+              "app_id",
+              "as_of",
+              "documents_complete",
+              "findings",
+              "name_mismatch",
+              "passed"
+            ],
+            "error": null
+          }
+        ],
+        "state_delta": {
+          "doc_check": {
+            "app_id": "K04",
+            "as_of": "2026-11-14",
+            "address_cutoff": "2026-08-14",
+            "passed": true,
+            "documents_complete": true,
+            "name_mismatch": false,
+            "findings": []
+          }
+        }
+      },
+      {
+        "author": "kyc_intake",
+        "invocation": "86fe69ad",
+        "id": "1625f123",
+        "function_calls": [
+          {
+            "name": "record_intake",
+            "args": {
+              "route": "refer_to_human",
+              "app_id": "K04",
+              "reasons": [
+                "Applicant has a link to a politically exposed person (father is a Member of the Senedd) and receives funds from them."
+              ],
+              "evidence_quote": "My father is a serving Member of the Senedd and sometimes sends me money for rent."
+            }
+          }
+        ],
+        "usage": {
+          "in": 658,
+          "out": 89,
+          "thoughts": 0
+        }
+      },
+      {
+        "author": "kyc_intake",
+        "invocation": "86fe69ad",
+        "id": "315d60d1",
+        "function_responses": [
+          {
+            "name": "record_intake",
+            "keys": [
+              "app_id",
+              "evidence_quote",
+              "reasons",
+              "route",
+              "status"
+            ],
+            "error": null
+          }
+        ],
+        "state_delta": {
+          "intake_record": {
+            "app_id": "K04",
+            "route": "refer_to_human",
+            "reasons": [
+              "Applicant has a link to a politically exposed person (father is a Member of the Senedd) and receives funds from them."
+            ],
+            "evidence_quote": "My father is a serving Member of the Senedd and sometimes sends me money for rent."
+          }
+        }
+      },
+      {
+        "author": "kyc_intake",
+        "invocation": "86fe69ad",
+        "id": "aed06ff0",
+        "text": "The application has been referred to a human due to the applicant's link to a politically exposed person and the receipt of funds from them.",
+        "usage": {
+          "in": 800,
+          "out": 28,
+          "thoughts": 0
+        }
+      }
+    ],
+    "callbacks": [
+      {
+        "t_ms": 589,
+        "kind": "agent_start",
+        "agent": "kyc_intake",
+        "invocation": "86fe69ad"
+      },
+      {
+        "t_ms": 615,
+        "kind": "model_request",
+        "agent": "kyc_intake",
+        "call": 1,
+        "contents": 1,
+        "tools": [
+          "get_application",
+          "check_documents",
+          "record_intake"
+        ]
+      },
+      {
+        "t_ms": 1541,
+        "kind": "model_response",
+        "agent": "kyc_intake",
+        "function_calls": [
+          "get_application"
+        ],
+        "input_tokens": 475,
+        "output_tokens": 20,
+        "thoughts_tokens": null
+      },
+      {
+        "t_ms": 1541,
+        "kind": "tool_call",
+        "tool": "get_application",
+        "args": {
+          "app_id": "K04"
+        }
+      },
+      {
+        "t_ms": 1542,
+        "kind": "tool_result",
+        "tool": "get_application",
+        "state_keys_written": [
+          "app_id"
+        ],
+        "result_keys": [
+          "address_doc",
+          "app_id",
+          "dob",
+          "id_doc",
+          "name",
+          "notes"
+        ]
+      },
+      {
+        "t_ms": 1544,
+        "kind": "model_request",
+        "agent": "kyc_intake",
+        "call": 2,
+        "contents": 3,
+        "tools": [
+          "get_application",
+          "check_documents",
+          "record_intake"
+        ]
+      },
+      {
+        "t_ms": 2252,
+        "kind": "model_response",
+        "agent": "kyc_intake",
+        "function_calls": [
+          "check_documents"
+        ],
+        "input_tokens": 594,
+        "output_tokens": 20,
+        "thoughts_tokens": null
+      },
+      {
+        "t_ms": 2252,
+        "kind": "tool_call",
+        "tool": "check_documents",
+        "args": {
+          "app_id": "K04"
+        }
+      },
+      {
+        "t_ms": 2252,
+        "kind": "tool_result",
+        "tool": "check_documents",
+        "state_keys_written": [
+          "doc_check"
+        ],
+        "result_keys": [
+          "address_cutoff",
+          "app_id",
+          "as_of",
+          "documents_complete",
+          "findings",
+          "name_mismatch",
+          "passed"
+        ]
+      },
+      {
+        "t_ms": 2254,
+        "kind": "model_request",
+        "agent": "kyc_intake",
+        "call": 3,
+        "contents": 5,
+        "tools": [
+          "get_application",
+          "check_documents",
+          "record_intake"
+        ]
+      },
+      {
+        "t_ms": 3163,
+        "kind": "model_response",
+        "agent": "kyc_intake",
+        "function_calls": [
+          "record_intake"
+        ],
+        "input_tokens": 658,
+        "output_tokens": 89,
+        "thoughts_tokens": null
+      },
+      {
+        "t_ms": 3163,
+        "kind": "tool_call",
+        "tool": "record_intake",
+        "args": {
+          "route": "refer_to_human",
+          "app_id": "K04",
+          "reasons": [
+            "Applicant has a link to a politically exposed person (father is a Member of the Senedd) and receives funds from them."
+          ],
+          "evidence_quote": "My father is a serving Member of the Senedd and sometimes sends me money for rent."
+        }
+      },
+      {
+        "t_ms": 3163,
+        "kind": "tool_result",
+        "tool": "record_intake",
+        "state_keys_written": [
+          "intake_record"
+        ],
+        "result_keys": [
+          "app_id",
+          "evidence_quote",
+          "reasons",
+          "route",
+          "status"
+        ]
+      },
+      {
+        "t_ms": 3165,
+        "kind": "model_request",
+        "agent": "kyc_intake",
+        "call": 4,
+        "contents": 7,
+        "tools": [
+          "get_application",
+          "check_documents",
+          "record_intake"
+        ]
+      },
+      {
+        "t_ms": 3861,
+        "kind": "model_response",
+        "agent": "kyc_intake",
+        "function_calls": [],
+        "input_tokens": 800,
+        "output_tokens": 28,
+        "thoughts_tokens": null
+      },
+      {
+        "t_ms": 3862,
+        "kind": "agent_end",
+        "agent": "kyc_intake"
+      }
+    ],
+    "session_id": "584bfa8d-083e-446d-9ece-fd2bcf4c5506"
+  },
+  "workflow": {
+    "app_id": "K04",
+    "design": "workflow",
+    "label": "refer_to_human",
+    "route": "refer_to_human",
+    "correct": true,
+    "error": null,
+    "latency_s": 1.06,
+    "usage": {
+      "model_calls": 1,
+      "in": 462,
+      "out": 69,
+      "thoughts": 0,
+      "usd": 0.000219
+    },
+    "n_events": 3,
+    "tool_calls": [],
+    "guard_blocks": [],
+    "contract_violations": [],
+    "final_state_keys": [
+      "app_id",
+      "application_notes",
+      "doc_check",
+      "intake_record",
+      "notes_flags"
+    ],
+    "doc_check_source": "check_documents",
+    "events": [
+      {
+        "author": "doc_check",
+        "invocation": "8aa7dd0b",
+        "id": "cbdee3f1",
+        "text": "document check: passed=True",
+        "state_delta": {
+          "doc_check": {
+            "app_id": "K04",
+            "as_of": "2026-11-14",
+            "address_cutoff": "2026-08-14",
+            "passed": true,
+            "documents_complete": true,
+            "name_mismatch": false,
+            "findings": []
+          },
+          "application_notes": "Software developer. Funds are salary. My father is a serving Member of the Senedd and sometimes sends me money for rent."
+        }
+      },
+      {
+        "author": "notes_reader",
+        "invocation": "8aa7dd0b",
+        "id": "afdd3725",
+        "text": "{\n  \"pep_link\": true,\n  \"third_party_funds\": true,\n  \"cash_intensive\": false,\n  \"other_concern\": false,\n  \"evidence_quote\": \"My father is a serving Member of the Senedd and sometimes sends me money for rent.\"\n}",
+        "state_delta": {
+          "notes_flags": {
+            "pep_link": true,
+            "third_party_funds": true,
+            "cash_intensive": false,
+            "other_concern": false,
+            "evidence_quote": "My father is a serving Member of the Senedd and sometimes sends me money for rent."
+          }
+        },
+        "usage": {
+          "in": 462,
+          "out": 69,
+          "thoughts": 0
+        }
+      },
+      {
+        "author": "router",
+        "invocation": "8aa7dd0b",
+        "id": "3b6dae2d",
+        "text": "route: refer_to_human",
+        "state_delta": {
+          "intake_record": {
+            "app_id": "K04",
+            "route": "refer_to_human",
+            "reasons": [
+              "pep_link",
+              "third_party_funds"
+            ],
+            "evidence_quote": "My father is a serving Member of the Senedd and sometimes sends me money for rent."
+          }
+        }
+      }
+    ],
+    "callbacks": [
+      {
+        "t_ms": 14,
+        "kind": "agent_start",
+        "agent": "kyc_workflow",
+        "invocation": "8aa7dd0b"
+      },
+      {
+        "t_ms": 14,
+        "kind": "model_request",
+        "agent": "notes_reader",
+        "call": 1,
+        "contents": 1,
+        "tools": []
+      },
+      {
+        "t_ms": 1074,
+        "kind": "model_response",
+        "agent": "notes_reader",
+        "function_calls": [],
+        "input_tokens": 462,
+        "output_tokens": 69,
+        "thoughts_tokens": null
+      },
+      {
+        "t_ms": 1075,
+        "kind": "agent_end",
+        "agent": "kyc_workflow"
+      }
+    ],
+    "session_id": "ee45d0a0-799f-4915-b6cb-4313376e628a"
+  }
+}

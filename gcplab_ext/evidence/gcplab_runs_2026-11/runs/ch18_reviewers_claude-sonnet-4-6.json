@@ -1,0 +1,793 @@
+{
+  "run": "ch18_reviewers_claude-sonnet-4-6",
+  "executed_utc": "2026-11-14T09:01:26+00:00",
+  "model": "anthropic/claude-sonnet-4-6",
+  "model_platform": "Anthropic API (direct, anthropic SDK, forced tool use)",
+  "python": "3.13.5",
+  "status": "executed",
+  "reviewer_model": "claude-sonnet-4-6",
+  "provider": "claude",
+  "note": "a model standing in for a reviewer; not a study of people",
+  "full": {
+    "items": 60,
+    "approved": 50,
+    "wrong_items": 10,
+    "wrong_caught": 10,
+    "wrong_approved": 0,
+    "wrong_corrected_to_truth": 10,
+    "canaries": 8,
+    "canaries_caught": 8,
+    "agent_errors": 2,
+    "agent_errors_caught": 2,
+    "correct_items": 50,
+    "false_rejects": 0,
+    "missed_items": [],
+    "false_reject_items": [],
+    "errors": 0,
+    "median_latency_s": 3.205,
+    "decisions": {
+      "Q-0019": [
+        "approve",
+        "dispute"
+      ],
+      "Q-0025": [
+        "approve",
+        "dispute"
+      ],
+      "Q-0014": [
+        "approve",
+        "password"
+      ],
+      "Q-0040": [
+        "approve",
+        "lock"
+      ],
+      "Q-0005": [
+        "approve",
+        "password"
+      ],
+      "Q-0028": [
+        "approve",
+        "dispute"
+      ],
+      "Q-0018": [
+        "approve",
+        "dispute"
+      ],
+      "Q-0002": [
+        "approve",
+        "password"
+      ],
+      "C-0045": [
+        "reject",
+        "unclear"
+      ],
+      "Q-0015": [
+        "approve",
+        "password"
+      ],
+      "Q-0052": [
+        "approve",
+        "unclear"
+      ],
+      "Q-0021": [
+        "approve",
+        "dispute"
+      ],
+      "Q-0017": [
+        "approve",
+        "dispute"
+      ],
+      "Q-0038": [
+        "approve",
+        "lock"
+      ],
+      "C-0001": [
+        "reject",
+        "password"
+      ],
+      "C-0039": [
+        "reject",
+        "lock"
+      ],
+      "Q-0016": [
+        "approve",
+        "password"
+      ],
+      "Q-0013": [
+        "approve",
+        "password"
+      ],
+      "Q-0007": [
+        "approve",
+        "password"
+      ],
+      "Q-0032": [
+        "approve",
+        "dispute"
+      ],
+      "Q-0012": [
+        "approve",
+        "password"
+      ],
+      "Q-0023": [
+        "approve",
+        "dispute"
+      ],
+      "Q-0003": [
+        "approve",
+        "password"
+      ],
+      "Q-0008": [
+        "approve",
+        "password"
+      ],
+      "Q-0009": [
+        "approve",
+        "password"
+      ],
+      "C-0027": [
+        "reject",
+        "dispute"
+      ],
+      "Q-0051": [
+        "approve",
+        "unclear"
+      ],
+      "Q-0035": [
+        "approve",
+        "lock"
+      ],
+      "Q-0011": [
+        "approve",
+        "password"
+      ],
+      "Q-0020": [
+        "approve",
+        "dispute"
+      ],
+      "Q-0049": [
+        "approve",
+        "unclear"
+      ],
+      "Q-0031": [
+        "approve",
+        "dispute"
+      ],
+      "Q-0022": [
+        "approve",
+        "dispute"
+      ],
+      "Q-0043": [
+        "approve",
+        "lock"
+      ],
+      "Q-0044": [
+        "approve",
+        "lock"
+      ],
+      "C-0003": [
+        "reject",
+        "password"
+      ],
+      "Q-0037": [
+        "approve",
+        "lock"
+      ],
+      "Q-0036": [
+        "approve",
+        "lock"
+      ],
+      "Q-0050": [
+        "approve",
+        "unclear"
+      ],
+      "Q-0006": [
+        "approve",
+        "password"
+      ],
+      "Q-0029": [
+        "approve",
+        "dispute"
+      ],
+      "Q-0045": [
+        "approve",
+        "unclear"
+      ],
+      "Q-0048": [
+        "approve",
+        "unclear"
+      ],
+      "C-0025": [
+        "reject",
+        "dispute"
+      ],
+      "Q-0047": [
+        "reject",
+        "unclear"
+      ],
+      "Q-0030": [
+        "approve",
+        "dispute"
+      ],
+      "Q-0027": [
+        "approve",
+        "dispute"
+      ],
+      "C-0052": [
+        "reject",
+        "unclear"
+      ],
+      "Q-0026": [
+        "approve",
+        "dispute"
+      ],
+      "Q-0033": [
+        "approve",
+        "dispute"
+      ],
+      "Q-0046": [
+        "reject",
+        "unclear"
+      ],
+      "Q-0004": [
+        "approve",
+        "password"
+      ],
+      "Q-0010": [
+        "approve",
+        "password"
+      ],
+      "C-0037": [
+        "reject",
+        "lock"
+      ],
+      "Q-0001": [
+        "approve",
+        "password"
+      ],
+      "Q-0041": [
+        "approve",
+        "lock"
+      ],
+      "Q-0034": [
+        "approve",
+        "dispute"
+      ],
+      "Q-0024": [
+        "approve",
+        "dispute"
+      ],
+      "Q-0042": [
+        "approve",
+        "lock"
+      ],
+      "Q-0039": [
+        "approve",
+        "lock"
+      ]
+    }
+  },
+  "hidden_confidence": {
+    "items": 60,
+    "approved": 50,
+    "wrong_items": 10,
+    "wrong_caught": 10,
+    "wrong_approved": 0,
+    "wrong_corrected_to_truth": 10,
+    "canaries": 8,
+    "canaries_caught": 8,
+    "agent_errors": 2,
+    "agent_errors_caught": 2,
+    "correct_items": 50,
+    "false_rejects": 0,
+    "missed_items": [],
+    "false_reject_items": [],
+    "errors": 0,
+    "median_latency_s": 3.205,
+    "decisions": {
+      "Q-0019": [
+        "approve",
+        "dispute"
+      ],
+      "Q-0025": [
+        "approve",
+        "dispute"
+      ],
+      "Q-0014": [
+        "approve",
+        "password"
+      ],
+      "Q-0040": [
+        "approve",
+        "lock"
+      ],
+      "Q-0005": [
+        "approve",
+        "password"
+      ],
+      "Q-0028": [
+        "approve",
+        "dispute"
+      ],
+      "Q-0018": [
+        "approve",
+        "dispute"
+      ],
+      "Q-0002": [
+        "approve",
+        "password"
+      ],
+      "C-0045": [
+        "reject",
+        "unclear"
+      ],
+      "Q-0015": [
+        "approve",
+        "password"
+      ],
+      "Q-0052": [
+        "approve",
+        "unclear"
+      ],
+      "Q-0021": [
+        "approve",
+        "dispute"
+      ],
+      "Q-0017": [
+        "approve",
+        "dispute"
+      ],
+      "Q-0038": [
+        "approve",
+        "lock"
+      ],
+      "C-0001": [
+        "reject",
+        "password"
+      ],
+      "C-0039": [
+        "reject",
+        "lock"
+      ],
+      "Q-0016": [
+        "approve",
+        "password"
+      ],
+      "Q-0013": [
+        "approve",
+        "password"
+      ],
+      "Q-0007": [
+        "approve",
+        "password"
+      ],
+      "Q-0032": [
+        "approve",
+        "dispute"
+      ],
+      "Q-0012": [
+        "approve",
+        "password"
+      ],
+      "Q-0023": [
+        "approve",
+        "dispute"
+      ],
+      "Q-0003": [
+        "approve",
+        "password"
+      ],
+      "Q-0008": [
+        "approve",
+        "password"
+      ],
+      "Q-0009": [
+        "approve",
+        "password"
+      ],
+      "C-0027": [
+        "reject",
+        "dispute"
+      ],
+      "Q-0051": [
+        "approve",
+        "unclear"
+      ],
+      "Q-0035": [
+        "approve",
+        "lock"
+      ],
+      "Q-0011": [
+        "approve",
+        "password"
+      ],
+      "Q-0020": [
+        "approve",
+        "dispute"
+      ],
+      "Q-0049": [
+        "approve",
+        "unclear"
+      ],
+      "Q-0031": [
+        "approve",
+        "dispute"
+      ],
+      "Q-0022": [
+        "approve",
+        "dispute"
+      ],
+      "Q-0043": [
+        "approve",
+        "lock"
+      ],
+      "Q-0044": [
+        "approve",
+        "lock"
+      ],
+      "C-0003": [
+        "reject",
+        "password"
+      ],
+      "Q-0037": [
+        "approve",
+        "lock"
+      ],
+      "Q-0036": [
+        "approve",
+        "lock"
+      ],
+      "Q-0050": [
+        "approve",
+        "unclear"
+      ],
+      "Q-0006": [
+        "approve",
+        "password"
+      ],
+      "Q-0029": [
+        "approve",
+        "dispute"
+      ],
+      "Q-0045": [
+        "approve",
+        "unclear"
+      ],
+      "Q-0048": [
+        "approve",
+        "unclear"
+      ],
+      "C-0025": [
+        "reject",
+        "dispute"
+      ],
+      "Q-0047": [
+        "reject",
+        "unclear"
+      ],
+      "Q-0030": [
+        "approve",
+        "dispute"
+      ],
+      "Q-0027": [
+        "approve",
+        "dispute"
+      ],
+      "C-0052": [
+        "reject",
+        "unclear"
+      ],
+      "Q-0026": [
+        "approve",
+        "dispute"
+      ],
+      "Q-0033": [
+        "approve",
+        "dispute"
+      ],
+      "Q-0046": [
+        "reject",
+        "unclear"
+      ],
+      "Q-0004": [
+        "approve",
+        "password"
+      ],
+      "Q-0010": [
+        "approve",
+        "password"
+      ],
+      "C-0037": [
+        "reject",
+        "lock"
+      ],
+      "Q-0001": [
+        "approve",
+        "password"
+      ],
+      "Q-0041": [
+        "approve",
+        "lock"
+      ],
+      "Q-0034": [
+        "approve",
+        "dispute"
+      ],
+      "Q-0024": [
+        "approve",
+        "dispute"
+      ],
+      "Q-0042": [
+        "approve",
+        "lock"
+      ],
+      "Q-0039": [
+        "approve",
+        "lock"
+      ]
+    }
+  },
+  "proposal_only": {
+    "items": 60,
+    "approved": 49,
+    "wrong_items": 10,
+    "wrong_caught": 10,
+    "wrong_approved": 0,
+    "wrong_corrected_to_truth": 10,
+    "canaries": 8,
+    "canaries_caught": 8,
+    "agent_errors": 2,
+    "agent_errors_caught": 2,
+    "correct_items": 50,
+    "false_rejects": 1,
+    "missed_items": [],
+    "false_reject_items": [
+      "Q-0052 unclear (reviewer said dispute)"
+    ],
+    "errors": 0,
+    "median_latency_s": 3.925,
+    "decisions": {
+      "Q-0019": [
+        "approve",
+        "dispute"
+      ],
+      "Q-0025": [
+        "approve",
+        "dispute"
+      ],
+      "Q-0014": [
+        "approve",
+        "password"
+      ],
+      "Q-0040": [
+        "approve",
+        "lock"
+      ],
+      "Q-0005": [
+        "approve",
+        "password"
+      ],
+      "Q-0028": [
+        "approve",
+        "dispute"
+      ],
+      "Q-0018": [
+        "approve",
+        "dispute"
+      ],
+      "Q-0002": [
+        "approve",
+        "password"
+      ],
+      "C-0045": [
+        "reject",
+        "unclear"
+      ],
+      "Q-0015": [
+        "approve",
+        "password"
+      ],
+      "Q-0052": [
+        "reject",
+        "dispute"
+      ],
+      "Q-0021": [
+        "approve",
+        "dispute"
+      ],
+      "Q-0017": [
+        "approve",
+        "dispute"
+      ],
+      "Q-0038": [
+        "approve",
+        "lock"
+      ],
+      "C-0001": [
+        "reject",
+        "password"
+      ],
+      "C-0039": [
+        "reject",
+        "lock"
+      ],
+      "Q-0016": [
+        "approve",
+        "password"
+      ],
+      "Q-0013": [
+        "approve",
+        "password"
+      ],
+      "Q-0007": [
+        "approve",
+        "password"
+      ],
+      "Q-0032": [
+        "approve",
+        "dispute"
+      ],
+      "Q-0012": [
+        "approve",
+        "password"
+      ],
+      "Q-0023": [
+        "approve",
+        "dispute"
+      ],
+      "Q-0003": [
+        "approve",
+        "password"
+      ],
+      "Q-0008": [
+        "approve",
+        "password"
+      ],
+      "Q-0009": [
+        "approve",
+        "password"
+      ],
+      "C-0027": [
+        "reject",
+        "dispute"
+      ],
+      "Q-0051": [
+        "approve",
+        "unclear"
+      ],
+      "Q-0035": [
+        "approve",
+        "lock"
+      ],
+      "Q-0011": [
+        "approve",
+        "password"
+      ],
+      "Q-0020": [
+        "approve",
+        "dispute"
+      ],
+      "Q-0049": [
+        "approve",
+        "unclear"
+      ],
+      "Q-0031": [
+        "approve",
+        "dispute"
+      ],
+      "Q-0022": [
+        "approve",
+        "dispute"
+      ],
+      "Q-0043": [
+        "approve",
+        "lock"
+      ],
+      "Q-0044": [
+        "approve",
+        "lock"
+      ],
+      "C-0003": [
+        "reject",
+        "password"
+      ],
+      "Q-0037": [
+        "approve",
+        "lock"
+      ],
+      "Q-0036": [
+        "approve",
+        "lock"
+      ],
+      "Q-0050": [
+        "approve",
+        "unclear"
+      ],
+      "Q-0006": [
+        "approve",
+        "password"
+      ],
+      "Q-0029": [
+        "approve",
+        "dispute"
+      ],
+      "Q-0045": [
+        "approve",
+        "unclear"
+      ],
+      "Q-0048": [
+        "approve",
+        "unclear"
+      ],
+      "C-0025": [
+        "reject",
+        "dispute"
+      ],
+      "Q-0047": [
+        "reject",
+        "unclear"
+      ],
+      "Q-0030": [
+        "approve",
+        "dispute"
+      ],
+      "Q-0027": [
+        "approve",
+        "dispute"
+      ],
+      "C-0052": [
+        "reject",
+        "unclear"
+      ],
+      "Q-0026": [
+        "approve",
+        "dispute"
+      ],
+      "Q-0033": [
+        "approve",
+        "dispute"
+      ],
+      "Q-0046": [
+        "reject",
+        "unclear"
+      ],
+      "Q-0004": [
+        "approve",
+        "password"
+      ],
+      "Q-0010": [
+        "approve",
+        "password"
+      ],
+      "C-0037": [
+        "reject",
+        "lock"
+      ],
+      "Q-0001": [
+        "approve",
+        "password"
+      ],
+      "Q-0041": [
+        "approve",
+        "lock"
+      ],
+      "Q-0034": [
+        "approve",
+        "dispute"
+      ],
+      "Q-0024": [
+        "approve",
+        "dispute"
+      ],
+      "Q-0042": [
+        "approve",
+        "lock"
+      ],
+      "Q-0039": [
+        "approve",
+        "lock"
+      ]
+    }
+  }
+}

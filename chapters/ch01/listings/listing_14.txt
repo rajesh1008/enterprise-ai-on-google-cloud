@@ -1,0 +1,9 @@
+[tool call] describe_boundary()
+[tool result] {"runtime": "Agent Runtime", "runtime_region": "us-central1",
+  "vpc_sc_perimeter": "none verified (the sandbox project has no perimeter)",
+  "principal": "the Agent Runtime service identity of this deployment",
+  "model_string": "gemini-3.1-flash-lite", "model_endpoint_location": "global", "os": "Linux"}
+[agent] I am running on Linux in the us-central1 region. I act as the Agent Runtime
+service identity of this deployment. There is no data perimeter verified for the
+sandbox project. My model string is gemini-3.1-flash-lite.
+[usage] 129 + 10 tokens for the tool call; 198 + 51 tokens for the answer

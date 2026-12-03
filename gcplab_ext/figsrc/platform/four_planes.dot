@@ -1,0 +1,17 @@
+digraph Platform {
+ graph [rankdir=TB, bgcolor="white", pad="0.3", nodesep="0.45", ranksep="0.55", dpi=144, fontname="DejaVu Sans", fontsize=14];
+ node [shape=box, style="rounded,filled", color="#405a70", fillcolor="#eef4f9", fontname="DejaVu Sans", fontsize=12, margin="0.20,0.14"];
+ edge [color="#536c80", fontname="DejaVu Sans", fontsize=10];
+ teams [label="Six tenant teams\nRetail · Commercial · Finance\nRisk · Service · Engineering",fillcolor="#f6f7f8"];
+ control [label="CONTROL PLANE\nRelease registry · policy revisions\nIdentity bindings · budgets"];
+ exec [label="EXECUTION PLANE\nAdmission + atomic reservation\nTenant queues · route adapters"];
+ data [label="DATA PLANE\nTenant + purpose scoped reads\nData · memory · retrieval"];
+ assurance [label="ASSURANCE PLANE\nIndependent evaluation · audit\nSettlement · reconciliation",fillcolor="#e9f3eb",color="#456c53"];
+ teams -> control [label="provision / approve"];
+ teams -> exec [label="authenticated request"];
+ control -> exec [label="approved release + policy"];
+ exec -> data [label="authorised read"];
+ data -> exec [label="scoped result"];
+ exec -> assurance [label="meter + record"];
+ assurance -> control [label="release evidence / findings",style=dashed,constraint=false];
+}

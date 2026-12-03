@@ -1,0 +1,20 @@
+{
+  "run": "ch22_documentai_probe",
+  "executed_utc": "2026-11-14T13:53:14+00:00",
+  "model": "none",
+  "model_platform": "none (deterministic, no model called)",
+  "python": "3.13.5",
+  "status": "executed",
+  "locations": {
+    "us": {
+      "status": "403 SERVICE_DISABLED",
+      "error": "PermissionDenied"
+    },
+    "eu": {
+      "status": "403 SERVICE_DISABLED",
+      "error": "PermissionDenied"
+    }
+  },
+  "api": "documentai.googleapis.com (v1)",
+  "consequence": "Document AI processors not created; plan plus Gemini lab"
+}
